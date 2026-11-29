@@ -1,69 +1,138 @@
 # 每日财经新闻
 
-更新时间：2026-11-29 06:46:19
+更新时间：2026-11-29 20:13:52
 
-## Rwanda Plans Motorsport Academy, Bets on F1 for Jobs
+## Israel to Allow First Foreign Peacekeepers to Operate in Gaza
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-11-29/rwanda-plans-motorsport-academy-alongside-f1-circuit-video
+链接：https://www.bloomberg.com/news/articles/2026-11-29/israel-to-allow-first-foreign-peacekeepers-to-operate-in-gaza
 
 正文长度：0
 
-摘要：Rwanda is planning a motorsport academy alongside its Formula 1 circuit, with Sports Minister Nelly Mukazayire pointing to potential jobs in engineering, technology and hospitality. She says partners and designs are in place, with funding to be assembled as the project advances.
-Speaking with Jennifer Zabasajja on Bloomberg’s Next Africa, Mukazayire explains how the F1 project fits into development around Rwanda’s new airport and its wider economic ambitions. She also rejects criticism that Rwanda uses sports to improve its public image and outlines plans to give African talent more opportunities at home. The minister discusses projected demand for accommodation, transport, food and other services around a race weekend. (Source: Bloomberg)
+摘要：Israel will admit a first contingent of the International Stabilization Force to Gaza, Israel’s Foreign Ministry said Sunday, a move that followed pressure to unblock progress in US President Donald Trump’s peace plan.
 
 
 ---
 
-## Scheckter Urges Government Backing for South African F1 Race
+## Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-11-29/scheckter-urges-government-backing-for-south-africa-f1-video
+链接：https://www.bloomberg.com/news/articles/2026-11-29/bond-traders-look-to-jobs-data-for-clues-on-fed-s-rate-hike-path
 
 正文长度：0
 
-摘要：Jody Scheckter says it is "madness" that South Africa is missing out on Formula 1’s return to Africa after Rwanda was chosen to host. The 1979 F1 world champion says Johannesburg and Kyalami could accommodate a Grand Prix with upgrades and argues that government backing is needed to bring the race back. Speaking with Jennifer Zabasajja on Bloomberg’s Next Africa, Scheckter discusses South Africa’s racing heritage, the challenges of hosting a modern Grand Prix and the opportunities for African drivers. He explains why developing talent starts with karting, reflects on his own move to England and urges South African officials to make an F1 return a priority. (Source: Bloomberg)
+摘要：Bond traders are looking to this week’s employment report for guidance on how much further the Federal Reserve is likely to raise interest rates.
 
 
 ---
 
-## Australia’s Home Auction Clearance Rate Drops to Six-Year Low
+## Brazil’s Wall Street Revels in Getting Its Banker on the Inside
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-11-29/australia-s-home-auction-clearance-rate-drops-to-six-year-low
+链接：https://www.bloomberg.com/news/articles/2026-11-29/brazil-s-wall-street-revels-in-getting-its-banker-on-the-inside
 
 正文长度：0
 
-摘要：Australia’s home auction clearance rate fell to its lowest level in more than six years as the slump in the nation’s once-booming housing market continues.
+摘要：After weeks of brushing aside warnings — from investors, economists and even some of his closest advisers — as Brazil’s financial markets cratered, President Luiz Inacio Lula da Silva couldn’t afford to stand by any longer.
 
 
 ---
 
-## Binance Widens Stock Trading in Push Into Traditional Finance
+## Holiday Box Office, Leadership In Time of AI
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-11-29/binance-widens-stock-trading-in-push-into-traditional-finance
+链接：https://www.bloomberg.com/news/videos/2026-11-29/bloomberg-this-weekend-11-29-2026-video
 
 正文长度：0
 
-摘要：Binance plans to offer trading in Hong Kong-listed equities and exchange-traded funds, deepening its push into traditional finance as the world’s largest cryptocurrency exchange seeks to expand beyond digital assets.
+摘要：The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Investopedia Editor-in-Chief & People, Inc. Chief Business Editor Caleb Silver, General Catalyst Chairman & Managing Director Ken Chenault, “The Meaning of Your Life” Author Arthur Brooks, Writer & Photographer Alexandra Marvar, International Rescue Committee CEO David Miliband, 7th Generation Beam Family Master Distiller Fred Noe III and 8th Generation Beam Family Master Distiller Freddie Noe IV, Baked By Melissa Founder Melissa Ben-Ishay. (Source: Bloomberg)
 
 
 ---
 
-## Options Show Skepticism in World’s Best Stock Market This Month
+## Eisenkot, Netanyahu Halt Unity Government Deal on Major Gaps
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-11-29/options-show-skepticism-in-world-s-best-stock-market-this-month
+链接：https://www.bloomberg.com/news/articles/2026-11-29/eisenkot-and-netanyahu-hold-talks-as-coalition-deadline-nears
 
 正文长度：0
 
-摘要：India’s stock market is roaring back. But beneath the surface, traders are showing signs of caution.
+摘要：Gadi Eisenkot and Benjamin Netanyahu halted talks on forming a unity government due to substantial policy differences following a two-hour meeting on Sunday, according to people familiar with the matter.
+
+
+---
+
+## Netflix's gaming strategy is maturing. Will it pay off?
+
+来源：CNBC
+
+链接：https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html
+
+正文长度：10590
+
+摘要：Netflix has narrowed its gaming push to four areas as it seeks stronger engagement, retention and a clearer payoff from games.
+
+<details>
+<summary><b>👉 点击展开 / 收起正文</b></summary>
+
+> In a January 2019 shareholder letter, Netflix wrote, "We compete with, and lose to, Fortnite more than HBO."
+The implications were clear: Video games claim a share of users' time that Netflix wanted to win. Americans have cumulatively spent more than 2 billion minutes per day in 2026 playing video games on their TVs, according to Nielsen. Take-Two's long-awaited Grand Theft Auto VI, released on Nov. 19, was played for more than 40 billion minutes on PlayStation 5s alone in its first weekend. It generated $3.79 billion in retail sales in a single day.
+Netflix initially launched just five original mobile games in November 2021 and has since debuted more than 100 titles in a bid to capture and keep gamers on the platform. The company's co-CEO Greg Peters, who was chief operating officer and chief product officer when Netflix launched its gaming efforts, described that original strategy as "taking a bunch of different approaches to try and be successful in that space."
+Now, Netflix says its gaming division has matured. And executives say they are poised to take advantage of an industry that they estimate at $150 billion in consumer spending, excluding revenue from China and Russia.
+"We're scratching the surface in terms of what we think the total potential of the space offers for us," Peters said in the company's July earnings call. "We've been building some solid foundations and now we're seeing exciting positive signals."
+Netflix has narrowed its focus to four gaming areas: narrative titles based on the streamer's existing franchises, mainstream games, kids' games and party games. It's also expanding beyond mobile into games that can be played on living room TVs in an effort to broaden its appeal.
+The company has previously licensed hit releases, including Take-Two's Red Dead Redemption and earlier installments of the Grand Theft Auto franchise, though the latter have since been removed. It's developed mobile games based on popular series such as Squid Game: Unleashed and Black Mirror: Thronglets. And it most recently launched a gaming app exclusively for kids called Playground.
+Momentum in gaming could help Netflix stave off investor concerns about stagnating viewing hours at a time when the leading streamer is searching for growth.
+Chasing engagement
+Netflix stock is down more than 35% this year. And though the company said in its most recent earnings report that engagement was "healthy," it also acknowledged concerns about its viewing hour growth in the U.S.
+"To be clear, we want to grow view hours faster. We're not satisfied. We're working on it," Chief Financial Officer Spencer Neumann said in the October earnings call.
+The company has faced increasing competition from YouTube and suffered from a relative lack of hit movies and television shows.
+The company revealed plans on Oct. 14 to cut roughly 6% of its employees. It also replaced its longtime Chief Content Officer Bela Bajaria and film chief Dan Lin in an executive shake-up.
+Many on Wall Street say Netflix needs new ways to engage its subscribers.
+"Anything they could do to touch consumers, members in more ways is something they're interested in pursuing," LightShed Partners media and technology analyst Brandon Ross told CNBC. "I don't think of this as being any different than some of Netflix's other endeavors into podcasts or creators."
+"What I do think is that it's much more difficult for them to pull off than other forms of video and audio content," he added.
+Ross said his skepticism stems from a history of entertainment companies trying and failing to develop video games.
+"It's been notoriously hard for non-game companies to build gaming studio DNA," he said. "It's just a different culture, a different form of content creation. It hasn't worked."
+Disney established its own video game publishing division, called Disney Interactive, in 1994, but closed that business in 2016. Then-CEO Bob Iger said at the time, "We did not have enough confidence in the business in terms of it being stable enough to stay in it."
+Instead, Disney now primarily licenses its storylines and characters to developers such as Electronic Arts and Sony's Insomniac Games. And in 2024, Disney invested $1.5 billion in Fortnite developer Epic Games.
+Warner Bros. Games, now a part of Skydance, has had breakout hits such as Hogwarts Legacy, but that company has also "really had their ups and downs," according to Ross.
+And unlike at Netflix, games from Warner Bros. are not bundled into streaming subscriptions.
+Choose your own adventure
+Netflix stands apart from other entertainment giants through its efforts to include gaming in its standard subscription plans and even embed some titles into its already popular streaming platform. But several years in, Netflix gaming hasn't yet caught significant traction.
+Netflix gaming attracted roughly 1.7 million daily active users as of the third quarter, according to data from Apptopia. That's less than 1% of Netflix's most recently stated subscriber count of 325 million, reported in January.
+It's also down from an average of 2.2 million daily players in September 2023, even though Netflix has gained subscribers and reformulated its gaming strategy since then.
+In the early years of its gaming rollout, Netflix built out its offering through the acquisitions of video game developers Night School Studio, in September 2021, and Next Games and Boss Fight Entertainment, both in March 2022. Netflix bought Next Games for about $72 million. Terms of the other deals weren't disclosed.
+"We've been doing these small acquisitions to build up the know-how and the creative chops to be able to make some really great gains," co-founder and then-co-CEO Reed Hastings said during an April 2022 earnings call.
+The investments helped Netflix more than triple its offerings in a year, expanding from 24 games in October 2022 to 77 games in October 2023. The titles spanned diverse genres. Some, such as Stranger Things: 1984, were based on Netflix releases. Others, such as Terra Nil or Highwater, featured original storylines. Still others were modeled after physical card games, such as Solitaire.
+By September 2023, global users had downloaded Netflix mobile games a total of 70.5 million times, according to data from Apptopia, a relatively small reach compared with Netflix's general audience and the number of titles it offered.
+"Our current scale and frankly, our current investment level are both very, very, very small relative to our overall content spend and engagement," Peters told investors in October 2023. "Now our job is to incrementally scale to the place where games have a material impact on the business."
+By the end of 2025, Netflix had shuttered or sold several of its in-house video game studios in what Peters called a "less is more strategy."
+The company's narrowed focus coincided with its launch of cloud gaming, which allows users to play Netflix's games on their TVs through the traditional Netflix platform, more closely mirroring how avid video game players engage with blockbuster releases.
+In December 2025, the streamer officially rolled out a feature that allowed players to use their phones as controllers. The controller app has been downloaded more than 48 million times from launch through Nov. 18, 2026, according to Apptopia. Downloads peaked in July, with over 9 million downloads in that month alone. The app has been opened 977 million times by users, according to Apptopia.
+Netflix said in July that monthly active players for cloud games had increased 11-fold since October 2025, which Peters called "significantly ahead of the curve that we had for mobile games with even higher retention value."
+Games played on TVs represent about 57%, or 870 million sessions, of total game play on Netflix so far in 2026, according to Apptopia. This has risen significantly since 2023 when TV games made up only 0.2% of total gameplay.
+Netflix's TV game lineup currently features mostly multiplayer party games, such as Scrabble Shake-Up and Pictionary: Game Night, but the company is interested in expanding its portfolio to create narrative, blockbuster games using existing franchises, a person familiar with the company's thinking told CNBC.
+Netflix's narrative horror TV game Unhinged, which features the voice of actress Zoë Kravitz, premiered this summer and teases what is to come from the streamer, according to the person, who asked to remain unnamed in order to discuss internal strategy.
+Netflix has also focused on creating games for children, launching its dedicated app Playground in April. The app features beloved characters from "Peppa Pig," "Sesame Street" and Dr. Seuss stories, as well as characters from Netflix's own films.
+The company began embedding Netflix movies and TV shows within the Playground app earlier this month, allowing kids to play games and watch content without leaving the app.
+Peters said in a July earnings call that engagement in kids' games was up 600% year over year.
+Is it enough?
+LightShed's Ross said he remains "very skeptical" about the future for Netflix's games.
+"The little bit of success that they have had has been on these kind of, like, family games," he said. "But that even hasn't really had legs."
+Ross noted the possibility for artificial intelligence to make game development easier, potentially giving Netflix a surprise hit.
+"Maybe that allows you to take more shots on goal," he said. "You can make a game for much cheaper. You feature it on the home screen of Netflix, and maybe something kind of catches on."
+Still, Brian Pitz, BMO Capital Markets managing director and head of internet and interactive entertainment equity research, told CNBC that for Netflix, games are likely to be just a "nice to have."
+"There'll be little, tiny wins, but none of those wins are going to really move the needle unless they do a more transformational type of deal," he said.
+Mobile games typically don't have the same revenue potential as immersive, blockbuster games, he said. The wildly popular mobile game Candy Crush Saga, for example, is free on the app store, while GTA VI costs $79 for the most basic level, Pitz noted.
+But building a substantial internal gaming studio, one with the capacity to rival major games such as GTA, would be difficult for Netflix, he said.
+"I really believe that M&A is going to be the way for Netflix," he said. "If they really do want to be serious about this, and especially if they want to make hardcore, midcore games, I think it's 80%-20% likely that they're going to have to buy versus build it from scratch."
+
+</details>
 
 
 ---
@@ -261,41 +330,28 @@ Wall Street is also increasingly watching the growing secondhand trend. Though s
 
 ---
 
-## Retail turnarounds are taking hold just in time for the holiday season
+## Democrats to target tax loophole beloved by US tech billionaires - Financial Times
 
-来源：CNBC
+来源：金融时报
 
-链接：https://www.cnbc.com/2026/11/24/retail-turnarounds-holiday-season.html
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQSFhtSGROLUlZSG1BZFdBYVdfajBocHc1cV9tR0xSOEk5bVU5ZlNpQnlRdjdoMHVLOGJpdXNDMnJaNllkNjFab3F3TlpuV0xsTnRvTHBXX3NQRmJLRVd2d2RsSHBTaWRwWmdWZ2J3RGROd0FKcUk1LWI1S0ttYV93Sk5HWVg?oc=5&hl=en-US&gl=US&ceid=US:en
 
-正文长度：3601
+正文长度：0
 
-摘要：Retail earnings reports on Tuesday pointed to a mix of factors behind the strong results, including a resilient consumer and stronger execution.
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQSFhtSGROLUlZSG1BZFdBYVdfajBocHc1cV9tR0xSOEk5bVU5ZlNpQnlRdjdoMHVLOGJpdXNDMnJaNllkNjFab3F3TlpuV0xsTnRvTHBXX3NQRmJLRVd2d2RsSHBTaWRwWmdWZ2J3RGROd0FKcUk1LWI1S0ttYV93Sk5HWVg?oc=5" target="_blank">Democrats to target tax loophole beloved by US tech billionaires</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
-<details>
-<summary><b>👉 点击展开 / 收起正文</b></summary>
 
-> Once-struggling retailers are entering the holiday quarter with improved performance and sales momentum as turnaround efforts begin to resonate with shoppers.
-A handful of earnings reports on Tuesday pointed to a mix of factors behind the strong results, including a resilient consumer, stronger execution and demand for the right products at the right price.
-Kohl's reported comparable sales growth of 1.2% for the period ended Oct. 31 and raised its full-year outlook as CEO Michael Bender said customers "have remained resilient" but are "migrating to value with their purchases."
-He tied improvement to the company's work on product assortment, store experience and value.
-Best Buy also on Tuesday posted its highest comparable sales growth in five years, at 6.1%, which prompted the electronics retailer to raise its full-year outlook.
-"We have a tremendous amount of momentum," CEO Jason Bonfig told CNBC in an interview. "The fact that we saw pretty much broad-based growth across almost all of our categories is a lot of momentum that we're very excited about."
-The company also credited execution, market share gains and a compelling product cycle alongside growing customer demand.
-At Dick's Sporting Goods, quarterly comparable sales rose 2.6% at the core business and 0.5% at Foot Locker. CEO Lauren Hobart said "all income demographics grew" and the company "didn't see trade-down from best to better or better to good."
-She similarly pointed to new products and market share gains within the category as contributing to the strong quarter. She also highlighted continued improvement at Foot Locker.
-All three companies have been undergoing efforts to boost sales and get the right products on shelves to meet customer demand.
-Target, likewise undergoing revitalization efforts, last week reported comparable sales growth of 5.6% in the third quarter, fueled by a 5% increase in comparable traffic. The retailer raised its full-year outlook.
-CEO Michael Fiddelke at the time called the traffic gain "a healthy sign that guests are responding to our changes and choosing Target more often."
-Even Gap CEO Richard Dickson told CNBC the company has moved from "rebuild mode" to "turnaround mode" at its Old Navy banner, a sign of progress, albeit not a broad-based portfolio recovery.
-Michael Baker, a retail analyst at D.A. Davidson, told CNBC he sees both a resilient consumer and company-specific improvements as driving sector strength.
-"Retail sales have been more resilient than most think," Baker said. His analysis showed retail sales, excluding autos and gas, rose 5.1% in the third quarter on a nonseasonally adjusted basis — the strongest quarter since the pandemic.
-But he cautioned that growth appears to be coming more from transaction size than traffic, with inflation, promotions and higher units per transaction driving up spend.
-Dollar Tree, which reported better-than-expected earnings on Tuesday morning, posted a 3.8% increase to traffic, accelerating from 0.4% growth in the prior quarter, suggesting more shoppers may be bargain hunting. Comparable sales at the retailer increased 4.6% during the period.
-"Consumers are under pressure, and they are increasingly selective about where and how they spend," said Dollar Tree CEO Michael Creedon on the company's earnings call. "When under pressure, shoppers prioritize value and buy closer to need."
-Comparable sales of everyday essentials rose 8.9% at Dollar Tree stores in the third quarter, while sales of nonessential items were essentially flat, the company said.
-— CNBC's Laya Neelakandan contributed to this report.
+---
 
-</details>
+## AI disruption prompts US law firms to delay private equity deals - Financial Times
+
+来源：金融时报
+
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPOUdfZWpEWkJxcG9WTm92cWY5MmdTX0ptbU5GWHBYcUZZYWtLNzJWZTFTSnU2RjQwN3QxM2o5aFZpZGZzRGhfV2RfTmNSYzA0Wk9GRGttLWItZ2hFZG5DR0d0SlBGNGdfX1NSLUJrUnhZaUd4eUZHT242dTk5bEoyOHRkTlA?oc=5&hl=en-US&gl=US&ceid=US:en
+
+正文长度：0
+
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPOUdfZWpEWkJxcG9WTm92cWY5MmdTX0ptbU5GWHBYcUZZYWtLNzJWZTFTSnU2RjQwN3QxM2o5aFZpZGZzRGhfV2RfTmNSYzA0Wk9GRGttLWItZ2hFZG5DR0d0SlBGNGdfX1NSLUJrUnhZaUd4eUZHT242dTk5bEoyOHRkTlA?oc=5" target="_blank">AI disruption prompts US law firms to delay private equity deals</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
@@ -313,19 +369,6 @@ Comparable sales of everyday essentials rose 8.9% at Dollar Tree stores in the t
 
 ---
 
-## The man called ‘Uncle’ - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmdwSmtmdWJCdnRPZFpNTDVSQk9xR1NtWkt2YVNpS2JBR3JTUzRjbGJYbE00YVY2SXQxa0t3b1padm1jT0lKd3ZHZXd3TVBPTlBFZi1vVVk2S3VRYVNKUXZYamhpQWZQdTZCMXhBQVhWVFV0c3V4QmhqYWFTQ0pEMGdXcXk?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmdwSmtmdWJCdnRPZFpNTDVSQk9xR1NtWkt2YVNpS2JBR3JTUzRjbGJYbE00YVY2SXQxa0t3b1padm1jT0lKd3ZHZXd3TVBPTlBFZi1vVVk2S3VRYVNKUXZYamhpQWZQdTZCMXhBQVhWVFV0c3V4QmhqYWFTQ0pEMGdXcXk?oc=5" target="_blank">The man called ‘Uncle’</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
 ## Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’ - Financial Times
 
 来源：金融时报
@@ -339,93 +382,80 @@ Comparable sales of everyday essentials rose 8.9% at Dollar Tree stores in the t
 
 ---
 
-## OpenAI countersues Apple for stealing trade secrets - Financial Times
+## The Russian billionaire with a secret stake in Tether - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNaFNnMVlYZkZkOXB1Sk41M093UXdVMnBDZFZQMFFKQXhWeFVYZnlDYjVfNlJ1NFBvYnA4YWp2YjdTeWxEcGlad2RRb3pCd0JLVU5HNVZxRmlYTlVBNXVzSlk5TURYYXpBZERNMmUzTUZLVFF4ZDhyY3E2emE3MWtMZEZIY3A?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNLVRmdjVOa01USXdCNG53cUE5SXNONXpiUHJuanFiUnNxU3paSHlQbnpFSmRGLWJYb1R6blRuVW1sQlQxeW5hdlVUQ1ZvS0pkT1diM2d5LWtLcTA1TzRibmRiSDFiX2wycjZDZ19pWmxIMmVIOFRFTzFOenZBeEItQkNyTG4?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNaFNnMVlYZkZkOXB1Sk41M093UXdVMnBDZFZQMFFKQXhWeFVYZnlDYjVfNlJ1NFBvYnA4YWp2YjdTeWxEcGlad2RRb3pCd0JLVU5HNVZxRmlYTlVBNXVzSlk5TURYYXpBZERNMmUzTUZLVFF4ZDhyY3E2emE3MWtMZEZIY3A?oc=5" target="_blank">OpenAI countersues Apple for stealing trade secrets</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNLVRmdjVOa01USXdCNG53cUE5SXNONXpiUHJuanFiUnNxU3paSHlQbnpFSmRGLWJYb1R6blRuVW1sQlQxeW5hdlVUQ1ZvS0pkT1diM2d5LWtLcTA1TzRibmRiSDFiX2wycjZDZ19pWmxIMmVIOFRFTzFOenZBeEItQkNyTG4?oc=5" target="_blank">The Russian billionaire with a secret stake in Tether</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Verizon in talks over $6bn deal for Fidium to boost broadband footprint - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQYzFFM2ktMW9uTG81dUw2dGhZTkhNTV9leUNsczRQRWRGNUYyN2htRzZfeXlEQXZDRDFhaDJiSElabkVUN3ZzOG9ta2NaTlU3Q3A3empUZU11TnNXT0ZuZVpjTktYR21BdlktZWE1QXVFdTdKUVB0QS1hRnI5YUhCb183S0o?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQYzFFM2ktMW9uTG81dUw2dGhZTkhNTV9leUNsczRQRWRGNUYyN2htRzZfeXlEQXZDRDFhaDJiSElabkVUN3ZzOG9ta2NaTlU3Q3A3empUZU11TnNXT0ZuZVpjTktYR21BdlktZWE1QXVFdTdKUVB0QS1hRnI5YUhCb183S0o?oc=5" target="_blank">Verizon in talks over $6bn deal for Fidium to boost broadband footprint</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
-## China responds to Taiwan local elections with new call for 'reunification' - Reuters
+## Spain's right appears on course for majority in election, survey shows - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMisgFBVV95cUxOY1B3al9sOUk4b18tX1BEcVM0T1VQVndkOFBhdU1YZ2hRQWU2SHJ2SllOaVpDd2YyMm9MTXN5ZzZKemtuV0JFUEZwb3Z2NXdlQ2tXMTJpRTVjaHpOUjlQYnV1ZTluenAycXZSRFBJMDFLN09tb242MXBzSUJ4WFE1MFhKWDhtbzZGREdMVV90SGI3cXJKcEljTVlEYjdyc1BWcXdUTV9ZbDBZTHNXVnhpMkhn?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLV9MNkg3RmRYc3ROTGQzMVBrTmdfaTVhRUVEdW5sZ3VjemZhbmNkMjF4Mnp6WUVGYjVUTUJsclMxRmVGQzN2cGEzaHZqX2d6OTc1NjFSdjN6NVpReW92RnhKbkRpN1dQVjdNcFFIUkNIc3hSUmN3OURBc2hELXZicE8wZU4zdF8xVFVYNHF3M2Y3LU1QcHJCekNRZ05oQWNWUWtheEtGQlEtLW8?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxOY1B3al9sOUk4b18tX1BEcVM0T1VQVndkOFBhdU1YZ2hRQWU2SHJ2SllOaVpDd2YyMm9MTXN5ZzZKemtuV0JFUEZwb3Z2NXdlQ2tXMTJpRTVjaHpOUjlQYnV1ZTluenAycXZSRFBJMDFLN09tb242MXBzSUJ4WFE1MFhKWDhtbzZGREdMVV90SGI3cXJKcEljTVlEYjdyc1BWcXdUTV9ZbDBZTHNXVnhpMkhn?oc=5" target="_blank">China responds to Taiwan local elections with new call for 'reunification'</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLV9MNkg3RmRYc3ROTGQzMVBrTmdfaTVhRUVEdW5sZ3VjemZhbmNkMjF4Mnp6WUVGYjVUTUJsclMxRmVGQzN2cGEzaHZqX2d6OTc1NjFSdjN6NVpReW92RnhKbkRpN1dQVjdNcFFIUkNIc3hSUmN3OURBc2hELXZicE8wZU4zdF8xVFVYNHF3M2Y3LU1QcHJCekNRZ05oQWNWUWtheEtGQlEtLW8?oc=5" target="_blank">Spain's right appears on course for majority in election, survey shows</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Samsung Electronics gears up for debut of its first humanoid robot - Reuters
+## Spanish voter turnout at 68% at 6 p.m. - higher than in 2023 election - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUJwYm81by1zNHIzak9HcVdjQ2cxLUloZXRPd1NmZFZvTXcySHhhbmpzaUYtdFlmelo2Q2JMWDNUajNudTNmcC0tZnM3d1FzemJacU9EdjRhTzRVVnEzVUlXeXZTZDhfdTZkUkx0Yk14a1ROcXpneFpfY3VOZW13em9YU3JKejYxallOTDVqeFhfVFIxWWNDM08tYUVnbzdyMUZHaTJ0UVhlNGFGLXowcnZZTVY?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMipwFBVV95cUxPUll6WTRWUXlXX29fcFNYX0staU9keWpsWVZTWU5jMzBiNDhPczhmVV9vNnpUM0ZnQlVBR19hTWt1a3lZNjVtbHVUeDVKZ3UwLXlFZG9SM0hmSFVCWVpkYjRxeWlaX2pLSnJWOTllbU1fclZ6UFg1b1pNLTBLVUFlcU9Ud1RVc1ZmTUZkZEplOFc1RUdIVktoSGZRRUttY0lkMDZtcmROWQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUJwYm81by1zNHIzak9HcVdjQ2cxLUloZXRPd1NmZFZvTXcySHhhbmpzaUYtdFlmelo2Q2JMWDNUajNudTNmcC0tZnM3d1FzemJacU9EdjRhTzRVVnEzVUlXeXZTZDhfdTZkUkx0Yk14a1ROcXpneFpfY3VOZW13em9YU3JKejYxallOTDVqeFhfVFIxWWNDM08tYUVnbzdyMUZHaTJ0UVhlNGFGLXowcnZZTVY?oc=5" target="_blank">Samsung Electronics gears up for debut of its first humanoid robot</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxPUll6WTRWUXlXX29fcFNYX0staU9keWpsWVZTWU5jMzBiNDhPczhmVV9vNnpUM0ZnQlVBR19hTWt1a3lZNjVtbHVUeDVKZ3UwLXlFZG9SM0hmSFVCWVpkYjRxeWlaX2pLSnJWOTllbU1fclZ6UFg1b1pNLTBLVUFlcU9Ud1RVc1ZmTUZkZEplOFc1RUdIVktoSGZRRUttY0lkMDZtcmROWQ?oc=5" target="_blank">Spanish voter turnout at 68% at 6 p.m. - higher than in 2023 election</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Spain heads to polls with far right in sight of power - Reuters
+## Violence erupts in Albania on second day of anti-government protests - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMimAFBVV95cUxOMVpsWG5idjFMRmpndnFtbENyZFZHOFAwUGxtVU9RTG9nbjZJNXhnY2t5X1hVZV8wRDJ0cnlqMXJCZmxhM2NvMlVCRDQwc2JwWUxkZTl4TjJvYmNsd204NEQ5RmtpUDhZemZsSzVUcjdKRVd2Y3kxQ1g2LXF1V0N1emU3aGxNQnZWcHE4MXkxeEUxc1FqNXJJbg?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiowFBVV95cUxPSDZ3Wjd1M1QwT2kzaGVnVm5YX0gtS0tFdFZ0UmhneHYycVVpd3U2Q205SGpJTGhrc3c1MnBUQVA4QlM4bnZYcGJrWm80cnJDWVJxcFJxbEMzU2l2a2lVOGVNV3Q2ZXRMeXVsbzN4TndETVpsSEN1Z1l6SWY5cUFSU0JJX3Nvd25kN09TS1JpNkhMQi1LbTlOeVZVcFp3bVByamFJ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxOMVpsWG5idjFMRmpndnFtbENyZFZHOFAwUGxtVU9RTG9nbjZJNXhnY2t5X1hVZV8wRDJ0cnlqMXJCZmxhM2NvMlVCRDQwc2JwWUxkZTl4TjJvYmNsd204NEQ5RmtpUDhZemZsSzVUcjdKRVd2Y3kxQ1g2LXF1V0N1emU3aGxNQnZWcHE4MXkxeEUxc1FqNXJJbg?oc=5" target="_blank">Spain heads to polls with far right in sight of power</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxPSDZ3Wjd1M1QwT2kzaGVnVm5YX0gtS0tFdFZ0UmhneHYycVVpd3U2Q205SGpJTGhrc3c1MnBUQVA4QlM4bnZYcGJrWm80cnJDWVJxcFJxbEMzU2l2a2lVOGVNV3Q2ZXRMeXVsbzN4TndETVpsSEN1Z1l6SWY5cUFSU0JJX3Nvd25kN09TS1JpNkhMQi1LbTlOeVZVcFp3bVByamFJ?oc=5" target="_blank">Violence erupts in Albania on second day of anti-government protests</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Iran used Starlink in attacks on US forces, Washington Post reports - Reuters
+## Eurostar services hit by widespread cancellations after incident on Lille-Brussels line - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSWhOWHdINlBUX094WDdOdUVpSTF6LXEyUW5aZGt6bUtSMktOUlBzZWZQWjU1RHFLc0llSDlIMlV0WWhseVN1bnExQlROaUtFTndaUTAzenN0cFRTM0tyNW56aC1sTFAtQm5hb0RzZFFlOXBpcjh5dnlrcXQ1cTlOa2pLcklEd0JJX0dSZVlUakRYR1FvRUREUjhLekVtUEZYX3JXZHVvVEJkMWhyeHJZUDhPM1ExVzg2NkZj?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMivgFBVV95cUxPVEt4LUZGeU54LXVsWnJjRGp0dmxsb29fdmdTbEpVVWNfSUllX1hHX01IZWJuZlFDUE8tR1A3NFlZNnpMb1lxc3pYcmYzUHhGbzRPSEdSNlg5Q0VyY1JFdXFRZ19zbVgtTmVfVkZPU3g0ZV9aMm1mdjhZMzk2eXFPWVByMERtU2YxVzNFc18tdWRXTnVLRmt2SXFLem16NnNQSzdSMWZ1d09XdFZnZUYyZmZxY01McTFvb0RmMDZB?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSWhOWHdINlBUX094WDdOdUVpSTF6LXEyUW5aZGt6bUtSMktOUlBzZWZQWjU1RHFLc0llSDlIMlV0WWhseVN1bnExQlROaUtFTndaUTAzenN0cFRTM0tyNW56aC1sTFAtQm5hb0RzZFFlOXBpcjh5dnlrcXQ1cTlOa2pLcklEd0JJX0dSZVlUakRYR1FvRUREUjhLekVtUEZYX3JXZHVvVEJkMWhyeHJZUDhPM1ExVzg2NkZj?oc=5" target="_blank">Iran used Starlink in attacks on US forces, Washington Post reports</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxPVEt4LUZGeU54LXVsWnJjRGp0dmxsb29fdmdTbEpVVWNfSUllX1hHX01IZWJuZlFDUE8tR1A3NFlZNnpMb1lxc3pYcmYzUHhGbzRPSEdSNlg5Q0VyY1JFdXFRZ19zbVgtTmVfVkZPU3g0ZV9aMm1mdjhZMzk2eXFPWVByMERtU2YxVzNFc18tdWRXTnVLRmt2SXFLem16NnNQSzdSMWZ1d09XdFZnZUYyZmZxY01McTFvb0RmMDZB?oc=5" target="_blank">Eurostar services hit by widespread cancellations after incident on Lille-Brussels line</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Cyberattack on SAT administrator College Board exposed user data, organization says - Reuters
+## Antonelli wins in Qatar as debris dashes Russell's hopes - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd01wS0VHbmZVUGZNcE5YTHN5WTVYUVB0eWpvN0JxZGhwbmN6Yng2eENUMWlnTDdQOUQwZ05nNGd1RXlhUExUeHVIdmxhY1J5c2dDMVZpZE9zVUczXzZGUHVRaTJ4YlpZV1E1eDlCeks2eV9jNTdTaDBlcVlGcmhSSXI2TlUyVDlXVklaU1lsZU1ydVdvU2t3TnhtUGVFRF9CM3lZajhWOVdNbHkwNjBpZTJVMjh0aFFsUkxWY0xzMFNBUQ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiowFBVV95cUxNRVZSYmR5dW9tOUpYLXNMVHBhODUwcFFHTGJqSlJKNWFtUFUzZTZmMFBKOUlZWUZBRmJVTEJFU1M5OHNPS0I3R0VhcDExY2lvNllPOVJfSnVTWThreGpRVUJJdDBGSEx2eFZDSTRzTGUwRnJWMHRZMVhkLTVNck1sSWFMdnFGdGhRanV6eVNFSVpSMkRGRXVRTUV2bVhDVmtMa2xF?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd01wS0VHbmZVUGZNcE5YTHN5WTVYUVB0eWpvN0JxZGhwbmN6Yng2eENUMWlnTDdQOUQwZ05nNGd1RXlhUExUeHVIdmxhY1J5c2dDMVZpZE9zVUczXzZGUHVRaTJ4YlpZV1E1eDlCeks2eV9jNTdTaDBlcVlGcmhSSXI2TlUyVDlXVklaU1lsZU1ydVdvU2t3TnhtUGVFRF9CM3lZajhWOVdNbHkwNjBpZTJVMjh0aFFsUkxWY0xzMFNBUQ?oc=5" target="_blank">Cyberattack on SAT administrator College Board exposed user data, organization says</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxNRVZSYmR5dW9tOUpYLXNMVHBhODUwcFFHTGJqSlJKNWFtUFUzZTZmMFBKOUlZWUZBRmJVTEJFU1M5OHNPS0I3R0VhcDExY2lvNllPOVJfSnVTWThreGpRVUJJdDBGSEx2eFZDSTRzTGUwRnJWMHRZMVhkLTVNck1sSWFMdnFGdGhRanV6eVNFSVpSMkRGRXVRTUV2bVhDVmtMa2xF?oc=5" target="_blank">Antonelli wins in Qatar as debris dashes Russell's hopes</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
