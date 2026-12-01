@@ -1,66 +1,137 @@
 # 每日财经新闻
 
-更新时间：2026-11-30 07:28:51
+更新时间：2026-12-01 01:35:10
 
-## Gold Steadies as Risk Appetite Recovers Before US Jobs Data
+## Asian Stocks Rise on AI Trade, Bonds Hold Losses: Markets Wrap
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-11-29/gold-advances-as-risk-appetite-recovers-ahead-of-us-jobs-data
+链接：https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates
 
 正文长度：0
 
-摘要：Gold steadied as a revival in risk sentiment eased liquidity pressures ahead of a slate of US jobs data that will shape interest rate expectations.
+摘要：Asian stocks advanced as investors kept buying into the rebound in the artificial intelligence trade. Treasuries held their losses from Monday’s session.
 
 
 ---
 
-## Stocks Build on Best Week Since 2023, Dollar Gains: Markets Wrap
+## Latest Oil Market News and Analysis for Dec. 1
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-11-29/stock-market-today-dow-s-p-live-updates
+链接：https://www.bloomberg.com/news/articles/2026-11-30/latest-oil-market-news-and-analysis-for-dec-1
 
 正文长度：0
 
-摘要：Global equities built on their best week in three years as the rebound in the artificial-intelligence trade gathered momentum after turmoil in early November.
+摘要：Oil steadied after posting its first monthly drop since June, as a continued recovery in Middle East exports raised the possibility of a global supply glut.
 
 
 ---
 
-## Dangote Refinery Raises $2.04 Billion in Africa’s Biggest IPO
+## S&P Dow Jones Cuts Closely Held Indonesia Stocks From Gauges
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-11-30/dangote-refinery-raises-2-04b-in-africa-s-biggest-ipo-video
+链接：https://www.bloomberg.com/news/articles/2026-11-30/s-p-dow-jones-to-cut-tightly-held-indonesian-stocks-from-indexes
 
 正文长度：0
 
-摘要：Almost 3.7 million investors sought shares in Dangote Petroleum Refinery and Petrochemicals FZE, prompting the company to expand the deal by 30% and raise 2.798 trillion naira ($2.04 billion), marking Africa’s biggest initial public offering to date. The listing of billionaire Aliko Dangote’s mega oil refinery on Tuesday is set to provide a template for companies seeking to tap the continent’s wealth to finance growth. Bloomberg's Jennifer Zabasajja reports. (Source: Bloomberg)
+摘要：S&amp;P Dow Jones Indices will delete Indonesian stocks with high shareholder concentration from its gauges as the Southeast Asian nation steps up efforts to improve ownership transparency and stave off a potential market downgrade.
 
 
 ---
 
-## FTSE 100 Live: UK Stocks to Rise as Global Stock Momentum Extends
+## India Rebound Sets IPO Market on Course for Record December Rush
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/live-blog/2026-11-30/ftse-100-live-updates-pound-gilts-oil-prices-ai-stocks-gbp-what-s-moving-uk-markets-right-now-markets-today
+链接：https://www.bloomberg.com/news/articles/2026-12-01/india-rebound-sets-ipo-market-on-course-for-record-december-rush
 
 正文长度：0
+
+摘要：A rebound in Indian stocks is prompting companies and their bankers to accelerate initial public offerings, with a fresh wave of deals heading to the market in December.
 
 
 ---
 
-## China Stocks Rally Fizzles Out After Beijing's Support Pledge
+## How China Manages the Yuan: Exchange Rates, Currency Tools Explained
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-11-30/the-china-show-11-30-2026-video
+链接：https://www.bloomberg.com/news/articles/2026-12-01/how-china-manages-the-yuan-exchange-rates-currency-tools-explained
 
 正文长度：0
 
-摘要："Bloomberg: The China Show is your definitive source for news and analysis on the world's second-biggest economy. From politics and policy to tech and trends, David Ingles gives global investors unique insight, delivering in-depth discussions with the newsmakers who matter." (Source: Bloomberg)
+摘要：The yuan’s recent advance to a four-year high against the dollar has put the spotlight on the People’s Bank of China’s role in managing the currency — and the tools at its disposal.
+
+
+---
+
+## Netflix taps seasoned WBD execs for new film label
+
+来源：CNBC
+
+链接：https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html
+
+正文长度：2485
+
+摘要：A month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed at Netflix.
+
+<details>
+<summary><b>👉 点击展开 / 收起正文</b></summary>
+
+> Nearly two months after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed at Netflix.
+The producing duo will form a new film label at the streaming giant, reporting to the company's newly minted chief content officer, Peter Rice. The pair will produce five films a year spanning "every type, size and budget," Rice wrote in an internal memo obtained by CNBC.
+"With decades of industry expertise, Pam and Mike bring a wealth of experience and success to our already formidable team," Rice wrote.
+Abdy and De Luca have decades of experience in Hollywood, having worked at major studios like New Line, DreamWorks, Paramount, MGM and Warner Bros. Discovery. Their filmography includes hits like "Sinners," "Weapons," "One Battle After Another," "The Social Network," "Barbie," "Minecraft," the Dune films and "Mean Girls."
+"They have consistently remained at the center of global film discourse, creating works of real cultural cachet that spark enduring conversations worldwide," Rice added.
+The hiring of Abdy and De Luca comes as Netflix transforms its content business. In recent months, the streamer ousted its previous chief content officer, Bela Bajaria; its head of film, Dan Lin; Lin's right hand, Doug Belgrad; and its director of independent film, Sheroum Kim. Netflix has also said it plans to lay off roughly 1,000 employees.
+The company is aiming to restore quality to the brand and use Rice's expertise in talent relations to lure big names in an increasingly competitive market.
+Abdy and De Luca ran Warner Bros.' motion picture group when Netflix made its bid to acquire the company's studio assets. Ultimately, Paramount Skydance bought all of Warner Bros. Discovery, but parted ways with Abdy and De Luca in October when the merger was finalized.
+While Netflix continues to tout itself as a streaming-first business, its recent staffing changes feature executives with vast theatrical experience. The company is set to have 30 theatrical releases in 2027, on par with what it brought to cinemas in 2026.
+And while not all of these features are expected to have wide releases or long runs in theaters, Netflix is testing the waters with projects like Greta Gerwig's "Narnia: The Magician's Nephew," which will have a wide release and a 49-day exclusive theatrical window when it hits theaters in February.
+The company has been grappling with viewership stagnation and a stock slump of roughly 34% so far this year.
+
+</details>
+
+
+---
+
+## 'Hunger Games' feasts at lackluster Thanksgiving box office
+
+来源：CNBC
+
+链接：https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html
+
+正文长度：4544
+
+摘要：The Thanksgiving holiday generated an estimated $217 million in ticket sales, one of the lowest hauls in modern cinematic history, according to Rentrak.
+
+<details>
+<summary><b>👉 点击展开 / 收起正文</b></summary>
+
+> The Thanksgiving box office was more famine than feast this year.
+The five-day holiday, which spans Wednesday through Sunday, generated an estimated $217 million in ticket sales, one of the lowest hauls in modern cinematic history, according to data from Rentrak.
+Since 2000, only eight Thanksgiving box offices have generated less than $220 million in receipts.
+The four years between 2020 and 2023 struggled because of pandemic restrictions and production shutdowns, while the first three years of the '00s likely saw smaller hauls due to lower ticket prices. Prior to the pandemic, this holiday period averaged around $250 million in ticket sales.
+"Only two Thanksgiving frames have ever crossed $300 million," Paul Dergarabedian, head of marketplace trends at Rentrak, told CNBC. "And only one of those has crossed $400 million. This year is much more in line with the $200 million range we've seen over the years, albeit at the lower end of it."
+Lionsgate's "Hunger Games: Sunrise on the Reaping" led the pack with $83.5 million during the five-day spread, outpacing newcomers like Disney's "Hexed," Universal's "Focker-in-Law," Angel Studios' "Hershey" and Netflix's "The Further Mis-Adventures of Cliff Booth."
+"Measuring up to the strong holiday results of the past two years was always going to be a tall order considering the dominance of Wicked and Disney animated sequels at the time," Shawn Robbins, director of analytics at Fandango and founder of Box Office Theory, told CNBC. "That said, this year delivered on expectations all around with a variety of movies in the market, franchises to originals to indies."
+A change in tradition
+Since the pandemic, the Thanksgiving holiday box office has seesawed from an all-time low of $21 million in 2020 to a historic $425 million in 2024. The earlier years were marred by fewer releases because of production shutdowns, lower foot traffic due to health protocols, and a lack of vaccines.
+As the box office righted itself, studios saw audience habits change. Moviegoers began gravitating towards known intellectual properties as ticket prices inflated and took fewer chances on original content unless word of mouth was strong.
+And that became even more apparent during the Thanksgiving holiday. Prior to the pandemic, the five-day period was synonymous with the release of a blockbuster Disney animated film and was typically when the company launched a new franchise. Thanksgiving has been host to the debuts of "Frozen," "Coco," "Moana" and "Tangled," among others.
+These days, Disney has struggled to connect with audiences through original films. "Moana 2," "Zootopia 2," "Toy Story 5," and "Inside Out 2" all generated more than $1 billion at the global box office, while its original stories have struggled, with 2026's "Hoppers" being the only one to generate more than $255 million globally with its $389 million haul.
+In 2024, "Moana 2" opened over the Thanksgiving holiday to a record $225.4 million domestically. "Zootopia 2" debuted in 2025 with nearly $159 million in ticket sales during the same period. Meanwhile, this year, "Hexed" generated $32 million during its launch over the five-day holiday.
+"Clearly Disney's 'Hexed,' an original film, didn't have the same gravitational pull as last year's 'Zootopia 2' or 'Moana 2' the year before, both sequels to movies audiences already knew and loved," Dergarabedian said.
+A strong finish
+While the 2026 Thanksgiving period was not as robust as in previous years, steady foot traffic and a diverse slate of theatrical releases bode well for the overall annual box office haul.
+"December could be historic," Dergarabedian said. "The domestic box office could cross $10 billion for the first time since 2019, and with 'Avengers: Doomsday' and 'Dune: Part Three' opening together Dec. 18, we could be looking at one of the biggest domestic box office weekends ever, with a shot at the record."
+Through Sunday, the domestic box office is estimated at $9.22 billion, up more than 18% compared to the same period in 2025. While that figure lags about 9% behind 2019, the marker for pre-pandemic success, the annual haul is just about $770 million away from crossing the $10 billion mark.
+"The sustained excellent performance by 'The Hunger Games: Sunrise on the Reaping' is a major anchor as 2026 continues pacing to fly far beyond the $10 billion threshold with Avengers, Dune, Jumanji and other Christmas releases still around the corner," Fandango's Robbins said.
+Disclosure: CNBC and Fandango are divisions of Versant Media.
+
+</details>
 
 
 ---
@@ -251,79 +322,41 @@ Correction: A previous version misstated Holywater Tech's full name in first ref
 
 ---
 
-## Macy's postpones Thanksgiving Day Parade due to severe weather
+## Anthropic delays next model to improve safety - Financial Times
 
-来源：CNBC
+来源：金融时报
 
-链接：https://www.cnbc.com/2026/11/25/macys-thanksgiving-day-parade-postponed.html
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNbm1NaVZNeG1yTUxlb1hFUEF3RTZuNHFCd1c5XzFqTlNNZTk4TkRjeHU3b3piclpDWEdSc29jc1I4M252LV9jUnh6anNUX1FURTlGeVNQMmE3YmlFSWdNSGNla3U5WEE1VEk5eFkzdUFhdEtwZHFzZExhQVVPV1Y3UTJUa2E?oc=5&hl=en-US&gl=US&ceid=US:en
 
-正文长度：1129
+正文长度：0
 
-摘要：Macy's announced Wednesday that its annual Thanksgiving Day Parade is being postponed to Saturday due to severe weather.
-
-<details>
-<summary><b>👉 点击展开 / 收起正文</b></summary>
-
-> Macy's on Wednesday announced it's postponing its Thanksgiving Day Parade, originally scheduled for Thursday, due to severe weather.
-The parade, held each year on Thanksgiving morning, will now take place on Saturday at 8:30 a.m. ET, according to the company. The New York City area is expected to have heavy rain and thunderstorms on Thanksgiving.
-"The safety of our participants and spectators is our top priority, and after close consultation with our city and agency partners, we have made the decision to move this year's celebration," Macy's said in a statement.
-This year's event marks the 100th Macy's Thanksgiving Day Parade. The annual event has never been canceled due to weather, though it was suspended between 1942 and 1944 for World War II.
-The parade's viability this year had been in question after concerns arose over strong winds that could become dangerous for the massive balloons that the event is known for. Many of the balloons had already been inflated as of Wednesday afternoon.
-The postponement also means thousands of volunteers and artists slated to perform will have to adapt to Saturday's schedule.
-
-</details>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNbm1NaVZNeG1yTUxlb1hFUEF3RTZuNHFCd1c5XzFqTlNNZTk4TkRjeHU3b3piclpDWEdSc29jc1I4M252LV9jUnh6anNUX1FURTlGeVNQMmE3YmlFSWdNSGNla3U5WEE1VEk5eFkzdUFhdEtwZHFzZExhQVVPV1Y3UTJUa2E?oc=5" target="_blank">Anthropic delays next model to improve safety</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Secondhand shopping is going mainstream this holiday season as consumers seek value
+## ‘We drilled all the easy wells’: Is America’s fracking boom over? - Financial Times
 
-来源：CNBC
+来源：金融时报
 
-链接：https://www.cnbc.com/2026/11/25/secondhand-holiday-shopping-grows-as-shoppers-seek-value.html
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPTi1oMFJoYk5TTXIzU0NUZGVGUjN1NlE2SnBZNGFlVGZGUDdVSmlwaGJvLTJmUlExMG1EUFctelgtSVMxZkNZaVlnYklnbzdCaDNac2U4NVlma3poWFM0TU9aWFlZNTVEZnpOLXQ4SjVZTnFYTlpoRWw2NDY4R2pGTmpZTno?oc=5&hl=en-US&gl=US&ceid=US:en
 
-正文长度：5997
+正文长度：0
 
-摘要：More consumers are shopping secondhand this holiday season as they emphasize value and uniqueness in their purchases.
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPTi1oMFJoYk5TTXIzU0NUZGVGUjN1NlE2SnBZNGFlVGZGUDdVSmlwaGJvLTJmUlExMG1EUFctelgtSVMxZkNZaVlnYklnbzdCaDNac2U4NVlma3poWFM0TU9aWFlZNTVEZnpOLXQ4SjVZTnFYTlpoRWw2NDY4R2pGTmpZTno?oc=5" target="_blank">‘We drilled all the easy wells’: Is America’s fracking boom over?</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
-<details>
-<summary><b>👉 点击展开 / 收起正文</b></summary>
 
-> As the high cost of living squeezes consumers' wallets this holiday season, more shoppers are turning to secondhand retail and thrifting.
-The shift comes as consumers look for better value, buyers put more emphasis on personalization and younger generations change the way they shop. The U.S. secondhand apparel market grew 13% in 2025, nearly four times faster than the overall retail clothing market, according to GlobalData.
-That segment is expected to reach nearly $80 billion by 2030, growing more than 7% annually on average, GlobalData found. Much of that expansion — 40% — was driven by Generation Z, followed closely by millennials.
-"I think this has been their version of the thrill of the hunt that millennials loved during the recession days," Katherine Cullen, a global senior retail analyst at EY, told CNBC. "It's a way to really express an individual style, find something unique, something that really fits their own vibe and personality."
-It goes beyond people shopping for themselves, Cullen said. With more emphasis on unique holiday gifts, shoppers are leaning more on secondhand retail than they have before, whether in clothing or in other retail categories.
-They're looking for something that fits the personality of the person they're shopping for, she added.
-For Vanessa Roberts, that meant finding two antique children's chairs that she says will perfectly round out her nieces' play space. Roberts, 37, said she's been thrifting for at least two decades, each time embracing the "thrill" of finding something unique or vintage.
-Especially in fashion, at a time when the quality of mass-produced items has decreased, thrifted items offer more value beyond just the price tag, Roberts added.
-"It's crazy that you can find better quality items at the thrift store right now from 20 years ago versus what you can find at stores right now," she said.
-Roberts, who lives in Los Angeles, said she began shopping for holiday gifts in September. As she prepares her haul for December, roughly 70% of her gifting will come from secondhand stores, she estimated.
-"It's been a fun little challenge, where it's like a little scavenger hunt when I go into the thrift store," she said. "I'm definitely thrifting for the holidays – I do it every year."
-Emphasis on value
-The trend coincides with an economy that has forced consumers to be more intentional about how they spend, as they face high inflation and elevated gas prices.
-In October, the consumer price index rose a seasonally adjusted 0.4%, which was more than anticipated. Still, consumers are expected to continue spending through the holiday season, with sales projected to top $1 trillion for the first time — though some of that estimated increase is boosted by inflation.
-"You have a consumer who, while they're willing to spend at the top level, they're willing to splurge selectively," Cullen said. "Consumers are looking for value, which I think is something that is making secondhand resale and re-commerce more attractive."
-And while clothing is largely the entry point to buying resale, secondhand shopping is increasingly expanding into furniture, electronics and books, according to a report from consumer insights firm The Consumer Collective.
-Its October report found that 34% of people surveyed said secondhand products offer better value than brand new ones.
-Many secondhand items also have an inherent added value beyond the low price on the tag, according to eBay CEO Jamie Iannone. The uniqueness of those products, as well as the allure that vintage adds to them, means consumers may actually be seeking the benefits of secondhand in more ways than one.
-"I can buy a product that's used, and it almost has cachet around it," Iannone told CNBC. "Consumers today, they're able to get these amazing values on products, and it's seen as very normal to be gifting pre-loved."
-According to eBay's Recommerce Report in October, 70% of global consumers surveyed said they consider secondhand shopping important for managing their budgets. That same report also found that 89% of respondents plan to spend the same amount or more on secondhand products next year compared with this year.
-Iannone said he thinks the interest in secondhand this holiday season is "much stronger" than last year.
-"It's becoming just a more established part of consumers' shopping and gifting routines," he said.
-The era of personalization
-At a time when algorithms are driving shopping trends, consumers are also looking for ways to distinguish themselves and their purchases.
-That's stretching beyond buying for themselves to purchasing holiday gifts for others, too.
-"Secondhand is where they're finding unique items to wear," Alon Rotem, chief strategy officer at ThredUp, told CNBC. The company's holiday survey found that respondents valued uniqueness nearly as much as the value of a thrifted piece.
-"To me, that represents a pretty meaningful shift in consumer taste," he added.
-It's partly why ThredUp, which is an online thrift marketplace, emphasizes that each of its products is "a snowflake," Rotem said — something unique.
-That's the appeal of buying preowned, rather than purchasing off the rack that hundreds of other people are reaching for, too.
-"Consumer tastes have changed, and they're much more into vintage," he added. "Uniqueness has a premium in their minds."
-Larger retailers are taking note, EY's Cullen said. More retailers, such as Lululemon, Patagonia and Madewell, are dabbling in preowned.
-Wall Street is also increasingly watching the growing secondhand trend. Though shares of some secondhand and resale companies such as eBay and Savers Value Village have climbed this year, shares of both ThredUp and The RealReal have tumbled year to date.
-"There's a lot of conversation around authenticity or the best find," Cullen said. "I think that interest and momentum, along with some of the economic factors that we're all facing, the idea that people are looking to be frugal is going to just continue."
+---
 
-</details>
+## Eni to build world’s largest floating LNG project in race to diversify supplies - Financial Times
+
+来源：金融时报
+
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOSXNZd2Z6UFQ4Y3VwcEl6SE1OVGFobFdDY1Y3M2xSeXU0MHRwM3pXcnlCZExfZHhlRmpDUEt4ajdGLWc2ZzFsT0xfbzR0YXJSOEdYMG5peG9jT0Zha1R6SXZDNTY3NzhSSjZ0YmE0VERBN2V4TGlIbFpRSGtNcmR3TjlFb3g?oc=5&hl=en-US&gl=US&ceid=US:en
+
+正文长度：0
+
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOSXNZd2Z6UFQ4Y3VwcEl6SE1OVGFobFdDY1Y3M2xSeXU0MHRwM3pXcnlCZExfZHhlRmpDUEt4ajdGLWc2ZzFsT0xfbzR0YXJSOEdYMG5peG9jT0Zha1R6SXZDNTY3NzhSSjZ0YmE0VERBN2V4TGlIbFpRSGtNcmR3TjlFb3g?oc=5" target="_blank">Eni to build world’s largest floating LNG project in race to diversify supplies</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
@@ -341,119 +374,80 @@ Wall Street is also increasingly watching the growing secondhand trend. Though s
 
 ---
 
-## Why spend retirement worrying about tax? - Financial Times
+## Spain’s conservatives need to hold the line against Vox - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMicEFVX3lxTE9DOG5uS3Rxb2JYcEVwbXZHSDRZb01DQm1GcGNvaENfTjNBeUlQWW1sOXdwY21YVGVuVEJ1anpqMlQtT1RFWHluQUpud1VxcEpweGViVzdCeUFSdHlDbGVqcC04NGRZVU9pWGx0SGVUR1U?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOVVJSV0IyQlpVanJjOHNPTno2X2UxNWFCbi1MMXd3LUNlMVdzb3Q4OTZzWXRtNkh4ZmdkZFFKUjRXUHFfZ0piQVJmTUQ3VWExTGtsbDFmSG85LThlWFBNcFB2cjBKaVNZZFU0dWI0MkNQVE5nTllvZ3N0NVZrVTFIYU9QUko?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE9DOG5uS3Rxb2JYcEVwbXZHSDRZb01DQm1GcGNvaENfTjNBeUlQWW1sOXdwY21YVGVuVEJ1anpqMlQtT1RFWHluQUpud1VxcEpweGViVzdCeUFSdHlDbGVqcC04NGRZVU9pWGx0SGVUR1U?oc=5" target="_blank">Why spend retirement worrying about tax?</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOVVJSV0IyQlpVanJjOHNPTno2X2UxNWFCbi1MMXd3LUNlMVdzb3Q4OTZzWXRtNkh4ZmdkZFFKUjRXUHFfZ0piQVJmTUQ3VWExTGtsbDFmSG85LThlWFBNcFB2cjBKaVNZZFU0dWI0MkNQVE5nTllvZ3N0NVZrVTFIYU9QUko?oc=5" target="_blank">Spain’s conservatives need to hold the line against Vox</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Spain’s triumphant far-right ‘man of action’ - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxORFMtMWpHUXNHR3N2S2t6OUNwc2tsRmtmcWZkOHNsd3hFeFY2YVJ2aTZuTkFLNUEzS21aUVlBbnBIUGlDN1BBVXItaU54WExIUmdRMy1fLU1OZUhQZmpwcVRES3Exb2k2VDk2aEVQRjNNN1BNeGowWEhXY2h3aXZuT0ZCSHk?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxORFMtMWpHUXNHR3N2S2t6OUNwc2tsRmtmcWZkOHNsd3hFeFY2YVJ2aTZuTkFLNUEzS21aUVlBbnBIUGlDN1BBVXItaU54WExIUmdRMy1fLU1OZUhQZmpwcVRES3Exb2k2VDk2aEVQRjNNN1BNeGowWEhXY2h3aXZuT0ZCSHk?oc=5" target="_blank">Spain’s triumphant far-right ‘man of action’</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
-## Nearly half of BoE policymakers to leave within a week next year - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQY2xFbG85bnozSGdTaWFmWkljeFlNaUV4NFpvQi0zVkszV0NrZ1NUbjZaNlEzRFB5UjByYTFTRWtPbHJWVWg3WUxuLXZ6UzIwUFVlaVBwSkI0dS13RDNtUjRlU3BrQ0lSRXJadjBUSGs2elVldHZTdnV3OG56VTNUaXpTRHE?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQY2xFbG85bnozSGdTaWFmWkljeFlNaUV4NFpvQi0zVkszV0NrZ1NUbjZaNlEzRFB5UjByYTFTRWtPbHJWVWg3WUxuLXZ6UzIwUFVlaVBwSkI0dS13RDNtUjRlU3BrQ0lSRXJadjBUSGs2elVldHZTdnV3OG56VTNUaXpTRHE?oc=5" target="_blank">Nearly half of BoE policymakers to leave within a week next year</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
-## Spain’s far right wins chance to govern as Pedro Sánchez is defeated - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQdkFFVmN6WDhZczRERmlRNHdLRWFmXy1IMjUzUFhOWWRBSXUwTmNmUUxZdUpRNjIzZGVMWmpoamdIMWdXSzRuTDRhT0NQNXdHSUxwejBQa3BSdFQwRjc2M2kxQU9YaWdtTGkyc0VaZTdHVWJxWWtzS2pqRW81TmxGMFNyTlc?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQdkFFVmN6WDhZczRERmlRNHdLRWFmXy1IMjUzUFhOWWRBSXUwTmNmUUxZdUpRNjIzZGVMWmpoamdIMWdXSzRuTDRhT0NQNXdHSUxwejBQa3BSdFQwRjc2M2kxQU9YaWdtTGkyc0VaZTdHVWJxWWtzS2pqRW81TmxGMFNyTlc?oc=5" target="_blank">Spain’s far right wins chance to govern as Pedro Sánchez is defeated</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
-## EXCLUSIVE: Hackers breach US Air Force flagship Cloud One computing platform - Reuters
+## As Trump-linked crypto token plummets, investor losses hit $1.8 billion - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQnhWb2oyc2Qta3k0bUhwbGZTcWZMREZ0VU41eVNZWDJZTDlBcmMxZzFrLXlmVGJpUHBRbVdBRlNoQU9lWUlIcVpMcXQwWWpyYVJ2eDJQa1ZvNFU5MUFHLWdpQW1BVloyUW5lTUlVSlFpLXJwVHNLMl9fQnBFTTNnemY4Q0JiUkN3SXFndG1pX1l1TmdySFJDOHJlWC1fMnE3cjlaVFB5M1hWbU0?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiugFBVV95cUxQa0ljMThua3Q2SWM1WmNXTjlfSVB3WHFaMmJVSl9sYzd4ajVCSzRGYTFwMjF5VnJSM1RoYWw0S19CSzlRZnNRMnBLUWtRLVlldmRNVTUxNThzcW5lZXo5Vmo3U0xLa0JpaWwtcVpYUzN0RzBSMWdmSE1DckNBOFhKaFNmRUFCcERxdTh5UmNjSm9tOWw3NVg4VGhuRFZqRUNlenc0cDV3TVVMYzdvMWlPUE1NZ3I1THlaNXc?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQnhWb2oyc2Qta3k0bUhwbGZTcWZMREZ0VU41eVNZWDJZTDlBcmMxZzFrLXlmVGJpUHBRbVdBRlNoQU9lWUlIcVpMcXQwWWpyYVJ2eDJQa1ZvNFU5MUFHLWdpQW1BVloyUW5lTUlVSlFpLXJwVHNLMl9fQnBFTTNnemY4Q0JiUkN3SXFndG1pX1l1TmdySFJDOHJlWC1fMnE3cjlaVFB5M1hWbU0?oc=5" target="_blank">EXCLUSIVE: Hackers breach US Air Force flagship Cloud One computing platform</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxQa0ljMThua3Q2SWM1WmNXTjlfSVB3WHFaMmJVSl9sYzd4ajVCSzRGYTFwMjF5VnJSM1RoYWw0S19CSzlRZnNRMnBLUWtRLVlldmRNVTUxNThzcW5lZXo5Vmo3U0xLa0JpaWwtcVpYUzN0RzBSMWdmSE1DckNBOFhKaFNmRUFCcERxdTh5UmNjSm9tOWw3NVg4VGhuRFZqRUNlenc0cDV3TVVMYzdvMWlPUE1NZ3I1THlaNXc?oc=5" target="_blank">As Trump-linked crypto token plummets, investor losses hit $1.8 billion</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Samsung Electronics gears up for debut of its first humanoid robot - Reuters
+## AI encryption scare ebbs, but new security fears emerge - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUJwYm81by1zNHIzak9HcVdjQ2cxLUloZXRPd1NmZFZvTXcySHhhbmpzaUYtdFlmelo2Q2JMWDNUajNudTNmcC0tZnM3d1FzemJacU9EdjRhTzRVVnEzVUlXeXZTZDhfdTZkUkx0Yk14a1ROcXpneFpfY3VOZW13em9YU3JKejYxallOTDVqeFhfVFIxWWNDM08tYUVnbzdyMUZHaTJ0UVhlNGFGLXowcnZZTVY?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMipgFBVV95cUxOVTUteFVvUWpubHpkU0ZSNm9kWnY1ellHWkVmOWpHQk9rcVJUNnBiZ0ZsV2dRbFczTWdGWlpybEhYcFhDYl90c2VDN3ZnbmZIVC0yc043LTJBUkhGWDYxMHFSRERzZE5icjRIRGFuXzhmVVBOa25ueS1TcGk4dXNWVjRqOXpzVXhvUmFvYU1JWXRfQ3pDUm1McjR1TXY3LVprMi0yUUxR?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUJwYm81by1zNHIzak9HcVdjQ2cxLUloZXRPd1NmZFZvTXcySHhhbmpzaUYtdFlmelo2Q2JMWDNUajNudTNmcC0tZnM3d1FzemJacU9EdjRhTzRVVnEzVUlXeXZTZDhfdTZkUkx0Yk14a1ROcXpneFpfY3VOZW13em9YU3JKejYxallOTDVqeFhfVFIxWWNDM08tYUVnbzdyMUZHaTJ0UVhlNGFGLXowcnZZTVY?oc=5" target="_blank">Samsung Electronics gears up for debut of its first humanoid robot</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxOVTUteFVvUWpubHpkU0ZSNm9kWnY1ellHWkVmOWpHQk9rcVJUNnBiZ0ZsV2dRbFczTWdGWlpybEhYcFhDYl90c2VDN3ZnbmZIVC0yc043LTJBUkhGWDYxMHFSRERzZE5icjRIRGFuXzhmVVBOa25ueS1TcGk4dXNWVjRqOXpzVXhvUmFvYU1JWXRfQ3pDUm1McjR1TXY3LVprMi0yUUxR?oc=5" target="_blank">AI encryption scare ebbs, but new security fears emerge</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Spain's conservatives win election, expected to rule with far right - Reuters
+## Russia proposes local ceasefire from December 5 to repair power line to Zaporizhzhia nuclear plant - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMimAFBVV95cUxOMVpsWG5idjFMRmpndnFtbENyZFZHOFAwUGxtVU9RTG9nbjZJNXhnY2t5X1hVZV8wRDJ0cnlqMXJCZmxhM2NvMlVCRDQwc2JwWUxkZTl4TjJvYmNsd204NEQ5RmtpUDhZemZsSzVUcjdKRVd2Y3kxQ1g2LXF1V0N1emU3aGxNQnZWcHE4MXkxeEUxc1FqNXJJbg?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNG1JcDVjb3laTnBMMy0xc2pWbllkejNoUTRHTWNPQVNZUWRtVi12VXIydGpBRnB1aUgycEZ2WDRObFdkcUpBeWlRRXg2bE1VRnIzaWczQ3VmNVhwd0FtdVRmUUhudUlnaHRmWHo0Sm9NeHQ2ZXpSZFdVRlpSbmlSalFqUU1LS090UkpiTHhwODFMV2Jhb3M0VktwbU9OUW1jOGtzempwZTNmYTRCamNIVklXeXhFOHctdlNPOVQ3YTlvb09IZWttOQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxOMVpsWG5idjFMRmpndnFtbENyZFZHOFAwUGxtVU9RTG9nbjZJNXhnY2t5X1hVZV8wRDJ0cnlqMXJCZmxhM2NvMlVCRDQwc2JwWUxkZTl4TjJvYmNsd204NEQ5RmtpUDhZemZsSzVUcjdKRVd2Y3kxQ1g2LXF1V0N1emU3aGxNQnZWcHE4MXkxeEUxc1FqNXJJbg?oc=5" target="_blank">Spain's conservatives win election, expected to rule with far right</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNG1JcDVjb3laTnBMMy0xc2pWbllkejNoUTRHTWNPQVNZUWRtVi12VXIydGpBRnB1aUgycEZ2WDRObFdkcUpBeWlRRXg2bE1VRnIzaWczQ3VmNVhwd0FtdVRmUUhudUlnaHRmWHo0Sm9NeHQ2ZXpSZFdVRlpSbmlSalFqUU1LS090UkpiTHhwODFMV2Jhb3M0VktwbU9OUW1jOGtzempwZTNmYTRCamNIVklXeXhFOHctdlNPOVQ3YTlvb09IZWttOQ?oc=5" target="_blank">Russia proposes local ceasefire from December 5 to repair power line to Zaporizhzhia nuclear plant</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Pakistan deploys troops in Saudi Arabia, army says - Reuters
+## US issues advisory saying China is riskier for business - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3Z0bW5iUVByZVRfSHNfMU9MOEVWX09fU2w3akw1LV9fYWlib1ZGa21ka0pEbXlPcHdpSlFabS0tc1NYVUtoYUdObWRiYUJ3NjRueWpEVEV5SnBzZFNBT0lENzRTWWhrUHVkTVp0S3gyNmpjY3p2bTdMMGh6V0NrZGFNckZzSnpTNkVEQmR3OURaOFBQUTNWSVQ1TEx2QzlvMExJ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMimAFBVV95cUxQU3BRc1Y5RG9TNHZ3bG1IMURGRnJVQVB2UWllX3JWeE9XUzNBTkFlakEwZUhzbmw2M294d280azF1TW41XzFlQnVKMUtMenlvOU9NZUIxTG1QTmFGSWxXbEZVdGhRY0JLenFtbVJzRDY5Zkh2UzJMMThtRGxUeXF2YnRWMVljaGJXRVVzVmxaTFZtTFZ6U002Rg?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3Z0bW5iUVByZVRfSHNfMU9MOEVWX09fU2w3akw1LV9fYWlib1ZGa21ka0pEbXlPcHdpSlFabS0tc1NYVUtoYUdObWRiYUJ3NjRueWpEVEV5SnBzZFNBT0lENzRTWWhrUHVkTVp0S3gyNmpjY3p2bTdMMGh6V0NrZGFNckZzSnpTNkVEQmR3OURaOFBQUTNWSVQ1TEx2QzlvMExJ?oc=5" target="_blank">Pakistan deploys troops in Saudi Arabia, army says</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxQU3BRc1Y5RG9TNHZ3bG1IMURGRnJVQVB2UWllX3JWeE9XUzNBTkFlakEwZUhzbmw2M294d280azF1TW41XzFlQnVKMUtMenlvOU9NZUIxTG1QTmFGSWxXbEZVdGhRY0JLenFtbVJzRDY5Zkh2UzJMMThtRGxUeXF2YnRWMVljaGJXRVVzVmxaTFZtTFZ6U002Rg?oc=5" target="_blank">US issues advisory saying China is riskier for business</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Israel's Eisenkot plays down unity government option after meeting Netanyahu - Reuters
+## FAA says Airbus A220s cannot take off in freezing fog - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFNib0xiSGVaSTFjcV9tSlJueUc2YW1paTU2b1l3UmcwSW9XaERxWHRXX3JqWHA5Y1Uzb2hvZERJdVJVQm9XRk13azI0MkxlWHIwNFVWY1BnNVZBVk9LMTRSeXU0RnlUUlh2eWFkZWNOX2tJYkQ5bTgzMzdWOGpGbm1tMWUwdlczUmMyVDVweXVvdEtucThKSlktS3o0SUhGeUR1bldXNVRWWGE3ajN6NkVJdWhRc2wzeHQxQTMwMk1MRFFIQWNB?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiswFBVV95cUxObFBWN0NtbDJfMDB4NGFUaU4ydmtzbWV0UnpVQVllMnZTbUFvNG5FR212MjBidDUxNGVWVU8wOFV0QURoekY0V2ZFMFU3bGdqanJFOVEtMVFCdk5nbjEzTV9wZGVJb1pyRVU5djluZUtDQTVRVkl2VlMyZXBvdExXQUlQNlB1REF1RlRoZG9aSkhyVEpLcVpGR01fQ25Nc2pwNkZZU1JBRXdFLTQ4YTdJcGZaRQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFNib0xiSGVaSTFjcV9tSlJueUc2YW1paTU2b1l3UmcwSW9XaERxWHRXX3JqWHA5Y1Uzb2hvZERJdVJVQm9XRk13azI0MkxlWHIwNFVWY1BnNVZBVk9LMTRSeXU0RnlUUlh2eWFkZWNOX2tJYkQ5bTgzMzdWOGpGbm1tMWUwdlczUmMyVDVweXVvdEtucThKSlktS3o0SUhGeUR1bldXNVRWWGE3ajN6NkVJdWhRc2wzeHQxQTMwMk1MRFFIQWNB?oc=5" target="_blank">Israel's Eisenkot plays down unity government option after meeting Netanyahu</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxObFBWN0NtbDJfMDB4NGFUaU4ydmtzbWV0UnpVQVllMnZTbUFvNG5FR212MjBidDUxNGVWVU8wOFV0QURoekY0V2ZFMFU3bGdqanJFOVEtMVFCdk5nbjEzTV9wZGVJb1pyRVU5djluZUtDQTVRVkl2VlMyZXBvdExXQUlQNlB1REF1RlRoZG9aSkhyVEpLcVpGR01fQ25Nc2pwNkZZU1JBRXdFLTQ4YTdJcGZaRQ?oc=5" target="_blank">FAA says Airbus A220s cannot take off in freezing fog</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
