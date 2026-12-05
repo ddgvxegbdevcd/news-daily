@@ -1,68 +1,68 @@
 # 每日财经新闻
 
-更新时间：2026-12-05 07:01:13
+更新时间：2026-12-05 20:10:53
 
-## China Highway Tunnel Fire Kills 26 in Fujian, CCTV Reports
+## Big Tech’s Borrowing Slowdown Offers Relief to US Bond Investors
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-05/china-highway-tunnel-fire-kills-22-in-fujian-province-cctv-says
+链接：https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly
 
 正文长度：0
 
-摘要：At least 26 people were killed after a truck caught fire inside a highway tunnel in southeastern China, trapping vehicles behind it, according to state broadcaster China Central Television.
+摘要：After a headlong rush to fuel the artificial intelligence race, Big Tech may finally ease off of the biggest corporate bond market.
 
 
 ---
 
-## BofA’s Kiremidjian Sees Miami Finance Growth Filling New Towers
+## Pointed! Bloomberg’s Weekly News Quiz For Risk-Takers
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-05/bofa-s-kiremidjian-sees-miami-finance-growth-filling-new-towers
+链接：https://www.bloomberg.com/news/videos/2026-12-05/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video
 
 正文长度：0
 
-摘要：Miami’s breakneck growth since the pandemic that’s attracted hedge funds, asset managers and other financial professionals is set to continue in the coming years, according to a top Bank of America executive.
+摘要：Pointed offers a strategic twist to the news quiz format, testing not just players’ knowledge of the news but also their confidence in their answers. Join Bloomberg’s Lisa Mateo, Christina Ruffini and Tim Stenovec as they play and check out the quiz for yourself at Bloomberg.com (Source: Bloomberg)
 
 
 ---
 
-## Nvidia Delays SEC Report, Adding New Dimension to Huang Scandal
+## By The Way: Headlines You May Have Missed
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal
+链接：https://www.bloomberg.com/news/videos/2026-12-05/by-the-way-headlines-you-may-have-missed-video
 
 正文长度：0
 
-摘要：Nvidia Corp. delayed a long-awaited quarterly filing over concerns about “material weaknesses” in its internal controls, widening the crisis surrounding embattled Chief Executive Officer Jensen Huang.
+摘要：Ad space on your family home walls, co-owning a home with friends, and location tracking in relationships: Join Lisa Mateo, Christina Ruffini and Tim Stenovec for a roundup of headlines you may have missed, but gotta see. (Source: Bloomberg)
 
 
 ---
 
-## Wall Street Week | Jensen's Second Term, Denver Housing Paradox, Buffett's Lasting Lessons
+## Old Bitcoin Wallets Move $1.2 Billion, Rattling Crypto Market
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-05/wall-street-week-jensen-s-second-term-housing-paradox-video
+链接：https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market
 
 正文长度：0
 
-摘要：This week, former IBM CEO Sam Palmisano and IPO adviser Lise Buyer discuss what the Jensen Huang scandal means for Nvidia, for the next wave of tech companies preparing to go public, and for corporate governance broadly. And a $1 trillion sovereign wealth fund that owns stakes in Anthropic and a freight railroad shows why patient capital plays a different game. Plus, what happens to affordable housing when the free market starts offering lower rents than the subsidized alternative? Later, Brian Moynihan and Irv Blumkin remember Warren Buffett through the deals that helped define his investment philosophy. (Source: Bloomberg)
+摘要：Sudden movement in some of the oldest Bitcoin in existence is stirring fears over the cryptocurrency’s long-term security, rattling a market already walloped by newfound artificial intelligence threats.
 
 
 ---
 
-## Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears
+## Supreme Court Weighs Gun Bans and Deportation Rules
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears
+链接：https://www.bloomberg.com/news/videos/2026-12-05/supreme-court-weighs-gun-bans-and-deportation-rules-video
 
 正文长度：0
 
-摘要：Bitcoin plunged below $42,000 for the first time in almost three years, deepening a selloff that has wiped gains made since Wall Street opened the cryptocurrency market to a new generation of investors.
+摘要：Bloomberg News Supreme Court reporter Greg Stohr joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to discuss the court’s refusal to halt the scheduled execution of the Fort Hood shooter and its consideration of state bans on semiautomatic rifles. He also examines an upcoming case involving deportations to third countries and the political challenges surrounding potential Supreme Court vacancies. (Source: Bloomberg)
 
 
 ---
@@ -216,54 +216,15 @@ In February, Super said that the company had seen about a 3% swing downward in b
 
 ---
 
-## Anthropic and OpenAI systems vulnerable to Chinese state hackers - Financial Times
+## US gun sales surge after Democratic sweep of midterm elections - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ1lNQmRvdVM5QmhkVDZjSHFHbGxES1dTWGlfajhpRTBNYlJPckduNjh0SEJzOC1NXzBnNHk1OWFNYl9iZzlPRUpNMk85UmphWHFrckpEbHRkcG1lX0Rya0NZeG5NZlUzTFVGSGlXRVlOZ210TEhZOWtnQ05sOU84NVg1Slg?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMicEFVX3lxTE9CcFZsM0pLVEZtUGFkcEVxZ05YVzRoNGYyTU0ycmd3eW1ZTzAyNWE3dVA1d2VoYndHOEg2RUlndE1rWVZJUWwtMnlDOFBZanpaWE1kOEVrWnVibFZzUjIzNElFVTdsb1Qxek4wREs4WEc?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ1lNQmRvdVM5QmhkVDZjSHFHbGxES1dTWGlfajhpRTBNYlJPckduNjh0SEJzOC1NXzBnNHk1OWFNYl9iZzlPRUpNMk85UmphWHFrckpEbHRkcG1lX0Rya0NZeG5NZlUzTFVGSGlXRVlOZ210TEhZOWtnQ05sOU84NVg1Slg?oc=5" target="_blank">Anthropic and OpenAI systems vulnerable to Chinese state hackers</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
-## Five takeaways from Jensen Huang’s closed-door House testimony - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPVHcxRlpaT2tVaGNLQWZibDVBODRGd1JsNTdPM0RSZTRyNjNPUWdmbWZFTGZEMnVZZHd4Yml4NUoxR3RNbXhheUw4N256dllQMEZTZG9DVzd4VGtMcjBlemRfX0ZlYldrY3RUNTJBUzFYQmtYaUctOFpkMDQ1MF9KUThJRGs?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPVHcxRlpaT2tVaGNLQWZibDVBODRGd1JsNTdPM0RSZTRyNjNPUWdmbWZFTGZEMnVZZHd4Yml4NUoxR3RNbXhheUw4N256dllQMEZTZG9DVzd4VGtMcjBlemRfX0ZlYldrY3RUNTJBUzFYQmtYaUctOFpkMDQ1MF9KUThJRGs?oc=5" target="_blank">Five takeaways from Jensen Huang’s closed-door House testimony</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
-## The rise of the populist right is not a mystery - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQeW5LV3pidFlya2xMdktJUjNYVUNpZVFaMVpFU0RpeEU3bFlKeDduVHBpNlhkWGhoMGxOM1JLcjdENTJrdkw5SmRMMF9nRGZMV3lTS3VCRWVxVnFrODN0VEduRHhqYTM3Q242RGZzanpyS3JhZkJsTm1ZMG5CX3VLb3pQb3Q?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQeW5LV3pidFlya2xMdktJUjNYVUNpZVFaMVpFU0RpeEU3bFlKeDduVHBpNlhkWGhoMGxOM1JLcjdENTJrdkw5SmRMMF9nRGZMV3lTS3VCRWVxVnFrODN0VEduRHhqYTM3Q242RGZzanpyS3JhZkJsTm1ZMG5CX3VLb3pQb3Q?oc=5" target="_blank">The rise of the populist right is not a mystery</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
-## FT book award winner Mallaby on AI: We stand ‘in the foothills of the singularity’ - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPQkdQQ1BGOG5RYkx4bUFabnpGd0VRY0xHZVBCOXVsYnZQZkZFS2hLOVNOVndnbGlrdXhUV2VIVnJVSkdDTkRsUzl1YWZkbFdyeThka0F1Nm14TnBHTURmeFR5cEM1SlF5b2dtdElZMDF1MDFfRl9KQ0NKSFJaQ3o2emJ6RzQ?oc=5
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPQkdQQ1BGOG5RYkx4bUFabnpGd0VRY0xHZVBCOXVsYnZQZkZFS2hLOVNOVndnbGlrdXhUV2VIVnJVSkdDTkRsUzl1YWZkbFdyeThka0F1Nm14TnBHTURmeFR5cEM1SlF5b2dtdElZMDF1MDFfRl9KQ0NKSFJaQ3o2emJ6RzQ?oc=5" target="_blank">FT book award winner Mallaby on AI: We stand ‘in the foothills of the singularity’</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE9CcFZsM0pLVEZtUGFkcEVxZ05YVzRoNGYyTU0ycmd3eW1ZTzAyNWE3dVA1d2VoYndHOEg2RUlndE1rWVZJUWwtMnlDOFBZanpaWE1kOEVrWnVibFZzUjIzNElFVTdsb1Qxek4wREs4WEc?oc=5" target="_blank">US gun sales surge after Democratic sweep of midterm elections</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
@@ -281,67 +242,106 @@ In February, Super said that the company had seen about a 3% swing downward in b
 
 ---
 
-## Trump appoints Michael Waltz as White House press secretary - Reuters
+## YouTube to stop paying subscription royalties for AI-made music - Financial Times
 
-来源：路透社
+来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMiowFBVV95cUxPampjQmRXWk5ScnphblpmNGgzNURzRm1aR09MZVRmUTQtakFBNFRXblRROTdjZjUwdktjNFlBSG9zRXdfTkR0dkVhaE5MNkV2ellwQU5kOTAxbTlUd01WUVJRNEpLSU5CNlMwV19mQkI2VUhNY0ZWUXRsWnBZd0dfUlE1aGQxeGF2QUFmU000RWViWXh2ZlVldXVoYnlBbDNKV0NN?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPNmxXMGFmR1lGa0E1M3dQZkI0RVc2cG5RdDd4UUo4eENZQ2tsWS0ySEFBa0ZPeC1Ha2hyb0pZVlctQWlqdk1BTl95MEpxNnVzTGx1QnZrZWZaSVhjUWU0MXQ0cXdOZHNFNFFteGkzakM4b1dSVV9xNkxBQVF6LUI3bWdVZWY?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxPampjQmRXWk5ScnphblpmNGgzNURzRm1aR09MZVRmUTQtakFBNFRXblRROTdjZjUwdktjNFlBSG9zRXdfTkR0dkVhaE5MNkV2ellwQU5kOTAxbTlUd01WUVJRNEpLSU5CNlMwV19mQkI2VUhNY0ZWUXRsWnBZd0dfUlE1aGQxeGF2QUFmU000RWViWXh2ZlVldXVoYnlBbDNKV0NN?oc=5" target="_blank">Trump appoints Michael Waltz as White House press secretary</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPNmxXMGFmR1lGa0E1M3dQZkI0RVc2cG5RdDd4UUo4eENZQ2tsWS0ySEFBa0ZPeC1Ha2hyb0pZVlctQWlqdk1BTl95MEpxNnVzTGx1QnZrZWZaSVhjUWU0MXQ0cXdOZHNFNFFteGkzakM4b1dSVV9xNkxBQVF6LUI3bWdVZWY?oc=5" target="_blank">YouTube to stop paying subscription royalties for AI-made music</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports - Reuters
+## Anthropic and OpenAI systems vulnerable to Chinese state hackers - Financial Times
 
-来源：路透社
+来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGF5YWIwZkM4anVSVjZTVWx0eS15UF9PX0hwT3QtUlR4bHFjQXJrdlNWSkhtejNLMWxraHpPZF9pMEpqQ2tLY2VET2VWTjVPMllVZWQ3ZURPaWxBMWZBY0M5RUFncVdqeXJmWUJTcVJFSm1WTTlRM09jdXZ4c3RDWVI2M2dTWGRhNmREancydVVrckxSVGZyWlFWNC13VW1LcmZGRHFlQ1VZQkhISWZoaWFFdFFFYXM?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ1lNQmRvdVM5QmhkVDZjSHFHbGxES1dTWGlfajhpRTBNYlJPckduNjh0SEJzOC1NXzBnNHk1OWFNYl9iZzlPRUpNMk85UmphWHFrckpEbHRkcG1lX0Rya0NZeG5NZlUzTFVGSGlXRVlOZ210TEhZOWtnQ05sOU84NVg1Slg?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGF5YWIwZkM4anVSVjZTVWx0eS15UF9PX0hwT3QtUlR4bHFjQXJrdlNWSkhtejNLMWxraHpPZF9pMEpqQ2tLY2VET2VWTjVPMllVZWQ3ZURPaWxBMWZBY0M5RUFncVdqeXJmWUJTcVJFSm1WTTlRM09jdXZ4c3RDWVI2M2dTWGRhNmREancydVVrckxSVGZyWlFWNC13VW1LcmZGRHFlQ1VZQkhISWZoaWFFdFFFYXM?oc=5" target="_blank">Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ1lNQmRvdVM5QmhkVDZjSHFHbGxES1dTWGlfajhpRTBNYlJPckduNjh0SEJzOC1NXzBnNHk1OWFNYl9iZzlPRUpNMk85UmphWHFrckpEbHRkcG1lX0Rya0NZeG5NZlUzTFVGSGlXRVlOZ210TEhZOWtnQ05sOU84NVg1Slg?oc=5" target="_blank">Anthropic and OpenAI systems vulnerable to Chinese state hackers</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## TSMC says it has not increased investment in Arizona factory - Reuters
+## The best red wines for Christmas 2026, from £8 to £200 - Financial Times
 
-来源：路透社
+来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWZaWndQbDNHem5HaGxkUzMwd2FVcnNwcldiY0ZkM2hLVjBTVy1mS09wcEdfczFRVFdTMGtWMV9ocE1UQWlpUkNuQzVLdGNDV2p3UkE3V3U3UTRXVTU1OGxUbEM4dWRWUlFaM1hIVVRQVjkzNWRnQkhMY2JoVU9YU2xNTzBzQ3lTLXkwYWFPTkRja3V1b2d3QUdJWjhrM1FWNWdneVFjWnBNTVhaZE5Lay13?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMicEFVX3lxTE9zSExIMVRUM1FlQk1IS2h0QlBZRE42UmxlMEdFaHZEVlNqN2xCQ1VvaVktaFNqbllFbGZlcmhrX1pJTGE0ckJuOC1udE90Q191RFdIWXc2MDdFWXlxdGo3MTMxcmJURXBqUy00NC1WbHY?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWZaWndQbDNHem5HaGxkUzMwd2FVcnNwcldiY0ZkM2hLVjBTVy1mS09wcEdfczFRVFdTMGtWMV9ocE1UQWlpUkNuQzVLdGNDV2p3UkE3V3U3UTRXVTU1OGxUbEM4dWRWUlFaM1hIVVRQVjkzNWRnQkhMY2JoVU9YU2xNTzBzQ3lTLXkwYWFPTkRja3V1b2d3QUdJWjhrM1FWNWdneVFjWnBNTVhaZE5Lay13?oc=5" target="_blank">TSMC says it has not increased investment in Arizona factory</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE9zSExIMVRUM1FlQk1IS2h0QlBZRE42UmxlMEdFaHZEVlNqN2xCQ1VvaVktaFNqbllFbGZlcmhrX1pJTGE0ckJuOC1udE90Q191RFdIWXc2MDdFWXlxdGo3MTMxcmJURXBqUy00NC1WbHY?oc=5" target="_blank">The best red wines for Christmas 2026, from £8 to £200</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Trump signs orders renaming California forest, peak after John Wayne airport dispute - Reuters
+## OpenAI, Anthropic speed up efforts to prevent cryptography attacks - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMivAFBVV95cUxPcVdibFI1d1lFZFBRREhzVnJ0R0lMNE9mRFgtU2lGa0g5Yzl1eWVGNDMxNFRhOUZfMmZJd09pTTdFbnpvb2JxY0FWd1A2akdDSHUwT2Z6NURndTlLZnBIM2lvNHU2WGlmb0Zad3NsMGtIX0xrQUwwUkZVR3hPUlFRSzl3RHJwZE1hdUNLYkJ1Q01Jd3VKVV9vU09PcFlqQUotNTZyb2JncktZS29Jc3VxeTE4SHl4eHZYS2l3Tw?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMirgFBVV95cUxPME5pTzFVbGRlbmdiSUNuMjFiX0N6WE0zTVRxUnVlTFFDX2dwYUQtU1Zab3pPb1hXYjFZZG5uUF9oczFnWmQyUG80Tk9XX2hvemZ2dXVQbHdxWjRNZ0ItZm13VktPRmxJdk0tZksxU2RDYXpFRm5US3ktQmQyQmFWMEVTM19kWkt1RGNkMXZsT2Z5RW9pNEQyZHZ2clN6QUNFTktXRE8wXzFrcktjaEE?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPcVdibFI1d1lFZFBRREhzVnJ0R0lMNE9mRFgtU2lGa0g5Yzl1eWVGNDMxNFRhOUZfMmZJd09pTTdFbnpvb2JxY0FWd1A2akdDSHUwT2Z6NURndTlLZnBIM2lvNHU2WGlmb0Zad3NsMGtIX0xrQUwwUkZVR3hPUlFRSzl3RHJwZE1hdUNLYkJ1Q01Jd3VKVV9vU09PcFlqQUotNTZyb2JncktZS29Jc3VxeTE4SHl4eHZYS2l3Tw?oc=5" target="_blank">Trump signs orders renaming California forest, peak after John Wayne airport dispute</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxPME5pTzFVbGRlbmdiSUNuMjFiX0N6WE0zTVRxUnVlTFFDX2dwYUQtU1Zab3pPb1hXYjFZZG5uUF9oczFnWmQyUG80Tk9XX2hvemZ2dXVQbHdxWjRNZ0ItZm13VktPRmxJdk0tZksxU2RDYXpFRm5US3ktQmQyQmFWMEVTM19kWkt1RGNkMXZsT2Z5RW9pNEQyZHZ2clN6QUNFTktXRE8wXzFrcktjaEE?oc=5" target="_blank">OpenAI, Anthropic speed up efforts to prevent cryptography attacks</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO - Reuters
+## Elon Musk's father Errol hospitalised in Rome after suspected mini-stroke - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMisgFBVV95cUxQaU1uWXhhSjVCWWUtdXpQa2NOUDQzZUFReUQ5bTZSM0pjM1BEU2V2VTI1akV5QXRUSVJHM013WUxHaGtEaWRwdm9tRWhFMk5GNUxMUVhqb2VYTlNzRlJDa3ZyalZ6eWw5Z2EwTGhsQmJTLUhlUzBSaDQxb3FsbXJFekRHeXdlMHhISHNUVGpuQVpSak5rekZ6b0lqVGgtRjBFcTVzQTIwQzVMRm9DcEIyUnZn?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiugFBVV95cUxQOXdUcVk3QXZjSUQxcDFfV3JGVXR0OC1sQ0VBWTdGSFJHZE11ZVBTU19wOWxTR3IwODBpSTFWMFNIRm5DX2QtcGJHQlhvekpVdGRsZ2QzZnRSWGFHWHIwYTh3NndwelBqeDRPeExYU2xGMkVCSV9vYUFOZGR5ZzAzNVp2VDBvaDZKTFg0cnpUN09EamdLNlRRSzNDODY1M1BrVTQ1dEVqWS1oVTVHRldWMHRBMnZaWlkxdnc?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxQaU1uWXhhSjVCWWUtdXpQa2NOUDQzZUFReUQ5bTZSM0pjM1BEU2V2VTI1akV5QXRUSVJHM013WUxHaGtEaWRwdm9tRWhFMk5GNUxMUVhqb2VYTlNzRlJDa3ZyalZ6eWw5Z2EwTGhsQmJTLUhlUzBSaDQxb3FsbXJFekRHeXdlMHhISHNUVGpuQVpSak5rekZ6b0lqVGgtRjBFcTVzQTIwQzVMRm9DcEIyUnZn?oc=5" target="_blank">Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxQOXdUcVk3QXZjSUQxcDFfV3JGVXR0OC1sQ0VBWTdGSFJHZE11ZVBTU19wOWxTR3IwODBpSTFWMFNIRm5DX2QtcGJHQlhvekpVdGRsZ2QzZnRSWGFHWHIwYTh3NndwelBqeDRPeExYU2xGMkVCSV9vYUFOZGR5ZzAzNVp2VDBvaDZKTFg0cnpUN09EamdLNlRRSzNDODY1M1BrVTQ1dEVqWS1oVTVHRldWMHRBMnZaWlkxdnc?oc=5" target="_blank">Elon Musk's father Errol hospitalised in Rome after suspected mini-stroke</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+
+
+---
+
+## Man Utd v Coventry delayed after protesters stop United team bus at training ground - Reuters
+
+来源：路透社
+
+链接：https://news.google.com/rss/articles/CBMiygFBVV95cUxOR09vWjVZWlVpd3lYY0ZyTHVzVllST25iUDdVRi1FblY1eHY0UnZ6Yms4dHpwSGFZSURPTmJ3a0J5TThSbzNIb2JadHFNbThadl9UZFBsaGhEcjhHNFNHMUVSWGhlMFRybXhhc2NmOW1Yc01CWnFaN1pSbjQwNkgxWDdIazFUUjhmdHYzRDlVa3NsVW5SYlJxRWhFWHF1OXFFU2JUOWdVTzVEaGRHbFNpb0VpdTdhUVRyMjZTeTVwVm8xblpsYWYyRHR3?oc=5&hl=en-US&gl=US&ceid=US:en
+
+正文长度：0
+
+摘要：<a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxOR09vWjVZWlVpd3lYY0ZyTHVzVllST25iUDdVRi1FblY1eHY0UnZ6Yms4dHpwSGFZSURPTmJ3a0J5TThSbzNIb2JadHFNbThadl9UZFBsaGhEcjhHNFNHMUVSWGhlMFRybXhhc2NmOW1Yc01CWnFaN1pSbjQwNkgxWDdIazFUUjhmdHYzRDlVa3NsVW5SYlJxRWhFWHF1OXFFU2JUOWdVTzVEaGRHbFNpb0VpdTdhUVRyMjZTeTVwVm8xblpsYWYyRHR3?oc=5" target="_blank">Man Utd v Coventry delayed after protesters stop United team bus at training ground</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+
+
+---
+
+## Bitcoin down 13.8% at $41,399 - Reuters
+
+来源：路透社
+
+链接：https://news.google.com/rss/articles/CBMidkFVX3lxTE41Y2VkSEpJNkhpZ0JOdl9FXzY3QXFaVnpmSmpFM1NUQXVSblo4LWtjWFlWWjdQMnVLLUx0RnZsNHd2V1RXZUVkUUFhSUdWeTNaclktRTdqUE02emJKZlBlVURDdnZXZjNrYVdFR1hxamIyTV9ESFE?oc=5&hl=en-US&gl=US&ceid=US:en
+
+正文长度：0
+
+摘要：<a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE41Y2VkSEpJNkhpZ0JOdl9FXzY3QXFaVnpmSmpFM1NUQXVSblo4LWtjWFlWWjdQMnVLLUx0RnZsNHd2V1RXZUVkUUFhSUdWeTNaclktRTdqUE02emJKZlBlVURDdnZXZjNrYVdFR1hxamIyTV9ESFE?oc=5" target="_blank">Bitcoin down 13.8% at $41,399</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+
+
+---
+
+## Kremlin says it wants Europeans to clarify their position on Ukraine talks, state media report - Reuters
+
+来源：路透社
+
+链接：https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYXk5anlRUTRfQ3pmanVFWS1YMXlKbF9DNmMzV1dIamlreFU5aE9uTHowYUE1RWNJT1YxeC1fNC1vRjNneTFCQnJfcUk3VHBnWUg1UkMxZWYydWpTSVRKR25Ca2xiZFY0d2dSRi1tT29xS1pROUNmc1NLb2dIS1F6ZGxqQmNlZWpPWnkzS0xaUE1GTG9kLUNGRjYyOUZwck5IVXhTdnlVdzRIOGY1VnMtVVB1VEo0U2FjbDdOZGlZTi1WU3VuSktaag?oc=5&hl=en-US&gl=US&ceid=US:en
+
+正文长度：0
+
+摘要：<a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYXk5anlRUTRfQ3pmanVFWS1YMXlKbF9DNmMzV1dIamlreFU5aE9uTHowYUE1RWNJT1YxeC1fNC1vRjNneTFCQnJfcUk3VHBnWUg1UkMxZWYydWpTSVRKR25Ca2xiZFY0d2dSRi1tT29xS1pROUNmc1NLb2dIS1F6ZGxqQmNlZWpPWnkzS0xaUE1GTG9kLUNGRjYyOUZwck5IVXhTdnlVdzRIOGY1VnMtVVB1VEo0U2FjbDdOZGlZTi1WU3VuSktaag?oc=5" target="_blank">Kremlin says it wants Europeans to clarify their position on Ukraine talks, state media report</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
