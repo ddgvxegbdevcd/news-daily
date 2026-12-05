@@ -1,68 +1,99 @@
 # 每日财经新闻
 
-更新时间：2026-12-04 13:17:16
+更新时间：2026-12-05 07:01:13
 
-## Hungary Plans ‘Tinder-Like’ Funding Vehicle to Boost Investment
+## China Highway Tunnel Fire Kills 26 in Fujian, CCTV Reports
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-04/magyar-outlines-plan-to-tap-bank-savings-for-economic-revival
+链接：https://www.bloomberg.com/news/articles/2026-12-05/china-highway-tunnel-fire-kills-22-in-fujian-province-cctv-says
 
 正文长度：0
 
-摘要：Hungarian Prime Minister Peter Magyar plans to tap into billions of dollars in financing by giving savers a way to move their cash to a national infrastructure fund with just a swipe on their banking apps.
+摘要：At least 26 people were killed after a truck caught fire inside a highway tunnel in southeastern China, trapping vehicles behind it, according to state broadcaster China Central Television.
 
 
 ---
 
-## UK Stock Market Faces Threat as Listed Shares Shrink, Says Shore
+## BofA’s Kiremidjian Sees Miami Finance Growth Filling New Towers
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-04/uk-stock-market-faces-threat-as-listed-shares-shrink-says-shore
+链接：https://www.bloomberg.com/news/articles/2026-12-05/bofa-s-kiremidjian-sees-miami-finance-growth-filling-new-towers
 
 正文长度：0
 
-摘要：The UK stock market faces a major threat as takeovers, share buybacks and companies shifting their listings overseas shrink the pool of publicly traded shares, according to analysts at Shore Capital.
+摘要：Miami’s breakneck growth since the pandemic that’s attracted hedge funds, asset managers and other financial professionals is set to continue in the coming years, according to a top Bank of America executive.
 
 
 ---
 
-## FTSE 100 Hits Record as Defensive Market Extends Outperformance
+## Nvidia Delays SEC Report, Adding New Dimension to Huang Scandal
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-04/european-stocks-fall-as-openai-slowdown-hits-tech-sentiment
+链接：https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal
 
 正文长度：0
 
-摘要：The FTSE 100 hit a record intraday high, surpassing the 11,000 point milestone, with the UK’s defensive market emerging as a lucrative bet at a time global markets are being roiled by the unwind of the artificial intelligence trade.
+摘要：Nvidia Corp. delayed a long-awaited quarterly filing over concerns about “material weaknesses” in its internal controls, widening the crisis surrounding embattled Chief Executive Officer Jensen Huang.
 
 
 ---
 
-## Colombia Woos Investors Then Proposes to Hit Them With 40% Tax
+## Wall Street Week | Jensen's Second Term, Denver Housing Paradox, Buffett's Lasting Lessons
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-04/colombia-woos-investors-then-proposes-to-hit-them-with-40-tax
+链接：https://www.bloomberg.com/news/videos/2026-12-05/wall-street-week-jensen-s-second-term-housing-paradox-video
 
 正文长度：0
 
-摘要：Just weeks after Colombia’s vice president traveled to New York to court investors, the country is proposing to saddle businesses with one of the world’s highest corporate tax rates.
+摘要：This week, former IBM CEO Sam Palmisano and IPO adviser Lise Buyer discuss what the Jensen Huang scandal means for Nvidia, for the next wave of tech companies preparing to go public, and for corporate governance broadly. And a $1 trillion sovereign wealth fund that owns stakes in Anthropic and a freight railroad shows why patient capital plays a different game. Plus, what happens to affordable housing when the free market starts offering lower rents than the subsidized alternative? Later, Brian Moynihan and Irv Blumkin remember Warren Buffett through the deals that helped define his investment philosophy. (Source: Bloomberg)
 
 
 ---
 
-## Stocks Fall as OpenAI Report Revives Payoff Fears: Markets Wrap
+## Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates
+链接：https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears
 
 正文长度：0
 
-摘要：Stocks fell as the artificial intelligence trade suffered a fresh blow from a report that OpenAI is falling short of revenue goals, while the continued selloff in cryptocurrencies added to the risk-off mood.
+摘要：Bitcoin plunged below $42,000 for the first time in almost three years, deepening a selloff that has wiped gains made since Wall Street opened the cryptocurrency market to a new generation of investors.
+
+
+---
+
+## Potential government shutdown could derail holiday travel
+
+来源：CNBC
+
+链接：https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html
+
+正文长度：3327
+
+摘要：Over half of Americans with holiday travel plans said they would change or cancel those plans if the government shuts down, per a survey by Morning Consult.
+
+<details>
+<summary><b>👉 点击展开 / 收起正文</b></summary>
+
+> Congress has just a week to fund the government or risk a shutdown, and the travel industry is warning a funding lapse could derail what otherwise is shaping up to be a solid end to the year.
+"It is unacceptable that we're even having this conversation again. Millions of Americans are traveling this holiday season to be with the people who matter most, and the last thing they need is Washington putting those plans at risk," said Geoff Freeman, president and CEO of the U.S. Travel Association, a nonprofit organization representing all components of the travel industry.
+"In past shutdowns, Transportation Security Administration officers and air traffic controllers went unpaid, travelers waited up to five hours in security lines and flights were delayed and canceled across the country — costing the travel economy $1 billion a week," he added.
+More than half of Americans with holiday travel plans, 52%, said they would change or cancel those plans if the government shuts down, according to a new survey by Morning Consult on behalf of the American Hotel & Lodging Association, or AHLA. The poll of 2,203 adults, conducted between Nov. 20 and Nov 22, had a margin of error of plus or minus 2 percentage points.
+Sixty-four percent of Americans surveyed say they're concerned about long lines, flight delays and cancellations, and 56% report a government shutdown would make them less willing to travel over the holidays.
+Federal funding is set to expire on Dec. 11.
+"The threat of another government shutdown creates economic uncertainty and puts critical services at risk for millions of Americans during the height of the holiday travel season," Rosanna Maietta, AHLA's president and CEO, told CNBC. "Congress needs to act and avoid a shutdown. The traveling public and the millions of Americans whose livelihoods depend on a strong travel and hospitality industry cannot afford another disruption."
+Last year, the government's historic 43-day shutdown caused more than 9,000 flight delays and cancellations, significantly affecting 6 million travelers and far more deliveries, according to U.S. Travel, which sent a letter in August imploring Senate leaders John Thune, R-S.D., and Chuck Schumer, D-N.Y., to work together to ensure a funding bill passes.
+Travel companies also want to avoid a repeat of the first-quarter partial shutdown, when elevated absences of TSA officers pressured travel demand, as well as government travel. TSA workers went without pay for weeks during that partial funding lapse from Feb. 14 through April 30.
+Marriott reported its government transient revenue per available room — which measures the average room revenue a hotel gets specifically from individual government travelers — declined 12% to 13% in January and February.
+The U.S. Travel Association said 15 million American jobs are supported by travel. Friday's government jobs report shows the hotel industry has lost 22,000 jobs in the past six months in a sector that employs just shy of 2 million people.
+"Employers across the hospitality industry may be taking a more cautious approach to adding permanent positions amid rising operating costs," said Ralph Posner, chief communications officer at AHLA, adding that some businesses may have brought in seasonal staff earlier than usual rather than adding staff in November.
+
+</details>
 
 
 ---
@@ -185,169 +216,132 @@ In February, Super said that the company had seen about a 3% swing downward in b
 
 ---
 
-## Trump administration proposes first definition for ultraprocessed foods, new school lunch rules
-
-来源：CNBC
-
-链接：https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html
-
-正文长度：5483
-
-摘要：HHS and USDA proposed the first uniform federal research definition for ultraprocessed food.
-
-<details>
-<summary><b>👉 点击展开 / 收起正文</b></summary>
-
-> The Trump administration on Wednesday proposed the U.S. government's first-ever definition for ultraprocessed foods, fulfilling a pledge from Health and Human Services Secretary Robert F. Kennedy Jr. and presenting yet another challenge for the packaged food industry.
-Under the proposed definition, an ultraprocessed food contains certified colors like the Red 40 dye; sweeteners with minimal calories or nutrition; chemical preservatives; or ingredients that change its flavor, sweetness or texture, unless an exception applies. The definition includes some carve-outs, like infant formula, medical food and foods that meet the FDA's definition of "healthy." Foods that have been refrigerated, baked, fermented, juiced or undergone other kinds of processing may also fall short of qualifying as ultraprocessed.
-The U.S. Department of Agriculture and HHS developed the definition to help scientists as they study chronic disease to inform future nutrition policy, Kennedy said at a press conference. The proposed definition is now open for a 30-day public comment period and could be changed.
-A key industry group quickly criticized the proposed definition.
-"This definition captures more than 70% of the nation's food supply without a credible scientific basis and does not consider what matters most: nutrients and overall diet," Rhonda Bentz, executive vice president of public affairs for the Consumer Brands Association, which represents food and beverage manufacturers, said in a statement to CNBC. "Instead, it risks creating widespread consumer confusion and driving up grocery costs."
-Food companies and their lobbyists have worried for months that a formal definition for ultraprocessed foods is the first step in more immediate policy changes that would shift how consumers eat — and dent food manufacturers' sales. Many food companies, from PepsiCo to Kraft Heinz, have recently seen U.S. demand for their products lag as consumers watch their waistlines and their wallets. Shoppers have shifted to food and drinks from cheaper private labels or buzzier up-and-coming brands with wellness-focused marketing.
-The USDA and HHS on Wednesday also shared new federal school lunch standards, including a ban on artificial sweeteners and bigger servings of protein. Those revisions could mean that companies like General Mills have to reformulate their offerings or lose a lucrative business opportunity.
-Food industry executives have also worried that a clear definition for ultraprocessed foods could precede mandatory warning labels on food packaging, like those found in Canada and Mexico.
-At the tail end of President Joe Biden's term, the Food and Drug Administration proposed a rule requiring front-of-pack labels for most packaged foods. The agency estimated that change would cost companies $3.2 billion over the following decade, with about $1 billion spent on relabeling and the rest for voluntary product reformulation to avoid the labeling. Those estimates don't include the potential lost sales if shoppers responded negatively to more conspicuous nutritional information.
-Some food manufacturers have already been voluntarily reformulating their products. Gatorade, M&Ms and Trix are among the iconic brands that have swapped out their artificial colors for natural dyes. In some cases, companies have tried to appeal to health-conscious consumers with new line extensions, like zero-sugar Oreos and protein-packed Doritos.
-Kennedy himself has said that package labels are part of his "Make America Healthy Again" agenda to combat chronic illness and improve transparency.
-Front-of-pack labeling is coming soon after the definition for ultraprocessed foods, Kennedy said in an interview on the "Joe Rogan Experience" podcast in March. In the same interview, he said that the FDA would have a federal definition of ultraprocessed foods by April — a deadline that came and went.
-Behind the scenes, Kennedy's agenda targeting Big Food received pushback from the White House, stalling the effort, the Wall Street Journal previously reported.
-"This is a process that affects almost 70% of the food that you have in a grocery store, and so there were many, many stakeholders who needed to be heard on this, and the White House wanted a process from us in which those voices would be heard and accounted for, and we did that," Kennedy said on Wednesday, adding that the effort has had support from President Donald Trump since the beginning.
-Still, MAHA's food-related policies have bipartisan approval from voters. For example, about 80% of survey respondents support labeling ultraprocessed foods, according to a University of Pennsylvania study of more than 3,500 U.S. adults conducted earlier this year.
-In recent years, consumption of ultraprocessed foods has fallen slightly. From August 2021 to August 2023, youths between the ages of 1 and 18 received 61.9% of their total calories on average from ultraprocessed foods like burgers and soda, according to data from the National Center for Health Statistics. From 2017 to 2018, ultraprocessed foods accounted for 65.6% of the age group's average total calorie consumption.
-— CNBC's Brandon Gomez contributed to this report
-Correction: This story has been revised to reflect that from 2017 to 2018, ultraprocessed foods accounted for 65.6% of the average calorie consumption for youths between the ages 1 and 18, according to the National Center for Health Statistics. A previous version misstated the percentage.
-
-</details>
-
-
----
-
-## Crypto executives see ‘existential’ risk for bitcoin amid encryption threat - Financial Times
+## Anthropic and OpenAI systems vulnerable to Chinese state hackers - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNWTZBdmJaTFRod3pEOF9odUtjS3dxSnNKVlY5WmJxN0I3RFJVNzdFa3lxVnNnSXlsVGEwV21NYnRCUzRjeFVaZzVJallDTVBZLVlGUFk5aDFUZ1JFel9wazQwZ24xdk5YYU9JMWtpTWgtT0JTTWNTbl9TVXpjUjJxakl5MGk?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ1lNQmRvdVM5QmhkVDZjSHFHbGxES1dTWGlfajhpRTBNYlJPckduNjh0SEJzOC1NXzBnNHk1OWFNYl9iZzlPRUpNMk85UmphWHFrckpEbHRkcG1lX0Rya0NZeG5NZlUzTFVGSGlXRVlOZ210TEhZOWtnQ05sOU84NVg1Slg?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNWTZBdmJaTFRod3pEOF9odUtjS3dxSnNKVlY5WmJxN0I3RFJVNzdFa3lxVnNnSXlsVGEwV21NYnRCUzRjeFVaZzVJallDTVBZLVlGUFk5aDFUZ1JFel9wazQwZ24xdk5YYU9JMWtpTWgtT0JTTWNTbl9TVXpjUjJxakl5MGk?oc=5" target="_blank">Crypto executives see ‘existential’ risk for bitcoin amid encryption threat</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ1lNQmRvdVM5QmhkVDZjSHFHbGxES1dTWGlfajhpRTBNYlJPckduNjh0SEJzOC1NXzBnNHk1OWFNYl9iZzlPRUpNMk85UmphWHFrckpEbHRkcG1lX0Rya0NZeG5NZlUzTFVGSGlXRVlOZ210TEhZOWtnQ05sOU84NVg1Slg?oc=5" target="_blank">Anthropic and OpenAI systems vulnerable to Chinese state hackers</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## The German machinery exporter caught in a Kremlin money laundering scheme - Financial Times
+## Five takeaways from Jensen Huang’s closed-door House testimony - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNM2dFOFlGZjdPdl9MQ0M0TzhLQ1NxeXhqOTl4eVQ4UUdncTREd08tUXBYWm1xSUhFbVotUzdodUNCWHh0Zkt0UTc5VktjU0Nad0pPRFd2YllpV1FzN3cyeVVBWm5MY2xGT2R4ZHY3V1hRNFJHSmVqZUJyUS1GdXJVcVJGdUQ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPVHcxRlpaT2tVaGNLQWZibDVBODRGd1JsNTdPM0RSZTRyNjNPUWdmbWZFTGZEMnVZZHd4Yml4NUoxR3RNbXhheUw4N256dllQMEZTZG9DVzd4VGtMcjBlemRfX0ZlYldrY3RUNTJBUzFYQmtYaUctOFpkMDQ1MF9KUThJRGs?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNM2dFOFlGZjdPdl9MQ0M0TzhLQ1NxeXhqOTl4eVQ4UUdncTREd08tUXBYWm1xSUhFbVotUzdodUNCWHh0Zkt0UTc5VktjU0Nad0pPRFd2YllpV1FzN3cyeVVBWm5MY2xGT2R4ZHY3V1hRNFJHSmVqZUJyUS1GdXJVcVJGdUQ?oc=5" target="_blank">The German machinery exporter caught in a Kremlin money laundering scheme</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPVHcxRlpaT2tVaGNLQWZibDVBODRGd1JsNTdPM0RSZTRyNjNPUWdmbWZFTGZEMnVZZHd4Yml4NUoxR3RNbXhheUw4N256dllQMEZTZG9DVzd4VGtMcjBlemRfX0ZlYldrY3RUNTJBUzFYQmtYaUctOFpkMDQ1MF9KUThJRGs?oc=5" target="_blank">Five takeaways from Jensen Huang’s closed-door House testimony</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## OpenAI and Anthropic disclosures triggered US encryption warning - Financial Times
+## The rise of the populist right is not a mystery - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQeVkwV1hvZkFoTWRoTXJ3UThBUHl0S0ZoVEJIOVVZZEJsYm1ialBLckU5MWoxYk0tUjN2UHlOZWhfa0hNNHZMMEJad3NnWUpNTEdUSnNPLTZhb1piUWxPQUc5M0Q0SDRhSXhmMFRKNnhNbFcxaTh4TGROdzB1WTV2WEY3a0g?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQeW5LV3pidFlya2xMdktJUjNYVUNpZVFaMVpFU0RpeEU3bFlKeDduVHBpNlhkWGhoMGxOM1JLcjdENTJrdkw5SmRMMF9nRGZMV3lTS3VCRWVxVnFrODN0VEduRHhqYTM3Q242RGZzanpyS3JhZkJsTm1ZMG5CX3VLb3pQb3Q?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQeVkwV1hvZkFoTWRoTXJ3UThBUHl0S0ZoVEJIOVVZZEJsYm1ialBLckU5MWoxYk0tUjN2UHlOZWhfa0hNNHZMMEJad3NnWUpNTEdUSnNPLTZhb1piUWxPQUc5M0Q0SDRhSXhmMFRKNnhNbFcxaTh4TGROdzB1WTV2WEY3a0g?oc=5" target="_blank">OpenAI and Anthropic disclosures triggered US encryption warning</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQeW5LV3pidFlya2xMdktJUjNYVUNpZVFaMVpFU0RpeEU3bFlKeDduVHBpNlhkWGhoMGxOM1JLcjdENTJrdkw5SmRMMF9nRGZMV3lTS3VCRWVxVnFrODN0VEduRHhqYTM3Q242RGZzanpyS3JhZkJsTm1ZMG5CX3VLb3pQb3Q?oc=5" target="_blank">The rise of the populist right is not a mystery</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Explosion at Russia’s secretive nuclear weapons centre kills five - Financial Times
+## FT book award winner Mallaby on AI: We stand ‘in the foothills of the singularity’ - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOS0wzSENUQjNPb1BwcThqZFEtZlRqOWRiYWQ0REdJZDlacXJxMWRvellsdUdZelhtOEtyY2x3TTl4SnE0TC1UbUlDTDg3MzlnV1AxaDNLOWFyeTFfbXZHMVpJSlRKSmZaVEFxcEZvajBFSzJRTnV2dzdkUmotYVZyNG54QmQ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPQkdQQ1BGOG5RYkx4bUFabnpGd0VRY0xHZVBCOXVsYnZQZkZFS2hLOVNOVndnbGlrdXhUV2VIVnJVSkdDTkRsUzl1YWZkbFdyeThka0F1Nm14TnBHTURmeFR5cEM1SlF5b2dtdElZMDF1MDFfRl9KQ0NKSFJaQ3o2emJ6RzQ?oc=5
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOS0wzSENUQjNPb1BwcThqZFEtZlRqOWRiYWQ0REdJZDlacXJxMWRvellsdUdZelhtOEtyY2x3TTl4SnE0TC1UbUlDTDg3MzlnV1AxaDNLOWFyeTFfbXZHMVpJSlRKSmZaVEFxcEZvajBFSzJRTnV2dzdkUmotYVZyNG54QmQ?oc=5" target="_blank">Explosion at Russia’s secretive nuclear weapons centre kills five</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPQkdQQ1BGOG5RYkx4bUFabnpGd0VRY0xHZVBCOXVsYnZQZkZFS2hLOVNOVndnbGlrdXhUV2VIVnJVSkdDTkRsUzl1YWZkbFdyeThka0F1Nm14TnBHTURmeFR5cEM1SlF5b2dtdElZMDF1MDFfRl9KQ0NKSFJaQ3o2emJ6RzQ?oc=5" target="_blank">FT book award winner Mallaby on AI: We stand ‘in the foothills of the singularity’</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## The incredible inefficiency of global trade - Financial Times
+## Nvidia finds ‘material weaknesses’ in controls over financial reporting - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPelJRdVI2NmFUdlZCT2lUZDhHb1d6V2lVUmVIZ3VsNlJucnByVFJmaTA2LUVEZVRlWEZwRWF5TDd5VElfZTEzcy0zRU5JSDhCUHZJUkFHenNrRzdrdjN6UUJDQnFncndwR1JRZ0xMUWU5cU56cmZkVHVRRVA0Z0YwYUVreUc?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQdzFyc0liczVBSUpZdzhTZTNvTTQwdlQwaC1XN0dVdmxJVnd3enk0MGFSODNFT2dwcHhHdkJqLUVia3pIdlBmVk5PajFNUGs0R3BTMjBLUEZ3YnplTzlTcTFzdXllcUlSbHFyM0pocW1CRWJPS2M3d21aUzI3elRCVUJaeTI?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPelJRdVI2NmFUdlZCT2lUZDhHb1d6V2lVUmVIZ3VsNlJucnByVFJmaTA2LUVEZVRlWEZwRWF5TDd5VElfZTEzcy0zRU5JSDhCUHZJUkFHenNrRzdrdjN6UUJDQnFncndwR1JRZ0xMUWU5cU56cmZkVHVRRVA0Z0YwYUVreUc?oc=5" target="_blank">The incredible inefficiency of global trade</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQdzFyc0liczVBSUpZdzhTZTNvTTQwdlQwaC1XN0dVdmxJVnd3enk0MGFSODNFT2dwcHhHdkJqLUVia3pIdlBmVk5PajFNUGs0R3BTMjBLUEZ3YnplTzlTcTFzdXllcUlSbHFyM0pocW1CRWJPS2M3d21aUzI3elRCVUJaeTI?oc=5" target="_blank">Nvidia finds ‘material weaknesses’ in controls over financial reporting</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails - Reuters
+## Trump appoints Michael Waltz as White House press secretary - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMirgFBVV95cUxOUDktQjZKQmZEdy1PZWdLaFhaeTUxdDJqY0NsTjJrcnFaVE9VNC1hTHI0Z285LTk1LURHNkY5NzM1eFlFb1dGQlpaZzdTNjM5bF9CZ3hVZXBIeHV3N2ZXbHd2X0NiMVpLeXUxaDZpYTRlbDRQbnQ2V2UwNkdDcWRtTmxIUG9DeGdjOEIxSXMwckQ1MzlFUHVZRjNLbWVZVldjeHhnczdET2FsSHdEa0E?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiowFBVV95cUxPampjQmRXWk5ScnphblpmNGgzNURzRm1aR09MZVRmUTQtakFBNFRXblRROTdjZjUwdktjNFlBSG9zRXdfTkR0dkVhaE5MNkV2ellwQU5kOTAxbTlUd01WUVJRNEpLSU5CNlMwV19mQkI2VUhNY0ZWUXRsWnBZd0dfUlE1aGQxeGF2QUFmU000RWViWXh2ZlVldXVoYnlBbDNKV0NN?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxOUDktQjZKQmZEdy1PZWdLaFhaeTUxdDJqY0NsTjJrcnFaVE9VNC1hTHI0Z285LTk1LURHNkY5NzM1eFlFb1dGQlpaZzdTNjM5bF9CZ3hVZXBIeHV3N2ZXbHd2X0NiMVpLeXUxaDZpYTRlbDRQbnQ2V2UwNkdDcWRtTmxIUG9DeGdjOEIxSXMwckQ1MzlFUHVZRjNLbWVZVldjeHhnczdET2FsSHdEa0E?oc=5" target="_blank">EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxPampjQmRXWk5ScnphblpmNGgzNURzRm1aR09MZVRmUTQtakFBNFRXblRROTdjZjUwdktjNFlBSG9zRXdfTkR0dkVhaE5MNkV2ellwQU5kOTAxbTlUd01WUVJRNEpLSU5CNlMwV19mQkI2VUhNY0ZWUXRsWnBZd0dfUlE1aGQxeGF2QUFmU000RWViWXh2ZlVldXVoYnlBbDNKV0NN?oc=5" target="_blank">Trump appoints Michael Waltz as White House press secretary</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## OECD lifts global growth forecasts as economy weathers energy shock - Reuters
+## Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMisgFBVV95cUxPdkJ6WHByLUdJM0dHYlVOWndCQjdwMFZCelNzVnZjLUx5dmRkNmtrbmZsd210UHNsNFFNd1ctSEYwY3lGbjJfeHl4X0dkeERBTDh6TTBQQ2dsTlBYZDFxODBLRGJBTHhnWUZidVNCdVJ1czFHS2VtemVJQ0tBNjdaYzVMLW1fQk9kOXFhSHBZVWFKZE40Q3JZY3pCVkt6bm1RV2RJZUoweVYzY1BfUTRkX0Rn?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGF5YWIwZkM4anVSVjZTVWx0eS15UF9PX0hwT3QtUlR4bHFjQXJrdlNWSkhtejNLMWxraHpPZF9pMEpqQ2tLY2VET2VWTjVPMllVZWQ3ZURPaWxBMWZBY0M5RUFncVdqeXJmWUJTcVJFSm1WTTlRM09jdXZ4c3RDWVI2M2dTWGRhNmREancydVVrckxSVGZyWlFWNC13VW1LcmZGRHFlQ1VZQkhISWZoaWFFdFFFYXM?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxPdkJ6WHByLUdJM0dHYlVOWndCQjdwMFZCelNzVnZjLUx5dmRkNmtrbmZsd210UHNsNFFNd1ctSEYwY3lGbjJfeHl4X0dkeERBTDh6TTBQQ2dsTlBYZDFxODBLRGJBTHhnWUZidVNCdVJ1czFHS2VtemVJQ0tBNjdaYzVMLW1fQk9kOXFhSHBZVWFKZE40Q3JZY3pCVkt6bm1RV2RJZUoweVYzY1BfUTRkX0Rn?oc=5" target="_blank">OECD lifts global growth forecasts as economy weathers energy shock</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGF5YWIwZkM4anVSVjZTVWx0eS15UF9PX0hwT3QtUlR4bHFjQXJrdlNWSkhtejNLMWxraHpPZF9pMEpqQ2tLY2VET2VWTjVPMllVZWQ3ZURPaWxBMWZBY0M5RUFncVdqeXJmWUJTcVJFSm1WTTlRM09jdXZ4c3RDWVI2M2dTWGRhNmREancydVVrckxSVGZyWlFWNC13VW1LcmZGRHFlQ1VZQkhISWZoaWFFdFFFYXM?oc=5" target="_blank">Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## US warns Britain not to extend BBC TV licence to streaming users - Reuters
+## TSMC says it has not increased investment in Arizona factory - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVTZ1R2hRMlpuZkhJdHJuNmJTQ29CYUlreDZnVDFwTXZRQmVwOFVDbk1sRE5EZEp1RE9lVlpOcnZEcldYdFRVclM5MUNid3o1a3dQY2dHNmpCYTZzVmZ4V1pFaDN1TmxGc1hneHBGMEdiamFTUVFfSTJHNjVDNlVLajFWSHBNdHVRWm82bGpUdDRMejkwajQ2bzBIM3FyOC1qaWNwODRDenpnRGJyYTZBd1JmS0Z3blBs?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWZaWndQbDNHem5HaGxkUzMwd2FVcnNwcldiY0ZkM2hLVjBTVy1mS09wcEdfczFRVFdTMGtWMV9ocE1UQWlpUkNuQzVLdGNDV2p3UkE3V3U3UTRXVTU1OGxUbEM4dWRWUlFaM1hIVVRQVjkzNWRnQkhMY2JoVU9YU2xNTzBzQ3lTLXkwYWFPTkRja3V1b2d3QUdJWjhrM1FWNWdneVFjWnBNTVhaZE5Lay13?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVTZ1R2hRMlpuZkhJdHJuNmJTQ29CYUlreDZnVDFwTXZRQmVwOFVDbk1sRE5EZEp1RE9lVlpOcnZEcldYdFRVclM5MUNid3o1a3dQY2dHNmpCYTZzVmZ4V1pFaDN1TmxGc1hneHBGMEdiamFTUVFfSTJHNjVDNlVLajFWSHBNdHVRWm82bGpUdDRMejkwajQ2bzBIM3FyOC1qaWNwODRDenpnRGJyYTZBd1JmS0Z3blBs?oc=5" target="_blank">US warns Britain not to extend BBC TV licence to streaming users</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWZaWndQbDNHem5HaGxkUzMwd2FVcnNwcldiY0ZkM2hLVjBTVy1mS09wcEdfczFRVFdTMGtWMV9ocE1UQWlpUkNuQzVLdGNDV2p3UkE3V3U3UTRXVTU1OGxUbEM4dWRWUlFaM1hIVVRQVjkzNWRnQkhMY2JoVU9YU2xNTzBzQ3lTLXkwYWFPTkRja3V1b2d3QUdJWjhrM1FWNWdneVFjWnBNTVhaZE5Lay13?oc=5" target="_blank">TSMC says it has not increased investment in Arizona factory</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push - Reuters
+## Trump signs orders renaming California forest, peak after John Wayne airport dispute - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMivAFBVV95cUxPcVdibFI1d1lFZFBRREhzVnJ0R0lMNE9mRFgtU2lGa0g5Yzl1eWVGNDMxNFRhOUZfMmZJd09pTTdFbnpvb2JxY0FWd1A2akdDSHUwT2Z6NURndTlLZnBIM2lvNHU2WGlmb0Zad3NsMGtIX0xrQUwwUkZVR3hPUlFRSzl3RHJwZE1hdUNLYkJ1Q01Jd3VKVV9vU09PcFlqQUotNTZyb2JncktZS29Jc3VxeTE4SHl4eHZYS2l3Tw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5" target="_blank">Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPcVdibFI1d1lFZFBRREhzVnJ0R0lMNE9mRFgtU2lGa0g5Yzl1eWVGNDMxNFRhOUZfMmZJd09pTTdFbnpvb2JxY0FWd1A2akdDSHUwT2Z6NURndTlLZnBIM2lvNHU2WGlmb0Zad3NsMGtIX0xrQUwwUkZVR3hPUlFRSzl3RHJwZE1hdUNLYkJ1Q01Jd3VKVV9vU09PcFlqQUotNTZyb2JncktZS29Jc3VxeTE4SHl4eHZYS2l3Tw?oc=5" target="_blank">Trump signs orders renaming California forest, peak after John Wayne airport dispute</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Under fire in Washington, Nvidia's Huang finds sympathy in China - Reuters
+## Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMipwFBVV95cUxPdlVsLTVmbXJjU2NKYUtWc21MZndoYkxiLWM5MTB6ajIwQzZvWDZrc042bHQ5ZUNMak5hX1VDZFdIR3YzT1pEMlk4S2hKZmp2bko5ekVFUlB6bGNLdDY5WnZoZlFhMF9IVVhoUUJCYlBpM04yNzkwa0tmT3Rhc3RfbDFnaDN1YkpZLUdDUmswRlR2WGdoakRlcDBXamdGd1FFMmhFTVUyNA?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMisgFBVV95cUxQaU1uWXhhSjVCWWUtdXpQa2NOUDQzZUFReUQ5bTZSM0pjM1BEU2V2VTI1akV5QXRUSVJHM013WUxHaGtEaWRwdm9tRWhFMk5GNUxMUVhqb2VYTlNzRlJDa3ZyalZ6eWw5Z2EwTGhsQmJTLUhlUzBSaDQxb3FsbXJFekRHeXdlMHhISHNUVGpuQVpSak5rekZ6b0lqVGgtRjBFcTVzQTIwQzVMRm9DcEIyUnZn?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxPdlVsLTVmbXJjU2NKYUtWc21MZndoYkxiLWM5MTB6ajIwQzZvWDZrc042bHQ5ZUNMak5hX1VDZFdIR3YzT1pEMlk4S2hKZmp2bko5ekVFUlB6bGNLdDY5WnZoZlFhMF9IVVhoUUJCYlBpM04yNzkwa0tmT3Rhc3RfbDFnaDN1YkpZLUdDUmswRlR2WGdoakRlcDBXamdGd1FFMmhFTVUyNA?oc=5" target="_blank">Under fire in Washington, Nvidia's Huang finds sympathy in China</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxQaU1uWXhhSjVCWWUtdXpQa2NOUDQzZUFReUQ5bTZSM0pjM1BEU2V2VTI1akV5QXRUSVJHM013WUxHaGtEaWRwdm9tRWhFMk5GNUxMUVhqb2VYTlNzRlJDa3ZyalZ6eWw5Z2EwTGhsQmJTLUhlUzBSaDQxb3FsbXJFekRHeXdlMHhISHNUVGpuQVpSak5rekZ6b0lqVGgtRjBFcTVzQTIwQzVMRm9DcEIyUnZn?oc=5" target="_blank">Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
