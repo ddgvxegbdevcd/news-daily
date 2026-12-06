@@ -1,68 +1,68 @@
 # 每日财经新闻
 
-更新时间：2026-12-05 20:10:53
+更新时间：2026-12-06 06:51:52
 
-## Big Tech’s Borrowing Slowdown Offers Relief to US Bond Investors
+## Australia House Auctions Struggle as Property Downturn Deepens
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly
+链接：https://www.bloomberg.com/news/articles/2026-12-06/australia-house-auctions-struggle-as-property-downturn-deepens
 
 正文长度：0
 
-摘要：After a headlong rush to fuel the artificial intelligence race, Big Tech may finally ease off of the biggest corporate bond market.
+摘要：Australia’s housing market continued to struggle, with fewer than half of homes put up for auction finding buyers for a fourth straight week, underscoring the deepening property downturn.
 
 
 ---
 
-## Pointed! Bloomberg’s Weekly News Quiz For Risk-Takers
+## US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-05/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video
+链接：https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know
 
 正文长度：0
 
-摘要：Pointed offers a strategic twist to the news quiz format, testing not just players’ knowledge of the news but also their confidence in their answers. Join Bloomberg’s Lisa Mateo, Christina Ruffini and Tim Stenovec as they play and check out the quiz for yourself at Bloomberg.com (Source: Bloomberg)
+摘要：For decades, Asian investors seeking exposure to US stocks have had to work around Wall Street’s schedule, rely on alternative trading venues, or make proxy bets through related Asian shares. That’s changing as major US exchanges extend trading to nearly 24 hours a day.
 
 
 ---
 
-## By The Way: Headlines You May Have Missed
+## Iran to Lose All Oil Revenue by End of Year, CIA Chief Says
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-05/by-the-way-headlines-you-may-have-missed-video
+链接：https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says
 
 正文长度：0
 
-摘要：Ad space on your family home walls, co-owning a home with friends, and location tracking in relationships: Join Lisa Mateo, Christina Ruffini and Tim Stenovec for a roundup of headlines you may have missed, but gotta see. (Source: Bloomberg)
+摘要：Iran will have no more income from oil by the end of the year for the first time in 47 years, CIA Director John Ratcliffe said Saturday, noting that economic pressure will increase on the country’s leadership to accede to US demands.
 
 
 ---
 
-## Old Bitcoin Wallets Move $1.2 Billion, Rattling Crypto Market
+## China’s Top Fund Managers Pivot Beyond AI After Painful Reversal
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market
+链接：https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal
 
 正文长度：0
 
-摘要：Sudden movement in some of the oldest Bitcoin in existence is stirring fears over the cryptocurrency’s long-term security, rattling a market already walloped by newfound artificial intelligence threats.
+摘要：After a humbling year of AI booms and busts, China’s top-performing fund managers are spreading their bets while keeping faith that the technology will mint new winners.
 
 
 ---
 
-## Supreme Court Weighs Gun Bans and Deportation Rules
+## Meloni Pledges Energy Aid Igniting 2027 Reelection Campaign
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-05/supreme-court-weighs-gun-bans-and-deportation-rules-video
+链接：https://www.bloomberg.com/news/articles/2026-12-05/meloni-pledges-energy-aid-igniting-2027-reelection-campaign
 
 正文长度：0
 
-摘要：Bloomberg News Supreme Court reporter Greg Stohr joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to discuss the court’s refusal to halt the scheduled execution of the Fort Hood shooter and its consideration of state bans on semiautomatic rifles. He also examines an upcoming case involving deportations to third countries and the political challenges surrounding potential Supreme Court vacancies. (Source: Bloomberg)
+摘要：Giorgia Meloni announced a new €2.5 billion ($2.7 billion) energy aid package that will be approved in coming weeks, setting the stage for her reelection bid as Italians prepare to go to the polls in 2027.
 
 
 ---
@@ -216,15 +216,28 @@ In February, Super said that the company had seen about a 3% swing downward in b
 
 ---
 
-## US gun sales surge after Democratic sweep of midterm elections - Financial Times
+## Mercedes workers agree longer hours to avoid closure of German plants - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMicEFVX3lxTE9CcFZsM0pLVEZtUGFkcEVxZ05YVzRoNGYyTU0ycmd3eW1ZTzAyNWE3dVA1d2VoYndHOEg2RUlndE1rWVZJUWwtMnlDOFBZanpaWE1kOEVrWnVibFZzUjIzNElFVTdsb1Qxek4wREs4WEc?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOTy1jTU1XZ2JBdUFDa0MySjhVV3Y0R21FWHlsTzdJNFU5SjRQbUpfYzFjZ3FueGZuRU1jQnBKMzh2ZndhN29LOU1KSjZTemNjVzdVVDQ3UDE0WTdPQ0g2T3E0NDAzc3RHRGpNLTJOQUJRYzV3TFhUUlNnY09XVGxlMGxhSEM?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE9CcFZsM0pLVEZtUGFkcEVxZ05YVzRoNGYyTU0ycmd3eW1ZTzAyNWE3dVA1d2VoYndHOEg2RUlndE1rWVZJUWwtMnlDOFBZanpaWE1kOEVrWnVibFZzUjIzNElFVTdsb1Qxek4wREs4WEc?oc=5" target="_blank">US gun sales surge after Democratic sweep of midterm elections</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOTy1jTU1XZ2JBdUFDa0MySjhVV3Y0R21FWHlsTzdJNFU5SjRQbUpfYzFjZ3FueGZuRU1jQnBKMzh2ZndhN29LOU1KSjZTemNjVzdVVDQ3UDE0WTdPQ0g2T3E0NDAzc3RHRGpNLTJOQUJRYzV3TFhUUlNnY09XVGxlMGxhSEM?oc=5" target="_blank">Mercedes workers agree longer hours to avoid closure of German plants</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+
+
+---
+
+## ‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk - Financial Times
+
+来源：金融时报
+
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOZDg5aUVxTzB4YmtNVGVocnRCVDg1Q1FBQXFaRUtuUnpvalFKbll6MHRYc0VKRkR1a3JvZlRwY0h3VTUzRE0wSmpiTXlsS1JkSHJQQ2E3NjlQWlh6bFJFTU9ZeC14WVpGSUxYUjdDZUVxem1HSWhBdHN5d3NiSnY4b0NESDE?oc=5&hl=en-US&gl=US&ceid=US:en
+
+正文长度：0
+
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOZDg5aUVxTzB4YmtNVGVocnRCVDg1Q1FBQXFaRUtuUnpvalFKbll6MHRYc0VKRkR1a3JvZlRwY0h3VTUzRE0wSmpiTXlsS1JkSHJQQ2E3NjlQWlh6bFJFTU9ZeC14WVpGSUxYUjdDZUVxem1HSWhBdHN5d3NiSnY4b0NESDE?oc=5" target="_blank">‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
@@ -242,41 +255,80 @@ In February, Super said that the company had seen about a 3% swing downward in b
 
 ---
 
-## YouTube to stop paying subscription royalties for AI-made music - Financial Times
+## Chipmakers seek to reduce dependence on Nvidia - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPNmxXMGFmR1lGa0E1M3dQZkI0RVc2cG5RdDd4UUo4eENZQ2tsWS0ySEFBa0ZPeC1Ha2hyb0pZVlctQWlqdk1BTl95MEpxNnVzTGx1QnZrZWZaSVhjUWU0MXQ0cXdOZHNFNFFteGkzakM4b1dSVV9xNkxBQVF6LUI3bWdVZWY?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQa2V0elZUaXRBcVdjdzlJd2x3a2JrT3BNemUzT2VkQ1ZPNDgzRHhLczlJSGlKclhaNjYwV3l3NnRyOUxiLTNnaWVMdGRLdVJnVUdWdjdqZzdNQUFJbUFQdDh2dC1XMEpiNFR5Vmtvcmt2aHJzQlYxLUVkd0hKbVB3TjJMQjU?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPNmxXMGFmR1lGa0E1M3dQZkI0RVc2cG5RdDd4UUo4eENZQ2tsWS0ySEFBa0ZPeC1Ha2hyb0pZVlctQWlqdk1BTl95MEpxNnVzTGx1QnZrZWZaSVhjUWU0MXQ0cXdOZHNFNFFteGkzakM4b1dSVV9xNkxBQVF6LUI3bWdVZWY?oc=5" target="_blank">YouTube to stop paying subscription royalties for AI-made music</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQa2V0elZUaXRBcVdjdzlJd2x3a2JrT3BNemUzT2VkQ1ZPNDgzRHhLczlJSGlKclhaNjYwV3l3NnRyOUxiLTNnaWVMdGRLdVJnVUdWdjdqZzdNQUFJbUFQdDh2dC1XMEpiNFR5Vmtvcmt2aHJzQlYxLUVkd0hKbVB3TjJMQjU?oc=5" target="_blank">Chipmakers seek to reduce dependence on Nvidia</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Anthropic and OpenAI systems vulnerable to Chinese state hackers - Financial Times
+## Venezuelan opposition leader María Corina Machado targeted by violent protesters - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ1lNQmRvdVM5QmhkVDZjSHFHbGxES1dTWGlfajhpRTBNYlJPckduNjh0SEJzOC1NXzBnNHk1OWFNYl9iZzlPRUpNMk85UmphWHFrckpEbHRkcG1lX0Rya0NZeG5NZlUzTFVGSGlXRVlOZ210TEhZOWtnQ05sOU84NVg1Slg?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMicEFVX3lxTE11SldUZFpGQi1QbGJ0WjQzZG9CaFg2cDNnR09HeVUwWmMwbnZ2cG5wSDBtODkzTFNNYkVHRmRTUWJYWUVJRzh3TDZ6RnhkRUg3T1NwU2h4Y2VJUDFtUWF4VVZKWjhYblp0WUFvZzJsWl8?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ1lNQmRvdVM5QmhkVDZjSHFHbGxES1dTWGlfajhpRTBNYlJPckduNjh0SEJzOC1NXzBnNHk1OWFNYl9iZzlPRUpNMk85UmphWHFrckpEbHRkcG1lX0Rya0NZeG5NZlUzTFVGSGlXRVlOZ210TEhZOWtnQ05sOU84NVg1Slg?oc=5" target="_blank">Anthropic and OpenAI systems vulnerable to Chinese state hackers</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE11SldUZFpGQi1QbGJ0WjQzZG9CaFg2cDNnR09HeVUwWmMwbnZ2cG5wSDBtODkzTFNNYkVHRmRTUWJYWUVJRzh3TDZ6RnhkRUg3T1NwU2h4Y2VJUDFtUWF4VVZKWjhYblp0WUFvZzJsWl8?oc=5" target="_blank">Venezuelan opposition leader María Corina Machado targeted by violent protesters</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## The best red wines for Christmas 2026, from £8 to £200 - Financial Times
+## Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says - Reuters
 
-来源：金融时报
+来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMicEFVX3lxTE9zSExIMVRUM1FlQk1IS2h0QlBZRE42UmxlMEdFaHZEVlNqN2xCQ1VvaVktaFNqbllFbGZlcmhrX1pJTGE0ckJuOC1udE90Q191RFdIWXc2MDdFWXlxdGo3MTMxcmJURXBqUy00NC1WbHY?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE9zSExIMVRUM1FlQk1IS2h0QlBZRE42UmxlMEdFaHZEVlNqN2xCQ1VvaVktaFNqbllFbGZlcmhrX1pJTGE0ckJuOC1udE90Q191RFdIWXc2MDdFWXlxdGo3MTMxcmJURXBqUy00NC1WbHY?oc=5" target="_blank">The best red wines for Christmas 2026, from £8 to £200</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5" target="_blank">Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+
+
+---
+
+## Surfer killed in shark attack in Australia's New South Wales - Reuters
+
+来源：路透社
+
+链接：https://news.google.com/rss/articles/CBMirAFBVV95cUxQVGUzX201SEtHcE11NWFKclRWZGthQUpLYjlNN0NNYVl4SkFjQkJMWV9nbXZxdmNpa3V0VVRPRURJWFA5MU5aRzJtMjhUM3BjZ3k3dGxnYmhLLTR5NENZUHVfdnBWVkoxS3M2U3ZWbXRwdmV1cnpWNnBTZUpReklwXzNmWjE1QnlsSTlKLXBMRjEySGk4NjlNa045SW5DWFRNVHlVaEMzWE1FQW83?oc=5&hl=en-US&gl=US&ceid=US:en
+
+正文长度：0
+
+摘要：<a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQVGUzX201SEtHcE11NWFKclRWZGthQUpLYjlNN0NNYVl4SkFjQkJMWV9nbXZxdmNpa3V0VVRPRURJWFA5MU5aRzJtMjhUM3BjZ3k3dGxnYmhLLTR5NENZUHVfdnBWVkoxS3M2U3ZWbXRwdmV1cnpWNnBTZUpReklwXzNmWjE1QnlsSTlKLXBMRjEySGk4NjlNa045SW5DWFRNVHlVaEMzWE1FQW83?oc=5" target="_blank">Surfer killed in shark attack in Australia's New South Wales</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+
+
+---
+
+## US defense chief presses for massive Pentagon spending boost - Reuters
+
+来源：路透社
+
+链接：https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTdVTEszNHk5T2hzekZzWlFUMGhka2tncUFUeS1uUWI0UFdUSm1vYXE4cUZEc1E2Tk0wcVhFYkxZanFnVl80dW42NU83dWk5MzhtNGMtMmo1X1hCTzZ5SkJPRzJCRWV1Q1JtZnM1Q0FtR3paUUsya2dMakxKSzI1azg3QTFFa3dmdTA5S2FzZVZNUG9Wb3VkWUMyZ055NlhHa3c2TTVtcDZ6VjY1UGMwRG5QR3NVSXFCQ25j?oc=5&hl=en-US&gl=US&ceid=US:en
+
+正文长度：0
+
+摘要：<a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTdVTEszNHk5T2hzekZzWlFUMGhka2tncUFUeS1uUWI0UFdUSm1vYXE4cUZEc1E2Tk0wcVhFYkxZanFnVl80dW42NU83dWk5MzhtNGMtMmo1X1hCTzZ5SkJPRzJCRWV1Q1JtZnM1Q0FtR3paUUsya2dMakxKSzI1azg3QTFFa3dmdTA5S2FzZVZNUG9Wb3VkWUMyZ055NlhHa3c2TTVtcDZ6VjY1UGMwRG5QR3NVSXFCQ25j?oc=5" target="_blank">US defense chief presses for massive Pentagon spending boost</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+
+
+---
+
+## China's 'brazen' weapon test lifts veil on space warfare, US admiral says - Reuters
+
+来源：路透社
+
+链接：https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa3dZQ3lIbTlGd2YyTTd4NFFXMUU0djUtMEp3WDdLcF9GeVRaM1Zja1pzTmV2VlVIVEFTbmd5YkltM3BqM2VSU0s4Ri1CcE10c0ZKUEYwSjd0eDBMT2Nod0NnTzVqbmJBeW8ySzB4ZVpzdFZvUTByTk9oU0VuOWNiRE5DbnMtSVEtTVp6YVBlUnl3ckN2QWJDOGt2UUg4SFBCVHBEeWw3NWJIdk1ETDV6ZU9Zc2JDanpTYkQ2VXJfb3BGRTBDbGNabw?oc=5&hl=en-US&gl=US&ceid=US:en
+
+正文长度：0
+
+摘要：<a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa3dZQ3lIbTlGd2YyTTd4NFFXMUU0djUtMEp3WDdLcF9GeVRaM1Zja1pzTmV2VlVIVEFTbmd5YkltM3BqM2VSU0s4Ri1CcE10c0ZKUEYwSjd0eDBMT2Nod0NnTzVqbmJBeW8ySzB4ZVpzdFZvUTByTk9oU0VuOWNiRE5DbnMtSVEtTVp6YVBlUnl3ckN2QWJDOGt2UUg4SFBCVHBEeWw3NWJIdk1ETDV6ZU9Zc2JDanpTYkQ2VXJfb3BGRTBDbGNabw?oc=5" target="_blank">China's 'brazen' weapon test lifts veil on space warfare, US admiral says</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
@@ -290,58 +342,6 @@ In February, Super said that the company had seen about a 3% swing downward in b
 正文长度：0
 
 摘要：<a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxPME5pTzFVbGRlbmdiSUNuMjFiX0N6WE0zTVRxUnVlTFFDX2dwYUQtU1Zab3pPb1hXYjFZZG5uUF9oczFnWmQyUG80Tk9XX2hvemZ2dXVQbHdxWjRNZ0ItZm13VktPRmxJdk0tZksxU2RDYXpFRm5US3ktQmQyQmFWMEVTM19kWkt1RGNkMXZsT2Z5RW9pNEQyZHZ2clN6QUNFTktXRE8wXzFrcktjaEE?oc=5" target="_blank">OpenAI, Anthropic speed up efforts to prevent cryptography attacks</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
-
-
----
-
-## Elon Musk's father Errol hospitalised in Rome after suspected mini-stroke - Reuters
-
-来源：路透社
-
-链接：https://news.google.com/rss/articles/CBMiugFBVV95cUxQOXdUcVk3QXZjSUQxcDFfV3JGVXR0OC1sQ0VBWTdGSFJHZE11ZVBTU19wOWxTR3IwODBpSTFWMFNIRm5DX2QtcGJHQlhvekpVdGRsZ2QzZnRSWGFHWHIwYTh3NndwelBqeDRPeExYU2xGMkVCSV9vYUFOZGR5ZzAzNVp2VDBvaDZKTFg0cnpUN09EamdLNlRRSzNDODY1M1BrVTQ1dEVqWS1oVTVHRldWMHRBMnZaWlkxdnc?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxQOXdUcVk3QXZjSUQxcDFfV3JGVXR0OC1sQ0VBWTdGSFJHZE11ZVBTU19wOWxTR3IwODBpSTFWMFNIRm5DX2QtcGJHQlhvekpVdGRsZ2QzZnRSWGFHWHIwYTh3NndwelBqeDRPeExYU2xGMkVCSV9vYUFOZGR5ZzAzNVp2VDBvaDZKTFg0cnpUN09EamdLNlRRSzNDODY1M1BrVTQ1dEVqWS1oVTVHRldWMHRBMnZaWlkxdnc?oc=5" target="_blank">Elon Musk's father Errol hospitalised in Rome after suspected mini-stroke</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
-
-
----
-
-## Man Utd v Coventry delayed after protesters stop United team bus at training ground - Reuters
-
-来源：路透社
-
-链接：https://news.google.com/rss/articles/CBMiygFBVV95cUxOR09vWjVZWlVpd3lYY0ZyTHVzVllST25iUDdVRi1FblY1eHY0UnZ6Yms4dHpwSGFZSURPTmJ3a0J5TThSbzNIb2JadHFNbThadl9UZFBsaGhEcjhHNFNHMUVSWGhlMFRybXhhc2NmOW1Yc01CWnFaN1pSbjQwNkgxWDdIazFUUjhmdHYzRDlVa3NsVW5SYlJxRWhFWHF1OXFFU2JUOWdVTzVEaGRHbFNpb0VpdTdhUVRyMjZTeTVwVm8xblpsYWYyRHR3?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxOR09vWjVZWlVpd3lYY0ZyTHVzVllST25iUDdVRi1FblY1eHY0UnZ6Yms4dHpwSGFZSURPTmJ3a0J5TThSbzNIb2JadHFNbThadl9UZFBsaGhEcjhHNFNHMUVSWGhlMFRybXhhc2NmOW1Yc01CWnFaN1pSbjQwNkgxWDdIazFUUjhmdHYzRDlVa3NsVW5SYlJxRWhFWHF1OXFFU2JUOWdVTzVEaGRHbFNpb0VpdTdhUVRyMjZTeTVwVm8xblpsYWYyRHR3?oc=5" target="_blank">Man Utd v Coventry delayed after protesters stop United team bus at training ground</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
-
-
----
-
-## Bitcoin down 13.8% at $41,399 - Reuters
-
-来源：路透社
-
-链接：https://news.google.com/rss/articles/CBMidkFVX3lxTE41Y2VkSEpJNkhpZ0JOdl9FXzY3QXFaVnpmSmpFM1NUQXVSblo4LWtjWFlWWjdQMnVLLUx0RnZsNHd2V1RXZUVkUUFhSUdWeTNaclktRTdqUE02emJKZlBlVURDdnZXZjNrYVdFR1hxamIyTV9ESFE?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE41Y2VkSEpJNkhpZ0JOdl9FXzY3QXFaVnpmSmpFM1NUQXVSblo4LWtjWFlWWjdQMnVLLUx0RnZsNHd2V1RXZUVkUUFhSUdWeTNaclktRTdqUE02emJKZlBlVURDdnZXZjNrYVdFR1hxamIyTV9ESFE?oc=5" target="_blank">Bitcoin down 13.8% at $41,399</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
-
-
----
-
-## Kremlin says it wants Europeans to clarify their position on Ukraine talks, state media report - Reuters
-
-来源：路透社
-
-链接：https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYXk5anlRUTRfQ3pmanVFWS1YMXlKbF9DNmMzV1dIamlreFU5aE9uTHowYUE1RWNJT1YxeC1fNC1vRjNneTFCQnJfcUk3VHBnWUg1UkMxZWYydWpTSVRKR25Ca2xiZFY0d2dSRi1tT29xS1pROUNmc1NLb2dIS1F6ZGxqQmNlZWpPWnkzS0xaUE1GTG9kLUNGRjYyOUZwck5IVXhTdnlVdzRIOGY1VnMtVVB1VEo0U2FjbDdOZGlZTi1WU3VuSktaag?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYXk5anlRUTRfQ3pmanVFWS1YMXlKbF9DNmMzV1dIamlreFU5aE9uTHowYUE1RWNJT1YxeC1fNC1vRjNneTFCQnJfcUk3VHBnWUg1UkMxZWYydWpTSVRKR25Ca2xiZFY0d2dSRi1tT29xS1pROUNmc1NLb2dIS1F6ZGxqQmNlZWpPWnkzS0xaUE1GTG9kLUNGRjYyOUZwck5IVXhTdnlVdzRIOGY1VnMtVVB1VEo0U2FjbDdOZGlZTi1WU3VuSktaag?oc=5" target="_blank">Kremlin says it wants Europeans to clarify their position on Ukraine talks, state media report</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
