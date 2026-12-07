@@ -1,68 +1,66 @@
 # 每日财经新闻
 
-更新时间：2026-12-06 20:11:22
+更新时间：2026-12-07 07:23:59
 
-## Slovenians Vote Against Plan to Ease Tax Burden on Richest
+## Malaysia Resumes Search for Flight MH370 Missing Since 2014
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-06/slovenians-reject-plan-to-ease-tax-burden-on-richest-citizens
+链接：https://www.bloomberg.com/news/articles/2026-12-07/malaysia-resumes-search-for-flight-mh370-missing-since-2014
 
 正文长度：0
 
-摘要：Slovenians rejected a plan that sought to allow more affluent citizens to pay less in tax and social contributions, dealing a blow to Prime Minister Janez Jansa’s key agenda.
+摘要：Malaysia has resumed its search for Malaysia Airlines Flight MH370, more than 12 years after the aircraft vanished in one of aviation’s biggest mysteries.
 
 
 ---
 
-## Australia Set to Pause World’s Most Aggressive Rate-Hiking Cycle
+## UK Grid Issues Another Warning of Tight Power Supplies
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-06/australia-set-to-pause-world-s-most-aggressive-rate-hiking-cycle
+链接：https://www.bloomberg.com/news/articles/2026-12-07/uk-grid-issues-another-warning-of-tight-power-supplies
 
 正文长度：0
 
-摘要：Australia’s central bank is poised to take a breather from the developed world’s most aggressive policy tightening campaign, keeping up its struggle against inflation while staying alert to a worsening economic backdrop.
+摘要：The UK faced another squeeze on electricity supplies on Monday, calling on generators to make additional capacity available as the buffer of spare supply fell below required levels.
 
 
 ---
 
-## Bracing for Round-the-Clock Trading, CIA Director on Nvidia Scandal
+## Stocks Drop as AI Trade Faces Scrutiny, Bonds Fall: Markets Wrap
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-06/bloomberg-this-weekend-12-6-2026-video
+链接：https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap
 
 正文长度：0
 
-摘要：The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Acting US Navy Secretary Hung Cao, Northrop Grumman CEO Kathy Warden, Hadrian CEO Chris Power, Sen. Kevin Cramer (R) North Dakota, Sen. Mike Rounds (R) South Dakota, Rep. Salud Carbajal (D) California, MetLife Investment Management Chief Market Strategist Drew Matus, author and journalist Chris Wallace, The Atlantic Staff Writer Missy Ryan, Ritholtz Wealth Management Co-Founder & CIO Barry Ritholtz, and WSJ national security reporter Vera Bergengruen.  (Source: Bloomberg)
+摘要：Global equities retreated for a second day as concerns about the artificial intelligence trade intensified amid the deepening scandal at chip bellwether Nvidia Corp. Treasuries edged lower, while Bitcoin steadied following its recent plunge.
 
 
 ---
 
-## Wall Street Moves to 23-Hour Trading
+## SmartNews IPO Raises $70 Million in Tokyo With 80% Valuation Cut
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-06/wall-street-moves-to-23-hour-trading-video
+链接：https://www.bloomberg.com/news/articles/2026-12-07/smartnews-ipo-raises-70-million-in-tokyo-with-80-valuation-cut
 
 正文长度：0
 
-摘要：Bloomberg News equities reporter Yiqin Shen joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to explain the planned expansion of US stock trading to 23 hours a day, five days a week, giving international and retail investors greater access to American markets. She also examines concerns about thin overnight liquidity, potentially sharper price swings and whether exchanges, regulators and companies are prepared for an almost continuous trading day.  (Source: Bloomberg)
+摘要：SmartNews Inc. and its backers raised ¥11.3 billion ($70.3 million) in an initial public offering after the company’s valuation cratered 80% from its latest major funding round in 2021.
 
 
 ---
 
-## Nvidia CEO Faces Bipartisan Scrutiny Over China
+## FTSE 100 Live: UK Stocks Poised to Join Equity Drop on AI Worries
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-06/nvidia-ceo-faces-bipartisan-scrutiny-over-china-video
+链接：https://www.bloomberg.com/news/live-blog/2026-12-07/ftse-100-live-updates-us-trading-hours-ai-stocks-standard-chart-what-s-moving-uk-markets-right-now-markets-today-mxcx01ns
 
 正文长度：0
-
-摘要：Republican Senator Kevin Cramer of North Dakota tells Bloomberg’s David Gura in an interview featured on Bloomberg This Weekend with hosts Christina Ruffini and Tim Stenovec that he has serious national security concerns about Nvidia CEO Jensen Huang’s ties to China and questions whether US officials did enough to prevent advanced chips from reaching the country. Speaking at the Reagan National Defense Forum, Cramer also discusses bipartisan scrutiny of Nvidia, the need for stronger export controls and his hopes for a defense spending agreement exceeding $1 trillion. (Source: Bloomberg)
 
 
 ---
@@ -216,132 +214,132 @@ In February, Super said that the company had seen about a 3% swing downward in b
 
 ---
 
-## Senate Democratic leader Chuck Schumer to step down in 2028 - Financial Times
+## Economists expect back-to-back rate rises from Federal Reserve, FT poll shows - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPZG90c3BXTENuQ3JyaGNCUHBJYzl1RmMtOFNiVG5JOV8zS0pBZ1gtbXhFaGJzTjVWUGxxUFBBQVRPM044dXhjaGFCZzlZUTVJRjBJeW52Yy1iQmRfb0ZFQ2JvVmtNd2tDbkNHQnlaVmJybU5oaUE2REpFRWlGX0o3UHRSblU?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPM2hmZHJLSVVXczNKVjRtSml2OE1aTURZczVSVFdpX0JOS0tUTUtTNHkyVDNSUjZQaXFCa1lCRTlpVEM5NEhoSzAyak45MWJxTDVDRTktX3ZOZ3p6b1dQZkxTYzRXajRDcF9GbUphRTJRRVpCbFpLQUpmX3lJWkdUM0pyQW0?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPZG90c3BXTENuQ3JyaGNCUHBJYzl1RmMtOFNiVG5JOV8zS0pBZ1gtbXhFaGJzTjVWUGxxUFBBQVRPM044dXhjaGFCZzlZUTVJRjBJeW52Yy1iQmRfb0ZFQ2JvVmtNd2tDbkNHQnlaVmJybU5oaUE2REpFRWlGX0o3UHRSblU?oc=5" target="_blank">Senate Democratic leader Chuck Schumer to step down in 2028</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPM2hmZHJLSVVXczNKVjRtSml2OE1aTURZczVSVFdpX0JOS0tUTUtTNHkyVDNSUjZQaXFCa1lCRTlpVEM5NEhoSzAyak45MWJxTDVDRTktX3ZOZ3p6b1dQZkxTYzRXajRDcF9GbUphRTJRRVpCbFpLQUpmX3lJWkdUM0pyQW0?oc=5" target="_blank">Economists expect back-to-back rate rises from Federal Reserve, FT poll shows</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## StanChart suffers digital outage while upgrading security systems - Financial Times
+## Asset managers revamp their websites to lure AI agents - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPU290eFA3OEo1Uzgxcy14dEE2bmlrQndkbE5xTEQwdndJUzM5UGtiRFNhYXdyNDBLS0JLd1dEWWlmUjNDLXk0RFJvejVFLUoxYzF2Qkh4eC15YUM4NmR1cHh1MHhKUk9SNUtzUjdPbk8zaDU0RVBNUFQxdzVjMDUyYVFUQkw?oc=5
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPbXdlMGQzMV90QU5rMGtxRmZENnhqOVRoUUIwcGRlOFRIMld5UHhBekhWNTdOWm9KOUxrWlhVRGV4OVprbWxNa3pfZ2E1QmY2cmMwU0NGNU52LTdsOW1KRnBxVF9iaUF6MnVsbDBUWWNJaVdpejBVZE90RG1jNkxLYXg4Qko?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPU290eFA3OEo1Uzgxcy14dEE2bmlrQndkbE5xTEQwdndJUzM5UGtiRFNhYXdyNDBLS0JLd1dEWWlmUjNDLXk0RFJvejVFLUoxYzF2Qkh4eC15YUM4NmR1cHh1MHhKUk9SNUtzUjdPbk8zaDU0RVBNUFQxdzVjMDUyYVFUQkw?oc=5" target="_blank">StanChart suffers digital outage while upgrading security systems</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPbXdlMGQzMV90QU5rMGtxRmZENnhqOVRoUUIwcGRlOFRIMld5UHhBekhWNTdOWm9KOUxrWlhVRGV4OVprbWxNa3pfZ2E1QmY2cmMwU0NGNU52LTdsOW1KRnBxVF9iaUF6MnVsbDBUWWNJaVdpejBVZE90RG1jNkxLYXg4Qko?oc=5" target="_blank">Asset managers revamp their websites to lure AI agents</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## OpenAI and Anthropic accelerate plans to overhaul encryption systems - Financial Times
+## Iese tops the FT European Business Schools Ranking for the first time - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPRGEwTkVYRXlJNDBTZVJpa3poaDZ4S2JZYWdRQndVcFBHV1Rpd3BNWVg4d0ExS3VsWkxjbVVkZG5aNUxyc0lwWi1MOUtiZTJpemZTZ19UNkRsNXItUUhLcnR2ajNKaTBlVGQ4UHFfZzZOMzdDWDJ4MEo4c29lMnYtOUhuT1A?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNbWt1QV93elloc2xZRHFNdnVQLWZ0Tm5BdzhBQ0Q2ellyeXF1T1hDbFBxQVFVUm16RENMOE5jQUZoQVdvTUROUGh5d2J0SWZNdWg0SVVxeTlXRGlKdXh5ZXdwTnZsaFBsQjVFVkk4LUNlaHlLY0FSRS1keFZ5NjZoSjJjWks?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPRGEwTkVYRXlJNDBTZVJpa3poaDZ4S2JZYWdRQndVcFBHV1Rpd3BNWVg4d0ExS3VsWkxjbVVkZG5aNUxyc0lwWi1MOUtiZTJpemZTZ19UNkRsNXItUUhLcnR2ajNKaTBlVGQ4UHFfZzZOMzdDWDJ4MEo4c29lMnYtOUhuT1A?oc=5" target="_blank">OpenAI and Anthropic accelerate plans to overhaul encryption systems</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNbWt1QV93elloc2xZRHFNdnVQLWZ0Tm5BdzhBQ0Q2ellyeXF1T1hDbFBxQVFVUm16RENMOE5jQUZoQVdvTUROUGh5d2J0SWZNdWg0SVVxeTlXRGlKdXh5ZXdwTnZsaFBsQjVFVkk4LUNlaHlLY0FSRS1keFZ5NjZoSjJjWks?oc=5" target="_blank">Iese tops the FT European Business Schools Ranking for the first time</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## The global truth behind the ‘Sister’ TV sketch - Financial Times
+## Republicans should lift the debt ceiling while they still can - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxObGI5TWNHTERnMlE0TWJ4SjlEc2h2djJDeklkNDgxSlBnRnB4T1dFc0N4aWZ1TlhBeldITlAxcXVsTndNQ1pCZDExVEdJWmRnWEVjR0Rnek5lV09xdnRRYUZEaDlHOGUweU52QWdudWRKa2J4U1NKS1I5Wk1ZZlgyNF8zQkI?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMicEFVX3lxTE11NTM5RWtCOERmYWUtd2VkNFk4TUJqMlRudy00YUtVa2xBSkdYcFhnU2VnbkNXd3hadF9jRElJYUk1YWlVaTlGY0k1bk5HU1BTcmE3M0E0XzF3UXZCamJDU3N6NWNrSzljTEJDU3NIcVM?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxObGI5TWNHTERnMlE0TWJ4SjlEc2h2djJDeklkNDgxSlBnRnB4T1dFc0N4aWZ1TlhBeldITlAxcXVsTndNQ1pCZDExVEdJWmRnWEVjR0Rnek5lV09xdnRRYUZEaDlHOGUweU52QWdudWRKa2J4U1NKS1I5Wk1ZZlgyNF8zQkI?oc=5" target="_blank">The global truth behind the ‘Sister’ TV sketch</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE11NTM5RWtCOERmYWUtd2VkNFk4TUJqMlRudy00YUtVa2xBSkdYcFhnU2VnbkNXd3hadF9jRElJYUk1YWlVaTlGY0k1bk5HU1BTcmE3M0E0XzF3UXZCamJDU3N6NWNrSzljTEJDU3NIcVM?oc=5" target="_blank">Republicans should lift the debt ceiling while they still can</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## BCG ties promotions to Saudi relocation for Dubai staff - Financial Times
+## Wall Street begins 23-hour trading - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNTU9yYkNjY3JKdi05bi1QNml1eUZNaG5lWEczdGxzbm9KQ0tUaFNmeW83bFRUWG0tNmZ3cjF1UEZBaTdvQ09ZM0JxWGU0R1VRcC1zOW41WU14QURFNi1sdDVHZ0FXWnYzM3FDMFY5cFNzQk4wM2h2azFBOU9CR2R5eHYxWnk?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPN09TOEYwYnB1SV9DaEJqdGFSV1RWRnBLNUtWX0UxcmU0QjRUS0FSSUVfbmU4NVlxaThYQzJtWUFieFNFUGtHX0VRMHhvd3FKVFhFUV84QllvQ29UdjRQOE43clRxWlotcHdYREtqMGN3WGlIS0ZsRUxIeUdZVjQyYlFSRjg?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNTU9yYkNjY3JKdi05bi1QNml1eUZNaG5lWEczdGxzbm9KQ0tUaFNmeW83bFRUWG0tNmZ3cjF1UEZBaTdvQ09ZM0JxWGU0R1VRcC1zOW41WU14QURFNi1sdDVHZ0FXWnYzM3FDMFY5cFNzQk4wM2h2azFBOU9CR2R5eHYxWnk?oc=5" target="_blank">BCG ties promotions to Saudi relocation for Dubai staff</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPN09TOEYwYnB1SV9DaEJqdGFSV1RWRnBLNUtWX0UxcmU0QjRUS0FSSUVfbmU4NVlxaThYQzJtWUFieFNFUGtHX0VRMHhvd3FKVFhFUV84QllvQ29UdjRQOE43clRxWlotcHdYREtqMGN3WGlIS0ZsRUxIeUdZVjQyYlFSRjg?oc=5" target="_blank">Wall Street begins 23-hour trading</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## US-registered government plane leaves Moscow after brief stop, flight data show - Reuters
+## China touts new era of military capability at air show as US officers look on - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOE1fdF84bDZXUXNwMnVTZURVaTl5Z3RXeVliN1JHbTBqSS1ocEFmNGxCUXBpdWhrbEdkb01GOWVHZDBCbnFsYkQwa2drSEp5UXpqRGtFal9Oai14azFWSzVIUkl0em12ekxHS0V0RFhMdTl0OGFoZ1hQOFVLLWNmX24yTXBGbWcxb0RKUXcxbElpZmNlMnNHaWJ4RVE5cVFIQTVSTS1feFY4Wi1fZVBZbUVpQl9HaGh3WlhlQm9OMlpkSjBULXN4U2lPSmoxdzVMT1dydlJSZ0tJZw?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRWlCZ19pMjZJRGJqOGQwWjRNQTZBVXBnLURLMWwzcVF3QV95SHpKWVE1b05SQlJ6VENjY1BaaE0xdjVIQllZZjREQkYtcWNRVWNsVXUwNUxhWVh2OWJLN2dVTTJ6dHpXMWlLempLQ3ZpVXdrN3FLVTQ0V2FYM1oyWGtYNHVqU3FfNUNHLVJJU2pmRGQ1MnUzVVBQcFBmYzJDcVV4NGdValhzelhiUFI2V0Y4UTNnMDZGMHFFM1dudGF1MjQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOE1fdF84bDZXUXNwMnVTZURVaTl5Z3RXeVliN1JHbTBqSS1ocEFmNGxCUXBpdWhrbEdkb01GOWVHZDBCbnFsYkQwa2drSEp5UXpqRGtFal9Oai14azFWSzVIUkl0em12ekxHS0V0RFhMdTl0OGFoZ1hQOFVLLWNmX24yTXBGbWcxb0RKUXcxbElpZmNlMnNHaWJ4RVE5cVFIQTVSTS1feFY4Wi1fZVBZbUVpQl9HaGh3WlhlQm9OMlpkSjBULXN4U2lPSmoxdzVMT1dydlJSZ0tJZw?oc=5" target="_blank">US-registered government plane leaves Moscow after brief stop, flight data show</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRWlCZ19pMjZJRGJqOGQwWjRNQTZBVXBnLURLMWwzcVF3QV95SHpKWVE1b05SQlJ6VENjY1BaaE0xdjVIQllZZjREQkYtcWNRVWNsVXUwNUxhWVh2OWJLN2dVTTJ6dHpXMWlLempLQ3ZpVXdrN3FLVTQ0V2FYM1oyWGtYNHVqU3FfNUNHLVJJU2pmRGQ1MnUzVVBQcFBmYzJDcVV4NGdValhzelhiUFI2V0Y4UTNnMDZGMHFFM1dudGF1MjQ?oc=5" target="_blank">China touts new era of military capability at air show as US officers look on</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Riyadh's Faisaliah Tower struck by drone in Houthi attack - Reuters
+## Cyberattacks hamper Asia Inc, from factory floors to IPO plans - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZk9ScWxERlQ0UUItenNUY0N4M0t3eDhiZmZxNlZ1ak9lOElsbHBidjJFcm4yeDJBcnhobjUyWEljVnZ2Y3I5ZVBERC00VENqbUVtRGVOS1dqSjNzWDg2bG9rRHIxZXFfTG9DUzdIN0lBdmVyd0NtbE1uOXhfYTF2Wl9DNWwtM2JuUHYzaGNxU292dTJ2UDcxNkFnQTBKNHEwTzUzZzBGV3hCUQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5" target="_blank">Riyadh's Faisaliah Tower struck by drone in Houthi attack</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZk9ScWxERlQ0UUItenNUY0N4M0t3eDhiZmZxNlZ1ak9lOElsbHBidjJFcm4yeDJBcnhobjUyWEljVnZ2Y3I5ZVBERC00VENqbUVtRGVOS1dqSjNzWDg2bG9rRHIxZXFfTG9DUzdIN0lBdmVyd0NtbE1uOXhfYTF2Wl9DNWwtM2JuUHYzaGNxU292dTJ2UDcxNkFnQTBKNHEwTzUzZzBGV3hCUQ?oc=5" target="_blank">Cyberattacks hamper Asia Inc, from factory floors to IPO plans</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Blanche says US is investigating Nvidia 'because of who they are' - Reuters
+## Gold falls as firm dollar shifts focus to Fed meeting - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbDlPNUh5eHpwQmVRSnBaSHIzUk5vVDRCNlZpQjZkUl9SRVpvSTlEaWl0UGdrWkxlQWRoZUxrRVNTbE91aXdGRzdMa3J6SzdHbDRWNnY4eTdRUlFUUi1TRzFYYmtRRVZWd1BSRllfSjNwcmlzZWJHZWFQWGlVWGVuUTdKYVN2ZGNWSkRlemJHY05aTDNVYmV0YkkyTWVSR2M3bmcyNnBsR1FpSHc?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1g3SFRnd1hrTlpLT2NSb3dPdFVnTlRyc2FVdGx5dUc5Y1N2MTRLWk5iZDVnYlJQeXAzZm83UlhMbzdPX3k4ZUpfWmRGTmhrTVh1aWhrbDdwamtRelUtS29mSlBmU1Q2dFc4eG9yZ0RUVWtfalhUREY0cDVUM2Qyd3NkQklkNERmb1VXNk45TVZJdUtRZDFDWlhzTDJoSXRJ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbDlPNUh5eHpwQmVRSnBaSHIzUk5vVDRCNlZpQjZkUl9SRVpvSTlEaWl0UGdrWkxlQWRoZUxrRVNTbE91aXdGRzdMa3J6SzdHbDRWNnY4eTdRUlFUUi1TRzFYYmtRRVZWd1BSRllfSjNwcmlzZWJHZWFQWGlVWGVuUTdKYVN2ZGNWSkRlemJHY05aTDNVYmV0YkkyTWVSR2M3bmcyNnBsR1FpSHc?oc=5" target="_blank">Blanche says US is investigating Nvidia 'because of who they are'</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1g3SFRnd1hrTlpLT2NSb3dPdFVnTlRyc2FVdGx5dUc5Y1N2MTRLWk5iZDVnYlJQeXAzZm83UlhMbzdPX3k4ZUpfWmRGTmhrTVh1aWhrbDdwamtRelUtS29mSlBmU1Q2dFc4eG9yZ0RUVWtfalhUREY0cDVUM2Qyd3NkQklkNERmb1VXNk45TVZJdUtRZDFDWlhzTDJoSXRJ?oc=5" target="_blank">Gold falls as firm dollar shifts focus to Fed meeting</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Ukraine's Zelenskiy urges US to change tactics on Russia - Reuters
+## Bitcoin hovers near lowest in almost 3 years, hurt by AI threat to encryption - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMisgFBVV95cUxNMTZqcjBiWVZSazd0TVBLaHcyR3pSZEViekJDd2lCdWF0VXFmUmxCTUlsQTZaeVFta09FRGs4SGZ3SzRLSE5uZ2NlSTQtNWJ2djg4b0J5ZldDWl83YVphX25CdnJ6N0dSUWh2dFhtd281bVQ2YW13YVNtTkVqN0ZER2dvUWJqNWs2UjBudWpWV19LMXJxbUw0S0VzMEszWWM4MkNMTGo3Z3NLdlhjeUdHcDVR?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1dYQlJkOVNtblhNVUxuT1FaTDU2NVBIaUpKRnFfUUtRbWgzeFZIZGlMMDVKVE5zeTdaS3VoVVdJajVVTzJ1aTJWR0p3V25wbXZteEx1WEFvQy1XQkFlNkJZeDlvdmNDbjNuSXRyRzlGV1YySEF1Yy1IZWNORlZWcXotRzBIbGdJVi1YQWFsS1g0SXhYN1RkcWNaTV9GcEJJMXM1V1FtZUFrSWtLMno3NXRGWQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNMTZqcjBiWVZSazd0TVBLaHcyR3pSZEViekJDd2lCdWF0VXFmUmxCTUlsQTZaeVFta09FRGs4SGZ3SzRLSE5uZ2NlSTQtNWJ2djg4b0J5ZldDWl83YVphX25CdnJ6N0dSUWh2dFhtd281bVQ2YW13YVNtTkVqN0ZER2dvUWJqNWs2UjBudWpWV19LMXJxbUw0S0VzMEszWWM4MkNMTGo3Z3NLdlhjeUdHcDVR?oc=5" target="_blank">Ukraine's Zelenskiy urges US to change tactics on Russia</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1dYQlJkOVNtblhNVUxuT1FaTDU2NVBIaUpKRnFfUUtRbWgzeFZIZGlMMDVKVE5zeTdaS3VoVVdJajVVTzJ1aTJWR0p3V25wbXZteEx1WEFvQy1XQkFlNkJZeDlvdmNDbjNuSXRyRzlGV1YySEF1Yy1IZWNORlZWcXotRzBIbGdJVi1YQWFsS1g0SXhYN1RkcWNaTV9GcEJJMXM1V1FtZUFrSWtLMno3NXRGWQ?oc=5" target="_blank">Bitcoin hovers near lowest in almost 3 years, hurt by AI threat to encryption</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Iran launches long-delayed motorcycle licensing scheme for women - Reuters
+## Cyberattack shuts LG Energy Solution plants worldwide, other LG firms report intrusions - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMitAFBVV95cUxNUjdsNkwzOC16WkpSM3RJWXpIajBsNDltWXVleEJvY0ZhY0xFLUZBdGVZQ05oNDdxS2ZudG4xRXBKSm5Lc3dBc0l5dUFoR1lyanYxT2JCbWpiTUxrOGpRRlUzV1J3cTRjMmV5ZWtQd3VxNlY1SktTbDlSNHRsYWFTX2V0M0lOWlBKUXZZYWJBbVY2NFRmQy02OEFfamFpZ2gtVjFTbS1jX3FJU202amViTng3WmY?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcENJSXdCZ2p6SnRlN3JvQ01oaURFMUdPdC1XMmVVTEJnVENOa1lXWTRTSHFBbFNYUlFqaTVpck9zQ3lCYnI1bkNmcjZnSEdaNW43R01saEF0T0lBV2FVS1JLWlpXVmxmem5PenJIWW1jUWF0WEJyTkxXWmloQ1ZhenBPNjRUZ1BrLThIMVN1UmhkVWVlMnNNX3pEOVNmemRYVEdpTXE5VmZmU3ZnUmRUOURsdFE0QzFOVDAzSFY1cmI3SVljSFBIdA?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxNUjdsNkwzOC16WkpSM3RJWXpIajBsNDltWXVleEJvY0ZhY0xFLUZBdGVZQ05oNDdxS2ZudG4xRXBKSm5Lc3dBc0l5dUFoR1lyanYxT2JCbWpiTUxrOGpRRlUzV1J3cTRjMmV5ZWtQd3VxNlY1SktTbDlSNHRsYWFTX2V0M0lOWlBKUXZZYWJBbVY2NFRmQy02OEFfamFpZ2gtVjFTbS1jX3FJU202amViTng3WmY?oc=5" target="_blank">Iran launches long-delayed motorcycle licensing scheme for women</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcENJSXdCZ2p6SnRlN3JvQ01oaURFMUdPdC1XMmVVTEJnVENOa1lXWTRTSHFBbFNYUlFqaTVpck9zQ3lCYnI1bkNmcjZnSEdaNW43R01saEF0T0lBV2FVS1JLWlpXVmxmem5PenJIWW1jUWF0WEJyTkxXWmloQ1ZhenBPNjRUZ1BrLThIMVN1UmhkVWVlMnNNX3pEOVNmemRYVEdpTXE5VmZmU3ZnUmRUOURsdFE0QzFOVDAzSFY1cmI3SVljSFBIdA?oc=5" target="_blank">Cyberattack shuts LG Energy Solution plants worldwide, other LG firms report intrusions</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
