@@ -1,68 +1,68 @@
 # 每日财经新闻
 
-更新时间：2026-12-08 23:23:08
+更新时间：2026-12-09 10:42:39
 
-## Gold Fields Pulls Northern Star Bid as New Offer Rejected
+## Trabuco Honeymoon Unlikely to Spur Brazil Rate Cut: Day Guide
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-07/northern-star-rejects-sweetened-takeover-bid-from-gold-fields
+链接：https://www.bloomberg.com/news/articles/2026-12-09/trabuco-honeymoon-unlikely-to-spur-brazil-rate-cut-day-guide
 
 正文长度：0
 
-摘要：Gold Fields Ltd. withdrew a second takeover offer for Northern Star Resources Ltd. after Australia’s biggest gold miner rejected the approach, saying the sweetened cash portion was not sufficiently compelling.
+摘要：Brazil’s central bank is likely to keep interest rates unchanged in its final decision of the year, as persistent inflation pressures and concerns about President Luiz Inácio Lula da Silva’s fiscal policy outweigh mounting evidence that Latin America’s largest economy is losing momentum.
 
 
 ---
 
-## Latest Oil Market News and Analysis for Dec. 9
+## Yen Weakens as Fed Decision Looms, Raising Intervention Risk
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-08/latest-oil-market-news-and-analysis-for-dec-9
+链接：https://www.bloomberg.com/news/articles/2026-12-09/yen-weakens-as-fed-decision-looms-raising-intervention-risk
 
 正文长度：0
 
-摘要：Oil steadied after advancing for the first time in four sessions on Tuesday as escalating attacks on tankers in the Middle East raised concerns about disruptions to energy exports.
+摘要：The yen weakened against the dollar ahead of the Federal Reserve’s policy decision, nearing levels that have put traders on alert for possible intervention by Japanese authorities.
 
 
 ---
 
-## Japan’s Corporate Law Overhaul Risks Foreign Investor Backlash
+## Asian Stocks Fall Ahead of Nvidia Filing, Fed Decision
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-08/japan-s-corporate-law-overhaul-risks-foreign-investor-backlash
+链接：https://www.bloomberg.com/news/videos/2026-12-09/the-asia-trade-12-9-2026-video
 
 正文长度：0
 
-摘要：Japan is moving to rein in some shareholder rights in a contentious overhaul of corporate law, stoking concerns that the plan threatens to undermine foreign investors’ confidence in governance reforms that have helped drive the nation’s stock market to record highs.
+摘要："Bloomberg: The Asia Trade" brings you everything you need to know to get ahead as the trading day begins in Asia. Bloomberg TV is live from Singapore and Hong Kong with Avril Hong and Annabelle Droulers, getting insight and analysis from newsmakers and industry leaders on the biggest stories shaping global markets. (Source: Bloomberg)
 
 
 ---
 
-## Schroders’ Boyden on Investor Demand for Alts in 401(K)S
+## Copper Rises as Market Focuses on Final Fed Decision of Year
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-08/schroders-boyden-on-investor-demand-for-alts-in-401-k-s-video
+链接：https://www.bloomberg.com/news/articles/2026-12-09/copper-rises-as-market-eyes-demand-signals-from-fed-meeting
 
 正文长度：0
 
-摘要：Deb Boyden, Schroders’ Head of US Defined Contribution, called the Labor Department rule a significant shift that could allow workplace retirement plans to offer private-market investments, including private credit and infrastructure. Boyden said 52% of respondents to Schroders’ US retirement survey would like access to private markets in their defined contribution plans, up from 36% two years ago and 45% last year. She speaks with Romaine Bostick on "The Close." (Source: Bloomberg)
+摘要：Copper gained ahead of the Federal Reserve’s interest-rate decision later Wednesday, with investors also seeking clues on the outlook for monetary policy next year.
 
 
 ---
 
-## Stephen Jen Warns AI May Hand China $3 Trillion Trade Surplus
+## Franklin’s Johnson Says Nvidia Shows CEOs Must Follow HR Rules
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-08/jen-warns-ai-puts-china-on-path-toward-3-trillion-trade-surplus
+链接：https://www.bloomberg.com/news/articles/2026-12-09/franklin-s-johnson-says-nvidia-shows-ceos-must-follow-hr-rules
 
 正文长度：0
 
-摘要：The ongoing artificial intelligence frenzy could help China dominate the global economy alongside with the US, but that may also push Beijing’s trade surplus — already a source of trade tensions — to nearly $3 trillion.
+摘要：The ongoing scandal at Nvidia Corp. shows why corporate leaders need to follow human resources rules and have a succession plan in place, according to Franklin Templeton Chief Executive Officer Jenny Johnson.
 
 
 ---
@@ -73,7 +73,7 @@
 
 链接：https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html
 
-正文长度：3177
+正文长度：3356
 
 摘要：General Motors CEO and Chair Mary Barra on Tuesday said she has no immediate plans to retire from the Detroit automaker.
 
@@ -96,6 +96,7 @@ Former GM CEO and Chairman Dan Akerson previously told CNBC that Barra will be h
 GM's CEO succession planning is done "at least annually," according to the company's yearly proxy filing. That process includes Barra providing the board "with recommendations for, and evaluations of, potential CEO successors and discusses developmental plans for these successors," according to the filing.
 "It's just good governance to continually be working on that," Barra said Tuesday. "And, like I said, it's something General Motors has been doing since my my first year in this role."
 That process is followed by board members engaging "with CEO candidates and senior management talent at Board and committee meetings and other forums to enable directors to personally assess candidates."
+Regarding 2027, Barra said she is "excited" about the upcoming year and what she and the team aim to accomplish, including launching GM's next-generation full-size pickup trucks.
 
 </details>
 
@@ -250,6 +251,19 @@ Levien added that Letterboxd is already "profitable and fast-growing" and said s
 
 ---
 
+## Japan protests to Lutnick as row over $550bn funding escalates - Financial Times
+
+来源：金融时报
+
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQanRFOXlwRWhCUE4zazZ4X0JBZk5QUS1ucXVXeVpONkM5YVlESE5aekVMT25wOGxOT3ZPdkpFLVRUOC1lLVhXVHZ3bm1RT0pvMzRBYWkzVTZGT2d2MFpHS21mRWFHTjlLRVJkR3d6WXRlR1hYZWU4NnVCd0JFRXgtYW1Sc0U?oc=5&hl=en-US&gl=US&ceid=US:en
+
+正文长度：0
+
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQanRFOXlwRWhCUE4zazZ4X0JBZk5QUS1ucXVXeVpONkM5YVlESE5aekVMT25wOGxOT3ZPdkpFLVRUOC1lLVhXVHZ3bm1RT0pvMzRBYWkzVTZGT2d2MFpHS21mRWFHTjlLRVJkR3d6WXRlR1hYZWU4NnVCd0JFRXgtYW1Sc0U?oc=5" target="_blank">Japan protests to Lutnick as row over $550bn funding escalates</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+
+
+---
+
 ## US regulators keep Citi under consent orders in blow to turnaround effort - Financial Times
 
 来源：金融时报
@@ -276,106 +290,93 @@ Levien added that Letterboxd is already "profitable and fast-growing" and said s
 
 ---
 
-## America’s demographic turning point - Financial Times
+## ‘More Bismarck, less Hitler’: How AfD plans to govern in Saxony-Anhalt - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOZXA1R0tGQ2E1WnZmWVl1ZlY1RVNOZVNIUGtuSEswb1VIekpLdFBFUjY0aE9kNDBoTWpMR0t5eTBEQXNoRGlrRUlicHhrYkkyOXJjNzk0bDNNNTNlX0lTNDdVNFFQUlFUT2Zpd0ExYlAzRWNBQ3dzZ1dRWUxXeDhpSmdqekk?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWJTdFNlYlZYcW95TmhyTTEzSHhXMUdZSWVFVk9lMlowdFhGZ0Q3QmdlSFVIN3F6U1FYLTVSZ1VCMUhBSGR4aE8xYmZfMU5JY0F1a2lJZ3BTb2F5Rm1FNl83RWRsSXhfSTdPZ0JCM0IyNTJZZG14RHE3dklFVEhPeUNnQjk?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOZXA1R0tGQ2E1WnZmWVl1ZlY1RVNOZVNIUGtuSEswb1VIekpLdFBFUjY0aE9kNDBoTWpMR0t5eTBEQXNoRGlrRUlicHhrYkkyOXJjNzk0bDNNNTNlX0lTNDdVNFFQUlFUT2Zpd0ExYlAzRWNBQ3dzZ1dRWUxXeDhpSmdqekk?oc=5" target="_blank">America’s demographic turning point</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWJTdFNlYlZYcW95TmhyTTEzSHhXMUdZSWVFVk9lMlowdFhGZ0Q3QmdlSFVIN3F6U1FYLTVSZ1VCMUhBSGR4aE8xYmZfMU5JY0F1a2lJZ3BTb2F5Rm1FNl83RWRsSXhfSTdPZ0JCM0IyNTJZZG14RHE3dklFVEhPeUNnQjk?oc=5" target="_blank">‘More Bismarck, less Hitler’: How AfD plans to govern in Saxony-Anhalt</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Chinese smugglers reroute AI chips through Europe - Financial Times
+## US lawmakers sleepwalking into AI ‘catastrophe’, Microsoft president says - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxORzB1RjZjcU5Ka2JIVTNJdFdMd1pCZm9XbkhnX09laDYxWG9aMkJLQWtidWp6YVQyT244NFJFV2JPYkFOcXNFMExSRGlFdERWRS1kandJMV9fYXlDM29HckJaX1BCbjNmS1lVS3NDclhxaWs1amtJWVAyMHJTUkZ1c2J6cnY?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOOHlldFR4aU45OTZEQ1R3azNPZE1kRV9GQVJRSDY3NEcyVEpRSURzemY3MWR3Rk5jUG0xaDdtaGgxU1VYLXp2ODY0YXk4cUlaaXkzTFJvTDNjSVNGTEZSM25jNWNUam5EeTAwU0ptWFlvQU1ZemRla0FCZWJtdlgycl90UkU?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxORzB1RjZjcU5Ka2JIVTNJdFdMd1pCZm9XbkhnX09laDYxWG9aMkJLQWtidWp6YVQyT244NFJFV2JPYkFOcXNFMExSRGlFdERWRS1kandJMV9fYXlDM29HckJaX1BCbjNmS1lVS3NDclhxaWs1amtJWVAyMHJTUkZ1c2J6cnY?oc=5" target="_blank">Chinese smugglers reroute AI chips through Europe</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOOHlldFR4aU45OTZEQ1R3azNPZE1kRV9GQVJRSDY3NEcyVEpRSURzemY3MWR3Rk5jUG0xaDdtaGgxU1VYLXp2ODY0YXk4cUlaaXkzTFJvTDNjSVNGTEZSM25jNWNUam5EeTAwU0ptWFlvQU1ZemRla0FCZWJtdlgycl90UkU?oc=5" target="_blank">US lawmakers sleepwalking into AI ‘catastrophe’, Microsoft president says</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Trafigura to hand $8bn to traders as profits hit record - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPSTZ5ME1oWnFXV3hBR0hMR0k4eFdHYVR0Sm9tQWFiUHZCWW9hSVRWT3hSeGswa1cwWmpuMk5ZeEhVZ2RuX1EybU1tR1A1bHdYbzJ0bmJFcXdDTEFRWE9KdXFXb1dFTkRpQzdJYTdnc2pnMnY2anJlUDMxSmZDYXpRRUdQUWI?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPSTZ5ME1oWnFXV3hBR0hMR0k4eFdHYVR0Sm9tQWFiUHZCWW9hSVRWT3hSeGswa1cwWmpuMk5ZeEhVZ2RuX1EybU1tR1A1bHdYbzJ0bmJFcXdDTEFRWE9KdXFXb1dFTkRpQzdJYTdnc2pnMnY2anJlUDMxSmZDYXpRRUdQUWI?oc=5" target="_blank">Trafigura to hand $8bn to traders as profits hit record</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
-## Trump administration unlawfully ended Venezuelans' deportation protections, US court rules - Reuters
+## Spotify cuts 5% of jobs as it reshapes operations for AI era - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc1FjSHA3eUE4VWFSUHRDcEhKVXBtY1lNT2Y2RGxtaFBSOXBQVXlmTEdUTE85d2dGRFgxLTltMk8zR1R0b0dhbDN5WnhTUVRzQlVWNkVFVXJtbGk1bHVFd05mVU5UQ1hXTDY5aDd6SkZoam42bkRlSXdzOVhtNVk1ZjQ3MW9Eb3N1U2liM3RwYU9tMzZCd09YMmFMWU1fTC1qTGRGa0ctQ0FlcGt5VmQxRFo3T0Q2RXpzVks5QmRJSlRVZ29Oa0VuTA?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiigFBVV95cUxOYUhTU0FCNlIyd082c0Fsam5feU9BTEhPb0dSRW1VRHl0WXJibkZUWDNuMzFHRlpBTU9mbThYbndfcFg0NXpsdXVoczBLNkRhNC1OSVd5ZFdyb1pBOGd4eDVvM0tpaGRuTUhsdDY1V0thOUU2bENjelhrTTJjeWpHRndrNDgwZmpXM0E?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc1FjSHA3eUE4VWFSUHRDcEhKVXBtY1lNT2Y2RGxtaFBSOXBQVXlmTEdUTE85d2dGRFgxLTltMk8zR1R0b0dhbDN5WnhTUVRzQlVWNkVFVXJtbGk1bHVFd05mVU5UQ1hXTDY5aDd6SkZoam42bkRlSXdzOVhtNVk1ZjQ3MW9Eb3N1U2liM3RwYU9tMzZCd09YMmFMWU1fTC1qTGRGa0ctQ0FlcGt5VmQxRFo3T0Q2RXpzVks5QmRJSlRVZ29Oa0VuTA?oc=5" target="_blank">Trump administration unlawfully ended Venezuelans' deportation protections, US court rules</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxOYUhTU0FCNlIyd082c0Fsam5feU9BTEhPb0dSRW1VRHl0WXJibkZUWDNuMzFHRlpBTU9mbThYbndfcFg0NXpsdXVoczBLNkRhNC1OSVd5ZFdyb1pBOGd4eDVvM0tpaGRuTUhsdDY1V0thOUU2bENjelhrTTJjeWpHRndrNDgwZmpXM0E?oc=5" target="_blank">Spotify cuts 5% of jobs as it reshapes operations for AI era</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Afghanistan says it struck targets in Pakistan's Balochistan in retaliation for airstrikes - Reuters
+## India regulator may dilute proposed insurance distribution reforms, industry sources say - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMixwFBVV95cUxQdkFqMnhnV2RBcnNTTURxU0VBcEhPd1BUbEh4QVh6cllIS1RvVmxENmkzUUU1cW11WHVSZDhNOFBrWEE1R3NqcG1WSVpkOWZhUDVDbjJFV3JhSmJwd2pHV2wyWlFSOENUVGdHTXF5cW1mTFFDbTBjZGc3RkRXS1BaY2RKZGdtMHd3QUlqRTltMGZaU0tKVkFrX1ZhOTdFak83YnV1TV9RakxMMFdpQkxOZTBiUzljdHJHdGlxamRlQjA1MFEzdi0w?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5" target="_blank">Afghanistan says it struck targets in Pakistan's Balochistan in retaliation for airstrikes</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxQdkFqMnhnV2RBcnNTTURxU0VBcEhPd1BUbEh4QVh6cllIS1RvVmxENmkzUUU1cW11WHVSZDhNOFBrWEE1R3NqcG1WSVpkOWZhUDVDbjJFV3JhSmJwd2pHV2wyWlFSOENUVGdHTXF5cW1mTFFDbTBjZGc3RkRXS1BaY2RKZGdtMHd3QUlqRTltMGZaU0tKVkFrX1ZhOTdFak83YnV1TV9RakxMMFdpQkxOZTBiUzljdHJHdGlxamRlQjA1MFEzdi0w?oc=5" target="_blank">India regulator may dilute proposed insurance distribution reforms, industry sources say</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Trump's sharp-tongued defender Steven Cheung to leave White House - Reuters
+## Boeing prepares to issue layoff notices amid 737 production problems - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMinwFBVV95cUxOWG9WRlhmOFpzb0RxWFFjQkt0VVd0YjJmakVkZHdSVDJVckZpbjBiMzdXWGtEbmd6VThPQ0RrVks5NTFyT0tFUTNuandKdFMxbW1EUnpVcDhWd2JIRFcxRXlwMDJ5dkpCUUhEckZlUWVQek1mTW9INTZsWjBlRmxJajVyQVR0ZG5KSllhUldkUW5ZczNmNmppR29HRFVBNk0?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOW5rdERNY3pscDdydkhyYWg1V0haLTBEaFJydTNqdjhPZ3FqVng2MjZfbjQzYnA1UjAwcTBzbDFYVi04UjJGRXBES293dGg0MUtYSS04aVg2UW1CMDFob0tnWW5FdFVmNXgyejNHM0N3MmdxbUxzdnVSUlQtLWVhVEhZcW02RlRMcTk4YUs1VHYyWXZFcnlsWC1wNzhBWV90UUJqa1pVM0JBeEw0TnRTLTcwaDlUZzVuZFNJM3AtOXNOdw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxOWG9WRlhmOFpzb0RxWFFjQkt0VVd0YjJmakVkZHdSVDJVckZpbjBiMzdXWGtEbmd6VThPQ0RrVks5NTFyT0tFUTNuandKdFMxbW1EUnpVcDhWd2JIRFcxRXlwMDJ5dkpCUUhEckZlUWVQek1mTW9INTZsWjBlRmxJajVyQVR0ZG5KSllhUldkUW5ZczNmNmppR29HRFVBNk0?oc=5" target="_blank">Trump's sharp-tongued defender Steven Cheung to leave White House</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOW5rdERNY3pscDdydkhyYWg1V0haLTBEaFJydTNqdjhPZ3FqVng2MjZfbjQzYnA1UjAwcTBzbDFYVi04UjJGRXBES293dGg0MUtYSS04aVg2UW1CMDFob0tnWW5FdFVmNXgyejNHM0N3MmdxbUxzdnVSUlQtLWVhVEhZcW02RlRMcTk4YUs1VHYyWXZFcnlsWC1wNzhBWV90UUJqa1pVM0JBeEw0TnRTLTcwaDlUZzVuZFNJM3AtOXNOdw?oc=5" target="_blank">Boeing prepares to issue layoff notices amid 737 production problems</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## US soldier's Maduro bets drew on public information, defense lawyer says at trial - Reuters
+## Israel's Knesset set to hold confidence vote on new Eisenkot government on Thursday - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaEJrOUd1bWlHZ29wYjlraVNBVVdJa0tZZ2lkc0NSZTNTMWJxT2lHOWNBQU94ek82WF9OeGpWc3JpWkI3UlNuVGpnZ2FhYXlsazVxaVBaSms4Vl9kWUoxZDR1bEVsMExtcWRvMS1HUnRNX2hscEdBMXJidmk3NFdaQmtOWUtGQmJwQ29wd3lVWDZiNHprdmltYkVXbzZkQWFLcE9ZbVE3bVFrZVc0VnVEemp4LVAxZG41cUo2YjVyZTNiUVE?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMitgFBVV95cUxOU29ReEU0Mk1mV0NnQ0N6bFF0MHVXOG53N0lEYk5sUG5rN0pHV0JTaW5rNWVKNFJSUDUyeVlhQmdsRUFDT1FHdVBGLUtKRTFaUk10dlZjZHljdkpTU29nQ09sbjNlV1NnRzJVMHVwWEJLMnB4di0yMnNqVmhrTUkzWTNrd2NvaFFPNHkzRTlxUFZ3b3NpbWVzeXFkdVR4UnJkRllfUEdibm0xczhIZGNpcm4xbnZqQQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaEJrOUd1bWlHZ29wYjlraVNBVVdJa0tZZ2lkc0NSZTNTMWJxT2lHOWNBQU94ek82WF9OeGpWc3JpWkI3UlNuVGpnZ2FhYXlsazVxaVBaSms4Vl9kWUoxZDR1bEVsMExtcWRvMS1HUnRNX2hscEdBMXJidmk3NFdaQmtOWUtGQmJwQ29wd3lVWDZiNHprdmltYkVXbzZkQWFLcE9ZbVE3bVFrZVc0VnVEemp4LVAxZG41cUo2YjVyZTNiUVE?oc=5" target="_blank">US soldier's Maduro bets drew on public information, defense lawyer says at trial</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOU29ReEU0Mk1mV0NnQ0N6bFF0MHVXOG53N0lEYk5sUG5rN0pHV0JTaW5rNWVKNFJSUDUyeVlhQmdsRUFDT1FHdVBGLUtKRTFaUk10dlZjZHljdkpTU29nQ09sbjNlV1NnRzJVMHVwWEJLMnB4di0yMnNqVmhrTUkzWTNrd2NvaFFPNHkzRTlxUFZ3b3NpbWVzeXFkdVR4UnJkRllfUEdibm0xczhIZGNpcm4xbnZqQQ?oc=5" target="_blank">Israel's Knesset set to hold confidence vote on new Eisenkot government on Thursday</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## 'Batman' and 'Sin City' comic book writer Frank Miller dies at 69 - Reuters
+## UK summons Iranian ambassador after man charged with spying on foreign office staff - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ09mREZPdEV5RHJobTNJX3gxblB6N3ZZYlhVZ0VtcUNtam1jOWwtS2Y5NU9XU3pkTWpxdUhXMkstYTJoei1zd1dhbWRjOHF1UmhqV0ZNOGFHZll2YzNFNFRweF8yWDZLMnpyaDJsSWJxTTVqWEg1SUhFdDdxNXBwSTI0Z3p1cHpGUXhHV1dnNEJ3Zk85cEt2dlhzckZ5ZnRs?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMipgFBVV95cUxOWHBtenV3UlNMczBPMGdTNkN5bHVEd2JtNzdVUS12dV9mc2JzNFo2Z0trSHEwLTJTcW4wZGFTc2FrWFlVVU5vTC1rNU5aTGFXaGRENGMtT0JYaG5PTW0yLUNXRThIckFsZFduMFpCNVJNUkJ6RFktc3k1RGE3Q2VSTTIzMWEwcFBoYm1rQS1pb1dENjJxcFYxcE5DbXdDdTE1V1BueS1n?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ09mREZPdEV5RHJobTNJX3gxblB6N3ZZYlhVZ0VtcUNtam1jOWwtS2Y5NU9XU3pkTWpxdUhXMkstYTJoei1zd1dhbWRjOHF1UmhqV0ZNOGFHZll2YzNFNFRweF8yWDZLMnpyaDJsSWJxTTVqWEg1SUhFdDdxNXBwSTI0Z3p1cHpGUXhHV1dnNEJ3Zk85cEt2dlhzckZ5ZnRs?oc=5" target="_blank">'Batman' and 'Sin City' comic book writer Frank Miller dies at 69</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxOWHBtenV3UlNMczBPMGdTNkN5bHVEd2JtNzdVUS12dV9mc2JzNFo2Z0trSHEwLTJTcW4wZGFTc2FrWFlVVU5vTC1rNU5aTGFXaGRENGMtT0JYaG5PTW0yLUNXRThIckFsZFduMFpCNVJNUkJ6RFktc3k1RGE3Q2VSTTIzMWEwcFBoYm1rQS1pb1dENjJxcFYxcE5DbXdDdTE1V1BueS1n?oc=5" target="_blank">UK summons Iranian ambassador after man charged with spying on foreign office staff</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
