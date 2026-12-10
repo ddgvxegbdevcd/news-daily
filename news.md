@@ -1,252 +1,276 @@
 # 每日财经新闻
 
-更新时间：2026-12-09 10:42:39
+更新时间：2026-12-10 02:43:33
 
-## Trabuco Honeymoon Unlikely to Spur Brazil Rate Cut: Day Guide
+## Hong Kong Follows Fed With Rate Hike, Testing Property Rebound
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-09/trabuco-honeymoon-unlikely-to-spur-brazil-rate-cut-day-guide
+链接：https://www.bloomberg.com/news/articles/2026-12-09/hong-kong-follows-federal-reserve-and-raises-interest-rate
 
 正文长度：0
 
-摘要：Brazil’s central bank is likely to keep interest rates unchanged in its final decision of the year, as persistent inflation pressures and concerns about President Luiz Inácio Lula da Silva’s fiscal policy outweigh mounting evidence that Latin America’s largest economy is losing momentum.
+摘要：The Hong Kong Monetary Authority followed the US Federal Reserve in raising interest rates for the second time in three months, a move that adds pressure on banks and a property market recovery.
 
 
 ---
 
-## Yen Weakens as Fed Decision Looms, Raising Intervention Risk
+## Forecasters Improve India Rupee Outlook to 94 Per Dollar by End-March
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-09/yen-weakens-as-fed-decision-looms-raising-intervention-risk
+链接：https://www.bloomberg.com/news/newsletters/2026-12-10/forecasters-improve-india-rupee-outlook-to-94-per-dollar-by-end-march
 
 正文长度：0
 
-摘要：The yen weakened against the dollar ahead of the Federal Reserve’s policy decision, nearing levels that have put traders on alert for possible intervention by Japanese authorities.
+摘要：A bigger-than-expected rate hike and limited dollar buying by the RBI are supporting the outlook.
 
 
 ---
 
-## Asian Stocks Fall Ahead of Nvidia Filing, Fed Decision
+## Gold Reverses Gain as Hawkish Fed Signals More Rate Hikes Ahead
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-09/the-asia-trade-12-9-2026-video
+链接：https://www.bloomberg.com/news/articles/2026-12-09/golds-holds-gain-as-traders-assess-fed-signals-on-rate-hikes
 
 正文长度：0
 
-摘要："Bloomberg: The Asia Trade" brings you everything you need to know to get ahead as the trading day begins in Asia. Bloomberg TV is live from Singapore and Hong Kong with Avril Hong and Annabelle Droulers, getting insight and analysis from newsmakers and industry leaders on the biggest stories shaping global markets. (Source: Bloomberg)
+摘要：Gold declined — giving up a 2% gain on Wednesday — as investors weighed strong signals from the Federal Reserve for more interest-rate hikes next year.
 
 
 ---
 
-## Copper Rises as Market Focuses on Final Fed Decision of Year
+## Latest Oil Market News and Analysis for Dec. 10
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-09/copper-rises-as-market-eyes-demand-signals-from-fed-meeting
+链接：https://www.bloomberg.com/news/articles/2026-12-09/latest-oil-market-news-and-analysis-for-dec-10
 
 正文长度：0
 
-摘要：Copper gained ahead of the Federal Reserve’s interest-rate decision later Wednesday, with investors also seeking clues on the outlook for monetary policy next year.
+摘要：Oil held a decline as the outlook for robust supply outweighed escalating attacks on tankers in the Middle East.
 
 
 ---
 
-## Franklin’s Johnson Says Nvidia Shows CEOs Must Follow HR Rules
+## US Stock Futures Decline, Treasuries Extend Gains: Markets Wrap
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-09/franklin-s-johnson-says-nvidia-shows-ceos-must-follow-hr-rules
+链接：https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates
 
 正文长度：0
 
-摘要：The ongoing scandal at Nvidia Corp. shows why corporate leaders need to follow human resources rules and have a succession plan in place, according to Franklin Templeton Chief Executive Officer Jenny Johnson.
+摘要：US equity-index futures retreated, bonds extended their gains and Bitcoin fell as initial optimism about the Federal Reserve containing inflation gave away to concerns about tightening policy too fast. Nvidia Corp. retreated in overnight trading.
 
 
 ---
 
-## GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave
+## House passes bill to ban Chinese vehicles in the U.S. through at least 2042
 
 来源：CNBC
 
-链接：https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html
+链接：https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html
 
-正文长度：3356
+正文长度：4135
 
-摘要：General Motors CEO and Chair Mary Barra on Tuesday said she has no immediate plans to retire from the Detroit automaker.
+摘要：Legislators and auto executives have said the ban is needed for national security and to protect the U.S. market from unfair business practices by China.
 
 <details>
 <summary><b>👉 点击展开 / 收起正文</b></summary>
 
-> DETROIT — General Motors CEO and Chair Mary Barra on Tuesday downplayed the idea she could be retiring soon from the Detroit automaker.
-Barra said she hasn't given "a tremendous amount of thought to" retirement and remains focused on leading the company.
-"I'm excited about what General Motors is doing. I still [think] I can contribute a lot. I'm still having fun, and there's things I want to continue to work on. So I'm here," Barra said at an Automotive Press Association event near Detroit.
-Her comments come weeks after The Wall Street Journal reported that GM is working with an executive search firm to identify possible outside candidates to succeed Barra, in addition to internal prospects.
-Barra on Tuesday declined to address what kind of experience the next CEO will need to be successful, saying it's a "collection of people at the most senior level of the company" that allows it to "win and execute."
-It was the first time Barra spoke publicly since the report, aside from an interview published last week by Axios in which she said she's "not going anywhere," even as she turns 65 years old later this month.
-Barra declined to comment to Axios about whether she's given the board a retirement date, saying those conversations are private.
-Asked whether she would stay on as chair of the GM Board after eventually retiring as CEO, Barra said that would depend on "many different situations" and it is something the company's board would need to decide.
-Barra's retirement and succession have been debated for years, as she has become GM's longest-serving CEO in modern times.
-GM has declined to comment on the company's succession planning for Barra, who has held the top job since Jan. 15, 2014.
-The top internal candidates for the CEO spot appear to be GM Chief Product Officer Sterling Anderson, who joined the automaker last year with an up to $40 million pay package, and GM CFO Paul Jacobson, who joined the company from Delta Air Lines in 2020.
-There's also GM President Mark Reuss, a GM veteran and longtime confidant of Barra's, but unlike Anderson and Jacobson, he is only a few years younger than the current CEO.
-Former GM CEO and Chairman Dan Akerson previously told CNBC that Barra will be hard to replace, citing her success and prominence as the first female CEO of any major automaker and the ongoing challenges facing the automotive industry, such as artificial intelligence, vehicle digitalization, and the rise of China and autonomous vehicles.
-GM's CEO succession planning is done "at least annually," according to the company's yearly proxy filing. That process includes Barra providing the board "with recommendations for, and evaluations of, potential CEO successors and discusses developmental plans for these successors," according to the filing.
-"It's just good governance to continually be working on that," Barra said Tuesday. "And, like I said, it's something General Motors has been doing since my my first year in this role."
-That process is followed by board members engaging "with CEO candidates and senior management talent at Board and committee meetings and other forums to enable directors to personally assess candidates."
-Regarding 2027, Barra said she is "excited" about the upcoming year and what she and the team aim to accomplish, including launching GM's next-generation full-size pickup trucks.
+> The House of Representatives on Wednesday approved a bill banning Chinese vehicles from being imported into, sold in or manufactured in the U.S., marking a significant protectionist step for the country's automotive industry.
+The bipartisan bill bars vehicles from China, Russia, Iran and North Korea until at least 2042, with leeway for the Commerce Department to offer exemptions and extend the ban's time period.
+The bill, known as the Connected Vehicle Security Act of 2026, is being fast-tracked by legislators to take effect on Jan. 1, before the new Democratic-controlled Congress starts. However, it must now be supported unanimously by the Senate, and Sen. Rand Paul, R-Ky., reportedly remains an opponent.
+Paul told Politico that he doesn't "like banning any trade" but that he's opposed to a system that provides waivers to companies with passive investors from China or other adversarial countries.
+If the CVSA is not passed by the Senate, it could survive as part of another bill that includes its language, the 2027 National Defense Authorization Act, which also was passed by the House.
+The legislation applies to automakers with ties to foreign adversaries as well as ownership by entities in those countries, including more than 20% Chinese ownership until 2029, followed by more than 15% by 2030.
+That percentage is important, as CNBC first reported that such legislation could potentially ban German automaker Mercedes-Benz from operating in the U.S. Mercedes-Benz has just under 20% Chinese ownership, including nearly 10% stakes each by state-owned Chinese automaker BAIC Group and by Li Shufu, chair of Chinese automaker Geely.
+In addition to auto industry lobbying groups supporting the bill, both Mercedes-Benz and the United Auto Workers union are backing the bill, Reuters previously reported.
+Automakers in the U.S. have warned that rapid market-share gains by Chinese brands around the world are undercutting prices and hurting domestic production. Government-backed Chinese automotive companies have aggressively increased exports amid overcapacity and slowing sales in their home market.
+China's vehicle exports have accelerated from roughly 960,000 vehicles in 2020 to an estimated 11.7 million this year, according to automotive advisory firm Dunne Insights.
+Legislators and automotive executives have said the ban is needed for national security reasons and to protect the American market from unfair business practices by China, while opponents have argued it is anti-free market and will limit domestic innovation and competitiveness.
+"This agreement blocks Chinese vehicles and automotive technology from flooding our market," Rep. Debbie Dingell, D-Mich., a sponsor of the bill, said in a statement Dec. 2. "The Chinese Communist Party uses massive government subsidies, unfair trade practices, currency manipulation, and slave labor to gain an unfair advantage and undermine American workers."
+The vote came after top lobbying groups in the auto industry urged Congress to pass the bill into law before the end of this year.
+"The House just sent a clear and bipartisan message: The auto industry in America is foundational to our advanced manufacturing and defense base," John Bozzella, CEO of Alliance for Automotive Innovation said Wednesday in a statement. "We urge the Senate to quickly pass the Connected Vehicle Security Act and send it to President Trump's desk."
+The House vote occurred amid renewed flashpoints between Washington and Beijing.
+The Trump administration last week warned of "a significant deterioration in China's business environment," urging American companies to reassess their risks in the country. Beijing has rejected the claims, saying it "firmly opposes" rhetoric that smears its business climate.
+It also follows a contentious Senate committee hearing where Nvidia CEO Jensen Huang faced aggressive questions from Democratic and Republican members alike about his affair with a suspected Chinese spy whose company is under investigation for possibly diverting Nvidia's advanced artificial intelligence chips to China.
+— CNBC's Anniek Bao contributed to this report.
 
 </details>
 
 
 ---
 
-## Lululemon says it will exit footwear category, reports declining sales
+## Federal hemp ban puts THC drinks, brewers and farmers in limbo
 
 来源：CNBC
 
-链接：https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html
+链接：https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html
 
-正文长度：3473
+正文长度：5198
 
-摘要：Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.
+摘要：If federal restrictions on hemp-based THC products take effect, it could have broad ripple effects for an industry that has grown rapidly.
 
 <details>
 <summary><b>👉 点击展开 / 收起正文</b></summary>
 
-> Lululemon on Tuesday said it will phase out its footwear segment and stop selling all footwear products in the first half of 2027.
-The category exit will cost the retailer roughly $30 million to $35 million in the fourth quarter, including layoffs in that part of the company, Lululemon said.
-"We will focus our resources on products and categories where we own the right to win, and right now, that is not footwear," CEO Heidi O'Neill, who previously held various executive roles at sneaker giant Nike, said on a call with analysts.
-She added that the company is "not satisfied" with its current performance. Since joining Lululemon, she said the largest issue she's pinpointed has been the retailer's products. The way to right-size the business is to simplify its operations and trim its product assortment, O'Neill added.
-"We failed to innovate swiftly, and our assortment got too broad," she said. "At the same time, our market has become increasingly competitive."
-The announcement came as the retailer reported fiscal third-quarter earnings, offering the latest signs that the business is struggling. It's the first earnings report since O'Neill took over as CEO of the company in early September.
-Shares of Lululemon sank roughly 6% in extended trading.
-The company said overall net revenue dropped 9% to $2.34 billion. Lululemon said that its net revenue in the Americas sank by 16%, with comparable sales decreasing 19% in the region.
-"I'm energized about what's ahead, but also I am very clear that we have real work to do to once again become the brand our guests know and love," O'Neill told analysts on Tuesday. "I know this brand is capable of so much more than our current results reflect."
-The company also lowered its full-year net revenue guidance to be in the range of $10.26 billion to $10.36 billion, which would represent a 7% to 8% decline from its prior-year results, and compared with previous guidance of between $10.35 billion and $10.5 billion. Wall Street had been expecting guidance of roughly $10.46 billion, according to StreetAccount.
-Chief Financial Officer Meghan Frank said on the call with analysts that sales slowed during the Thanksgiving holiday weekend, with particular softness in the U.S. She added that e-commerce was below the company's expectations.
-"While the holiday season has not started as expected, there are large volume days ahead of us, and our teams are in action and working hard to improve the trajectory of the business," she said.
-Here's how the company performed in its fiscal third quarter compared with what Wall Street was expecting, based on a survey of analysts by LSEG:
-- Earnings per share: $1.74 adjusted; it was not immediately clear if that was comparable to the $1.11 expected
-- Revenue: $2.34 billion vs. $2.31 billion expected
-For the quarter, Lululemon reported net income of $191.45 million, or $1.74 per share, down from $306.84 million, or $2.59 per share, the year prior.
-The company said it also received tariff refunds of $85.5 million, with additional interest, during the third quarter.
-Lululemon has been struggling with sliding sales, criticism from founder Chip Wilson and a more crowded athleisure retail scene. It had already cut its full-year guidance twice this year before Tuesday.
-In October, the company poached the CEO of Gap-owned Athleta to become its chief product officer, a newly created role. It's also since hired a chief brand officer and a chief communications officer.
+> Hemp growers are weighing how much to plant next spring, and shoppers are stocking up on THC products that could disappear from shelves as a federal restriction set to take effect Friday threatens a market that grew rapidly in recent years after Congress legalized hemp-based THC products.
+A loophole in the 2018 farm bill has allowed the sale of hemp-derived items like gummies and beverages that contain elevated levels of THC, sparking a new industry outside of state-licensed marijuana dispensaries. Unless lawmakers intervene, a federal restriction taking effect Friday will limit finished hemp-based products to 0.4 milligrams per container of THC and other compounds with similar effects, counted together. THC is the compound in cannabis that produces a high.
+That means a single 10 mg gummy derived from hemp, which is legal to sell in many parts of the U.S., would contain 25 times the legal amount.
+Products over that limit would no longer qualify as hemp under federal law, putting at risk sales of those items and the livelihoods of farmers who grow the crops. Most standard THC gummies and drinks contain 2.5 mg to 10 mg of THC per serving, with 5 mg to 10 mg being the most common standard in regulated markets.
+The stopgap funding bill House appropriators released Tuesday would leave the ban in place.
+Ryan Eakes, who grows hemp at Typhoon Farma in Colorado, said a couple of farms he knows in the Pacific Northwest could cut their acreage from about 300 acres to 20 next spring.
+"Consumer demand has not gone away," Eakes told CNBC. "If this bill goes into effect, it is going to strip the consumer's ability to purchase the products that they've relied on for years."
+Eakes sells his crop to processors. He said he had contracts for every acre he grew this year, helped by customers targeting overseas markets. But the changes coming in the U.S. make his future uncertain.
+"The reality is you don't punish a potato farmer because they're going to take a potato and make it vodka," Eakes told CNBC.
+Shoppers stock up as distributors pull back
+The potential U.S. market for products containing hemp-derived compounds, including THC and CBD, reached an estimated $38.7 billion this year, up 36% from 2023, according to a survey-based report from Whitney Economics. That expansion has led to the success of a range of new companies that are now at a crossroads.
+Cann makes alcohol-free drinks infused with hemp-derived THC. Its signature beverages contain 2 milligrams of THC per can, or five times the limit set to take effect Friday.
+Cann co-founder and CEO Jake Bullock said distributors began cutting orders in July and are now placing almost none. Some stores have struggled to restock in recent weeks as shoppers buy up what's still on shelves, he said.
+"Forecasting has been really challenging," said Bullock.
+He added, "How do you forecast for a scenario where all of your products become illegal?"
+Cann also sells directly to consumers online, where Bullock said the company recorded its strongest month ever in November as the ban approached.
+The company has introduced a THC-free drink that it can keep selling if the restriction takes effect.
+Some craft brewers have also added hemp beverages to their menus over the years as beer demand has softened. U.S. sales volumes for beer, flavored malt beverage and cider continue to decline, down 3.7% from a year earlier in the two weeks ending Nov. 14, according to the latest Nielsen data. In a separate measure, NielsenIQ tracked $262 million in retail sales of THC drinks across select markets and retailers in the 52 weeks ending July 11, up 70% from a year earlier.
+The shift in demand has changed strategies for some in the beverage industry. For example, at Minneapolis-based Indeed Brewing, THC drinks now account for 20% to 25% of the brewery's business.
+And it wasn't just some consumers buying more hemp-based beverages ahead of the deadline. In North Carolina, Kate's Cocktail Lounge told CNBC it stocked up on THC drinks in preparation for the ban.
+A split over what comes next
+On Friday, Sen. Rand Paul and Rep. James Comer, both Kentucky Republicans, asked President Donald Trump to back a one-year delay in the hemp law changes while Congress works on regulations. Their state is among the top hemp producers in the country.
+Other Republicans, including Sens. Ted Budd of North Carolina and Pete Ricketts of Nebraska, have pressed to let the restriction take effect, citing concerns about children's access to the THC products.
+Sens. Amy Klobuchar, D-Minn., and Tim Sheehy, R-Mont., meanwhile, have proposed setting a minimum purchase age of 21 and allowing up to 10 mg of THC and similar compounds combined in a single-serving drink.
+From retailer to farmer, the divergence in opinions on how Congress wants to regulate the industry has only made it more difficult to plan.
+Eakes, the Colorado hemp farmer, said his customers have indicated they'd likely contract for the same acreage next year if nothing changes. If Congress passes legislation the clients see as favorable, they could contract for up to four times the acreage, he said.
+"If we see positive legislative change, the sky's the limit," he said.
 
 </details>
 
 
 ---
 
-## Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video
+## PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround
 
 来源：CNBC
 
-链接：https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html
+链接：https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html
 
-正文长度：5211
+正文长度：2332
 
-摘要：Amazon signs Kai Cenat to a multiyear creator deal spanning Twitch, Prime Video, original shows, livestreams and ad sales.
+摘要：PepsiCo is shaking up its U.S. leadership team and reversing plans to integrate the North American supply chains of its food and beverage units.
 
 <details>
 <summary><b>👉 点击展开 / 收起正文</b></summary>
 
-> Amazon has signed a multiyear deal with one of the world's most popular streamers, Kai Cenat, as the battle for creator content heats up across the media industry.
-Cenat is partnering with the tech giant to create and stream original series, specials and live events, according to an announcement Tuesday. Select series and events will be exclusive to Amazon's livestreaming platform, Twitch, and its Prime Video streaming service, the company said. Prime Video will also license some of Cenat's library of original digital shows for its on-demand catalog.
-Financial terms of the deal were not disclosed, but Amazon noted it is one of the more expansive and integrated deals in terms of scope and scale that the company has done with any digital creator.
-The deal puts one of the world's largest companies deeper into the creator content business. Cenat ranks among the top figures in the industry, amassing more than 97 million followers across all of his social channels.
-"Kai is kind of one-of-one. He is what the future of entertainment looks like," said Matt Sandler, Amazon's general manager of creator services, who led the deal-making process. He called Cenat a culture-setting entertainer of this generation.
-"We're just looking to supercharge his media business and grow his creator business writ large," Sandler said in an interview.
-Cenat regularly streams on Twitch and produces big-budget videos for Alphabet's YouTube covering areas including gaming, music, sports, fashion and pop culture.
-As part of his deal with Amazon, Cenat will produce livestreamed "tentpole events," with some streaming exclusively on Twitch and Prime Video for one week before they're available on YouTube.
-"Amazon is giving me the room to go big across livestreaming, original content, film and TV, and still be myself. We're building something that's going to last," Cenat said in an exclusive statement to CNBC. "My community stays right where it's always been on Twitch and YouTube, and now we get to take it further with a partner that understands where creator-led entertainment is going."
-Oren Rosenbaum, partner and co-head of UTA Creators, which represents Cenat, said in a statement that Cenat's cultural impact is "undeniable."
-"And this is a trailblazing 360 partnership built to match it," Rosenbaum said. "Together with Amazon, we've built a structure that lets him own his biggest moments, grow his creator business, and take his ambitions to film and television, all while ensuring his fans and community remain at the heart of everything he builds."
-As part of the deal, Amazon and its Wondery podcast studio will exclusively represent ad sales and sponsorships for Cenat's content slate. Amazon said Cenat will be paid a fee upfront and will also share ad revenue with the company.
-"Kai's vision is taking both his live streaming and digital content to the next level, as well as expanding the business into film, television and commerce," Sandler said. "What we're attempting to do with the creator studio at Amazon is really build the business infrastructure in partnership with creators for them to help them expand their business."
-Chasing YouTube
-The deal comes as Hollywood studios and streamers invest heavily into the content creator space in a push to compete with YouTube, which is taking a growing share of TV viewing time.
-According to Nielsen data, YouTube accounted for nearly 16% of U.S. monthly TV viewing in August, compared with about 9% for Disney, about 8% for Netflix and less than 5% for Amazon.
-Netflix on Nov. 18 announced a partnership with popular creator Druski. It also streams a show from Mark Rober, another popular YouTube creator. Disney on Aug. 5 announced a deal to bring short-form TikTok content into Disney+. And Amazon Prime exclusively streams "Beast Games," a reality competition series hosted by YouTube's most popular creator, MrBeast.
-Sandler said Cenat is "the centerpiece of a bigger investment" in digital talent for Amazon. The company has previously struck content deals with the likes of Jason and Travis Kelce, Oprah Winfrey, LeBron James and Kevin Durant.
-"That's just the reality of what we're moving towards," Sandler said. "We see a really big opportunity to build a portfolio of creator-led media businesses."
-A growing ad business
-The deals from Amazon to bring more creators into its ecosystem are also an opportunity to support its expanding advertising business, which grew revenue 11% last quarter to $19.64 billion.
-Amazon's Head of Creator Ad Partnerships Angie More told CNBC exclusively that having partnerships with creators such as Cenat helps advertisers and marketers appeal to hard-to-reach consumers.
-"The advertising landscape has gotten so cluttered and complex that they know to cut through they need to use trusted communities," More said. "When these people tune into Kai, that's a place where it's kind of like breaking through."
-More said Amazon has heard from brands that they increasingly want to hit cultural moments with the help of creators "because it's so authentic and organic."
-"It's a place where, especially younger generations, are looking to discover new products and really build more brand affinity," she said.
+> PepsiCo is shaking up its U.S. leadership and backpedaling on plans to integrate the supply chains of its food and beverage units, according to an internal letter viewed by CNBC.
+The company has tapped new leaders for both its U.S. foods and beverage businesses and a new U.S. chief commercial officer, according to a memo to North American employees from Ram Krishnan, CEO of PepsiCo North America.
+The food and beverage company has struggled in recent quarters in its home market, hurt by budget-conscious shoppers who have been buying fewer Cheetos and cans of its namesake soda. In the third quarter, Pepsi cut its full-year earnings outlook as its North American turnaround takes longer than expected.
+Last year, Pepsi began piloting physically combining parts of its food and beverage supply chain in North America as a way to cut costs and improve efficiency. The company found that tests in Texas resulted in some benefits, like reduced trucks and miles, but it also added complexity.
+"... Given the time and resources required to unlock the benefits, we have decided to redirect resources and organization capacity to areas that drive greater and faster growth, as well as long-term value," Krishnan wrote in the letter.
+For years, Pepsi has resisted investors' calls to break itself up, dividing its food and beverage businesses. But the company has also been reluctant to integrate the two units' supply chains, keeping its snacks and drinks in separate warehouses and shipping them to retailers in different trucks.
+Michael Del Pozzo, who currently serves as the head of the company's U.S. beverage business, will shift to become president of PepsiCo's U.S. foods unit. Bryan Santee, the company's North American chief commercial officer, will step in as president of the company's pressured U.S. beverages division. And Kyle Faulconer, chief executive of PepsiCo's Australia, New Zealand and IndoChina Foods, will become the company's U.S. chief commercial officer.
+Rachel Ferdinando, CEO of the company's U.S. foods business, will retire. She will step into an advisory role on Jan. 1 before leaving the company entirely at the end of June.
+In November, the company said it would eliminate about 1,000 jobs in North America as part of a plan to streamline operations.
+Shares of Pepsi have fallen 6% over the last year.
 
 </details>
 
 
 ---
 
-## Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial
+## CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11
 
 来源：CNBC
 
-链接：https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html
+链接：https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html
 
-正文长度：4302
+正文长度：4202
 
-摘要：Lilly plans to file for Food and Drug Administration approval of the drug for obesity in the first quarter of 2027.
+摘要：CNBC's revamped offerings will give users access to on-air and digital reporting as well as AI-powered tools, including stock recommendations and a chatbot.
 
 <details>
 <summary><b>👉 点击展开 / 收起正文</b></summary>
 
-> Eli Lilly on Monday said its next-generation obesity drug, retatrutide, is the first medication to deliver more weight loss than the company's blockbuster Zepbound injection in a head-to-head late-stage trial.
-The data adds to the growing evidence showing that retatrutide, which mimics three gut and metabolic hormones, produces the greatest weight loss seen to date in clinical trials of hormone-based obesity drugs called incretins. Retatrutide directly outperforming Zepbound — currently considered the most effective weight loss drug on the market — could also give Lilly the results it needs to convince doctors and insurers to adopt a brand-new shot if approved. And it could give Lilly a successor treatment to extend its obesity market dominance well into the next decade.
-Lilly plans to file for Food and Drug Administration approval of the drug for obesity in the first quarter of 2027.
-Kenneth Custer, president of Lilly Cardiometabolic Health, said in a statement that the new drug "could be another major advance in obesity care," as many patients still need another option beyond medicines on the market to meet their treatment goals.
-Analyst estimates compiled by StreetAccount project roughly $1.4 billion in sales for retatrutide by the end of 2028. In a late-October note, Leerink Partners analyst David Risinger said he expects the drug to rake in $15 billion in sales by the end of 2032.
-The Phase 3 study followed patients with obesity and with or without Type 2 diabetes.
-Across all patients with or without diabetes, people taking retatrutide lost 25.7% of their weight, or almost 68 pounds, at 80 weeks. That compares with 20.3% weight loss, or nearly 53 pounds, on Zepbound over the same time period. The results assumed patients stayed on treatment during the trial.
-The experimental drug also met secondary goals in the trial, some of which separately examined weight loss in patients with or without Type 2 diabetes.
-Patients with obesity and without diabetes lost 28.9% of their weight, or 77.4 pounds, on average with retatrutide at 80 weeks. That compares with 23.5% weight loss, or roughly 62 pounds, on average with Zepbound over the same time period.
-Meanwhile, patients with obesity and with diabetes lost 22.8% of their weight on retatrutide, compared with 17.3% weight loss on Zepbound at 80 weeks.
-Across the overall population, half of those taking retatrutide also no longer met the body mass index criteria for obesity — 30 or higher — by the end of treatment. That compares with 32.7% among those patients who took Zepbound.
-Lilly also said 18.6% of those taking retatrutide reached a healthy BMI of less than 25, compared with around 9% with Zepbound.
-The side effects associated with retatrutide and Zepbound were consistent with previous studies on the drugs and other incretin treatments. The majority of them were mild to moderate in severity and rarely caused patients to discontinue treatment.
-Lilly said 34.2% and 31.8% of patients experienced nausea on retatrutide and Zepbound, respectively. Meanwhile, 33% and 27% of patients experienced diarrhea and 18.6% and 13.7% reported vomiting on retatrutide and Zepbound, respectively.
-Among the other side effects observed at low rates across the two drugs were dysesthesia, which is an unpleasant nerve sensation, and urinary tract infections.
-Overall, 7.9% of people on retatrutide stopped treatment due to side effects compared with 3.9% on Zepbound.
-Detailed results from the trial will be presented at an upcoming medical meeting and published in a peer-reviewed journal.
-Dubbed the "triple G" drug, retatrutide targets GLP-1, GIP and glucagon rather than just one or two of those hormones as existing treatments do. That appears to have more potent effects on a person's appetite and satisfaction with food than other treatments.
-Tirzepatide, the active ingredient in Zepbound, mimics GLP-1 and GIP. Novo Nordisk's semaglutide, the active ingredient in Wegovy, mimics only GLP-1.
-The data announcement came as Eli Lilly prepared to hold an event Monday previewing the next developments in its drug pipeline. Shares of the drugmaker have climbed nearly 33% this year, largely due to the continued strength of its obesity and diabetes drug portfolio, putting its market cap at more than $1.3 trillion.
+> CNBC is announcing Wednesday it will launch two digital subscription tiers on Jan. 11 as the company seeks to diversify beyond traditional cable television and become the "one-stop shop" for retail investors.
+The revamped digital offerings will bring together original reporting and news analysis with stock recommendations, portfolio tools and an artificial intelligence-powered chatbot, the Versant-owned news network said.
+A standard subscription will cost $14.99 per month, or $149.99 per year, and provide users with access to CNBC's global livestream — complete with playback options, real-time chapters and transcripts of on-air coverage — in addition to articles, newsletters and live Q&As with CNBC reporters.
+A CNBC Alpha subscription, which costs $34.99 per month, or $299.99 annually, will also include customizable investment tools powered by AI.
+The standard subscription caters to the "informed investor," while the Alpha subscription aims to capture the "active investor," according to CNBC President KC Sullivan.
+Sullivan said the services will provide support to "folks that want to get smarter about making retail investments, do these retail trades, or make decisions on what their investment portfolio looks like."
+The standard subscription will replace the existing CNBC+ subscription option, with CNBC Alpha set to replace CNBC Pro. Eligible current subscribers will be automatically rolled into the corresponding subscription tier.
+Launching CNBC IQ
+The launch follows similar direct-to-consumer packages from news outlets including CNN, NBC News and Fox News.
+However, CNBC's Sullivan said the organization is working to "push the needle" by combining access to original reporting — whether on-air or digital — with interactive investment tools.
+Part of that comes through the introduction of artificial intelligence.
+Versant acquired StockStory, a quantitative AI-powered research platform, in April. The companies have collaborated to create CNBC IQ, a suite of AI-powered research tools that incorporate CNBC reporting, market data from LSEG, analysis from StockStory and information from other reliable sources.
+CNBC IQ will be available only to Alpha subscribers and includes a chatbot that can respond to subscribers' questions about the market or breaking news.
+"AI is a huge unlock for us," Sullivan said. "And that wasn't there three or five years ago."
+Alpha members will also have access to stock picks and analysis from CNBC staff and contributors as well as Quant Picks powered by StockStory. And the higher tier will provide subscribers with a customizable dashboard that may include earnings call transcripts and updates on their personalized stock portfolios.
+Though the initial rollout will cater to individual investors, Sullivan teased the possibility of business partnerships, saying "enterprise is going to be a fast follow."
+Beyond cable TV
+CNBC's investment in digital comes as its parent company looks to engage with viewers outside of traditional television.
+Versant's pay-TV business made up more than 80% of its revenue in 2025, but Versant CEO Mark Lazarus has said the company aims to grow the share of non-pay-TV revenue to closer to 50%.
+Versant completed its spinoff from Comcast in January. The company houses a handful of brands across cable and digital properties, including MS NOW, USA Network, E!, Rotten Tomatoes and Fandango.
+Sullivan said the split from Comcast gave CNBC the power to "move nimbly."
+"What we're getting from Versant is the time, money, energy, focus to be able to really drive the brand forward and unlock things," he said.
+Sister network MS NOW began offering its own direct-to-consumer product in September. The MS NOW Membership offers daily Q&As, personalized news feeds and online discussion forums. In addition, the service provides subscribers access to MS NOW's television livestream and exclusive articles.
+Sullivan said the foundation for CNBC's new subscription product is its long-held brand reputation.
+"What I love about it is that it leans on our strengths: trust, access, the personalities that we have," he said. "Nobody can match us on that."
+Disclosure: CNBC and MS NOW are divisions of Versant Media.
 
 </details>
 
 
 ---
 
-## New York Times to acquire film review platform Letterboxd
+## Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies
 
 来源：CNBC
 
-链接：https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html
+链接：https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html
 
-正文长度：2036
+正文长度：4041
 
-摘要：The New York Times Co. announced it will acquire the film-focused social platform Letterboxd for $330 million in a deal set to close in early 2027.
+摘要：Ahead of its "Autonomy & AI Day" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028
 
 <details>
 <summary><b>👉 点击展开 / 收起正文</b></summary>
 
-> The New York Times Co. will acquire Letterboxd, a popular film-focused social media platform, for $330 million, the company announced Monday. The deal is expected to close in the first quarter of 2027.
-Letterboxd was founded in 2011 and has a user base of about 35 million, according to a news release. The site allows users to share, discover and rate films. The Times agreed to purchase the platform from Tiny Ltd., which took a majority stake in the company in 2023.
-"We see The Times as the ideal long-term home for Letterboxd," said co-founder Matthew Buchanan in the release. "They understand what our team and our members have built together, and their support means Letterboxd can keep getting better for film fans for years to come."
-Letterboxd will remain free for users with some paid subscription options.
-The platform's existing leadership team, including its co-founders, will continue to run it as a stand-alone product out of Auckland, New Zealand. Buchanan will report to Joy Robins, a member of the executive committee at The Times.
-The acquisition extends The New York Times' push beyond news and into digital properties designed to drive engagement. The company previously acquired consumer product review site Wirecutter and digital word puzzle Wordle, which the company embedded into its Games suite.
-"Our strategy is to have world-class news coverage and lifestyle products so essential that people seek them out by name and build habits with them," Meredith Kopit Levien, president and CEO of The Times, said in a statement. "Our products are in giant spaces where passionate audiences deeply engage with high quality, trustworthy experiences that leave them nourished, not depleted. Film, and watching more generally, is a space that fits those criteria perfectly, and is a natural place for The Times to expand."
-Levien added that Letterboxd is already "profitable and fast-growing" and said she believes The Times can "accelerate its growth as a new pillar within our portfolio of leading lifestyle products."
+> Rivian Automotive announced plans Wednesday to roll out new hands-free driving technologies and said it's working with Anthropic to add Claude artificial intelligence into its electric vehicles.
+Rivian expects to release its "point-to-point" advanced driver-assistance system to select vehicle owners beginning next week. That will be followed by a broader rollout to its R2 and second-generation R1 SUVs through over-the-air updates by mid-2027.
+The integration of Claude artificial intelligence into Rivian's AI assistant also is expected to occur next year, but the company did not disclose a specific timeframe. Rivian said the integration will "expand drivers' ability to interact with Claude to get help with work, and complete everyday tasks by voice."
+Rivian made the announcements Wednesday during an "Autonomy & AI Day" event in California. It also released updates on its next-generation software, confirmed mass production of its custom semiconductor chips and said it's initiating a partnership with Starbucks for in-vehicle voice ordering.
+Wall Street analysts expect the broad rollout of Rivian's point-to-point system and ramp-up of its R2 midsize vehicles that launched earlier this year will be the next potential catalysts for the stock.
+"It's just becoming very, very clear that autonomy is just very synonymous with EVs in the U.S. specifically, given some of the competitive dynamics," Morgan Stanley analyst Andrew Percoco told CNBC ahead of the event. "We think that will be a big potential demand driver for the R2."
+Rivian stock was trading higher during premarket trading but fell during the event. It closed Wednesday at $10.81 a share, down 8.7%. The company's stock is off by about 45% this year.
+Point-to-point
+The new point-to-point driving will be part of the electric vehicle maker's Autonomy+ package for a one-time payment of $2,500 or $49.99 a month. The system is included on the launch edition of the roughly $58,000 Rivian R2 Performance SUV.
+The technology is expected to greatly increase the vehicle's capabilities to operate itself, with a human driver monitoring the system, according to Rivian.
+The company said the system enables vehicles to accelerate, steer, and handle stoplights and intersections while navigating to a given destination.
+The capability for the vehicle to handle stoplights and intersections is new for Rivian EVs. It's done through a system of advanced software, cameras and radar that allows the vehicles to better "see" and understand their surroundings to potentially drive from one location, or point, to another without much, if any, driver interaction.
+"You tell the vehicle to go, and it does everything," Rivian CEO RJ Scaringe told CNBC's Phil LeBeau during an interview. "It drives through traffic, stop signs, deals with cyclists. Anything that comes up, it's completely operating the vehicle."
+Catching Tesla, robotaxi
+Tesla is currently the only company to offer such an advanced point-to-point system to customers. Others, such as General Motors and Ford Motor, have expanded such technologies, but their systems largely operate on highways and cannot handle traffic signs or signals.
+Scaringe told CNBC last month that Rivian plans to not only catch up to Tesla's "FSD (Supervised)" driver-assistance system, which exclusively uses cameras, but exceed it as Rivian uses multiple sensor types. Scaringe believes such technologies will become a key sales driver for the company.
+Ahead of the Wednesday event, the company also showed the design for a driverless ride-hailing vehicle that it expects to deploy with Uber in 2028.
+The "D2" SUV is based on the company's R2 model but has extra features designed for an autonomous ride-hailing experience, such as additional exterior screens and front and rear lightbars that glow different colors.
+Rivian said the vehicle is the second milestone in its autonomous vehicle partnership with Uber, unlocking further investment from the ride-hailing company under an up to $1.25 billion deal that was announced in March.
 
 </details>
+
+
+---
+
+## Serbia’s interim president rejects ‘cult of impersonality’ charge - Financial Times
+
+来源：金融时报
+
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQUUlTYXdEa0JfZGdsd0FQV25uR2UtdXROTk44VE5YOHdmeG53OWVEeFFMbWtIczZGWGtwSmFGbnVmQmVVNlNSSjFBbEhjYkNxQmZPcjlaTWhNeW5WVFRBNjZpcFJjMXk1el9hSlZlUWI3aDQ4RUkyaGo2cVU2RG5RWTY3Qlc?oc=5&hl=en-US&gl=US&ceid=US:en
+
+正文长度：0
+
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQUUlTYXdEa0JfZGdsd0FQV25uR2UtdXROTk44VE5YOHdmeG53OWVEeFFMbWtIczZGWGtwSmFGbnVmQmVVNlNSSjFBbEhjYkNxQmZPcjlaTWhNeW5WVFRBNjZpcFJjMXk1el9hSlZlUWI3aDQ4RUkyaGo2cVU2RG5RWTY3Qlc?oc=5" target="_blank">Serbia’s interim president rejects ‘cult of impersonality’ charge</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
@@ -264,119 +288,106 @@ Levien added that Letterboxd is already "profitable and fast-growing" and said s
 
 ---
 
-## US regulators keep Citi under consent orders in blow to turnaround effort - Financial Times
+## Hargreaves Lansdown client data obtained in cyber attack - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOb2M0bV95S1FvcWRrem5ZeWVXOGNPUjhRR1Fpakw2UnVUQkV6UXQ4bUkzem1CNnYwY081LXFtaGJhZlpaNjRsTEhReGlxMGEwR2g5STJGbGdFd0VlNWl2dEp2WnhBUExSZFNjQTZOV196UG9FUUg3YUNqWTA5MDl4R0dNcng?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQSU9fRVRPUFR5ZEJRNWhLRnZHM3ZyZGZoQ3BCbU1JLWNnR3YtTEtCeTBINHZKZ1g0S2pCYnBVNDhTc2VXTENEaWpWMmY5WjBLZVB6N0NuMDl6SE9FLWRtdjFVcWRZcVNwWmJMeWpOQ0I1TEFMazJINHZSbm93cVRwU2J6dlk?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOb2M0bV95S1FvcWRrem5ZeWVXOGNPUjhRR1Fpakw2UnVUQkV6UXQ4bUkzem1CNnYwY081LXFtaGJhZlpaNjRsTEhReGlxMGEwR2g5STJGbGdFd0VlNWl2dEp2WnhBUExSZFNjQTZOV196UG9FUUg3YUNqWTA5MDl4R0dNcng?oc=5" target="_blank">US regulators keep Citi under consent orders in blow to turnaround effort</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQSU9fRVRPUFR5ZEJRNWhLRnZHM3ZyZGZoQ3BCbU1JLWNnR3YtTEtCeTBINHZKZ1g0S2pCYnBVNDhTc2VXTENEaWpWMmY5WjBLZVB6N0NuMDl6SE9FLWRtdjFVcWRZcVNwWmJMeWpOQ0I1TEFMazJINHZSbm93cVRwU2J6dlk?oc=5" target="_blank">Hargreaves Lansdown client data obtained in cyber attack</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Nato countries can withstand Russian air strikes for just a week, Estonia warns - Financial Times
+## Investors bet on higher interest rates into 2029 - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOSnFSYkNIZHg5ZENHbjc1OGdwU19rRFhBNkpfNWhHZFEtTm9hNl9zOW1SSEE3ZkxBT2ZIZC1FWXF0azdYTlR6UzRFUkZDNnpMU1FXQmY1WjhEQXJ1VGZqYUVyUlcyc1pjMi10Zy1NTmhPLTJoaUFrR3VSY0xNRVd3WS1scUs?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPMTFiMkdMcVdiNFh1R0RLNzR3ZFpxMXFwVGVnT3FOd3d6d2QyNEh5d0duUFZhM2hnZXE3YTZvWGREOXZBdXBEa1NlbUw1T3pTN2hpdm1hM2ItUXRmTm1adEVKSUhNUjNRelEtSGZncjJsMDJiYWpXWU1ITWw4YjhHRkw3TEg?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOSnFSYkNIZHg5ZENHbjc1OGdwU19rRFhBNkpfNWhHZFEtTm9hNl9zOW1SSEE3ZkxBT2ZIZC1FWXF0azdYTlR6UzRFUkZDNnpMU1FXQmY1WjhEQXJ1VGZqYUVyUlcyc1pjMi10Zy1NTmhPLTJoaUFrR3VSY0xNRVd3WS1scUs?oc=5" target="_blank">Nato countries can withstand Russian air strikes for just a week, Estonia warns</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPMTFiMkdMcVdiNFh1R0RLNzR3ZFpxMXFwVGVnT3FOd3d6d2QyNEh5d0duUFZhM2hnZXE3YTZvWGREOXZBdXBEa1NlbUw1T3pTN2hpdm1hM2ItUXRmTm1adEVKSUhNUjNRelEtSGZncjJsMDJiYWpXWU1ITWw4YjhHRkw3TEg?oc=5" target="_blank">Investors bet on higher interest rates into 2029</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## ‘More Bismarck, less Hitler’: How AfD plans to govern in Saxony-Anhalt - Financial Times
+## Nvidia says it was subpoenaed over Megaspeed in delayed financial filing - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWJTdFNlYlZYcW95TmhyTTEzSHhXMUdZSWVFVk9lMlowdFhGZ0Q3QmdlSFVIN3F6U1FYLTVSZ1VCMUhBSGR4aE8xYmZfMU5JY0F1a2lJZ3BTb2F5Rm1FNl83RWRsSXhfSTdPZ0JCM0IyNTJZZG14RHE3dklFVEhPeUNnQjk?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQN2VrM3FRQ29LNHRSWENVMDVBNk84QXNWd0czaTRBeEN3QUkxU1ByRFBCOGNwVnpPblZJcGNDVnZ6dnVkNVhOYzBtWGpJSnV3WVp6dlpTS3ZVR0lQa25vYWlMV25PQjZkZjk2ZUlZblRfLUJaY1RxcnY1Z2VvSUFfcEt5dGE?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWJTdFNlYlZYcW95TmhyTTEzSHhXMUdZSWVFVk9lMlowdFhGZ0Q3QmdlSFVIN3F6U1FYLTVSZ1VCMUhBSGR4aE8xYmZfMU5JY0F1a2lJZ3BTb2F5Rm1FNl83RWRsSXhfSTdPZ0JCM0IyNTJZZG14RHE3dklFVEhPeUNnQjk?oc=5" target="_blank">‘More Bismarck, less Hitler’: How AfD plans to govern in Saxony-Anhalt</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQN2VrM3FRQ29LNHRSWENVMDVBNk84QXNWd0czaTRBeEN3QUkxU1ByRFBCOGNwVnpPblZJcGNDVnZ6dnVkNVhOYzBtWGpJSnV3WVp6dlpTS3ZVR0lQa25vYWlMV25PQjZkZjk2ZUlZblRfLUJaY1RxcnY1Z2VvSUFfcEt5dGE?oc=5" target="_blank">Nvidia says it was subpoenaed over Megaspeed in delayed financial filing</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## US lawmakers sleepwalking into AI ‘catastrophe’, Microsoft president says - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOOHlldFR4aU45OTZEQ1R3azNPZE1kRV9GQVJRSDY3NEcyVEpRSURzemY3MWR3Rk5jUG0xaDdtaGgxU1VYLXp2ODY0YXk4cUlaaXkzTFJvTDNjSVNGTEZSM25jNWNUam5EeTAwU0ptWFlvQU1ZemRla0FCZWJtdlgycl90UkU?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOOHlldFR4aU45OTZEQ1R3azNPZE1kRV9GQVJRSDY3NEcyVEpRSURzemY3MWR3Rk5jUG0xaDdtaGgxU1VYLXp2ODY0YXk4cUlaaXkzTFJvTDNjSVNGTEZSM25jNWNUam5EeTAwU0ptWFlvQU1ZemRla0FCZWJtdlgycl90UkU?oc=5" target="_blank">US lawmakers sleepwalking into AI ‘catastrophe’, Microsoft president says</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
-## Spotify cuts 5% of jobs as it reshapes operations for AI era - Reuters
+## US Senate fails to advance its own government funding bill to avert a shutdown - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiigFBVV95cUxOYUhTU0FCNlIyd082c0Fsam5feU9BTEhPb0dSRW1VRHl0WXJibkZUWDNuMzFHRlpBTU9mbThYbndfcFg0NXpsdXVoczBLNkRhNC1OSVd5ZFdyb1pBOGd4eDVvM0tpaGRuTUhsdDY1V0thOUU2bENjelhrTTJjeWpHRndrNDgwZmpXM0E?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMitgFBVV95cUxOaWdkaWJzaktUb0tCM1VsOEw1N2Ffc2wxclBHcDg4MEFvR0YweUgwUXVweldTa1RYRThCX01vdERjMTYyTF8yaS1mcEtSQld3bnIzZnl1d20wMlRmWkY1UUZEYXZyWHA5cFQ2YlpZMTdUc1lkNl9FTURqd2ZEbjVhTjFEcXNERVZISTRPbVJha3d1YmRzeFdnSWIwTlVjeWtMVTBBdjBwbXdpSllTLUoyS3JDclFjZw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxOYUhTU0FCNlIyd082c0Fsam5feU9BTEhPb0dSRW1VRHl0WXJibkZUWDNuMzFHRlpBTU9mbThYbndfcFg0NXpsdXVoczBLNkRhNC1OSVd5ZFdyb1pBOGd4eDVvM0tpaGRuTUhsdDY1V0thOUU2bENjelhrTTJjeWpHRndrNDgwZmpXM0E?oc=5" target="_blank">Spotify cuts 5% of jobs as it reshapes operations for AI era</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOaWdkaWJzaktUb0tCM1VsOEw1N2Ffc2wxclBHcDg4MEFvR0YweUgwUXVweldTa1RYRThCX01vdERjMTYyTF8yaS1mcEtSQld3bnIzZnl1d20wMlRmWkY1UUZEYXZyWHA5cFQ2YlpZMTdUc1lkNl9FTURqd2ZEbjVhTjFEcXNERVZISTRPbVJha3d1YmRzeFdnSWIwTlVjeWtMVTBBdjBwbXdpSllTLUoyS3JDclFjZw?oc=5" target="_blank">US Senate fails to advance its own government funding bill to avert a shutdown</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## India regulator may dilute proposed insurance distribution reforms, industry sources say - Reuters
+## Huang to lead Nvidia for nominal $1 salary, loses $189 million in unvested equity - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMixwFBVV95cUxQdkFqMnhnV2RBcnNTTURxU0VBcEhPd1BUbEh4QVh6cllIS1RvVmxENmkzUUU1cW11WHVSZDhNOFBrWEE1R3NqcG1WSVpkOWZhUDVDbjJFV3JhSmJwd2pHV2wyWlFSOENUVGdHTXF5cW1mTFFDbTBjZGc3RkRXS1BaY2RKZGdtMHd3QUlqRTltMGZaU0tKVkFrX1ZhOTdFak83YnV1TV9RakxMMFdpQkxOZTBiUzljdHJHdGlxamRlQjA1MFEzdi0w?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiigFBVV95cUxNRU1tVEpPUXRJdUV1NU1kc1d5WWN6dlozYUdXcnNxblJ5X2ozLTJ3R0xmbXJoWHdnWWJVNGVVR1gyNUtqQ01wWmhTd043Q2kwU3VFb3loa3dSYVUyVVphaW40WnpWRDQ3QmVjc3JOWGlxakNBTXY4TGZiSnNYUHZZanJITGItTWJyZWc?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxQdkFqMnhnV2RBcnNTTURxU0VBcEhPd1BUbEh4QVh6cllIS1RvVmxENmkzUUU1cW11WHVSZDhNOFBrWEE1R3NqcG1WSVpkOWZhUDVDbjJFV3JhSmJwd2pHV2wyWlFSOENUVGdHTXF5cW1mTFFDbTBjZGc3RkRXS1BaY2RKZGdtMHd3QUlqRTltMGZaU0tKVkFrX1ZhOTdFak83YnV1TV9RakxMMFdpQkxOZTBiUzljdHJHdGlxamRlQjA1MFEzdi0w?oc=5" target="_blank">India regulator may dilute proposed insurance distribution reforms, industry sources say</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxNRU1tVEpPUXRJdUV1NU1kc1d5WWN6dlozYUdXcnNxblJ5X2ozLTJ3R0xmbXJoWHdnWWJVNGVVR1gyNUtqQ01wWmhTd043Q2kwU3VFb3loa3dSYVUyVVphaW40WnpWRDQ3QmVjc3JOWGlxakNBTXY4TGZiSnNYUHZZanJITGItTWJyZWc?oc=5" target="_blank">Huang to lead Nvidia for nominal $1 salary, loses $189 million in unvested equity</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Boeing prepares to issue layoff notices amid 737 production problems - Reuters
+## US House passes ban on government officials buying stocks - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOW5rdERNY3pscDdydkhyYWg1V0haLTBEaFJydTNqdjhPZ3FqVng2MjZfbjQzYnA1UjAwcTBzbDFYVi04UjJGRXBES293dGg0MUtYSS04aVg2UW1CMDFob0tnWW5FdFVmNXgyejNHM0N3MmdxbUxzdnVSUlQtLWVhVEhZcW02RlRMcTk4YUs1VHYyWXZFcnlsWC1wNzhBWV90UUJqa1pVM0JBeEw0TnRTLTcwaDlUZzVuZFNJM3AtOXNOdw?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT0UwWF9heGl3dG0wakY4NVotbUFqQk10V0JOMmRJZ3RwY1lLVEZfaEdrZUo2SVQwYXhJWnk1WUxBQm5hRTJuOGoyWUxxb2hjYmR6Zl9mUU5MY0g5Y2dNWTFWanZ6ZkNxWHBQcUdXU3dkYjVBdGhDLVladmlaSWt3aGE3MUpWQ19odW00WHV6THVWYzZJWXRjeU0wZUpMQkhDRjJnX3JPMGdkSjg?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOW5rdERNY3pscDdydkhyYWg1V0haLTBEaFJydTNqdjhPZ3FqVng2MjZfbjQzYnA1UjAwcTBzbDFYVi04UjJGRXBES293dGg0MUtYSS04aVg2UW1CMDFob0tnWW5FdFVmNXgyejNHM0N3MmdxbUxzdnVSUlQtLWVhVEhZcW02RlRMcTk4YUs1VHYyWXZFcnlsWC1wNzhBWV90UUJqa1pVM0JBeEw0TnRTLTcwaDlUZzVuZFNJM3AtOXNOdw?oc=5" target="_blank">Boeing prepares to issue layoff notices amid 737 production problems</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT0UwWF9heGl3dG0wakY4NVotbUFqQk10V0JOMmRJZ3RwY1lLVEZfaEdrZUo2SVQwYXhJWnk1WUxBQm5hRTJuOGoyWUxxb2hjYmR6Zl9mUU5MY0g5Y2dNWTFWanZ6ZkNxWHBQcUdXU3dkYjVBdGhDLVladmlaSWt3aGE3MUpWQ19odW00WHV6THVWYzZJWXRjeU0wZUpMQkhDRjJnX3JPMGdkSjg?oc=5" target="_blank">US House passes ban on government officials buying stocks</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Israel's Knesset set to hold confidence vote on new Eisenkot government on Thursday - Reuters
+## Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMitgFBVV95cUxOU29ReEU0Mk1mV0NnQ0N6bFF0MHVXOG53N0lEYk5sUG5rN0pHV0JTaW5rNWVKNFJSUDUyeVlhQmdsRUFDT1FHdVBGLUtKRTFaUk10dlZjZHljdkpTU29nQ09sbjNlV1NnRzJVMHVwWEJLMnB4di0yMnNqVmhrTUkzWTNrd2NvaFFPNHkzRTlxUFZ3b3NpbWVzeXFkdVR4UnJkRllfUEdibm0xczhIZGNpcm4xbnZqQQ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOU29ReEU0Mk1mV0NnQ0N6bFF0MHVXOG53N0lEYk5sUG5rN0pHV0JTaW5rNWVKNFJSUDUyeVlhQmdsRUFDT1FHdVBGLUtKRTFaUk10dlZjZHljdkpTU29nQ09sbjNlV1NnRzJVMHVwWEJLMnB4di0yMnNqVmhrTUkzWTNrd2NvaFFPNHkzRTlxUFZ3b3NpbWVzeXFkdVR4UnJkRllfUEdibm0xczhIZGNpcm4xbnZqQQ?oc=5" target="_blank">Israel's Knesset set to hold confidence vote on new Eisenkot government on Thursday</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5" target="_blank">Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## UK summons Iranian ambassador after man charged with spying on foreign office staff - Reuters
+## Trump administration revokes American Bar Association's role accrediting law schools in escalating feud - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMipgFBVV95cUxOWHBtenV3UlNMczBPMGdTNkN5bHVEd2JtNzdVUS12dV9mc2JzNFo2Z0trSHEwLTJTcW4wZGFTc2FrWFlVVU5vTC1rNU5aTGFXaGRENGMtT0JYaG5PTW0yLUNXRThIckFsZFduMFpCNVJNUkJ6RFktc3k1RGE3Q2VSTTIzMWEwcFBoYm1rQS1pb1dENjJxcFYxcE5DbXdDdTE1V1BueS1n?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMitwFBVV95cUxQcjZESFpUSjVmRzFuZ1Y2UlJUZ2tDekdUZkpORWJheW14ZHpXWGxzVDZ4R19kd2xYRnltU2xGX2lWck50bTRkQi1UaVU5MHA1Vl9wQmFLOGw2ZEN6N1hEWnd4WWw0UEc5VXhTM0JBb0lxV1R5c3VHdWduRk5PRWZCdl81RXI2MGh3NGNRRk53cHdzX3ZDTDg1OVdpeDRPUVFxZmx4SlZ4VW5mN0RrRDduSGtFd0dlcDA?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxOWHBtenV3UlNMczBPMGdTNkN5bHVEd2JtNzdVUS12dV9mc2JzNFo2Z0trSHEwLTJTcW4wZGFTc2FrWFlVVU5vTC1rNU5aTGFXaGRENGMtT0JYaG5PTW0yLUNXRThIckFsZFduMFpCNVJNUkJ6RFktc3k1RGE3Q2VSTTIzMWEwcFBoYm1rQS1pb1dENjJxcFYxcE5DbXdDdTE1V1BueS1n?oc=5" target="_blank">UK summons Iranian ambassador after man charged with spying on foreign office staff</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxQcjZESFpUSjVmRzFuZ1Y2UlJUZ2tDekdUZkpORWJheW14ZHpXWGxzVDZ4R19kd2xYRnltU2xGX2lWck50bTRkQi1UaVU5MHA1Vl9wQmFLOGw2ZEN6N1hEWnd4WWw0UEc5VXhTM0JBb0lxV1R5c3VHdWduRk5PRWZCdl81RXI2MGh3NGNRRk53cHdzX3ZDTDg1OVdpeDRPUVFxZmx4SlZ4VW5mN0RrRDduSGtFd0dlcDA?oc=5" target="_blank">Trump administration revokes American Bar Association's role accrediting law schools in escalating feud</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
