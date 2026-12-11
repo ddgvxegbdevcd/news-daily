@@ -1,68 +1,227 @@
 # 每日财经新闻
 
-更新时间：2026-12-10 02:43:33
+更新时间：2026-12-11 05:37:40
 
-## Hong Kong Follows Fed With Rate Hike, Testing Property Rebound
+## China Resumes US Sorghum Purchases Before Expected Trump-Xi Meet
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-09/hong-kong-follows-federal-reserve-and-raises-interest-rate
+链接：https://www.bloomberg.com/news/articles/2026-12-11/china-resumes-us-sorghum-purchases-before-expected-trump-xi-meet
 
 正文长度：0
 
-摘要：The Hong Kong Monetary Authority followed the US Federal Reserve in raising interest rates for the second time in three months, a move that adds pressure on banks and a property market recovery.
+摘要：China booked sorghum cargoes from the US this week, breaking a months-long lull in purchases of the grain just before the two nations’ leaders are expected to meet at the Group of 20 summit near Miami.
 
 
 ---
 
-## Forecasters Improve India Rupee Outlook to 94 Per Dollar by End-March
+## Latest Oil Market News and Analysis for Dec. 11
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/newsletters/2026-12-10/forecasters-improve-india-rupee-outlook-to-94-per-dollar-by-end-march
+链接：https://www.bloomberg.com/news/articles/2026-12-10/latest-oil-market-news-and-analysis-for-dec-11
 
 正文长度：0
 
-摘要：A bigger-than-expected rate hike and limited dollar buying by the RBI are supporting the outlook.
+摘要：Oil tumbled on Friday as a risk-off mood filtered through broader markets, compounding pressure from expectations of robust supply despite escalating attacks on tankers in the Middle East.
 
 
 ---
 
-## Gold Reverses Gain as Hawkish Fed Signals More Rate Hikes Ahead
+## India’s Data Center Boom Faces Backlash
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-09/golds-holds-gain-as-traders-assess-fed-signals-on-rate-hikes
+链接：https://www.bloomberg.com/news/videos/2026-12-11/india-s-data-center-boom-faces-backlash-video
 
 正文长度：0
 
-摘要：Gold declined — giving up a 2% gain on Wednesday — as investors weighed strong signals from the Federal Reserve for more interest-rate hikes next year.
+摘要：India’s AI ambitions are colliding with new grassroots resistance. From Visakhapatnam on India’s east coast to Thane outside Mumbai, residents are challenging massive data center projects over water, power and their impact on local communities. Aryan Gupta reports.
+
+ (Source: Bloomberg)
 
 
 ---
 
-## Latest Oil Market News and Analysis for Dec. 10
+## Dangote Kenya Oil Refinery Project Faces Legal Challenges From Lamu Farmers
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-09/latest-oil-market-news-and-analysis-for-dec-10
+链接：https://www.bloomberg.com/news/articles/2026-12-11/dangote-kenya-oil-refinery-project-faces-legal-challenges-from-lamu-farmers
 
 正文长度：0
 
-摘要：Oil held a decline as the outlook for robust supply outweighed escalating attacks on tankers in the Middle East.
+摘要：The concrete yards of Kenya’s Lamu Port are a sea of vibrant orange. Brand-new heavy machinery, including towering excavators, articulated dump trucks and rollers, sit idly in rows upon rows that stretch toward the turquoise Indian Ocean water.
 
 
 ---
 
-## US Stock Futures Decline, Treasuries Extend Gains: Markets Wrap
+## AI Selloff Sends Asian Stocks Tumbling, Bonds Jump: Markets Wrap
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates
+链接：https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates
 
 正文长度：0
 
-摘要：US equity-index futures retreated, bonds extended their gains and Bitcoin fell as initial optimism about the Federal Reserve containing inflation gave away to concerns about tightening policy too fast. Nvidia Corp. retreated in overnight trading.
+摘要：Asian stocks plunged as renewed concerns over the sustainability of the AI boom and the prospect of further Federal Reserve tightening fueled a selloff in technology shares. Bonds rallied as investors sought havens.
+
+
+---
+
+## Michigan auto industry under pressure from China, Southern states
+
+来源：CNBC
+
+链接：https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html
+
+正文长度：2370
+
+摘要：Michigan is the home of the "Motor City," but a new report finds the state needs to move faster to counter rising competition from China and Southern states.
+
+<details>
+<summary><b>👉 点击展开 / 收起正文</b></summary>
+
+> DETROIT — Michigan's automotive industry needs a tune-up to better defend itself against increased competition, declining investments and lower vehicle production in the state.
+That's according to a new report released Thursday by Michigan's leading automotive advocacy group about the industry, which represents more than a quarter of the state's gross domestic product.
+The MichAuto report outlines declines in the state's auto industry in recent years, while targeting areas for improvement to remain competitive.
+"Doing business in Michigan right now means lengthy timelines, fragmented agency coordination, and slow execution. We need alignment, speed, and action," reads the MichAuto report, which includes input from more than 300 automakers, suppliers, investors and other relevant parties.
+Michigan — which is home to Detroit, known as the "Motor City" — built about 25% fewer vehicles in 2024 than it did in 2004, while production in Southern states is up about 60% and China's output has risen by more than 500% during that time frame, according to the report.
+Only one new vehicle assembly plant has been constructed in the state since 2000, while Southern states such as Georgia, Tennessee and the Carolinas have attracted more than a dozen new plants worth tens of billions of dollars in investments and economic activity.
+The report finds Michigan still has a deep advantage in automotive engineering, research and development, and suppliers, but slow regulatory approvals, higher costs and fewer investment-ready sites make it harder to win new plants and modernize existing ones.
+"There's both a needed urgency and an opportunity," Glenn Stevens, head of MichAuto, told CNBC. "These are forces that if you do not embrace the change that they bring and figure out how to navigate them, they can crush you, and we can't afford that."
+The report calls for nine action items ranging from creating a statewide automotive leadership council and 10-year strategy to allowing easier permitting and workforce development.
+"The choice is not whether change is coming. The choice is whether Michigan will lead that change or follow it," according to the report, which was led by certified public accounting and business advisory firm Plante Moran.
+Stevens said the report is a call to action for all stakeholders, including incoming Democratic Gov. Jocelyn Benson.
+
+</details>
+
+
+---
+
+## Skydance strikes exclusive partnership with James Cameron’s Lightstorm
+
+来源：CNBC
+
+链接：https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html
+
+正文长度：2254
+
+摘要：Under the agreement, Cameron will write and produce film and television and will direct what Skydance called two "event-scale theatrical tentpoles."
+
+<details>
+<summary><b>👉 点击展开 / 收起正文</b></summary>
+
+> Skydance said Thursday it has inked an exclusive partnership with James Cameron and his production business Lightstorm.
+Under the agreement, Cameron will write and produce film and television and will direct what Skydance called two "event-scale theatrical tentpoles." The deal will bring one of Hollywood's most innovative and commercially successful filmmakers into the Skydance fold as co-CEO and Chairman David Ellison sets out an ambitious film and TV strategy.
+The agreement also gives the director behind films such as "Titanic," "The Terminator" and "Avatar" access to Skydance's film and TV distribution network, both in theaters and on streamers HBO Max and Paramount+. Skydance is the company that resulted from Paramount Skydance's acquisition of Warner Bros. Discovery, which was finalized in October.
+Cameron said that he has a "great working relationship and longstanding friendship" with Ellison, and that the two have been talking about a partnership for a long time.
+"What he plans to do is unlike anything in my lifetime, and I want to be a part of it. I believe it will be a creative and technical environment in which my storytelling will thrive," Cameron said in a statement.
+Notably, Cameron publicly supported Skydance's bid for Warner Bros. Discovery as many in Hollywood said it could harm creatives in the film and TV business.
+Skydance's announcement noted Cameron's commitment to using innovative tools in his films, such as advances in stereoscopic 3D technology used in "Avatar." It also pointed to Lightstorm's current work to develop artificial intelligence tools for production and visual effects.
+"[Ellison] and I share a vision of using technology to serve actors and artists, and preserve their centrality in the filmmaking process, while resourcing rising film-makers to expand the scope of their vision. I've never feared change, but always embraced it, and believe the future is full of promise if you take it head on," Cameron said.
+Under Ellison and co-CEO Ynon Kreiz, Skydance has committed to releasing at least 30 films into theaters annually in 2027 and 2028 and at least 32 films annually in 2029, 2030 and 2031.
+Shares of Skydance were up about 8% Thursday, having gained prior to the Cameron announcement.
+
+</details>
+
+
+---
+
+## Why Gen Z is choosing screen-free gifts this holiday season
+
+来源：CNBC
+
+链接：https://www.cnbc.com/2026/12/10/gen-z-screen-free-gifts-holiday.html
+
+正文长度：7777
+
+摘要：Nearly 80% of Gen Z consumers say they are drawn to nostalgic, screen-free gifts, according to PwC's Holiday Outlook survey.
+
+<details>
+<summary><b>👉 点击展开 / 收起正文</b></summary>
+
+> Though Gen Z grew up surrounded by the latest innovative gadgets, the young cohort is prioritizing a thing of the past this holiday season: analog gifts.
+Knitting, board games and puzzles are among the most popular products for all gift givers this year, with the young cohort leading the charge by putting a premium on cutting down their time on electronic devices. Seventy-eight percent of Gen Z consumers, or those ages 15 to 29 years old, say they are drawn to nostalgic, screen-free gifts, according to PwC's Holiday Outlook report.
+"We're at an inflection point in the market, where the more digitally connected our lives become, the more we crave ways to disconnect," Ali Furman, PwC's U.S. consumer markets industry leader, told CNBC. "Gen Z is really leading this consumer behavioral shift."
+And though Gen Z has the least amount of disposable income of any adult generation, the group still influences what products are popular, according to Furman.
+"Because of how much time they spend online, they're super influential to all other generations with purchasing power," she said. "So their clicks and their scrolls and their engagement with online content are the reason why things go viral, and therefore they're influencing everyone else."
+Gen Z's share of spending will only increase as the cohort ages and their incomes grow, meaning the analog trend could gain even more traction in future years.
+"This is a structural shift that's here to stay, and we're going to keep seeing the evolution of new and creative ways to have in-person experiences and connections," Furman said.
+Time offline as a luxury
+In October, 50 Fordham University alumni gathered on the Upper East Side of New York City to needlepoint together. "Stitch Night" was the Fordham Young Alumni Committee's latest event meant to promote social gatherings around shared hobbies.
+Committee co-Chair Caroline Rossi McCluskey, who helped organize the gathering, told CNBC that the event was a success, even generating a waitlist.
+"For those of us who have grown up with technology and who have never really known life without it, we're entering this period where being offline has become almost a luxury," she said.
+The committee has also hosted a run club and a book club in New York this fall. Besides providing an opportunity to unplug, screen-free activities give people an opportunity to connect, she said.
+Rossi McCluskey plans to incorporate needlepoint into her own holiday season, even crafting her own ornaments to gift to friends.
+"From both a giving and receiving perspective, I have a feeling needlepoint will be a huge part of my Christmas season," she said.
+Needlepoint, reading and running are not the only activities that young people are gathering around.
+Felipe Williams, a sophomore chemical engineering major at the University of South Carolina, co-founded the college's Lego Builders Club. The group has more than 260 members and has created a sense of community on campus, he told CNBC.
+Williams noted that time away from screens and stressful, online activities such as homework and job applications is much needed.
+"At the end of the day, I don't want to get home and spend more time on a screen," he said. "I need something physical to look at and stimulate my brain with."
+Williams said the group's love for Legos has shaped their gift-giving plans, with the club buying and donating about $1,000 worth of Legos to its local children's hospital this holiday season.
+The companies benefiting
+Some retailers are feeling the windfall from increased spending on recreational, nontech activities.
+Revenue for Lego, for example, grew 21% for the first half of 2026, to 41.9 billion Danish kroner, or about $6.54 billion.
+The company's growth coincides with its expansion of more-advanced offerings for adults, which include building block sets for Van Gogh paintings, flower bouquets, Formula 1 race cars and collectibles. The company even includes a classification of "ages 18+" for some of its Lego sets to reflect the level of difficulty.
+Trading card games have also gained more traction with adults. Magic: The Gathering generated more than $600 million in quarterly revenue for Hasbro in the quarter ended Sept. 27, up 34% year over year.
+"Trading cards over the last year have emerged as the No. 1 category in toys and games," Hasbro CEO Chris Cocks said in the company's latest earnings call. "We see that as a generational structural shift."
+Target has also benefited from the boom, with sales of "Fun 101" products that encompass toys, collectibles, sports gear and tech gadgets growing 27% in the third quarter, which ended Oct. 31, according to the retailer's latest earnings call.
+Chief Financial Officer James Lee said on the earnings call that the growth was fueled in part by trading cards.
+"As we work to create a pop culture destination, we're focused on identifying trends early and making strategic bets as we've done with trading cards," he said.
+In addition to analog consumer goods, revenue for experiences, including professional sports games, concerts and entertainment, is up nearly 2% from January through October, according to PwC's Furman.
+The summer movie box office broke a new record, with $4.76 billion in domestic ticket sales. Demand for in-person viewing for summer hits such as "The Odyssey" and "Spider-Man: Brand New Day" fueled record-breaking quarters for AMC Theaters, Cinemark and Imax.
+Live Nation Entertainment reported that ticket sales for live events for 2026 were up 13% year over year, with 170 million tickets sold through October.
+"In a world of endless screens and AI-generated everything, the one thing that can't be replicated is being there," the ticketing company's President and CEO Michael Rapino wrote in its latest earnings release.
+How technology feeds consumer demands
+Though young consumers may want to avoid gifting tech products this year, technology is still influencing the ways they shop.
+Both social media and artificial intelligence have emerged as major channels for young people to discover products.
+Forty-five percent of Gen Z respondents plan to use AI in their holiday shopping, according to an update to PwC's holiday outlook. Most are using the tech to compare, research or find brands and products. Eighty-seven percent of Gen Zers who use AI to shop say they are getting influenced to try new brands on everyday purchases, according to Furman.
+"AI has not yet become the checkout counter that we all anticipate one day it will become," Furman said. "It's more like your helpful friend at the mall."
+Even malls, a quintessential in-person experience, are not immune to the influence of digital technology.
+Though Gen Z's share of foot traffic is up about 57% across malls in the United States, sales within stores have not increased at a comparable rate, according to Furman.
+This is partially due, she said, to younger consumers using in-person stores as a place to socialize and broadcast their experiences online.
+"What they're doing in the stores is they're snapping selfies in the dressing room and they're posting it online. They're filming their hauls and they're posting it online," she explained.
+"What is so fascinating about this mall comeback is another example of how the digital and the physical are feeding each other," Furman said.
+Furman said companies must factor the combination of customers' use of technology and desire for in-person connection into their consumer strategy.
+"It's a time for companies to really step back and think about where technology can add to efficiency and convenience and a frictionless experience," she said. "But also where does human connection make you want to make something memorable? Make you want to leave your house? Make an experience better?"
+
+</details>
+
+
+---
+
+## Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai
+
+来源：CNBC
+
+链接：https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html
+
+正文长度：3232
+
+摘要：Maserati is planning a new Levante SUV for 2028 and a Quattroporte-inspired crossover for 2030.
+
+<details>
+<summary><b>👉 点击展开 / 收起正文</b></summary>
+
+> Stellantis announced a turnaround plan Thursday for its embattled Maserati luxury brand that leans on Chinese partnerships, new products and other unique investments such as a "Maserati Island" in Dubai.
+The automaker on Thursday disclosed "long-term industrial and technological" collaborations with Chinese automaker JAC and Chinese technology firms HIMA and Yinwang, both affiliates of Huawei.
+Maserati said the partnerships, details of which were not disclosed, will allow the company to cut planned investments by 50%, lower production costs by 20% and more quickly inject new technologies into the Italian carmaker.
+"JAC will contribute its [electric vehicle] development and manufacturing expertise in China, while Yinwang is expected to provide intelligent vehicle components, and HIMA to bring capabilities in software, intelligent vehicle technologies, automotive retail and customer experience," the company said in a release Thursday.
+Maserati executives also downplayed prior reports about the potential that the brand could be spun off or sold by Stellantis, saying the plan detailed Thursday is its future roadmap.
+The company Thursday also announced an executive shakeup and said Enrico Galliera, who led marketing and commercial operations for Ferrari, would be its new CEO, effective Jan. 1. He succeeds Santo Ficili, who will continue to lead Stellantis' Alfa Romeo brand.
+Maserati has struggled under Stellantis, which was formed in 2021 through the merger of Fiat Chrysler and French automaker Groupe PSA. Maserati's sales have plummeted from a peak of roughly 51,500 vehicles in 2017 to less than 8,000 last year.
+Shares of Stellantis were down slightly during premarket trading after closing near a record-low of $3.27 a share Wednesday.
+The tie-ups come amid geopolitical tensions between China and the U.S., which is a crucial market for Maserati, and as Chinese automakers rapidly expand outside of their home market.
+Stellantis said outside of mainland China, Maserati will continue to "lead the definition of key vehicle attributes, from concept and design to performance, driving dynamics, validation, quality and customer experience."
+In China, the company will lean on its partners for all-electric vehicles and range-extended EVs, with Maserati leading design and chassis dynamics tuning.
+The first new vehicle under the turnaround plan is expected in 2028, with a new Levante SUV. A new crossover model inspired by Maserati's 1963 Quattroporte sedan will follow in 2030, "significantly broadening" its market coverage, the company said.
+The automaker on Thursday revealed a "Tridente" concept car to showcase the brand's future design vision.
+Maserati also plans to put more emphasis on customization for its most lucrative vehicles, which has been a successful route for fellow Italian automaker Ferrari.
+Not all of Maserati's new projects will be vehicles. The company on Thursday said it has plans for 10 "branded residences," including a "Maserati Island" in Dubai that was announced last month through a partnership with ultra-luxury real estate brand Samana Collecta.
+The company said its other expected projects will range from "America to Asia and the Middle East" over the next three years.
+
+</details>
 
 
 ---
@@ -104,290 +263,132 @@ It also follows a contentious Senate committee hearing where Nvidia CEO Jensen H
 
 ---
 
-## Federal hemp ban puts THC drinks, brewers and farmers in limbo
-
-来源：CNBC
-
-链接：https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html
-
-正文长度：5198
-
-摘要：If federal restrictions on hemp-based THC products take effect, it could have broad ripple effects for an industry that has grown rapidly.
-
-<details>
-<summary><b>👉 点击展开 / 收起正文</b></summary>
-
-> Hemp growers are weighing how much to plant next spring, and shoppers are stocking up on THC products that could disappear from shelves as a federal restriction set to take effect Friday threatens a market that grew rapidly in recent years after Congress legalized hemp-based THC products.
-A loophole in the 2018 farm bill has allowed the sale of hemp-derived items like gummies and beverages that contain elevated levels of THC, sparking a new industry outside of state-licensed marijuana dispensaries. Unless lawmakers intervene, a federal restriction taking effect Friday will limit finished hemp-based products to 0.4 milligrams per container of THC and other compounds with similar effects, counted together. THC is the compound in cannabis that produces a high.
-That means a single 10 mg gummy derived from hemp, which is legal to sell in many parts of the U.S., would contain 25 times the legal amount.
-Products over that limit would no longer qualify as hemp under federal law, putting at risk sales of those items and the livelihoods of farmers who grow the crops. Most standard THC gummies and drinks contain 2.5 mg to 10 mg of THC per serving, with 5 mg to 10 mg being the most common standard in regulated markets.
-The stopgap funding bill House appropriators released Tuesday would leave the ban in place.
-Ryan Eakes, who grows hemp at Typhoon Farma in Colorado, said a couple of farms he knows in the Pacific Northwest could cut their acreage from about 300 acres to 20 next spring.
-"Consumer demand has not gone away," Eakes told CNBC. "If this bill goes into effect, it is going to strip the consumer's ability to purchase the products that they've relied on for years."
-Eakes sells his crop to processors. He said he had contracts for every acre he grew this year, helped by customers targeting overseas markets. But the changes coming in the U.S. make his future uncertain.
-"The reality is you don't punish a potato farmer because they're going to take a potato and make it vodka," Eakes told CNBC.
-Shoppers stock up as distributors pull back
-The potential U.S. market for products containing hemp-derived compounds, including THC and CBD, reached an estimated $38.7 billion this year, up 36% from 2023, according to a survey-based report from Whitney Economics. That expansion has led to the success of a range of new companies that are now at a crossroads.
-Cann makes alcohol-free drinks infused with hemp-derived THC. Its signature beverages contain 2 milligrams of THC per can, or five times the limit set to take effect Friday.
-Cann co-founder and CEO Jake Bullock said distributors began cutting orders in July and are now placing almost none. Some stores have struggled to restock in recent weeks as shoppers buy up what's still on shelves, he said.
-"Forecasting has been really challenging," said Bullock.
-He added, "How do you forecast for a scenario where all of your products become illegal?"
-Cann also sells directly to consumers online, where Bullock said the company recorded its strongest month ever in November as the ban approached.
-The company has introduced a THC-free drink that it can keep selling if the restriction takes effect.
-Some craft brewers have also added hemp beverages to their menus over the years as beer demand has softened. U.S. sales volumes for beer, flavored malt beverage and cider continue to decline, down 3.7% from a year earlier in the two weeks ending Nov. 14, according to the latest Nielsen data. In a separate measure, NielsenIQ tracked $262 million in retail sales of THC drinks across select markets and retailers in the 52 weeks ending July 11, up 70% from a year earlier.
-The shift in demand has changed strategies for some in the beverage industry. For example, at Minneapolis-based Indeed Brewing, THC drinks now account for 20% to 25% of the brewery's business.
-And it wasn't just some consumers buying more hemp-based beverages ahead of the deadline. In North Carolina, Kate's Cocktail Lounge told CNBC it stocked up on THC drinks in preparation for the ban.
-A split over what comes next
-On Friday, Sen. Rand Paul and Rep. James Comer, both Kentucky Republicans, asked President Donald Trump to back a one-year delay in the hemp law changes while Congress works on regulations. Their state is among the top hemp producers in the country.
-Other Republicans, including Sens. Ted Budd of North Carolina and Pete Ricketts of Nebraska, have pressed to let the restriction take effect, citing concerns about children's access to the THC products.
-Sens. Amy Klobuchar, D-Minn., and Tim Sheehy, R-Mont., meanwhile, have proposed setting a minimum purchase age of 21 and allowing up to 10 mg of THC and similar compounds combined in a single-serving drink.
-From retailer to farmer, the divergence in opinions on how Congress wants to regulate the industry has only made it more difficult to plan.
-Eakes, the Colorado hemp farmer, said his customers have indicated they'd likely contract for the same acreage next year if nothing changes. If Congress passes legislation the clients see as favorable, they could contract for up to four times the acreage, he said.
-"If we see positive legislative change, the sky's the limit," he said.
-
-</details>
-
-
----
-
-## PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround
-
-来源：CNBC
-
-链接：https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html
-
-正文长度：2332
-
-摘要：PepsiCo is shaking up its U.S. leadership team and reversing plans to integrate the North American supply chains of its food and beverage units.
-
-<details>
-<summary><b>👉 点击展开 / 收起正文</b></summary>
-
-> PepsiCo is shaking up its U.S. leadership and backpedaling on plans to integrate the supply chains of its food and beverage units, according to an internal letter viewed by CNBC.
-The company has tapped new leaders for both its U.S. foods and beverage businesses and a new U.S. chief commercial officer, according to a memo to North American employees from Ram Krishnan, CEO of PepsiCo North America.
-The food and beverage company has struggled in recent quarters in its home market, hurt by budget-conscious shoppers who have been buying fewer Cheetos and cans of its namesake soda. In the third quarter, Pepsi cut its full-year earnings outlook as its North American turnaround takes longer than expected.
-Last year, Pepsi began piloting physically combining parts of its food and beverage supply chain in North America as a way to cut costs and improve efficiency. The company found that tests in Texas resulted in some benefits, like reduced trucks and miles, but it also added complexity.
-"... Given the time and resources required to unlock the benefits, we have decided to redirect resources and organization capacity to areas that drive greater and faster growth, as well as long-term value," Krishnan wrote in the letter.
-For years, Pepsi has resisted investors' calls to break itself up, dividing its food and beverage businesses. But the company has also been reluctant to integrate the two units' supply chains, keeping its snacks and drinks in separate warehouses and shipping them to retailers in different trucks.
-Michael Del Pozzo, who currently serves as the head of the company's U.S. beverage business, will shift to become president of PepsiCo's U.S. foods unit. Bryan Santee, the company's North American chief commercial officer, will step in as president of the company's pressured U.S. beverages division. And Kyle Faulconer, chief executive of PepsiCo's Australia, New Zealand and IndoChina Foods, will become the company's U.S. chief commercial officer.
-Rachel Ferdinando, CEO of the company's U.S. foods business, will retire. She will step into an advisory role on Jan. 1 before leaving the company entirely at the end of June.
-In November, the company said it would eliminate about 1,000 jobs in North America as part of a plan to streamline operations.
-Shares of Pepsi have fallen 6% over the last year.
-
-</details>
-
-
----
-
-## CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11
-
-来源：CNBC
-
-链接：https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html
-
-正文长度：4202
-
-摘要：CNBC's revamped offerings will give users access to on-air and digital reporting as well as AI-powered tools, including stock recommendations and a chatbot.
-
-<details>
-<summary><b>👉 点击展开 / 收起正文</b></summary>
-
-> CNBC is announcing Wednesday it will launch two digital subscription tiers on Jan. 11 as the company seeks to diversify beyond traditional cable television and become the "one-stop shop" for retail investors.
-The revamped digital offerings will bring together original reporting and news analysis with stock recommendations, portfolio tools and an artificial intelligence-powered chatbot, the Versant-owned news network said.
-A standard subscription will cost $14.99 per month, or $149.99 per year, and provide users with access to CNBC's global livestream — complete with playback options, real-time chapters and transcripts of on-air coverage — in addition to articles, newsletters and live Q&As with CNBC reporters.
-A CNBC Alpha subscription, which costs $34.99 per month, or $299.99 annually, will also include customizable investment tools powered by AI.
-The standard subscription caters to the "informed investor," while the Alpha subscription aims to capture the "active investor," according to CNBC President KC Sullivan.
-Sullivan said the services will provide support to "folks that want to get smarter about making retail investments, do these retail trades, or make decisions on what their investment portfolio looks like."
-The standard subscription will replace the existing CNBC+ subscription option, with CNBC Alpha set to replace CNBC Pro. Eligible current subscribers will be automatically rolled into the corresponding subscription tier.
-Launching CNBC IQ
-The launch follows similar direct-to-consumer packages from news outlets including CNN, NBC News and Fox News.
-However, CNBC's Sullivan said the organization is working to "push the needle" by combining access to original reporting — whether on-air or digital — with interactive investment tools.
-Part of that comes through the introduction of artificial intelligence.
-Versant acquired StockStory, a quantitative AI-powered research platform, in April. The companies have collaborated to create CNBC IQ, a suite of AI-powered research tools that incorporate CNBC reporting, market data from LSEG, analysis from StockStory and information from other reliable sources.
-CNBC IQ will be available only to Alpha subscribers and includes a chatbot that can respond to subscribers' questions about the market or breaking news.
-"AI is a huge unlock for us," Sullivan said. "And that wasn't there three or five years ago."
-Alpha members will also have access to stock picks and analysis from CNBC staff and contributors as well as Quant Picks powered by StockStory. And the higher tier will provide subscribers with a customizable dashboard that may include earnings call transcripts and updates on their personalized stock portfolios.
-Though the initial rollout will cater to individual investors, Sullivan teased the possibility of business partnerships, saying "enterprise is going to be a fast follow."
-Beyond cable TV
-CNBC's investment in digital comes as its parent company looks to engage with viewers outside of traditional television.
-Versant's pay-TV business made up more than 80% of its revenue in 2025, but Versant CEO Mark Lazarus has said the company aims to grow the share of non-pay-TV revenue to closer to 50%.
-Versant completed its spinoff from Comcast in January. The company houses a handful of brands across cable and digital properties, including MS NOW, USA Network, E!, Rotten Tomatoes and Fandango.
-Sullivan said the split from Comcast gave CNBC the power to "move nimbly."
-"What we're getting from Versant is the time, money, energy, focus to be able to really drive the brand forward and unlock things," he said.
-Sister network MS NOW began offering its own direct-to-consumer product in September. The MS NOW Membership offers daily Q&As, personalized news feeds and online discussion forums. In addition, the service provides subscribers access to MS NOW's television livestream and exclusive articles.
-Sullivan said the foundation for CNBC's new subscription product is its long-held brand reputation.
-"What I love about it is that it leans on our strengths: trust, access, the personalities that we have," he said. "Nobody can match us on that."
-Disclosure: CNBC and MS NOW are divisions of Versant Media.
-
-</details>
-
-
----
-
-## Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies
-
-来源：CNBC
-
-链接：https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html
-
-正文长度：4041
-
-摘要：Ahead of its "Autonomy & AI Day" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028
-
-<details>
-<summary><b>👉 点击展开 / 收起正文</b></summary>
-
-> Rivian Automotive announced plans Wednesday to roll out new hands-free driving technologies and said it's working with Anthropic to add Claude artificial intelligence into its electric vehicles.
-Rivian expects to release its "point-to-point" advanced driver-assistance system to select vehicle owners beginning next week. That will be followed by a broader rollout to its R2 and second-generation R1 SUVs through over-the-air updates by mid-2027.
-The integration of Claude artificial intelligence into Rivian's AI assistant also is expected to occur next year, but the company did not disclose a specific timeframe. Rivian said the integration will "expand drivers' ability to interact with Claude to get help with work, and complete everyday tasks by voice."
-Rivian made the announcements Wednesday during an "Autonomy & AI Day" event in California. It also released updates on its next-generation software, confirmed mass production of its custom semiconductor chips and said it's initiating a partnership with Starbucks for in-vehicle voice ordering.
-Wall Street analysts expect the broad rollout of Rivian's point-to-point system and ramp-up of its R2 midsize vehicles that launched earlier this year will be the next potential catalysts for the stock.
-"It's just becoming very, very clear that autonomy is just very synonymous with EVs in the U.S. specifically, given some of the competitive dynamics," Morgan Stanley analyst Andrew Percoco told CNBC ahead of the event. "We think that will be a big potential demand driver for the R2."
-Rivian stock was trading higher during premarket trading but fell during the event. It closed Wednesday at $10.81 a share, down 8.7%. The company's stock is off by about 45% this year.
-Point-to-point
-The new point-to-point driving will be part of the electric vehicle maker's Autonomy+ package for a one-time payment of $2,500 or $49.99 a month. The system is included on the launch edition of the roughly $58,000 Rivian R2 Performance SUV.
-The technology is expected to greatly increase the vehicle's capabilities to operate itself, with a human driver monitoring the system, according to Rivian.
-The company said the system enables vehicles to accelerate, steer, and handle stoplights and intersections while navigating to a given destination.
-The capability for the vehicle to handle stoplights and intersections is new for Rivian EVs. It's done through a system of advanced software, cameras and radar that allows the vehicles to better "see" and understand their surroundings to potentially drive from one location, or point, to another without much, if any, driver interaction.
-"You tell the vehicle to go, and it does everything," Rivian CEO RJ Scaringe told CNBC's Phil LeBeau during an interview. "It drives through traffic, stop signs, deals with cyclists. Anything that comes up, it's completely operating the vehicle."
-Catching Tesla, robotaxi
-Tesla is currently the only company to offer such an advanced point-to-point system to customers. Others, such as General Motors and Ford Motor, have expanded such technologies, but their systems largely operate on highways and cannot handle traffic signs or signals.
-Scaringe told CNBC last month that Rivian plans to not only catch up to Tesla's "FSD (Supervised)" driver-assistance system, which exclusively uses cameras, but exceed it as Rivian uses multiple sensor types. Scaringe believes such technologies will become a key sales driver for the company.
-Ahead of the Wednesday event, the company also showed the design for a driverless ride-hailing vehicle that it expects to deploy with Uber in 2028.
-The "D2" SUV is based on the company's R2 model but has extra features designed for an autonomous ride-hailing experience, such as additional exterior screens and front and rear lightbars that glow different colors.
-Rivian said the vehicle is the second milestone in its autonomous vehicle partnership with Uber, unlocking further investment from the ride-hailing company under an up to $1.25 billion deal that was announced in March.
-
-</details>
-
-
----
-
-## Serbia’s interim president rejects ‘cult of impersonality’ charge - Financial Times
+## Nscale board considers selling off flagship West Virginia site - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQUUlTYXdEa0JfZGdsd0FQV25uR2UtdXROTk44VE5YOHdmeG53OWVEeFFMbWtIczZGWGtwSmFGbnVmQmVVNlNSSjFBbEhjYkNxQmZPcjlaTWhNeW5WVFRBNjZpcFJjMXk1el9hSlZlUWI3aDQ4RUkyaGo2cVU2RG5RWTY3Qlc?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQNlRCdkxaN19JMFlBSjU0bFFOajBRUU9RNlhlMVNLd2dDZ0lUSWNQOE05Rkg4VUhGVUdNcHVhckNyUGM4bkZSTVNiYURuNXNyMmpuMDVmZzJWVm5SUXdsMDZnZ0swakVJd0c0YWt2UnlXc05WVG80aFFmbWZEaEI5Y3U5Vjk?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQUUlTYXdEa0JfZGdsd0FQV25uR2UtdXROTk44VE5YOHdmeG53OWVEeFFMbWtIczZGWGtwSmFGbnVmQmVVNlNSSjFBbEhjYkNxQmZPcjlaTWhNeW5WVFRBNjZpcFJjMXk1el9hSlZlUWI3aDQ4RUkyaGo2cVU2RG5RWTY3Qlc?oc=5" target="_blank">Serbia’s interim president rejects ‘cult of impersonality’ charge</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQNlRCdkxaN19JMFlBSjU0bFFOajBRUU9RNlhlMVNLd2dDZ0lUSWNQOE05Rkg4VUhGVUdNcHVhckNyUGM4bkZSTVNiYURuNXNyMmpuMDVmZzJWVm5SUXdsMDZnZ0swakVJd0c0YWt2UnlXc05WVG80aFFmbWZEaEI5Y3U5Vjk?oc=5" target="_blank">Nscale board considers selling off flagship West Virginia site</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Japan protests to Lutnick as row over $550bn funding escalates - Financial Times
+## Nvidia proposes renting its chips to foreign customers to limit smuggling - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQanRFOXlwRWhCUE4zazZ4X0JBZk5QUS1ucXVXeVpONkM5YVlESE5aekVMT25wOGxOT3ZPdkpFLVRUOC1lLVhXVHZ3bm1RT0pvMzRBYWkzVTZGT2d2MFpHS21mRWFHTjlLRVJkR3d6WXRlR1hYZWU4NnVCd0JFRXgtYW1Sc0U?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPazItQnRQSkI2S0pfaGw3bnI1ZnJfdkdZV2UzN1ZhV0NHSXBkek5UTnNNQXRxdmFZdEpEeVlJY2g4cUJZOEltOS0wZ3B4X1BhOW9BeXI2SUw2YzV1cWNtWDFnZllxNjA4Smg3b3NKemN6M1U3MGs1ejR4eFUzdkJhdkNaelY?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQanRFOXlwRWhCUE4zazZ4X0JBZk5QUS1ucXVXeVpONkM5YVlESE5aekVMT25wOGxOT3ZPdkpFLVRUOC1lLVhXVHZ3bm1RT0pvMzRBYWkzVTZGT2d2MFpHS21mRWFHTjlLRVJkR3d6WXRlR1hYZWU4NnVCd0JFRXgtYW1Sc0U?oc=5" target="_blank">Japan protests to Lutnick as row over $550bn funding escalates</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPazItQnRQSkI2S0pfaGw3bnI1ZnJfdkdZV2UzN1ZhV0NHSXBkek5UTnNNQXRxdmFZdEpEeVlJY2g4cUJZOEltOS0wZ3B4X1BhOW9BeXI2SUw2YzV1cWNtWDFnZllxNjA4Smg3b3NKemN6M1U3MGs1ejR4eFUzdkJhdkNaelY?oc=5" target="_blank">Nvidia proposes renting its chips to foreign customers to limit smuggling</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Hargreaves Lansdown client data obtained in cyber attack - Financial Times
+## Nestlé hit by cyber attack - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQSU9fRVRPUFR5ZEJRNWhLRnZHM3ZyZGZoQ3BCbU1JLWNnR3YtTEtCeTBINHZKZ1g0S2pCYnBVNDhTc2VXTENEaWpWMmY5WjBLZVB6N0NuMDl6SE9FLWRtdjFVcWRZcVNwWmJMeWpOQ0I1TEFMazJINHZSbm93cVRwU2J6dlk?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1NVaWVsVHhMdVpGV0h1aUNET1JIVmhIQUF4UHRpd0NaSjFMdVcyOEFFZnNEclplMnRXcHhzYmc0eENIRmZzRVNnQTlDRFVCRDBRTnZlU2dWY1VfXzg4QndFZFI3czNwdXF0WlllcVE4RksxWmVFaDFxand3a1BMSUVfVXg?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQSU9fRVRPUFR5ZEJRNWhLRnZHM3ZyZGZoQ3BCbU1JLWNnR3YtTEtCeTBINHZKZ1g0S2pCYnBVNDhTc2VXTENEaWpWMmY5WjBLZVB6N0NuMDl6SE9FLWRtdjFVcWRZcVNwWmJMeWpOQ0I1TEFMazJINHZSbm93cVRwU2J6dlk?oc=5" target="_blank">Hargreaves Lansdown client data obtained in cyber attack</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1NVaWVsVHhMdVpGV0h1aUNET1JIVmhIQUF4UHRpd0NaSjFMdVcyOEFFZnNEclplMnRXcHhzYmc0eENIRmZzRVNnQTlDRFVCRDBRTnZlU2dWY1VfXzg4QndFZFI3czNwdXF0WlllcVE4RksxWmVFaDFxand3a1BMSUVfVXg?oc=5" target="_blank">Nestlé hit by cyber attack</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Investors bet on higher interest rates into 2029 - Financial Times
+## The Kremlin is running out of options - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPMTFiMkdMcVdiNFh1R0RLNzR3ZFpxMXFwVGVnT3FOd3d6d2QyNEh5d0duUFZhM2hnZXE3YTZvWGREOXZBdXBEa1NlbUw1T3pTN2hpdm1hM2ItUXRmTm1adEVKSUhNUjNRelEtSGZncjJsMDJiYWpXWU1ITWw4YjhHRkw3TEg?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMicEFVX3lxTE0zcDZYYVBqMmx3bUdPdjB5ZEdyQ2g2MFB2bzR5UENGcTgyamZ0VmFZcVhCcmhlUllpbG8tMUZVRFRmc1gwLS01TTlFOE4yTDNCZW0tR2JISXh4d05BdmlzYXNmOUZnVVBjbVJNYnl0U0U?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPMTFiMkdMcVdiNFh1R0RLNzR3ZFpxMXFwVGVnT3FOd3d6d2QyNEh5d0duUFZhM2hnZXE3YTZvWGREOXZBdXBEa1NlbUw1T3pTN2hpdm1hM2ItUXRmTm1adEVKSUhNUjNRelEtSGZncjJsMDJiYWpXWU1ITWw4YjhHRkw3TEg?oc=5" target="_blank">Investors bet on higher interest rates into 2029</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE0zcDZYYVBqMmx3bUdPdjB5ZEdyQ2g2MFB2bzR5UENGcTgyamZ0VmFZcVhCcmhlUllpbG8tMUZVRFRmc1gwLS01TTlFOE4yTDNCZW0tR2JISXh4d05BdmlzYXNmOUZnVVBjbVJNYnl0U0U?oc=5" target="_blank">The Kremlin is running out of options</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Nvidia says it was subpoenaed over Megaspeed in delayed financial filing - Financial Times
+## Asian markets tumble on fears of further US rate rises - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQN2VrM3FRQ29LNHRSWENVMDVBNk84QXNWd0czaTRBeEN3QUkxU1ByRFBCOGNwVnpPblZJcGNDVnZ6dnVkNVhOYzBtWGpJSnV3WVp6dlpTS3ZVR0lQa25vYWlMV25PQjZkZjk2ZUlZblRfLUJaY1RxcnY1Z2VvSUFfcEt5dGE?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNNC1jOEs5cTd2M3dlcjFpZWJkOGRYaENTOHhRdDgxb1F5TmFaYnJvRWE3UVMzOEpDQUtuR296dzJWRWI0MktVQ0wtSzdFRjJReC1zZFBTbXltNndkQUVLM0VLcjRTZGxaMXR3WXE5UXdnSFoyaGZFZ3VZM1NTa0VWT2d4YTY?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQN2VrM3FRQ29LNHRSWENVMDVBNk84QXNWd0czaTRBeEN3QUkxU1ByRFBCOGNwVnpPblZJcGNDVnZ6dnVkNVhOYzBtWGpJSnV3WVp6dlpTS3ZVR0lQa25vYWlMV25PQjZkZjk2ZUlZblRfLUJaY1RxcnY1Z2VvSUFfcEt5dGE?oc=5" target="_blank">Nvidia says it was subpoenaed over Megaspeed in delayed financial filing</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNNC1jOEs5cTd2M3dlcjFpZWJkOGRYaENTOHhRdDgxb1F5TmFaYnJvRWE3UVMzOEpDQUtuR296dzJWRWI0MktVQ0wtSzdFRjJReC1zZFBTbXltNndkQUVLM0VLcjRTZGxaMXR3WXE5UXdnSFoyaGZFZ3VZM1NTa0VWT2d4YTY?oc=5" target="_blank">Asian markets tumble on fears of further US rate rises</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## US Senate fails to advance its own government funding bill to avert a shutdown - Reuters
+## Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMitgFBVV95cUxOaWdkaWJzaktUb0tCM1VsOEw1N2Ffc2wxclBHcDg4MEFvR0YweUgwUXVweldTa1RYRThCX01vdERjMTYyTF8yaS1mcEtSQld3bnIzZnl1d20wMlRmWkY1UUZEYXZyWHA5cFQ2YlpZMTdUc1lkNl9FTURqd2ZEbjVhTjFEcXNERVZISTRPbVJha3d1YmRzeFdnSWIwTlVjeWtMVTBBdjBwbXdpSllTLUoyS3JDclFjZw?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOaWdkaWJzaktUb0tCM1VsOEw1N2Ffc2wxclBHcDg4MEFvR0YweUgwUXVweldTa1RYRThCX01vdERjMTYyTF8yaS1mcEtSQld3bnIzZnl1d20wMlRmWkY1UUZEYXZyWHA5cFQ2YlpZMTdUc1lkNl9FTURqd2ZEbjVhTjFEcXNERVZISTRPbVJha3d1YmRzeFdnSWIwTlVjeWtMVTBBdjBwbXdpSllTLUoyS3JDclFjZw?oc=5" target="_blank">US Senate fails to advance its own government funding bill to avert a shutdown</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5" target="_blank">Oil falls after US House vote to curb Iran war, Netanyahu ouster</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Huang to lead Nvidia for nominal $1 salary, loses $189 million in unvested equity - Reuters
+## Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiigFBVV95cUxNRU1tVEpPUXRJdUV1NU1kc1d5WWN6dlozYUdXcnNxblJ5X2ozLTJ3R0xmbXJoWHdnWWJVNGVVR1gyNUtqQ01wWmhTd043Q2kwU3VFb3loa3dSYVUyVVphaW40WnpWRDQ3QmVjc3JOWGlxakNBTXY4TGZiSnNYUHZZanJITGItTWJyZWc?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxNRU1tVEpPUXRJdUV1NU1kc1d5WWN6dlozYUdXcnNxblJ5X2ozLTJ3R0xmbXJoWHdnWWJVNGVVR1gyNUtqQ01wWmhTd043Q2kwU3VFb3loa3dSYVUyVVphaW40WnpWRDQ3QmVjc3JOWGlxakNBTXY4TGZiSnNYUHZZanJITGItTWJyZWc?oc=5" target="_blank">Huang to lead Nvidia for nominal $1 salary, loses $189 million in unvested equity</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5" target="_blank">Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## US House passes ban on government officials buying stocks - Reuters
+## Thai PM wins no-confidence vote in parliament - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT0UwWF9heGl3dG0wakY4NVotbUFqQk10V0JOMmRJZ3RwY1lLVEZfaEdrZUo2SVQwYXhJWnk1WUxBQm5hRTJuOGoyWUxxb2hjYmR6Zl9mUU5MY0g5Y2dNWTFWanZ6ZkNxWHBQcUdXU3dkYjVBdGhDLVladmlaSWt3aGE3MUpWQ19odW00WHV6THVWYzZJWXRjeU0wZUpMQkhDRjJnX3JPMGdkSjg?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMixgFBVV95cUxQaDBJRjB0N0Z4TWFSWXBPRUVaSnV0RzRBbUMtaWswbGpnQUJ1NzExbXR1VFloTkJKbVJxb3VQRXFncG5LUjZmZVNBZzRKazl5YmZWQlBDNHkwemU5M2UtQ0oyTVVHakxpb0tZc2VpdzVKY1BlRjlMeGowUDFHeFZibzFJUnZ1NHpYN1NXVjNSU1haY1c5aEhBeHE3UnNRQ2R6M2VoNzYtT1RnYlVCb1o2d3lRM01LRlFWMFZIMnVhSThZZEZ1NVE?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT0UwWF9heGl3dG0wakY4NVotbUFqQk10V0JOMmRJZ3RwY1lLVEZfaEdrZUo2SVQwYXhJWnk1WUxBQm5hRTJuOGoyWUxxb2hjYmR6Zl9mUU5MY0g5Y2dNWTFWanZ6ZkNxWHBQcUdXU3dkYjVBdGhDLVladmlaSWt3aGE3MUpWQ19odW00WHV6THVWYzZJWXRjeU0wZUpMQkhDRjJnX3JPMGdkSjg?oc=5" target="_blank">US House passes ban on government officials buying stocks</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxQaDBJRjB0N0Z4TWFSWXBPRUVaSnV0RzRBbUMtaWswbGpnQUJ1NzExbXR1VFloTkJKbVJxb3VQRXFncG5LUjZmZVNBZzRKazl5YmZWQlBDNHkwemU5M2UtQ0oyTVVHakxpb0tZc2VpdzVKY1BlRjlMeGowUDFHeFZibzFJUnZ1NHpYN1NXVjNSU1haY1c5aEhBeHE3UnNRQ2R6M2VoNzYtT1RnYlVCb1o2d3lRM01LRlFWMFZIMnVhSThZZEZ1NVE?oc=5" target="_blank">Thai PM wins no-confidence vote in parliament</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes - Reuters
+## Stocks dive on AI financing worries, lifting bonds and dollar - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5" target="_blank">Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5" target="_blank">Stocks dive on AI financing worries, lifting bonds and dollar</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Trump administration revokes American Bar Association's role accrediting law schools in escalating feud - Reuters
+## Texas power demand could triple over next 8 years on data center boom, grid operator says - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMitwFBVV95cUxQcjZESFpUSjVmRzFuZ1Y2UlJUZ2tDekdUZkpORWJheW14ZHpXWGxzVDZ4R19kd2xYRnltU2xGX2lWck50bTRkQi1UaVU5MHA1Vl9wQmFLOGw2ZEN6N1hEWnd4WWw0UEc5VXhTM0JBb0lxV1R5c3VHdWduRk5PRWZCdl81RXI2MGh3NGNRRk53cHdzX3ZDTDg1OVdpeDRPUVFxZmx4SlZ4VW5mN0RrRDduSGtFd0dlcDA?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMirAFBVV95cUxPaUsza3l1QUpEY0VCYnpDSXcyTzVGOTg1UmNsem5SXzhPUFdRenpGZUZiUlBQMGxUbGxVdDFWVEFmN3I4M0dDZ2pjNjk5T01idzlQaDVxcGw4MlNUREJsbURTTldGNlp6eWp5cUM0TEhNbjN0dUVYSUVUeUdJRTNCVUladGpZWTV0dFRyNVBKWkhtaUpOOTFJU3hsZmk2UWlPT2s2U2hxaGFXRkh6?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxQcjZESFpUSjVmRzFuZ1Y2UlJUZ2tDekdUZkpORWJheW14ZHpXWGxzVDZ4R19kd2xYRnltU2xGX2lWck50bTRkQi1UaVU5MHA1Vl9wQmFLOGw2ZEN6N1hEWnd4WWw0UEc5VXhTM0JBb0lxV1R5c3VHdWduRk5PRWZCdl81RXI2MGh3NGNRRk53cHdzX3ZDTDg1OVdpeDRPUVFxZmx4SlZ4VW5mN0RrRDduSGtFd0dlcDA?oc=5" target="_blank">Trump administration revokes American Bar Association's role accrediting law schools in escalating feud</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxPaUsza3l1QUpEY0VCYnpDSXcyTzVGOTg1UmNsem5SXzhPUFdRenpGZUZiUlBQMGxUbGxVdDFWVEFmN3I4M0dDZ2pjNjk5T01idzlQaDVxcGw4MlNUREJsbURTTldGNlp6eWp5cUM0TEhNbjN0dUVYSUVUeUdJRTNCVUladGpZWTV0dFRyNVBKWkhtaUpOOTFJU3hsZmk2UWlPT2s2U2hxaGFXRkh6?oc=5" target="_blank">Texas power demand could triple over next 8 years on data center boom, grid operator says</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
