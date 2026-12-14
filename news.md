@@ -1,68 +1,121 @@
 # 每日财经新闻
 
-更新时间：2026-12-13 04:09:42
+更新时间：2026-12-14 03:35:08
 
-## Trump Says Putin Will ‘Zoom’ Into G20, Sidelines Zelenskyy
+## Aluminum Falls for Fourth Day as Supply Outlook Tempers Squeeze
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-13/trump-says-putin-will-zoom-into-g20-sidelines-zelenskyy
+链接：https://www.bloomberg.com/news/articles/2026-12-14/aluminum-falls-for-fourth-day-as-supply-outlook-tempers-squeeze
 
 正文长度：0
 
-摘要：President Donald Trump said his Russian counterpart Vladimir Putin would take part virtually in the two-day Group of 20 summit, while Ukraine’s leader has been sidelined from the gathering.
+摘要：Aluminum fell for a fourth session as traders bet on increasing availability of the light metal to ease a squeeze in near-term supply.
 
 
 ---
 
-## China’s Xi Leaves for G20 Summit in US, CCTV Reports
+## Chinese Electric Vehicle Stocks Rise on Bets for More Subsidies
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-13/china-s-xi-leaves-for-g20-summit-in-us-cctv-reports
+链接：https://www.bloomberg.com/news/articles/2026-12-14/chinese-electric-vehicle-stocks-rise-on-bets-for-more-subsidies
 
 正文长度：0
 
-摘要：Chinese President Xi Jinping departed Beijing Sunday morning for the Group of 20 leaders’ summit in Miami at the invitation of US President Donald Trump, state broadcaster China Central Television reported.
+摘要：Chinese electric vehicle shares gained on speculation that trade-in subsidies will be extended into 2027. Great Wall Motor Co. led gains following news that it had received an overseas tax rebate.
 
 
 ---
 
-## India’s $814 Billion Comeback Faces a Test Beyond AI in 2027
+## Xi Arrives G20 in Miami Amid Low Expectations
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-13/india-s-814-billion-comeback-faces-a-test-beyond-ai-in-2027
+链接：https://www.bloomberg.com/news/videos/2026-12-14/xi-arrives-g20-in-miami-amid-low-expectations-video
 
 正文长度：0
 
-摘要：Indian stocks are close to salvaging a bruising year, keeping alive the prospect of a historic winning streak next year. But an enduring comeback faces several tests.
+摘要：Xi Jinping has arrived Miami for the G20 summit amid dampened expectations for major steps forward in the US-China trade relationship. While Trump has signaled an extension of the bilateral US-China trade truce, US trade representative Jamieson Greer has defended stricter controls on advanced semiconductor exports and remote artificial intelligence access to protect national security. Bloomberg’s Stephen Engle says the upcoming meetings are likely to focus more on relationship-building than formal agreements. (Source: Bloomberg)
 
 
 ---
 
-## Most Australian Homes Go Unsold at Auction for Fifth Week in Row
+## Latest Oil Market News and Analysis for Dec. 14
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-13/most-australian-homes-go-unsold-at-auction-for-fifth-week-in-row
+链接：https://www.bloomberg.com/news/articles/2026-12-13/latest-oil-market-news-and-analysis-for-dec-14
 
 正文长度：0
 
-摘要：Most Australian homes put up for auction went unsold for a fifth straight week as the country’s housing market heads toward its deepest downturn in at least 40 years.
+摘要：Oil edged higher after plunging on Friday as increasing concerns of looming oversupply outweighed attacks in the Strait of Hormuz.
 
 
 ---
 
-## AI Boom’s Biggest Leveraged ETF Bet Ends in Crash and Reckoning
+## Tech Stocks Lead Gains in Asia, Oil Edges Higher: Markets Wrap
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning
+链接：https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates
 
 正文长度：0
 
-摘要：Few investments captured the boom and bust of this year’s artificial intelligence trade like a leveraged product betting on South Korean chipmaker SK Hynix Inc. Its spectacular rise and collapse offer a cautionary tale about the perils of chasing outsize returns, and are now reshaping the rules for some of the market’s riskiest products.
+摘要：Asian equities rose as technology stocks rebounded from last week’s selloff, ahead of a flurry of central bank decisions and diplomatic meetings that could sway markets.
+
+
+---
+
+## AI is changing how shoppers find gifts this holiday season
+
+来源：CNBC
+
+链接：https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html
+
+正文长度：7363
+
+摘要：As more consumers shop using artificial intelligence, it's changing the way they're interacting with retailers and their products.
+
+<details>
+<summary><b>👉 点击展开 / 收起正文</b></summary>
+
+> As more consumers adopt artificial intelligence tools, that technology is changing how they interact with brands and discover products.
+They're increasingly using AI platforms for product research and personalized suggestions or even turning to retailers' proprietary AI chatbots.
+And the tools are taking hold quickly.
+Over the Black Friday and Cyber Monday holiday weekend, 1 in 5 consumers surveyed began their shopping process with some form of AI, according to data from Salesforce. The company also found that shoppers who used AI spent 27% more at checkout than those who didn't.
+Similarly, Adobe found that AI-driven traffic growth to retail sites accelerated 163% year over year on Thanksgiving Day, with 69% of consumers reporting they're less likely to return an item that they bought with assistance from AI.
+And Google said Nov. 30 that shoppers came to Gemini, its AI app, to determine if prices offered the best value over Black Friday and Cyber Monday. They also turned to the AI platform for gift ideas with more specific context alongside keywords.
+"People asked questions the way they actually talk," Courtney Rose, vice president of retail at Google, wrote in a blog post. "They described the vibe, personality or interests of their friends or family."
+It's a "wholesale shift" in how consumers discover products that retailers need to capitalize on, said Jon Copestake, global consumer senior analyst at EY Insights. From catering product descriptions to show up in AI search to launching their own chatbots, retailers are moving to keep up with the trend.
+But the changes in how consumers are searching for and buying products could be benefiting larger companies over smaller ones. Steven Bailey, EY's Americas retail consulting leader, said retailers with scale and capital will be able to win the search wars, though they may be hindered by having to work with older systems.
+That's where smaller or medium-sized brands could make gains, he said, as AI tends to reward clarity and explicit differentiation. Those businesses also have the opportunity to start as AI-native companies.
+"The brand that is the most machine readable is going to be the one that wins," Bailey said.
+Retailers lean into AI
+More than half of U.S. consumers have used AI in some capacity to help them shop, according to October data from NielsenIQ. As they begin to use more "holistic AI queries," that's forcing retailers to become more nimble to match that behavior, according to Jack O'Leary, NIQ's e-commerce thought leader.
+"As an industry, we have a long way to go to optimize for queries that might not even indicate the product category that we're selling in some cases," O'Leary said.
+Multiple major retailers have integrations with AI platforms, too. Walmart, Target, Best Buy and Ulta Beauty are among the retailers that have announced partnerships with platforms like OpenAI's ChatGPT, Gemini, Microsoft Copilot and more to make it easier for shoppers to find their products.
+Macy's is actively investing in improving its discoverability to show up at the top of searches, according to CEO Tony Spring. He told CNBC earlier this month that the retailer is going to "lean in and do more" to improve its product discovery outside of its website.
+"Our opportunity is to make sure that we are investing in discovery because it's going to help our core business, and it's going to help us to be more effective with the language learning models and showing up higher ranked as an option for consumers to shop," Spring told CNBC.
+Similarly, Gap CEO Richard Dickson told CNBC last month that the company aims to learn how customers are finding and shopping its brands, including through AI, and making its products "increasingly discoverable."
+Lowe's, which has its own chatbot called Mylow, saw 2 million conversations through its AI agent over Black Friday weekend, according to chief information and AI officer Seemantini Godbole.
+"I feel like they look at it as a gateway to Lowe's, and they want all answers, whether it's fulfillment, whether it's in stock, whether it's product knowledge, doing a project, store hours — we get all kinds of questions," Godbole told CNBC this week.
+Walmart said it's seen customers building bigger baskets with Sparky, its AI chatbot, and it's actively learning from customer responses to better curate its selection, CFO John David Rainey told CNBC last month.
+"Being able to have context and understand a conversation can tell us a lot more than just a few search words, so that helps us provide products to the customer that sometimes maybe they didn't even know they wanted," Rainey told CNBC last month.
+Retailers have also been divided on how much to incorporate certain AI tools. Amazon has blocked Meta's Muse AI personal agent from its site, saying that it violates the company's terms of service. On the other hand, Walmart rolled out a direct partnership with Muse, allowing users to hand over the purchasing reins to the AI agent.
+Breaking out of the algorithm
+Still, as AI platforms continue learning about what shoppers want, many of the most commonly used tools may essentially be "spitting out the same product," according to Divya Mathur, chief merchandising officer and fashion director at Revolve.
+And as more consumers begin their shopping journeys on AI chatbots, Mathur said it's also changing the way people are forming their searches, especially for apparel.
+"People used to search for, like, a red sleeveless dress or a black mini dress with feathers — we don't see that as much now," Mathur told CNBC. "Now we see more [searches] like what to wear in Aspen … so there's also this shift toward consumers leading with their social calendars."
+Because of those changing patterns, Mathur said Revolve has changed how it merchandises its website, with the expectation that fewer shoppers are scrolling products directly on its site.
+"Instead, when you go to our curations for dresses, you'll see vacation used to be one category – now, vacation is what to wear in Miami, what to wear on the mountains, what to wear in the city, because that's how broad vacation has gotten," Mathur said. "People are getting really specific on what they're shopping for."
+Still, adoption of AI shopping is only just beginning.
+"The ubiquity of how people are using any sort of gen AI is changing," Kiara Barrett, global thought leader at market research firm Circana, told CNBC. "It's becoming much more of a starting point. Even if you are a Google fan and you always go into Google, now the auto summary is AI — there's a forcing mechanism that's happening."
+But, as more people use the technology and the large language models learn from their behavior, Barrett said it's likely that smaller, more indie brands are beginning to surface on searches as well. That's compounded by smaller brands taking more advantage of specific keywords that people may be searching, according to Barrett.
+"It's going to scan websites, user-generated content, Reddit, social media, and so a lot of those small brands native to social media actually have a layer that works well within an LLM world," she said.
+"I do think some big brands are getting there, and they're doing very well in that space, but some of the small brands who have those really clear, 'I'm solving this problem for you,' they end up showing up," Barrett added.
+
+</details>
 
 
 ---
@@ -230,183 +283,132 @@ Supporters of the restrictions, including Sen. Mitch McConnell, R-Ky., say the m
 
 ---
 
-## Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider
-
-来源：CNBC
-
-链接：https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html
-
-正文长度：6762
-
-摘要：Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.
-
-<details>
-<summary><b>👉 点击展开 / 收起正文</b></summary>
-
-> Major companies including American Express and McCormick issued warnings to their employees this week about disruptions from a multiday outage at Principal Financial Group, one of the country's largest 401(k) providers.
-In a Friday message to customers, Principal Chair, President and CEO Deanna Strable said retirement savings remained invested, and the company's contact centers were open. She said Principal had restored automated electronic payment processing for its pension and annuity businesses, and acknowledged that many customers were still waiting to regain access to services.
-"Trusting us with your financial assets is not something we take lightly, and this disruption caused us to fall short of what you expect from us," she said in the statement. "We will honor our obligations and act consistently with our long-standing reputation of putting customers first."
-American Express said in a Securities and Exchange Commission regulatory filing that its blackout began Dec. 4. The company said it notified participants and beneficiaries about the disruption to their retirement plan accounts. Those employees have not been able to log in to access their information.
-McCormick told employees in its SEC filing that its blackout began Dec. 3 and affects participants' ability to change contributions or request hardship withdrawals.
-Smaller companies saw disruptions, too. Casey's General Stores, a chain of convenience stores across the country, said in its SEC filing that its disruption with Principal began on Dec. 2, the same day Principal said it recorded the first signs of an outage, though the company's regulatory filing was dated Wednesday.
-First Community Bankshares also reported a blackout to its systems, though the company said it began a week later, on Dec. 10. The company said its employees can't access any of their account information.
-Fidelity National Financial, which provides real estate insurance and settlement services, also said it experienced disruptions beginning Dec. 3, with users unable to make changes to their plans. Fidelity National Financial is a separate company from the common retirement services provider, Fidelity Investments.
-Read Principal's full Dec. 11 statement on the disruptions:
-A message from our chair, President, and CEO Deanna Strable
-I know this past week has been difficult for many of our customers. I want to acknowledge the frustration you have experienced, the uncertainty you have felt, and the impact this has had.
-We know how important it is to be able to access your money, your information, and the services you count on. Whether you're managing retirement savings, relying on a payment to cover everyday expenses, or accessing benefits, you depend on us for some of the most important moments in your lives. This is a responsibility I take very seriously.
-Protecting your money and personal information is our highest priority. We are working with urgency to restore services, but we will not sacrifice security for speed.
-Trusting us with your financial assets is not something we take lightly, and this disruption caused us to fall short of what you expect from us. We will honor our obligations and act consistently with our long-standing reputation of putting customers first.
-Let me start by explaining what happened.
-Late on December 2, we identified suspicious activity within our technology environment. We acted immediately to protect our customers and our business, including proactively taking our systems offline. We are continuing to investigate with the help of leading cybersecurity experts.
-Our teams have been working around the clock to securely restore operations and help customers with their most critical needs.
-We have more work to do, and I know many of you are still waiting for access to the services you need. We are making progress.
-- Your retirement savings are secure and remain invested.
-- Our contact centers are open and available to assist you. Information is available here: Service and support center
-- Electronic payments are processing as scheduled for our custody business, and automated electronic payment processing has been restored across our pension and annuity businesses.
-- Your insurance coverage is in place. Insurance claims are being processed and paid, including some disability payments that were temporarily interrupted.
-Please know that I hear the frustration and concerns many of you have expressed, including the need for even more information and direct support. You will continue to hear from me, and we will share updates on principal.com/service-update as our investigation continues and additional services are restored.
-We know trust is earned through actions, not just words. We are focused on restoring services securely, addressing your needs, and earning back your confidence.
-The announcements from major employers and household corporate names come as the Principal outage passes the one-week mark, affecting millions of customers. The growing web of notices shines a brighter light on the ongoing disruptions.
-Federal law requires providers to notify participants at least 30 days before a blackout period. "Due to the unforeseen nature of the situation, advance notice was not possible," the Principal notice published on Dec. 9 said.
-Retirement investors on Wednesday filed a proposed class action lawsuit in the U.S. District Court for the Southern District of Iowa, saying they have been financially hurt without access to their 401(k) accounts. The lawsuit alleges Principal's actions have violated the Employee Retirement Income Security Act.
-Principal said it first identified "suspicious activity" on Dec. 2 and worked on "containment efforts" by taking certain backend systems offline. It then took its customer-facing systems offline the next day "out of an abundance of caution" and to "protect customer data and accounts," the website said.
-"Our investigation into the nature and scope of this incident, including what information was involved, remains ongoing," Principal said on its website. "If we determine that personal information was affected, we will contact individuals as appropriate."
-As of June 30, Principal served 83 million customers, according to a July press release. Its business includes workplace retirement plans, asset management, employee benefits, insurance products and more. Its large corporate clients include Lowe's, Darden Restaurants and Chipotle Mexican Grill, according to public data.
-The company served 42,000 defined contribution retirement plans, covering about 11.3 million eligible participants and $625.3 billion in assets, as of Dec. 31, 2025, according to its annual report filed with the SEC.
-— CNBC's Sharon Epperson and Stephanie Dhue contributed reporting
-
-</details>
-
-
----
-
-## Trump accuses Zelenskyy of obstructing peace efforts in tense call - Financial Times
+## BP brings down curtain on six decades in North Sea with $3.6bn asset sale - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNYms4bFhRMFRrd2Z0Ujcyd2JleVRqOVl0Y1pldUYxcHBvMkVwVTNpLTZuVUZPbml1d0lNUEZWYVliNHBvSFFQWFBrX0lFMGRYUV9FbzVILXJXX0s5azlWSm5GU2pnTHJrWGROdVBZN1F2N0hkUUh3STZGa3dMemlkMTlNa1U?oc=5&hl=en-CA&gl=CA&ceid=CA:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPVUVRN3dNOHpMd1J3Y0ZUbDNHbGdEbnVHUU5MQl9wWk94X2VTbW1PQ29lWGtVRnJIbUo0aE4wYkpHQ21pOTFsdTVEQlRHaWtnQ3hfc0RpVGxJc0ZqUTZncy14eVN5MXByTGF1cGxnOFRLOXFkamNrU2xUaG11em5UOERqZnk?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNYms4bFhRMFRrd2Z0Ujcyd2JleVRqOVl0Y1pldUYxcHBvMkVwVTNpLTZuVUZPbml1d0lNUEZWYVliNHBvSFFQWFBrX0lFMGRYUV9FbzVILXJXX0s5azlWSm5GU2pnTHJrWGROdVBZN1F2N0hkUUh3STZGa3dMemlkMTlNa1U?oc=5" target="_blank">Trump accuses Zelenskyy of obstructing peace efforts in tense call</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPVUVRN3dNOHpMd1J3Y0ZUbDNHbGdEbnVHUU5MQl9wWk94X2VTbW1PQ29lWGtVRnJIbUo0aE4wYkpHQ21pOTFsdTVEQlRHaWtnQ3hfc0RpVGxJc0ZqUTZncy14eVN5MXByTGF1cGxnOFRLOXFkamNrU2xUaG11em5UOERqZnk?oc=5" target="_blank">BP brings down curtain on six decades in North Sea with $3.6bn asset sale</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Coatue co-president’s exit triggers shake-up at $100bn hedge fund - Financial Times
+## US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPc052SEdrMzh0b0JWcVd0bTBNTTFjNk1kNjFRM1Z5MTZlMGxqRnVpVk5yMGlIR2tkQ1BWQ1kzMzEwMjM5N3o2TWwyeDZ3TGNOVHJiZExIdDdvYTZ6RXJrN2FkMnZRemxxZUR2NUhlVmpqb3ZCaXE4NkZPckgxNWMyeUlvbWI?oc=5&hl=en-CA&gl=CA&ceid=CA:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQd2xiM0RtRGlpSUk0VWUzQm1ENmFxSWN3YUZpcDdUMXBtME9Ha00wMTBEMjgyVnF3WFNXR1loREJZdnNGQ29LdGtITk5hWEhIVTh6MFdCUHgyU082NUx1R0RyX1lBT3MxNkZXTVY1bjVmTDJjTmhMMmk0XzNqWWpQRWk1X2I?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPc052SEdrMzh0b0JWcVd0bTBNTTFjNk1kNjFRM1Z5MTZlMGxqRnVpVk5yMGlIR2tkQ1BWQ1kzMzEwMjM5N3o2TWwyeDZ3TGNOVHJiZExIdDdvYTZ6RXJrN2FkMnZRemxxZUR2NUhlVmpqb3ZCaXE4NkZPckgxNWMyeUlvbWI?oc=5" target="_blank">Coatue co-president’s exit triggers shake-up at $100bn hedge fund</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQd2xiM0RtRGlpSUk0VWUzQm1ENmFxSWN3YUZpcDdUMXBtME9Ha00wMTBEMjgyVnF3WFNXR1loREJZdnNGQ29LdGtITk5hWEhIVTh6MFdCUHgyU082NUx1R0RyX1lBT3MxNkZXTVY1bjVmTDJjTmhMMmk0XzNqWWpQRWk1X2I?oc=5" target="_blank">US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Stop the Waymo — I want to get off - Financial Times
+## ‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20 - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNalFDSEVydzhWS3pQdHAtTTZOaGlIOV9TS0NMUDdvVVozU2NLRTR4NDZGbVA5c0NlbEpJMjhKamd2TFJMRXN3NDhlclV5LXB4UVFJcExXUHJtT0h0TnNPbUtjUUI1ZU5oTE9rWjNaRnZKTDVMN3l6NU1ySmx2RmQxNHQ3SWk?oc=5&hl=en-CA&gl=CA&ceid=CA:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOX0FjVGdUdnRhQ1E4ZmYtdEc2MGFRdXUzNV9RamFpZzhQR19zVHVCLTItZEF1bko4YXhPTzBSdXpWRV9MQk05Uk1UbFBKbnBneGl0S0owVThOMTBPaU92QXFLY3pJZ2JyNE1fOUpFTkliMmRCVXM0UTR1SGNTV3FiXzQxeW8?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNalFDSEVydzhWS3pQdHAtTTZOaGlIOV9TS0NMUDdvVVozU2NLRTR4NDZGbVA5c0NlbEpJMjhKamd2TFJMRXN3NDhlclV5LXB4UVFJcExXUHJtT0h0TnNPbUtjUUI1ZU5oTE9rWjNaRnZKTDVMN3l6NU1ySmx2RmQxNHQ3SWk?oc=5" target="_blank">Stop the Waymo — I want to get off</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOX0FjVGdUdnRhQ1E4ZmYtdEc2MGFRdXUzNV9RamFpZzhQR19zVHVCLTItZEF1bko4YXhPTzBSdXpWRV9MQk05Uk1UbFBKbnBneGl0S0owVThOMTBPaU92QXFLY3pJZ2JyNE1fOUpFTkliMmRCVXM0UTR1SGNTV3FiXzQxeW8?oc=5" target="_blank">‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Cyber security stocks soar as AI fears mount - Financial Times
+## Burnham and von der Leyen will not boycott Putin’s G20 summit video call - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOZDhUZmFVUXdqN0FSYmtCNmV5NFo3RTRxTDVTRW9vSVhQRUt3azlNSEFKc1hydGFFS1ZNVHpqZEthY3dkUUpzQW9acjZRRzBqVnFCRHpPamRTWkVjaXZraXUyME1hMm9zbDNSVE1obzZIRUVEQ00xTHp1Z25iSVNxaElVd18?oc=5&hl=en-CA&gl=CA&ceid=CA:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNeEZQdUdvVk5YTU5DLVZCWE5veGdDdjJYMG83c3Y2X1dYQ3g2Z0Z1bG1Oa2VNSk1MemV2US01bHEzRXk2eWc0cTRjalRGREtyLWZWbGs1MDRZbnRoWUo1RWVTX0VQOUxqUFBkbEFieXNqN1g4SVNjVmJxQm5MeFJUZ19iQ2Q?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOZDhUZmFVUXdqN0FSYmtCNmV5NFo3RTRxTDVTRW9vSVhQRUt3azlNSEFKc1hydGFFS1ZNVHpqZEthY3dkUUpzQW9acjZRRzBqVnFCRHpPamRTWkVjaXZraXUyME1hMm9zbDNSVE1obzZIRUVEQ00xTHp1Z25iSVNxaElVd18?oc=5" target="_blank">Cyber security stocks soar as AI fears mount</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNeEZQdUdvVk5YTU5DLVZCWE5veGdDdjJYMG83c3Y2X1dYQ3g2Z0Z1bG1Oa2VNSk1MemV2US01bHEzRXk2eWc0cTRjalRGREtyLWZWbGs1MDRZbnRoWUo1RWVTX0VQOUxqUFBkbEFieXNqN1g4SVNjVmJxQm5MeFJUZ19iQ2Q?oc=5" target="_blank">Burnham and von der Leyen will not boycott Putin’s G20 summit video call</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## How the ‘barbarians’ invented civilisation - Financial Times
+## Kremlin-backed fintech laundered $10bn using Tether - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMicEFVX3lxTE1XdV9hVlN2dHBCNWxnYWtjVGpmT1VBdGZhUGpsSkpHWkdjOVEzT1RxQ0dyVlY1bGFUVkY1MFQyclRnWUNRUUFvREpOMlZKSHdJOUhJWlpkaFdvOG5QTHdNWEVFSS1tV2JUZ1IxV09PbjQ?oc=5&hl=en-CA&gl=CA&ceid=CA:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPZkc4OVFacklDUmlKZ3ZhbVdoZU93SDZHdlYwRFlvQXZxbi15UzA2R21pX3lXcFMtV1haZlRQNkExXzFZNTNISGh5VnNuSmFKU1V5WHMzeFZ0NHNVd19UaGh2WXJxc01aSldweldFYnF1Vk1rVEpKeUs1SmxJTHREeE1qRWk?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE1XdV9hVlN2dHBCNWxnYWtjVGpmT1VBdGZhUGpsSkpHWkdjOVEzT1RxQ0dyVlY1bGFUVkY1MFQyclRnWUNRUUFvREpOMlZKSHdJOUhJWlpkaFdvOG5QTHdNWEVFSS1tV2JUZ1IxV09PbjQ?oc=5" target="_blank">How the ‘barbarians’ invented civilisation</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPZkc4OVFacklDUmlKZ3ZhbVdoZU93SDZHdlYwRFlvQXZxbi15UzA2R21pX3lXcFMtV1haZlRQNkExXzFZNTNISGh5VnNuSmFKU1V5WHMzeFZ0NHNVd19UaGh2WXJxc01aSldweldFYnF1Vk1rVEpKeUs1SmxJTHREeE1qRWk?oc=5" target="_blank">Kremlin-backed fintech laundered $10bn using Tether</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Haitians fleeing gang violence ferried to safety as fighting displaces thousands - Reuters
+## Earthquake in northwest China kills 14, state media reports - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUdrby0wWi1CRW9vUUdwaDZKeGZNM21yVmx1MExNREtyanZnWnk0eTJBYXBGeGlGRUVXV3I3THlicjZvbUxrZlN0V2Znb2FzeWdQXzVEYlpab2g2SG9CSmgwX3NNblZkWHItelhfajl3T0FHX1FnenVnd1lTcVFSTzVvaUtlZ1pLaGZOYjNHVTZLUDBuNTVacjVuUENOekVZaEwtWjRjVFRNV3p2TzE4UkppNUp2bUh3WVBJUUNrclQwWjg?oc=5&hl=en-CA&gl=CA&ceid=CA:en
+链接：https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUdrby0wWi1CRW9vUUdwaDZKeGZNM21yVmx1MExNREtyanZnWnk0eTJBYXBGeGlGRUVXV3I3THlicjZvbUxrZlN0V2Znb2FzeWdQXzVEYlpab2g2SG9CSmgwX3NNblZkWHItelhfajl3T0FHX1FnenVnd1lTcVFSTzVvaUtlZ1pLaGZOYjNHVTZLUDBuNTVacjVuUENOekVZaEwtWjRjVFRNV3p2TzE4UkppNUp2bUh3WVBJUUNrclQwWjg?oc=5" target="_blank">Haitians fleeing gang violence ferried to safety as fighting displaces thousands</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5" target="_blank">Earthquake in northwest China kills 14, state media reports</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Canada clinches India trade deal with farm tariff concessions, investment pledges - Reuters
+## Asia stocks bounce, eyes on central banks and Nvidia - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5&hl=en-CA&gl=CA&ceid=CA:en
+链接：https://news.google.com/rss/articles/CBMigwFBVV95cUxOclhuUzRMVU9qQk41RV9OOFFBb3kzbGhtQnZ5UlA5RVR3ZUZrc2FGRmNRUkVLTVZheDAxSWczU19rUEdnYUtjQ1RjbmozZkhoM1BPY1QtX0lUTGgtT0xsaTJuY29mZUJUYWV6dEFBdF85VDRtVWlZQTdLZnJoUUlNT1lpRQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5" target="_blank">Canada clinches India trade deal with farm tariff concessions, investment pledges</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxOclhuUzRMVU9qQk41RV9OOFFBb3kzbGhtQnZ5UlA5RVR3ZUZrc2FGRmNRUkVLTVZheDAxSWczU19rUEdnYUtjQ1RjbmozZkhoM1BPY1QtX0lUTGgtT0xsaTJuY29mZUJUYWV6dEFBdF85VDRtVWlZQTdLZnJoUUlNT1lpRQ?oc=5" target="_blank">Asia stocks bounce, eyes on central banks and Nvidia</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Britain's Burnham heads to G20 with ambitious AI aims - Reuters
+## Trump says he may veto defense spending bill if it restricts military action in Iran - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMinwFBVV95cUxPUlpTRnc2RXZkeGcxd25WYVZYRGxQYTBkQkZLMVRaSm1sRl9ycUhQcXpodmtUVGI1Wk9TU3J0bG9yWWE4RS1CdG5rYUkzdnVGcEFHQ1lTaXhtQU1jSk5xWkVJQ2RUZ0ZlYjBIRkpYcmFmNzBRXzFfeEFDOWNOOWhjd3Z4ZC1GZ0Y3Z185ZUIyeWRGQ1BTbTRQQ2xtUTVISms?oc=5&hl=en-CA&gl=CA&ceid=CA:en
+链接：https://news.google.com/rss/articles/CBMivgFBVV95cUxQdV9aMzRoVFdzSjJRQWtaQm5mUjd4Wm00SVJXYU1aZm1tU21JTkI3UzdVR2pHN2ZyYXgzbXI2dFhidEdoVGo4ekozd2d5Z3k1cERmN3RrQXJVNVlKX0d3QTRUejRpQk5SQ3h5X0pScHBxS1lSX000c1EzWDFBbGVsNDdXei1kNWs2U0YtclNNcmp5SG9sRDUwOGhTYXphQWdRenhXOHZRaER1X1FzQzE0VmdrcVRMNFd0SmtvUWxB?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxPUlpTRnc2RXZkeGcxd25WYVZYRGxQYTBkQkZLMVRaSm1sRl9ycUhQcXpodmtUVGI1Wk9TU3J0bG9yWWE4RS1CdG5rYUkzdnVGcEFHQ1lTaXhtQU1jSk5xWkVJQ2RUZ0ZlYjBIRkpYcmFmNzBRXzFfeEFDOWNOOWhjd3Z4ZC1GZ0Y3Z185ZUIyeWRGQ1BTbTRQQ2xtUTVISms?oc=5" target="_blank">Britain's Burnham heads to G20 with ambitious AI aims</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxQdV9aMzRoVFdzSjJRQWtaQm5mUjd4Wm00SVJXYU1aZm1tU21JTkI3UzdVR2pHN2ZyYXgzbXI2dFhidEdoVGo4ekozd2d5Z3k1cERmN3RrQXJVNVlKX0d3QTRUejRpQk5SQ3h5X0pScHBxS1lSX000c1EzWDFBbGVsNDdXei1kNWs2U0YtclNNcmp5SG9sRDUwOGhTYXphQWdRenhXOHZRaER1X1FzQzE0VmdrcVRMNFd0SmtvUWxB?oc=5" target="_blank">Trump says he may veto defense spending bill if it restricts military action in Iran</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## North Korea warns Japan's missile deployments will become targets for its strategic weapons - Reuters
+## China's Xi meets EU's Costa and von der Leyen in Miami - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeG1KZWNZd3hVMUV4Rkd0cTQ2bFdVV0xMNmFwbFNucC1NZldGaERYbmFfRDNnVHZCYjh3ZlJFWVV5dm80RndldEs3Um5neGpuQlJVMkFfVmxvWllFZWlFMGp6anV3M1E3SVBwMjB6MWhxWkhqUmhwWlBNc3dIZjRHSGloNVhXWFVsYVYyTDVKb0lsSGpkMzhtNHhxaDJybm1kdVVMYUthcGY3R3Nfc0ZYTkNTQjZUTHFUZDRBd1NUWmRybnUxVXdaeVN2SHpKaW0tSVEyWTlfcHY?oc=5&hl=en-CA&gl=CA&ceid=CA:en
+链接：https://news.google.com/rss/articles/CBMimAFBVV95cUxPeFpoUlQ5VVNnY1U3aVhEdDVpOEVSZlBfLWRVeURZTlZobzVsNVdYNF9CbWd5YndQVlFKY0pzT0FYQTVDWkJOS1g1b3dpR05YSzFxcFQxTW1iMFltNi1pZEZraXRoSkpVcTRqT2RYbkVFVEY4MUZFZnlSZVFCNGpLb0NtVWpQdnhPQ05SVmNyOGUwaG9fQnJERA?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeG1KZWNZd3hVMUV4Rkd0cTQ2bFdVV0xMNmFwbFNucC1NZldGaERYbmFfRDNnVHZCYjh3ZlJFWVV5dm80RndldEs3Um5neGpuQlJVMkFfVmxvWllFZWlFMGp6anV3M1E3SVBwMjB6MWhxWkhqUmhwWlBNc3dIZjRHSGloNVhXWFVsYVYyTDVKb0lsSGpkMzhtNHhxaDJybm1kdVVMYUthcGY3R3Nfc0ZYTkNTQjZUTHFUZDRBd1NUWmRybnUxVXdaeVN2SHpKaW0tSVEyWTlfcHY?oc=5" target="_blank">North Korea warns Japan's missile deployments will become targets for its strategic weapons</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxPeFpoUlQ5VVNnY1U3aVhEdDVpOEVSZlBfLWRVeURZTlZobzVsNVdYNF9CbWd5YndQVlFKY0pzT0FYQTVDWkJOS1g1b3dpR05YSzFxcFQxTW1iMFltNi1pZEZraXRoSkpVcTRqT2RYbkVFVEY4MUZFZnlSZVFCNGpLb0NtVWpQdnhPQ05SVmNyOGUwaG9fQnJERA?oc=5" target="_blank">China's Xi meets EU's Costa and von der Leyen in Miami</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## 'Era of globalism is over,' Vance tells CEOs as he warns of rising worker discontent - Reuters
+## Russia to intensify Ukraine attacks and hybrid warfare in 2027, UK military chief to warn - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDNZb0Eyam9MVHU1ZmlEYmh3RWF1RVhWRkVNMmFrWHJOYlZDQ2N3RWRsdU5meEhXSkxXQnh5OVRWUGhOcXZwT1Z1Q2pNdnZWR0RFa2h0OUZxVUhxQ0xvcUFDM2tWWEpxQVhOdXEzOEtuRmNSTzVlMWtmTXFfQXBGQV9xR0JSZDBZWlJRVUxaRnB2d0ZUMnNR?oc=5&hl=en-CA&gl=CA&ceid=CA:en
+链接：https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc0hnMnBJaXY0RC1iM3A4UjJPN2ZrNGRjZU9laWotZW0yVTBQZWx6TGFNa0NRS3ZxUjZZanpZUzlDTHpjNGxMWUkwa1Y5aVNRQmJ1VlRTeE5pS24wcnJ3S3hPS1NSSXFzOHY2Snd3X29wLUpaM3pQUzMtRWtaMnFWUldVbzZzLVJCeUpuLWVXZnppbUpvcFliaHgwV0lRZkZJR0txX3BIanp1T1BDRC1nQk9qSXR6SnVyUUFsd1hnMG5FRDFaTUJNc09PWU4wcllEdDBEMQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDNZb0Eyam9MVHU1ZmlEYmh3RWF1RVhWRkVNMmFrWHJOYlZDQ2N3RWRsdU5meEhXSkxXQnh5OVRWUGhOcXZwT1Z1Q2pNdnZWR0RFa2h0OUZxVUhxQ0xvcUFDM2tWWEpxQVhOdXEzOEtuRmNSTzVlMWtmTXFfQXBGQV9xR0JSZDBZWlJRVUxaRnB2d0ZUMnNR?oc=5" target="_blank">'Era of globalism is over,' Vance tells CEOs as he warns of rising worker discontent</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc0hnMnBJaXY0RC1iM3A4UjJPN2ZrNGRjZU9laWotZW0yVTBQZWx6TGFNa0NRS3ZxUjZZanpZUzlDTHpjNGxMWUkwa1Y5aVNRQmJ1VlRTeE5pS24wcnJ3S3hPS1NSSXFzOHY2Snd3X29wLUpaM3pQUzMtRWtaMnFWUldVbzZzLVJCeUpuLWVXZnppbUpvcFliaHgwV0lRZkZJR0txX3BIanp1T1BDRC1nQk9qSXR6SnVyUUFsd1hnMG5FRDFaTUJNc09PWU4wcllEdDBEMQ?oc=5" target="_blank">Russia to intensify Ukraine attacks and hybrid warfare in 2027, UK military chief to warn</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
