@@ -1,68 +1,181 @@
 # 每日财经新闻
 
-更新时间：2026-12-14 03:35:08
+更新时间：2026-12-15 09:52:42
 
-## Aluminum Falls for Fourth Day as Supply Outlook Tempers Squeeze
+## UBS Sees ‘Attractive Value’ in Fixed Income
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-14/aluminum-falls-for-fourth-day-as-supply-outlook-tempers-squeeze
+链接：https://www.bloomberg.com/news/videos/2026-12-15/ubs-sees-attractive-value-in-fixed-income-video
 
 正文长度：0
 
-摘要：Aluminum fell for a fourth session as traders bet on increasing availability of the light metal to ease a squeeze in near-term supply.
+摘要：Mark Andersen, global asset allocation co-head at UBS Wealth Management, shares his outlook for fixed income heading into 2027. “I think with these current levels of yields, basically, we look at the whole spectrum, there’s really an attractive value in fixed income at this point in time,” Andersen tells Bloomberg Television. (Source: Bloomberg)
 
 
 ---
 
-## Chinese Electric Vehicle Stocks Rise on Bets for More Subsidies
+## India Top Court Seeks Air India Crash Report in Sealed Cover
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-14/chinese-electric-vehicle-stocks-rise-on-bets-for-more-subsidies
+链接：https://www.bloomberg.com/news/articles/2026-12-15/india-s-top-court-seeks-air-india-crash-report-in-sealed-cover
 
 正文长度：0
 
-摘要：Chinese electric vehicle shares gained on speculation that trade-in subsidies will be extended into 2027. Great Wall Motor Co. led gains following news that it had received an overseas tax rebate.
+摘要：India’s top court asked the government to submit its investigation report into the June 2025 Air India crash in a sealed cover.
 
 
 ---
 
-## Xi Arrives G20 in Miami Amid Low Expectations
+## US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-14/xi-arrives-g20-in-miami-amid-low-expectations-video
+链接：https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates
 
 正文长度：0
 
-摘要：Xi Jinping has arrived Miami for the G20 summit amid dampened expectations for major steps forward in the US-China trade relationship. While Trump has signaled an extension of the bilateral US-China trade truce, US trade representative Jamieson Greer has defended stricter controls on advanced semiconductor exports and remote artificial intelligence access to protect national security. Bloomberg’s Stephen Engle says the upcoming meetings are likely to focus more on relationship-building than formal agreements. (Source: Bloomberg)
+摘要：US equity-index futures rose after better-than-expected results from Oracle Corp. offered some relief to investors rattled by doubts over the sustainability of the artificial intelligence boom.
 
 
 ---
 
-## Latest Oil Market News and Analysis for Dec. 14
+## Brussels' Latest Startup Lobby Wants One European Market
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-13/latest-oil-market-news-and-analysis-for-dec-14
+链接：https://www.bloomberg.com/news/videos/2026-12-15/brussels-latest-startup-lobby-wants-one-european-market-video
 
 正文长度：0
 
-摘要：Oil edged higher after plunging on Friday as increasing concerns of looming oversupply outweighed attacks in the Strait of Hormuz.
+摘要：Kat Borlongan, Co-Chair and Board Member at newly-launched lobby group Startups for Europe, joins Bloomberg's Tom Mackenzie, Guy Johnson, and Anna Edwards on "The Opening Trade." "With startups being one of the only really viable engines for growth at a time where Europe's traditional industries are not doing so well," startups want to step up, she says. "Part of that means shaping the environment where they can really thrive." (Source: Bloomberg)
 
 
 ---
 
-## Tech Stocks Lead Gains in Asia, Oil Edges Higher: Markets Wrap
+## Senegal’s President Passes Budget by Decree
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates
+链接：https://www.bloomberg.com/news/videos/2026-12-15/senegal-s-president-passes-budget-by-decree-video
 
 正文长度：0
 
-摘要：Asian equities rose as technology stocks rebounded from last week’s selloff, ahead of a flurry of central bank decisions and diplomatic meetings that could sway markets.
+摘要：Senegalese President Bassirou Diomaye Faye approved the 2027 budget by decree, bringing the country a step closer to securing an International Monetary Fund bailout. But the move risks widening the rift between Faye and Ousmane Sonko of the Pastef party. Chief Africa Correspondent Jennifer Zabasajja explains on “Horizons: Middle East and Africa.” (Source: Bloomberg)
+
+
+---
+
+## Boeing to cut more than 800 workers in Washington state
+
+来源：CNBC
+
+链接：https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html
+
+正文长度：1393
+
+摘要：The news comes after the company announced plans to cut 5% of its commercial airline workforce in November.
+
+<details>
+<summary><b>👉 点击展开 / 收起正文</b></summary>
+
+> Boeing will lay off about 835 employees at its Washington state location, according to a notice the company issued that was dated last week.
+A majority of the cuts are expected to begin on Feb. 12, with some beginning on Jan. 22, according to the notice.
+The workforce reductions will affect positions including engineers, mechanics and equipment operators, Boeing said. The company employed roughly 182,000 people as of the end of last year, with its biggest concentration of workers in Washington state, at 65,024 employees.
+The cuts come after the company announced in November plans to reduce its commercial airplane workforce by 5% as a result of slower-than-expected production.
+Boeing stock was down nearly 4% as of Monday afternoon.
+Boeing shares were also taking a hit after supplier GE Aerospace said it was changing its approach to address an issue with its GE9X engine — which could further delay certification of Boeing's 777-9 jets.
+"GE Aerospace recently informed us that new test results failed to validate GE's design to address the mid-seal durability issue. We are working to better understand the test results and the implications to the program. In the meantime, we continue to safely conduct 777-9 certification flight testing with existing protocols including recurring engine inspections," Boeing said in a statement.
+— CNBC's Leslie Josephs contributed to this report.
+
+</details>
+
+
+---
+
+## Stellantis stock falls as automaker cuts North American production to reduce inventories, costs
+
+来源：CNBC
+
+链接：https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html
+
+正文长度：3098
+
+摘要：Stellantis plans to idle North American assembly plants for varying periods of time as the company attempts to lower inventories and reduce costs.
+
+<details>
+<summary><b>👉 点击展开 / 收起正文</b></summary>
+
+> DETROIT — Stellantis plans to idle its North American vehicle assembly plants for varying periods of time to lower inventories and reduce costs.
+The company, which owns brands including Jeep and Chrysler, said Monday it will idle nine sites for between one and eight weeks as Stellantis restructures operations under CEO Antonio Filosa. The sites include all 11 of the company's active North American vehicle assembly plants.
+"We are taking deliberate steps to align North American production with market conditions and reduce inventories, which will help improve efficiency, manage costs, strengthen the health of our dealer network and position the company for long-term success," Stellantis said in an emailed statement.
+U.S.-listed shares of Stellantis, which was formed through a merger of Fiat Chrysler and French automaker Groupe PSA in 2021, fell 8.1% Monday to a record low closing price of $3.07 per share. The stock is off more than 71% so far this year.
+The announcement comes as Stellantis shares trade near an all-time low amid skepticism by Wall Street analysts as the company targets positive free cash flow next year. Its free cash flow was a negative 4.9 billion euros (US$5.27 billion) through the first nine months of this year.
+Stellantis' Chrysler, Dodge, Ram and Jeep brands had the highest vehicle inventories in the U.S. to end last month, according to Cox Automotive. The brands were between 150 days and 180 days, compared with an industry average of 92 days.
+Stellantis' North American consolidated vehicle shipments were up 12.3% year over year during the first three quarters of this year, including a roughly 12% decline during the third quarter of this year. Its U.S. sales were up roughly 3% during that time, but were down slightly during the third quarter.
+The production pauses vary based on the location. Michigan plants producing Ram trucks and Dodge and Jeep SUVs will be closed for a single week, while the company's Canadian facility that makes Chrysler minivans and Dodge muscle cars will see prolonged downtime lasting more than a month.
+The company also confirmed downtime from Feb. 15 through the week of March 29 at its Toledo South plant in Ohio for retooling for its previously announced Ram Dakota small pickup truck.
+Here's the full downtime schedule, which the company said could be subject to change for the weeks beyond January:
+- Jefferson (Detroit): Down the week of Jan. 4
+- Mack (Detroit): Down the weeks of Jan. 4 and 11; Feb. 1 and 8; March 15 and 22
+- Sterling Heights (Michigan): Down the week of Jan. 4
+- Warren Truck (Michigan): Down the weeks of Jan. 4 and 11; March 15 and 22
+- Toledo North (Ohio): Down the weeks of Jan. 4, 11, 18 and 25; March 15
+- Toledo South (Ohio): Down the week of Jan. 4; down for retooling for the Ram Dakota beginning the week of Feb. 15 through the week of March 29
+- Windsor (Canada): Down the weeks of Jan. 4, 11, 18 and 25; Feb. 1 and 8; March 15 and 22
+- Saltillo Heavy Duty, Light Duty and Van (Mexico): Down the week of Jan. 4
+- Toluca (Mexico): Down the weeks of Jan. 4, 11, 18 and 25; Feb. 1 and 8
+
+</details>
+
+
+---
+
+## AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says
+
+来源：CNBC
+
+链接：https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html
+
+正文长度：5501
+
+摘要：JPMorgan global M&amp;A chief Charlie Bouckaert said AI infrastructure spending will likely hit "maximum velocity" in 2027 before plateauing as constraints set in.
+
+<details>
+<summary><b>👉 点击展开 / 收起正文</b></summary>
+
+> The massive surge in artificial intelligence infrastructure spending underpinning U.S. economic growth and the stock market could hit a ceiling as soon as next year, Charlie Bouckaert, JPMorgan Chase global head of mergers and acquisitions, told CNBC.
+Capital expenditures by the five largest hyperscalers — Microsoft, Google, Amazon, Meta and Oracle — are projected to reach $780 billion this year, most of it going toward building data centers and securing the computing power to run AI models.
+While that figure will likely rise in 2027 because of the lag between making project commitments and the actual spending, emerging constraints in capital markets around the AI buildout probably limit further increases, according to Bouckaert.
+"We probably hit maximum velocity next year," said Bouckaert, who was named JPMorgan's M&A chief in May. Rather than collapsing, AI spending could then plateau for three or four years, he said.
+Still, even a moderation in AI infrastructure spending would mark a turning point in one of the largest investment booms in U.S. history. Others on Wall Street have expressed a more bullish view, with Goldman Sachs CEO David Solomon saying last month that the cycle was still in its "early innings" and could reach $10 trillion in total U.S. investment.
+But there are signs of strain in that narrative. Shares of the so-called AI neoclouds have plunged as higher borrowing costs cast doubt on their business models and data center projects run into delays. Last week, Nvidia-backed AI cloud provider Nscale said it was pausing construction on a flagship West Virginia data center for Anthropic and called off an acquisition, sparking a broad sell-off among AI companies.
+Steep growth assumptions baked into AI company valuations mean that a moderation in expected growth can spark stock routs, Bouckaert said.
+"The minute investors lose confidence that companies will keep growing at an elevated rate, even seemingly small news can cause a very large swing in valuations," he said.
+"The market is signaling that investors expect the growth rate of back-end spending to slow, maybe even plateau," he added.
+The next boom
+Bouckaert drew parallels between today's AI investment cycle and the dot-com boom of the late 1990s, when companies commanded high valuations based on uncertain future growth.
+But he sees an important distinction: Today's AI market is more concentrated among a few giant companies, making this generation more likely to survive.
+Rather than ending the AI boom, there could be a turning point to its next phase, Bouckaert said: from a period defined by physical infrastructure to one increasingly focused on businesses and applications built on top of it.
+The executive, who joined JPMorgan in 2019 after nearly two decades as a Goldman Sachs investment banker, said he sees a potentially much longer cycle ahead as companies use AI to develop new business models and novel ways to deliver products and services.
+"We're in the early innings of a 25-year cycle, or maybe longer," Bouckaert said.
+In that scenario, companies may eventually need fewer new data centers as the buildout matures, even as AI generates growth across the U.S. economy.
+"We could see fewer data center builds initiated in 2031 than in 2027 because the need for additional capacity might diminish," he said. "But the second- and third-order effects could be very positive for economic growth."
+Just as it has ripped through the stock and debt markets, the AI boom has been a driving force in mergers.
+Global merger and acquisition volumes reached $5.4 trillion this year through Nov. 30, up 17% from a year earlier and second only to 2021, according to Dealogic figures cited by JPMorgan. That was fueled by a surge in megadeals in North America, especially in technology, industrials and healthcare.
+Bouckaert expects a moderation in acquisitions tied directly to the AI buildout, partly because the biggest technology companies have already secured many of the capabilities they need.
+Cyber, power and defense
+But mergers and acquisitions in areas directly adjacent to the AI boom, including power generation and utilities, could remain highly active as the industry works through regulatory, permitting and political challenges, he said.
+Cybersecurity will also be one of the busiest areas for deals as companies seek to keep pace with AI-fueled threats and acquire next-generation capabilities, Bouckaert added.
+"If a company doesn't have it right now, it's probably willing to pay a lot to have that capability," he said.
+Dealmaking among software firms is also beginning to recover as valuations have fallen and buyers gain confidence in which players will make sense in the AI era.
+Separately, aerospace and defense companies are benefiting from increased military spending, while healthcare dealmaking will remain elevated because of patent expirations, biotech innovation and pharmaceutical consolidation, he said.
+Wall Street investment bankers are back to the high level of activity that marked the first half of 2026 after a lull in September and October, the M&A chief said.
+Bouckaert anticipates that more companies will push to sign deals in the first half of 2027, giving them enough time to get merger approval in the waning months of the deal-friendly Trump administration.
+"Nobody knows what 2028 looks like," Bouckaert said, referring to the next U.S. presidential election, "but it's unlikely that the regulatory environment will become more permissive."
+
+</details>
 
 
 ---
@@ -163,252 +276,132 @@ Gelfond said consumers are seeking "human connection" and "real-life experiences
 
 ---
 
-## Why the largest used car auction in the U.S. isn't worried about Carvana
-
-来源：CNBC
-
-链接：https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html
-
-正文长度：6623
-
-摘要：Nearly 12 million used cars will flow through auctions in 2026. The industry's biggest player, Manheim, is investing to fend off rivals.
-
-<details>
-<summary><b>👉 点击展开 / 收起正文</b></summary>
-
-> The wholesale used auction market is a somewhat hidden but crucial piece of the automotive retail industry. It's increasingly facing challenges from online auctions such as Openlane and players like Carvana.
-But Manheim, the largest wholesale car auction company in the U.S., said it's not worried about newer contenders and is leveraging its physical footprint and investments to continue to thrive.
-"I think the scale we have already, the expertise we have already, it's not something that anyone can just replicate tomorrow," said Grace Huang, president of Cox Automotive's Inventory Solutions, which includes the auction business.
-Huang gave the comments during a media tour of Manheim's Bordentown, New Jersey, auction site — one of the company's five largest U.S. locations.
-Cox Automotive forecasters expect about 38.5 million used cars to sell in 2026, compared with an expected 16.1 million new cars. It's a massive, but fragmented market. Nearly half of transactions are private-party sales, from one person to another.
-Wholesale auctions are a major pipeline for used sales, but they aren't open to ordinary car buyers; only dealers and other companies are allowed to participate.
-The sales are huge: About 11.8 million vehicles are expected to go through that market in 2026, up from a 2022 low of 8.4 million, according to Cox Automotive. Dealers bring unwanted trade-ins, rental companies auction older vehicles, and banks and automaker finance divisions unload off-lease vehicles and repossessions.
-Manheim is a division of Cox Automotive, which in turn is owned by privately held Cox Enterprises. It doesn't disclose finances. But it has around half of the share of the wholesale auction market, according to Stephens analyst Jeff Lick.
-"Manheim is clearly the biggest fish," he said. "There's no question about that."
-Manheim's auctions
-The company started in 1945 in Manheim, Pennsylvania — still its largest location. Cox acquired it in 1968 and expanded the business to 84 locations in U.S. and 29 in other countries.
-Properties are often vast. The one in Bordentown is 350 acres.
-The auction is the centerpiece. In Bordentown, it is a long building with 24 lanes where handlers drive vehicles up to an auctioneer, bidders and screens. Manheim has relationships with several financial institutions and automakers, including Ally Financial, BMW, Capital One, Nissan, Honda, Hyundai and Rivian. Some even have their own shops on the property for reconditioning vehicles.
-Manheim said it handles about 7 million vehicles per year across all its locations, though they don't all go through auction lanes.
-On the property are its own mechanical, paint and body services, primarily for clients who might want to fix or touch up vehicles before auctions.
-It also has a large fixed-imaging tunnel on the property, which is a tent-like structure filled with cameras that can capture a folder of high-resolution images in a matter of seconds. These images are critical for the growing number of online transactions that have become standard for the industry.
-Moving online and facing competition
-Manheim said about 70% of its transactions are online — up from about 30% to 40% a decade ago. Each lane is "simulcast" over the internet, and the company also hosts totally online auctions, where sellers auction vehicles from their own lots.
-These moves parallel steps taken by rivals.
-One such competitor is Openlane. All of its auctions are online, and dealers sell vehicles right from their own lots. Openlane's bet is that an auction company doesn't need to maintain large swaths of land for physical auctions.
-"We're trying to solve the space conundrum, if you like, through speed," said Openlane CEO Peter Kelly. "If it's a dealer-to-dealer vehicle, we can sell it off the dealer's back lot very quickly. Average days to sell is a day."
-Openlane reported that vehicles sold to U.S. dealers on its marketplace rose 22% year over year in the third quarter of 2026.
-Despite the online shift, land remains one of Manheim's key strengths, Huang said.
-"The marketplace itself, where all the buying and selling is probably going to be all quote unquote digital, but the cars still have to be somewhere. Dealers do not have enough physical space to house all these vehicles," she said.
-It's also not easy to come by, Stephens analyst Lick said. He likened the challenge of securing land to the community opposition to building data centers.
-"The land is a large barrier to entry," Lick said. "You'd basically have to go buy another auction provider."
-Other competitors have done just that.
-Online used car seller Carvana acquired 56 physical auction locations in 2022, making it the second-largest physical auction business in the country.
-The acquisition has given Carvana a greater physical footprint for storing and reconditioning cars it wants to retail, a wholesale pipeline for its retail inventory, and a place to offload trade-ins it doesn't want to sell direct to consumers, said Carvana President of Special Projects Tom Taira. The deal also gives Carvana the ability to buy fleets of vehicles and then funnel them into either retail or auctions.
-Lick said the used market is so large, there is likely room for multiple businesses with different approaches.
-"I don't think Manheim is facing any existential threat," he said. "It's a business that's probably going to get smaller. But it makes a lot of money and they look at it from the big picture."
-Lick also said Manheim benefits from being part of the larger Cox Automotive portfolio, which gives it leverage to negotiate with customers. Cox businesses such as Autotrader, an online marketplace for dealer listings, and dealer inventory software are "mission critical" for dealerships, Lick said.
-Cox can package these different products for dealers together in ways that ensure Manheim gets auction volume.
-In addition, Manheim's sheer size and investments in facilities, equipment and training give it a lead over competitors, Huang said. Its land holdings allow it to provide other services outside of auctions. Its shops will fix recalled vehicles or perform warranty service for fleets.
-She added that the company was also early to investments in electric vehicles, which are entering the used market in greater numbers. Manheim spent more than $500 million upgrading sites with infrastructure and training for electric vehicles.
-"You can't just drop chargers onto a lot these days," she said. "It's a two-year wait in some places. These are things that we've gotten ahead of early so that we can service all the EVs. We started planning years ago."
-
-</details>
-
-
----
-
-## FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity
-
-来源：CNBC
-
-链接：https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html
-
-正文长度：2939
-
-摘要：The agency first cleared Foundayo for weight management in April.
-
-<details>
-<summary><b>👉 点击展开 / 收起正文</b></summary>
-
-> The Food and Drug Administration on Friday approved Eli Lilly's GLP-1 pill, Foundayo, for Type 2 diabetes — a move that will expand the drug's reach in the U.S.
-The agency first cleared Foundayo for weight management in April, which made it the second GLP-1 pill specifically for obesity to enter the U.S. market after a rival drug from Novo. But the decision Friday unlocks a new large swath of patients for Foundayo that will likely boost its uptake.
-When asked whether the obesity or Type 2 diabetes opportunity is bigger for Foundayo, Ken Custer, president of Lilly Cardiometabolic Health, said, "I think they're both big opportunities."
-"Probably like half the market or half the volume could be out there in Type 2," he added.
-Lilly envisions patients using the pill "relatively early" in their Type 2 diabetes treatment, Custer said. He said the company has data supporting that Foundayo "works very well" in early settings, both as an initial treatment and as a medicine used by patients whose diabetes was not adequately controlled on Metformin, an oral drug that is commonly prescribed first to lower blood sugar levels.
-Around 40 million U.S. adults are living with Type 2 diabetes, Custer said
-"Most of those individuals, when they start their treatment journey, begin with an oral medicine, and so it's really exciting to add another option for treatment for those individuals," Custer said. "We spent a lot of time developing this medicine because we think it can be a really important addition to the diabetes arsenal."
-The new approval could add a more immediate commercial anchor for Foundayo, as it will likely secure standard Medicare and commercial insurance coverage that remains uneven for weight loss drugs. Lilly maintains that the daily pill is part of an effort to offer an array of treatment options for patients to choose from, especially since it requires no food or water like Novo's oral drug.
-In a post on X, Lilly CEO Dave Ricks said the company "should be able to introduce and achieve broad payer access early in 2027," referring to insurance coverage.
-The pill version of Novo's semaglutide drug, which was sold under the brand name Rybelsus until recently switching to the Ozempic name, first entered the U.S. market for Type 2 diabetes in 2019.
-But Lilly's phase 3 program included a head-to-head study on Foundayo and Novo that showed that the pill delivered a greater reduction in A1C — a key measure of blood sugar — and higher weight loss compared to oral semaglutide. That study only tested the 7-milligram and 14-milligram doses of Novo's pill, not a higher 25-milligram dose.
-The highest 36-milligram dose of orforglipron, the active ingredient in Foundayo, helped lower A1C by 2.2% compared with 1.4% with Novo Nordisk's pill.
-The program also included studies evaluating Foundayo against two other commonly prescribed Type 2 diabetes medicines, one of which was an insulin glargine injection.
-
-</details>
-
-
----
-
-## U.S. hemp THC restrictions take effect after shoppers rush to stock up
-
-来源：CNBC
-
-链接：https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html
-
-正文长度：3218
-
-摘要：The restrictions threaten an industry for hemp-based THC products that grew rapidly in recent years.
-
-<details>
-<summary><b>👉 点击展开 / 收起正文</b></summary>
-
-> New federal restrictions on hemp-derived products took effect Friday, effectively banning many THC drinks and gummies that have been sold outside licensed marijuana dispensaries.
-The change comes more than a year after Congress included the ban within a November 2025 spending law. Hemp industry groups and some lawmakers had pushed to regulate sales through measures such as age limits rather than a measure that some critics called "an extinction-level event" for the growing market for hemp-based THC products.
-Congress previously pushed back the original Nov. 12 start date for most restrictions to give lawmakers more time to work on a regulatory plan. It never materialized, including in this week's final push to pass a spending bill before the government would shut down Saturday.
-The law caps finished hemp products at 0.4 milligrams per container of THC and compounds with similar effects, counted together. That means a single 10 mg gummy derived from hemp, which was previously legal to sell in many parts of the U.S., will now contain 25 times the legal amount.
-The change also narrows the federal definition of hemp after the 2018 farm bill opened the door to a market for the hemp-derived THC products. They are part of a broader $38.7 billion industry for hemp-based product containing THC or CBD in the U.S.
-Anticipating the restrictions, consumers stocked up on those items ahead of the deadline. Spending at a group of CBD and hemp-derived product retailers, tracked by consumer intelligence platform Consumer Edge, surged nearly 70% between last Friday and Tuesday compared with the same period a year earlier.
-The acceleration was particularly pronounced on Monday and Tuesday, with spending doubling from a year ago on both days.
-Transactions rose nearly 40% year over year for the full five-day stretch, while the average purchase was roughly 20% larger.
-Cann, whose signature drinks contain 2 mg of THC per can, saw the rush firsthand. CEO Jake Bullock told CNBC that November was the company's strongest month ever for direct online sales, even as distributors cut orders ahead of the deadline.
-How quickly federal agencies will enforce the restrictions remains unclear.
-The bipartisan Hemp Guardrails Act, proposed by Sens. Amy Klobuchar, D-Minn., and Tim Sheehy, R-Mont., would set federal rules for hemp products, and its proponents still want to push it through Congress. Congress could change the law after Friday.
-Many hemp businesses and advocates pushed for regulation in the weeks leading up to Friday's deadline, including age limits for purchases, testing, and state-level rules.
-Hemp businesses sued Wednesday in federal court in Texas to block the ban, arguing parts of the law are too vague for businesses to know which products they can legally sell. U.S. District Judge James Hendrix denied the emergency request late Thursday.
-Supporters of the restrictions, including Sen. Mitch McConnell, R-Ky., say the measure closes a loophole in the 2018 farm bill that allowed intoxicating hemp products to be sold outside state-licensed marijuana markets. He also argued that candy-like packaging and sales at gas stations and convenience stores made the products easy for kids to get.
-
-</details>
-
-
----
-
-## BP brings down curtain on six decades in North Sea with $3.6bn asset sale - Financial Times
+## Four takeaways from Trump’s G20 summit - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPVUVRN3dNOHpMd1J3Y0ZUbDNHbGdEbnVHUU5MQl9wWk94X2VTbW1PQ29lWGtVRnJIbUo0aE4wYkpHQ21pOTFsdTVEQlRHaWtnQ3hfc0RpVGxJc0ZqUTZncy14eVN5MXByTGF1cGxnOFRLOXFkamNrU2xUaG11em5UOERqZnk?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMicEFVX3lxTE1iU1BiZm9IeDVtYm90RmwycU5PZzBCRVhJeG4tR2NYckpQa3BBdUFvX0dWNmE4VHZmYWczOUt5YXlwRDdwMWl1bkFEX3pwMlRfLWRMakhnQmUwVHdiTnJpaXN4amN2dWRfc3A3dXFEZkY?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPVUVRN3dNOHpMd1J3Y0ZUbDNHbGdEbnVHUU5MQl9wWk94X2VTbW1PQ29lWGtVRnJIbUo0aE4wYkpHQ21pOTFsdTVEQlRHaWtnQ3hfc0RpVGxJc0ZqUTZncy14eVN5MXByTGF1cGxnOFRLOXFkamNrU2xUaG11em5UOERqZnk?oc=5" target="_blank">BP brings down curtain on six decades in North Sea with $3.6bn asset sale</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE1iU1BiZm9IeDVtYm90RmwycU5PZzBCRVhJeG4tR2NYckpQa3BBdUFvX0dWNmE4VHZmYWczOUt5YXlwRDdwMWl1bkFEX3pwMlRfLWRMakhnQmUwVHdiTnJpaXN4amN2dWRfc3A3dXFEZkY?oc=5" target="_blank">Four takeaways from Trump’s G20 summit</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami - Financial Times
+## Nvidia gives Amazon ‘buy now, pay later’ deal on chips - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQd2xiM0RtRGlpSUk0VWUzQm1ENmFxSWN3YUZpcDdUMXBtME9Ha00wMTBEMjgyVnF3WFNXR1loREJZdnNGQ29LdGtITk5hWEhIVTh6MFdCUHgyU082NUx1R0RyX1lBT3MxNkZXTVY1bjVmTDJjTmhMMmk0XzNqWWpQRWk1X2I?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOSGg1eUM0SFlpUlNkU241bkp6WW1nUHNFWUd2YUxhVGI0aUtSZ0dQYjFwWjlwSklZblczcDNBU3BRcmRaazBwd1VYRVh3eDItQ0t5R1I0VkhRaHprUmQ4ZU1faklUbTlXeG9TcER6YUl1LTlPZDdpOUNGeW1BV3JTUEY5ekc?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQd2xiM0RtRGlpSUk0VWUzQm1ENmFxSWN3YUZpcDdUMXBtME9Ha00wMTBEMjgyVnF3WFNXR1loREJZdnNGQ29LdGtITk5hWEhIVTh6MFdCUHgyU082NUx1R0RyX1lBT3MxNkZXTVY1bjVmTDJjTmhMMmk0XzNqWWpQRWk1X2I?oc=5" target="_blank">US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOSGg1eUM0SFlpUlNkU241bkp6WW1nUHNFWUd2YUxhVGI0aUtSZ0dQYjFwWjlwSklZblczcDNBU3BRcmRaazBwd1VYRVh3eDItQ0t5R1I0VkhRaHprUmQ4ZU1faklUbTlXeG9TcER6YUl1LTlPZDdpOUNGeW1BV3JTUEY5ekc?oc=5" target="_blank">Nvidia gives Amazon ‘buy now, pay later’ deal on chips</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## ‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20 - Financial Times
+## Partners Group blames State Street for fund reporting error - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOX0FjVGdUdnRhQ1E4ZmYtdEc2MGFRdXUzNV9RamFpZzhQR19zVHVCLTItZEF1bko4YXhPTzBSdXpWRV9MQk05Uk1UbFBKbnBneGl0S0owVThOMTBPaU92QXFLY3pJZ2JyNE1fOUpFTkliMmRCVXM0UTR1SGNTV3FiXzQxeW8?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNdF85ZkNnLWRfMmtUNEdGZ045OUR1bDB5XzZOWVBBWWdMa2hvdkdqUm5RUWRSMFJOSFYtZzhDdTcwNHNBLVNnaWowQUNrbEltT1Jvd3Y3R0tOWnNEY0oyYW8tdFhWRGxFMjE3U2x4SG9NdnpieXM4ZnNlM2pyNmYzREJ6dG4?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOX0FjVGdUdnRhQ1E4ZmYtdEc2MGFRdXUzNV9RamFpZzhQR19zVHVCLTItZEF1bko4YXhPTzBSdXpWRV9MQk05Uk1UbFBKbnBneGl0S0owVThOMTBPaU92QXFLY3pJZ2JyNE1fOUpFTkliMmRCVXM0UTR1SGNTV3FiXzQxeW8?oc=5" target="_blank">‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNdF85ZkNnLWRfMmtUNEdGZ045OUR1bDB5XzZOWVBBWWdMa2hvdkdqUm5RUWRSMFJOSFYtZzhDdTcwNHNBLVNnaWowQUNrbEltT1Jvd3Y3R0tOWnNEY0oyYW8tdFhWRGxFMjE3U2x4SG9NdnpieXM4ZnNlM2pyNmYzREJ6dG4?oc=5" target="_blank">Partners Group blames State Street for fund reporting error</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Burnham and von der Leyen will not boycott Putin’s G20 summit video call - Financial Times
+## Australian central bank sells almost half its gold reserves - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNeEZQdUdvVk5YTU5DLVZCWE5veGdDdjJYMG83c3Y2X1dYQ3g2Z0Z1bG1Oa2VNSk1MemV2US01bHEzRXk2eWc0cTRjalRGREtyLWZWbGs1MDRZbnRoWUo1RWVTX0VQOUxqUFBkbEFieXNqN1g4SVNjVmJxQm5MeFJUZ19iQ2Q?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOakxmUzJzQlgyUUNnekZZTGg5bEtXdXFncEpxLTJZR3dJUmpPcGRQX2VXUzhKWFZYN19fVkxSU3BhS2lvaU5yZmpkU2tocGUtLS1tUkc2S2k4UE5qQzlZQkwwaFRsRTFjVHRidlhzRGlzdTQ1N19hRnk4c2poYlZUUGg3cE0?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNeEZQdUdvVk5YTU5DLVZCWE5veGdDdjJYMG83c3Y2X1dYQ3g2Z0Z1bG1Oa2VNSk1MemV2US01bHEzRXk2eWc0cTRjalRGREtyLWZWbGs1MDRZbnRoWUo1RWVTX0VQOUxqUFBkbEFieXNqN1g4SVNjVmJxQm5MeFJUZ19iQ2Q?oc=5" target="_blank">Burnham and von der Leyen will not boycott Putin’s G20 summit video call</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOakxmUzJzQlgyUUNnekZZTGg5bEtXdXFncEpxLTJZR3dJUmpPcGRQX2VXUzhKWFZYN19fVkxSU3BhS2lvaU5yZmpkU2tocGUtLS1tUkc2S2k4UE5qQzlZQkwwaFRsRTFjVHRidlhzRGlzdTQ1N19hRnk4c2poYlZUUGg3cE0?oc=5" target="_blank">Australian central bank sells almost half its gold reserves</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Kremlin-backed fintech laundered $10bn using Tether - Financial Times
+## French business chief warns of worsening jobs market - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPZkc4OVFacklDUmlKZ3ZhbVdoZU93SDZHdlYwRFlvQXZxbi15UzA2R21pX3lXcFMtV1haZlRQNkExXzFZNTNISGh5VnNuSmFKU1V5WHMzeFZ0NHNVd19UaGh2WXJxc01aSldweldFYnF1Vk1rVEpKeUs1SmxJTHREeE1qRWk?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOT3cyb3NCUi1nb3hNV2ZIa0N3Sko3YWVsRmVBamdGQjFpVkZEV0I0QjJrbHFWZ3RGaVh6RzBkcGEtNTZvd2hJWHFBYktSN1JSd3JqejhXTHlVSDdnZk9GWXJhRG01YzhiSmhEREJxTUQ0RGN0cEFSWmJOZkNxaE1uUUlXWWk?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPZkc4OVFacklDUmlKZ3ZhbVdoZU93SDZHdlYwRFlvQXZxbi15UzA2R21pX3lXcFMtV1haZlRQNkExXzFZNTNISGh5VnNuSmFKU1V5WHMzeFZ0NHNVd19UaGh2WXJxc01aSldweldFYnF1Vk1rVEpKeUs1SmxJTHREeE1qRWk?oc=5" target="_blank">Kremlin-backed fintech laundered $10bn using Tether</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOT3cyb3NCUi1nb3hNV2ZIa0N3Sko3YWVsRmVBamdGQjFpVkZEV0I0QjJrbHFWZ3RGaVh6RzBkcGEtNTZvd2hJWHFBYktSN1JSd3JqejhXTHlVSDdnZk9GWXJhRG01YzhiSmhEREJxTUQ0RGN0cEFSWmJOZkNxaE1uUUlXWWk?oc=5" target="_blank">French business chief warns of worsening jobs market</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Earthquake in northwest China kills 14, state media reports - Reuters
+## Two aircraft collide on taxiway at New York's JFK airport, CNN reports - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGdvOXJsQ3pnd0g2UzFLRVhmMERkdVNQMUFUTE9Ed1JLc2dSQ0NHc1poWWNLN2FNMmtuZmh4dkV4SGgyMlo5MU9GWkU1RGxjWUd2MUJNWWh5Q2pXVVlpVFJ2T3poMVBQZ2FscXYya09tMk1iSGpBODF2clZZY1VvR2hSa3ZaUHRINU9wT2VhekJwVVE1aDBRWjZ6emVWcTlhQk1Nd2pVcU4wX3M?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5" target="_blank">Earthquake in northwest China kills 14, state media reports</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGdvOXJsQ3pnd0g2UzFLRVhmMERkdVNQMUFUTE9Ed1JLc2dSQ0NHc1poWWNLN2FNMmtuZmh4dkV4SGgyMlo5MU9GWkU1RGxjWUd2MUJNWWh5Q2pXVVlpVFJ2T3poMVBQZ2FscXYya09tMk1iSGpBODF2clZZY1VvR2hSa3ZaUHRINU9wT2VhekJwVVE1aDBRWjZ6emVWcTlhQk1Nd2pVcU4wX3M?oc=5" target="_blank">Two aircraft collide on taxiway at New York's JFK airport, CNN reports</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Asia stocks bounce, eyes on central banks and Nvidia - Reuters
+## Italian opposition fail to agree on Ukraine, undermining challenge to Meloni - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMigwFBVV95cUxOclhuUzRMVU9qQk41RV9OOFFBb3kzbGhtQnZ5UlA5RVR3ZUZrc2FGRmNRUkVLTVZheDAxSWczU19rUEdnYUtjQ1RjbmozZkhoM1BPY1QtX0lUTGgtT0xsaTJuY29mZUJUYWV6dEFBdF85VDRtVWlZQTdLZnJoUUlNT1lpRQ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMirAFBVV95cUxNTllmanFaWmc2TGNYVmtfM0UxS1NoU2tSbDBnSEV0S3NtMjI3MzVaNjZrS1pUR283NlhGSzFEQXlvSEtQcFk1aE9aaHc4YkNJSEVKbVZtNklZQmFweGw4M3ZKQ2NmY2xEOXFDVnUzU2hYYklkMHE1YURCZlhRZF8wUkFYRVpBVUNfX3dJRlJaNjljSDVDQ0dMZ1BtZjN4MW5iSTZRU2V0Q0xGR25C?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxOclhuUzRMVU9qQk41RV9OOFFBb3kzbGhtQnZ5UlA5RVR3ZUZrc2FGRmNRUkVLTVZheDAxSWczU19rUEdnYUtjQ1RjbmozZkhoM1BPY1QtX0lUTGgtT0xsaTJuY29mZUJUYWV6dEFBdF85VDRtVWlZQTdLZnJoUUlNT1lpRQ?oc=5" target="_blank">Asia stocks bounce, eyes on central banks and Nvidia</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxNTllmanFaWmc2TGNYVmtfM0UxS1NoU2tSbDBnSEV0S3NtMjI3MzVaNjZrS1pUR283NlhGSzFEQXlvSEtQcFk1aE9aaHc4YkNJSEVKbVZtNklZQmFweGw4M3ZKQ2NmY2xEOXFDVnUzU2hYYklkMHE1YURCZlhRZF8wUkFYRVpBVUNfX3dJRlJaNjljSDVDQ0dMZ1BtZjN4MW5iSTZRU2V0Q0xGR25C?oc=5" target="_blank">Italian opposition fail to agree on Ukraine, undermining challenge to Meloni</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Trump says he may veto defense spending bill if it restricts military action in Iran - Reuters
+## Trump, Xi take centre stage at G20 as trade truce nears expiry - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMivgFBVV95cUxQdV9aMzRoVFdzSjJRQWtaQm5mUjd4Wm00SVJXYU1aZm1tU21JTkI3UzdVR2pHN2ZyYXgzbXI2dFhidEdoVGo4ekozd2d5Z3k1cERmN3RrQXJVNVlKX0d3QTRUejRpQk5SQ3h5X0pScHBxS1lSX000c1EzWDFBbGVsNDdXei1kNWs2U0YtclNNcmp5SG9sRDUwOGhTYXphQWdRenhXOHZRaER1X1FzQzE0VmdrcVRMNFd0SmtvUWxB?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxQdV9aMzRoVFdzSjJRQWtaQm5mUjd4Wm00SVJXYU1aZm1tU21JTkI3UzdVR2pHN2ZyYXgzbXI2dFhidEdoVGo4ekozd2d5Z3k1cERmN3RrQXJVNVlKX0d3QTRUejRpQk5SQ3h5X0pScHBxS1lSX000c1EzWDFBbGVsNDdXei1kNWs2U0YtclNNcmp5SG9sRDUwOGhTYXphQWdRenhXOHZRaER1X1FzQzE0VmdrcVRMNFd0SmtvUWxB?oc=5" target="_blank">Trump says he may veto defense spending bill if it restricts military action in Iran</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5" target="_blank">Trump, Xi take centre stage at G20 as trade truce nears expiry</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## China's Xi meets EU's Costa and von der Leyen in Miami - Reuters
+## Norway to give $20 million for nuclear safety in Ukraine as risk of accident rises - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMimAFBVV95cUxPeFpoUlQ5VVNnY1U3aVhEdDVpOEVSZlBfLWRVeURZTlZobzVsNVdYNF9CbWd5YndQVlFKY0pzT0FYQTVDWkJOS1g1b3dpR05YSzFxcFQxTW1iMFltNi1pZEZraXRoSkpVcTRqT2RYbkVFVEY4MUZFZnlSZVFCNGpLb0NtVWpQdnhPQ05SVmNyOGUwaG9fQnJERA?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcTdSdUlPbTBEa3RrLW40TXZiS0tic0U0VUZxeTluSHdrTlpCbE1pRlE1b1pWd3BkYzYtTU5CMnVUX0FyZXZRMktCRjJLZ2ZVZEFLMVRQbUZjUE9FU05UTmdRem40VmFjSGc1S3dkSmZGZmRMNFl3V2NJMlJ4NzdhQTBXZG9pYnNJbnJqR2RPaHI2OGdPaEFZNjYtdW10SXk4MUFXRi1zTHRQY21RX2hRajNhRm5YMzEy?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxPeFpoUlQ5VVNnY1U3aVhEdDVpOEVSZlBfLWRVeURZTlZobzVsNVdYNF9CbWd5YndQVlFKY0pzT0FYQTVDWkJOS1g1b3dpR05YSzFxcFQxTW1iMFltNi1pZEZraXRoSkpVcTRqT2RYbkVFVEY4MUZFZnlSZVFCNGpLb0NtVWpQdnhPQ05SVmNyOGUwaG9fQnJERA?oc=5" target="_blank">China's Xi meets EU's Costa and von der Leyen in Miami</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcTdSdUlPbTBEa3RrLW40TXZiS0tic0U0VUZxeTluSHdrTlpCbE1pRlE1b1pWd3BkYzYtTU5CMnVUX0FyZXZRMktCRjJLZ2ZVZEFLMVRQbUZjUE9FU05UTmdRem40VmFjSGc1S3dkSmZGZmRMNFl3V2NJMlJ4NzdhQTBXZG9pYnNJbnJqR2RPaHI2OGdPaEFZNjYtdW10SXk4MUFXRi1zTHRQY21RX2hRajNhRm5YMzEy?oc=5" target="_blank">Norway to give $20 million for nuclear safety in Ukraine as risk of accident rises</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Russia to intensify Ukraine attacks and hybrid warfare in 2027, UK military chief to warn - Reuters
+## Berlin's economic reform drive stalls as pressure from far right rises - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc0hnMnBJaXY0RC1iM3A4UjJPN2ZrNGRjZU9laWotZW0yVTBQZWx6TGFNa0NRS3ZxUjZZanpZUzlDTHpjNGxMWUkwa1Y5aVNRQmJ1VlRTeE5pS24wcnJ3S3hPS1NSSXFzOHY2Snd3X29wLUpaM3pQUzMtRWtaMnFWUldVbzZzLVJCeUpuLWVXZnppbUpvcFliaHgwV0lRZkZJR0txX3BIanp1T1BDRC1nQk9qSXR6SnVyUUFsd1hnMG5FRDFaTUJNc09PWU4wcllEdDBEMQ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMirwFBVV95cUxNNHlBOGJSVk1PRVZRcW04NUJfdlBKVExNWHIxNXVZZ29vMjd0cGhGVzJTcUptZ0ZNWS1vMlNENTAyV25ZUzFoY2UzU1RQYi1GcjM2eWpoU2twaVo2VEdHRXVKSk85MmZvUjlVOVJCSXJwRHlaUFU1ZU5jQ0lDTmtFaF9PYUlQVFluUjROQ1FCcmw5V3dORDJNMUJYMmd4YnRCMXJMNzBLR3AzUkxBRlZ3?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc0hnMnBJaXY0RC1iM3A4UjJPN2ZrNGRjZU9laWotZW0yVTBQZWx6TGFNa0NRS3ZxUjZZanpZUzlDTHpjNGxMWUkwa1Y5aVNRQmJ1VlRTeE5pS24wcnJ3S3hPS1NSSXFzOHY2Snd3X29wLUpaM3pQUzMtRWtaMnFWUldVbzZzLVJCeUpuLWVXZnppbUpvcFliaHgwV0lRZkZJR0txX3BIanp1T1BDRC1nQk9qSXR6SnVyUUFsd1hnMG5FRDFaTUJNc09PWU4wcllEdDBEMQ?oc=5" target="_blank">Russia to intensify Ukraine attacks and hybrid warfare in 2027, UK military chief to warn</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxNNHlBOGJSVk1PRVZRcW04NUJfdlBKVExNWHIxNXVZZ29vMjd0cGhGVzJTcUptZ0ZNWS1vMlNENTAyV25ZUzFoY2UzU1RQYi1GcjM2eWpoU2twaVo2VEdHRXVKSk85MmZvUjlVOVJCSXJwRHlaUFU1ZU5jQ0lDTmtFaF9PYUlQVFluUjROQ1FCcmw5V3dORDJNMUJYMmd4YnRCMXJMNzBLR3AzUkxBRlZ3?oc=5" target="_blank">Berlin's economic reform drive stalls as pressure from far right rises</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
