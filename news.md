@@ -1,355 +1,382 @@
 # 每日财经新闻
 
-更新时间：2026-12-16 05:46:26
+更新时间：2026-12-16 20:55:49
 
-## Brussels' Latest Startup Lobby Wants One European Market
+## Bruce Richards Sees 'Winner-Take-All' Market
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-15/brussels-latest-startup-lobby-wants-one-european-market-video
+链接：https://www.bloomberg.com/news/videos/2026-12-16/bruce-richards-sees-winner-take-all-market-video
 
 正文长度：0
 
-摘要：Kat Borlongan, co-chair and board member at newly-launched lobby group Startups for Europe, joins Bloomberg's Tom Mackenzie, Guy Johnson, and Anna Edwards on "The Opening Trade." "With startups being one of the only really viable engines for growth at a time where Europe's traditional industries are not doing so well," startups want to step up, she says. "Part of that means shaping the environment where they can really thrive." (Source: Bloomberg)
+摘要：Bruce Richards, managing partner and head of CVC Marathon, says market dispersion is creating opportunities in opportunistic credit, but success depends heavily on choosing the right manager. He speaks with Romaine Bostick on "Bloomberg The Close." (Source: Bloomberg)
 
 
 ---
 
-## Poland’s Stock Boom Set to Cool as Election Risk Clouds Outlook
+## Illiquidity Risk Underappreciated in Alts: Yoseloff
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-16/poland-s-stock-boom-set-to-cool-as-election-risk-clouds-outlook
+链接：https://www.bloomberg.com/news/videos/2026-12-16/illiquidity-risk-underappreciated-in-alts-yoseloff-video
 
 正文长度：0
 
-摘要：The rally in Polish stocks that doubled valuations since a late 2023 election is set to moderate, according to brokers, as next year’s parliamentary ballot emerges as a key risk for investors.
+摘要：Tony Yoseloff, CIO and managing partner of Davidson Kempner, joins Dani Burger on “Bloomberg Deals.” They discuss the firm’s recent report on liquidity concerns tied to alternatives.
+ (Source: Bloomberg)
 
 
 ---
 
-## India’s Private Sector Activity Hits Seven-Month High, HSBC Says
+## US Stocks Extend Gains; Treasuries Decline: Markets Wrap
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-16/india-s-private-sector-accelerates-in-december-on-strong-demand
+链接：https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates
 
 正文长度：0
 
-摘要：India’s private-sector activity expanded at the fastest pace in seven months in December, driven by stronger domestic demand for manufactured goods and a pickup in services exports, a flash survey by HSBC Holdings Plc. showed Wednesday.
+摘要：Chipmakers propelled US stocks higher on Wednesday, with a spate of updates boosting faith in the artificial intelligence trade after two consecutive gloomy sessions.
 
 
 ---
 
-## Saudi Bank Dynasty Expands London Family Office in Global Revamp
+## US Sentinel Nuclear Missile Program Delayed by Five Years
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-16/saudi-bank-dynasty-expands-london-family-office-in-global-revamp
+链接：https://www.bloomberg.com/news/articles/2026-12-16/us-sentinel-nuclear-missile-program-delayed-by-five-years
 
 正文长度：0
 
-摘要：A Saudi Arabia dynasty that rose to prominence as bankers to the kingdom’s rulers has expanded one of London’s leading family offices for Middle Eastern wealth as part of a global financial overhaul.
+摘要：The Pentagon’s new intercontinental ballistic missile program won’t be rolled out until the early-to-mid 2030s, roughly five years later than scheduled, the Air Force said on Wednesday.
 
 
 ---
 
-## Takaichi Gets 90-Second Chat With Xi
+## New York AG James Launches Probe of Nvidia and Huang Scandal
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-16/takaichi-gets-90-second-chat-with-xi-video
+链接：https://www.bloomberg.com/news/articles/2026-12-16/new-york-ag-james-launches-probe-of-nvidia-and-huang-scandal
 
 正文长度：0
 
-摘要：Chinese President Xi Jinping and Japanese Prime Minister Sanae Takaichi spoke for about 90 seconds on the sidelines of the G20 summit in Miami, their longest public conversation since bilateral ties deteriorated more than a year ago. China has refused to hold official talks with Japan after Takaichi said last November that any Chinese invasion of Taiwan could represent an existential threat to Japan. Bloomberg's Isabel Reynolds has more. (Source: Bloomberg)
+摘要：New York Attorney General Letitia James has launched an investigation into what Nvidia Corp.’s board knew about Chief Executive Officer Jensen Huang’s relationship with a woman reportedly suspected of being a Chinese intelligence asset, according to a person familiar with the matter.
 
 
 ---
 
-## UnitedHealth issues mixed 2027 outlook as it works on turnaround
+## Can the government, and billions of dollars, make flying safer and more efficient?
 
 来源：CNBC
 
-链接：https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html
+链接：https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html
 
-正文长度：2123
+正文长度：6056
 
-摘要：UnitedHealth issued its 2027 guidance ahead of an investor day on Wednesday.
+摘要：The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient.
 
 <details>
 <summary><b>👉 点击展开 / 收起正文</b></summary>
 
-> UnitedHealth Group on Tuesday issued positive guidance for the final quarter of the year, but also offered a mixed outlook for 2027.
-The healthcare giant raised its adjusted profit outlook for 2026 to $20.75 per share. That compares to previous guidance of $20.50 per share.
-UnitedHealth also announced it sees $449.5 billion in sales for 2026. Until Tuesday, the company throughout the year maintained its sales guidance of greater than $439 billion for 2026.
-For 2027, UnitedHealth sees adjusted earnings of at least $23.50 per share. That's slightly above analysts' consensus estimate of $23.45 per share for the year, according to LSEG.
-UnitedHealth expects revenue of more than $457 billion in 2027, which would represent a 1.7% increase year-over-year from its expected 2026 total. But that comes in below the $463.3 billion that analysts were expecting, according to LSEG estimates.
-Shares dropped more than 1% in extended trading.
-The announcements come ahead of UnitedHealth's investor day on Wednesday, where senior leadership across its insurer, UnitedHealthcare, and Optum unit will outline strategic priorities and financial targets for the upcoming year.
-UnitedHealth, which runs the largest health insurer in the U.S., historically sets cautious financial targets with the goal of raising its forecast over the course of the year. Management is still working to restore investor confidence after surging, unexpected medical costs fueled a historic financial rout in 2025.
-But the company has shown meaningful progress this year in its margin-focused turnaround, where it's shrinking membership, exiting unprofitable contracts and shedding underperforming Optum medical clinics. The company has also ramped up investments in AI to cut administrative overhead and prioritized value-based care, which helps to control high medical costs by steering patients toward the right providers and emphasizing preventive care.
-The announcement comes after UnitedHealth on Monday won the dismissal of a 15-year Department of Justice lawsuit accusing the insurer of overbilling Medicare Advantage by at least $2.1 billion.
+> Statistically speaking, flying is very safe.
+You're more likely to die from a dog bite than in an airplane accident, according to Embry-Riddle Aeronautical University.
+"When things happen, it's reported all over the place, as it should be, and it's investigated thoroughly, as it should be," said Kristy Kiernan, an associate professor at Embry-Riddle. "The visibility of that should not obscure the actual risk, which is very low."
+But several incidents in recent years have raised concerns among travelers about the air travel industry.
+Deadly accidents caused by congestion and communication issues include the midair collision of an American Airlines regional plane and a military helicopter near Washington, D.C.'s Reagan National Airport in 2025 that killed 67 people and a runway collision at New York's LaGuardia Airport in March that resulted in the death of two pilots.
+U.S. flights were also abruptly halted in November when the Federal Aviation Administration issued the longest nationwide ground stop since 9/11 after a technology issue.
+"With respect to safety in general, I think we have to be very careful of just looking at individual accidents and incidents," said Jennifer Homendy, chair of the National Transportation Safety Board. "The real measure of safety isn't the number of those accidents or incidents. It's really, are we identifying risk in our aviation system?"
+The NTSB investigates all aviation accidents and incidents in the U.S. and issues a final report identifying the cause or causes of an accident.
+Based on those findings, the NTSB may also make recommendations to the FAA, Department of Transportation and other government agencies about procedures or equipment that should be changed to avoid similar accidents in the future. Following its investigation of the midlair collision near Reagan National Airport, the NTSB issued 50 recommendations. Almost none of them have been mandated.
+"It's frustrating for us, because we know what would prevent disaster if it's implemented. But it's also more heartbreaking and frustrating for the families who are fighting for change now in the name of their loved ones," Homendy said.
+One recommendation the NTSB pushed for again after the American Airlines crash investigation last year is actually close to becoming a requirement.
+The Senate has passed legislation requiring Automatic Dependent Surveillance-Broadcast system, or ADS-B, technology be installed in all commercial airplanes by the end of 2031. It would also mandate that all aircraft, including military aircraft, that broadcast their position using a feature known as "ADS-B Out" also be able to receive those signals with "ADS-B In," which would allow pilots to see signals from other aircraft flying nearby.
+While the House of Representatives still needs to pass the bill before ADS-B In technology is mandated by the FAA, Transportation Secretary Sean Duffy said he expects the change to finally take place soon.
+Lithium battery threat
+Perhaps the biggest threat to safe flights on commercial airplanes is the growing number of incidents where a lithium battery catches fire or emits smoke, such as when a cellphone or laptop battery is overheating.
+"This really is my greatest concern, because it's something that it's difficult for the airline, the aviation industry, to control," Kiernan said.
+Airlines are aware of the threat and have taken steps to keep lithium batteries from causing fires, including banning them from being packed in checked luggage. Carriers also have fire-suppression bags to quickly respond when a battery overheats in the passenger cabin.
+Still, through early December, the FAA has recorded 100 lithium battery incidents in 2026, a record high for one year.
+"The airline can handle it if they know. If they don't know, it's an unmitigated threat," Kiernan said.
+Easing congestion, rebuilding air traffic control
+The nationwide ground stop in November led to more than 17,000 flight cancellations and highlighted how old and fragile the national airspace system, or NAS, has become.
+The four-hour ground stop resulted when pilots had problems communicating with air traffic controllers, in part because a new router was being installed at an FAA telecommunications site in Arkansas.
+During a hearing on Capitol Hill, FAA Administrator Bryan Bedford said the router incident is emblematic of the larger issue: The air traffic control system must be updated.
+"There are hundreds of breaks in the system every day," Bedford told the House Transportation and Infrastructure Committee. "Fortunately, we have enough redundancies where it doesn't cause a ground stop."
+The Department of Transportation wants $50.1 billion to rebuild the NAS with a digital mesh network that will be faster and more resilient than the agency's current telecommunications network.
+Beyond that, the FAA is using artificial intelligence and predictive analytics called SMART — or Strategic Management of Airspace, Routes and Trajectories — to ease flight delays and airport congestion.
+At the Department of Transportation's SMART Center in Washington, D.C., Bedford demonstrated how the new technology is suggesting routes and spacing of aircraft to flight controllers around the country. Human flight controllers still make the final decision about changing the parameters for flights, to better navigate around and above storms.
+The technology is also being used to prevent congestion at airports where flights from various destinations are scheduled to land at the same time.
+"With the SMART System, we can ultimately say, 'We would like you guys to speed up five knots and here we would like you guys to slow down five knots,'" Bedford said. "We can sort this all out before the controller sees it two hours from now."
+Since the FAA started using the technology in September, it said, air traffic controllers have used predictive analytics to reroute 784 flights, shaving an average of 12 minutes off those flight times.
+"It's all very, very doable, and it's all ready to pull together now," Bedford said.
 
 </details>
 
 
 ---
 
-## Airbus to increase fuselage production in the U.S. with big North Carolina expansion
+## Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken
 
 来源：CNBC
 
-链接：https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html
+链接：https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html
 
-正文长度：2579
+正文长度：5014
 
-摘要：Airbus is expanding its factory footprint in North Carolina and will increase production of fuselages for its A350 wide-body airplanes.
+摘要：U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.
 
 <details>
 <summary><b>👉 点击展开 / 收起正文</b></summary>
 
-> Airbus is expanding production of its A350 fuselage sections in North Carolina, turning to the U.S. to help raise output of the popular wide-body jets.
-The manufacturer said Tuesday that it broke ground on a 365,000-square-foot expansion of its site in Kinston, North Carolina, and that the growth will create 300 full-time jobs. It currently has about 1,000 employees there, and the expansion is more than 50% of its current footprint, Airbus said.
-The plan comes as Airbus and its chief rival, Boeing, have struggled to ramp up production of new aircraft due to supply chain snarls and labor shortages coming out of the pandemic.
-Airbus acquired the fuselage-making facility from Spirit AeroSystems a year ago after Boeing bought the supplier. Spirit had produced parts for both companies, and the Kinston plant was dedicated to building the fuselage sections for Airbus.
-Fuselage sections made in Kinston for the double-aisle planes are shipped to Toulouse, France, for the aircraft's final assembly.
-Airbus, Boeing and other aerospace companies up and down the supply chain have faced challenges ramping up their skilled labor force to build aircraft and other components because of retirements and pandemic workforce reductions.
-Airbus said Tuesday that it has a partnership with Lenoir Community College in Kinston and with regional high schools to help drive students to the career.
-Airbus has increased its aircraft manufacturing in the United States in recent years, including ramping up output at its plant in Mobile, Alabama, where it assembles top-selling A320 and A321 narrow-body jets and A220 planes.
-Robin Hayes, CEO and chairman of Airbus in North America, told CNBC in an interview that aircraft "demand is still extremely strong, and we are very focused on making that ramp up so we can deliver for them." Supply chain backups for major parts from engines to aircraft seats have held up airplane production in recent years.
-"I'm sure there's something else around the corner that we may have to react to as and when it comes up," Hayes said.
-He said Airbus "got the engines we needed to meet our demand for this year. We believe the same will be the case for 2027."
-Boeing, meanwhile, unveiled a fourth production line over the summer for its best-selling 737 Max jets. But the company has struggled to ramp up output. Last week, Boeing notified Washington state that it's planning to lay off more than 800 workers there, where most of its aircraft production is, as part of job cuts it warned about last month.
-— CNBC's Phil LeBeau contributed to this article
+> U.S. Attorney for the District of Columbia Jeanine Pirro on Wednesday accused JPMorgan Chase and Capital One of improperly cutting off services to President Donald Trump after he lost the 2020 election, while acknowledging that the banks didn't violate any federal laws.
+In a press conference and 38-page report from the Department of Justice, Pirro said her office had uncovered evidence that five of the biggest U.S. banks had denied banking services to Americans because of their political or religious beliefs. The investigation found alleged cases involving JPMorgan, Capital One, Bank of America, Wells Fargo and TD Bank.
+Pirro told reporters that the most striking finding was that Trump and his businesses were allegedly debanked by JPMorgan and Capital One "following the political climate around January 2020 election." That echoes allegations Trump and his affiliates have made in private lawsuits against the banks.
+"Now, did this behavior violate federal law? No," Pirro said. "There are no federal laws that protect Americans from the discrimination and the outrageous, arbitrary behavior that I've been talking about."
+The findings complicate Trump's campaign against debanking. The president has repeatedly called banks' decisions to cut off customers over political and religious beliefs discriminatory and unlawful, and he issued an executive order in August 2025 that directed regulators to investigate and address potentially illegal debanking.
+But Pirro said Wednesday it is up to Congress to decide whether to create new protections for customers based on their political or religious beliefs.
+Her office sent its report to the House Financial Services Committee, Pirro added. The panel will be chaired next year by Rep. Maxine Waters, D-Calif., who has clashed with Trump over his administration's efforts to hobble the Consumer Financial Protection Bureau.
+'We agree with the administration'
+The report, which cited subpoenas to seven major banks and a review of tens of thousands of internal documents, said it found evidence that JPMorgan and Capital One considered political views in decisions about whether to maintain banking relationships.
+Pirro said the cases involved mostly right-leaning organizations, including businesses, religious nonprofits and advocacy groups.
+The most prominent findings involved Trump, whose banking relationships with JPMorgan and Capital One were terminated in 2021 following the Jan. 6 attack on the Capitol.
+JPMorgan decided to exit accounts beneficially owned by Trump on Jan. 21, 2021, the day after he left office, according to the report. Internal bank records said the review was escalated because of negative media attention surrounding Trump's alleged involvement in the Jan. 6 riot.
+Eleven senior JPMorgan executives participated in a meeting about terminating Trump's accounts, including Chief Risk Officer Ashley Bacon, General Counsel Stacey Friedman and Mary Erdoes, the head of the bank's asset and wealth management business, the DOJ found.
+JPMorgan sent Trump a termination letter on Feb. 19, 2021, giving him until April 19 to move his accounts, according to the report. The bank did not provide an explanation for the decision, the report said.
+"As we said months ago when this information was made public by the OCC, our policies prohibit discrimination against customers based on political or religious views," a JPMorgan spokeswoman said in an emailed statement.
+"The report also discusses a limited number of historical interactions among the nearly 90 million customers and small businesses we serve across the country and around the world," the bank said. "We take this seriously, learned from it, and improved the way we do business."
+"We agree with the Administration on a broader point: years of operating in a regulatory environment that often second-guessed decisions contributed to a culture of caution across the banking industry. That system needs fixing," JPMorgan said.
+Lost donations
+Capital One moved to terminate Trump's accounts on Feb. 25, 2021, and notified Trump and his businesses on March 8 that it would close more than 300 personal and commercial accounts, the DOJ report found.
+Capital One cited anti-money-laundering concerns in its internal recommendation. The report characterized that rationale as a pretext for a decision driven by the political environment following the election.
+A Capital One spokesman declined to comment on Wednesday.
+The report also identified cases involving Bank of America, Wells Fargo and TD Bank. Among them, Wells Fargo asked a third-party payments processor to terminate a religious nonprofit after providing information about the organization's opposition to same-sex marriage, despite the processor initially finding no violation of its policies.
+Wells Fargo declined to comment.
+Pirro said the investigation found that customers suffered financial disruptions and lost donations and had to scramble to establish new banking relationships, sometimes with little warning.
 
 </details>
 
 
 ---
 
-## GM promotes product chief Anderson, president Reuss amid Barra succession speculation
+## United Airlines taps former American exec Raja to run lucrative loyalty program
 
 来源：CNBC
 
-链接：https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html
+链接：https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html
 
-正文长度：2824
+正文长度：1699
 
-摘要：General Motors on Tuesday named Sterling Anderson to succeed Mark Reuss as president. Reuss will become vice chair. Both moves are effective Jan. 11.
+摘要：United Airlines is appointing Vasu Raja, who was ousted from American in 2024, to run its loyalty program.
 
 <details>
 <summary><b>👉 点击展开 / 收起正文</b></summary>
 
-> DETROIT — General Motors on Tuesday named Chief Product Officer Sterling Anderson as its next president, giving one of the company's potential CEO candidates additional oversight of its software and vehicle development.
-Anderson will succeed GM President Mark Reuss, a veteran of the automaker, who will become vice chair of the company. A spokeswoman for the automaker said the promotions will take effect Jan. 11.
-GM said Anderson will oversee "the end-to-end product development process." He will continue to lead vehicle and software products as well as engineering. He will add planning, design, quality, and purchasing and supply chain to his responsibilities, the company said.
-Reuss will continue to lead manufacturing, global markets, sales, marketing, motorsports, defense, safety and vehicle testing and validation, with greater focus on GM's growth opportunities, the company said.
-Reuss will continue reporting to GM CEO and Chair Mary Barra. Anderson, who had been reporting to Reuss, will also report to Barra.
-"We're evolving our leadership team to stay at the forefront of an industry being reshaped by software, autonomy, AI, and battery technology," Barra said in a statement. "We've invested $100 billion since 2020 in our people, products, and technology, and now we're aligning our leadership to seize what's next."
-The changes are bound to renew intrigue into who will succeed Barra, which has escalated since Anderson joined the company last year with an up to $40 million compensation package. The moves also follow a Wall Street Journal report last month that GM was working with a search firm to identify outside candidates to become the next CEO.
-Barra last week downplayed potential retirement discussions and said succession planning is routine for the GM board.
-In addition to Anderson, Reuss and GM Chief Financial Officer Paul Jacobson are widely considered to be the most likely internal candidates.
-Anderson, a former Tesla executive, started with GM on June 2, 2025, from autonomous vehicle company Aurora Innovation, which he co-founded in 2017.
-"Sterling brings a rare combination of experience in automotive software, autonomy, and robotics — fields where hardware and software must work seamlessly together," Barra said in a Tuesday statement. "He will accelerate our pace of progress and put new technology to work as we redefine what's possible for our customers."
-Reuss started his GM career as an intern in 1983. He has led GM's products under Barra, including as president of the company since 2019.
-"Mark is a visionary leader who has been central to GM's transformation," Barra said Tuesday. "His knowledge of our business, our products, and our customers is unmatched. As Vice Chair, he will bring that experience to areas that will only become more important to GM's future."
+> Another former American Airlines executive is rising through the ranks at United Airlines.
+United has appointed American's former commercial chief, Vasu Raja, to run its lucrative MileagePlus loyalty program, according to an internal memo the company sent Wednesday, which was seen by CNBC. United CEO Scott Kirby was also let go by American a decade ago and was scooped up by United shortly after.
+Raja, whom American ousted in 2024, oversaw a business travel sales strategy at American that backfired.
+He has been consulting at United for about a year on its Kinective Media platform, which aims to connect brands with passengers through personalized ads. United Chief Commercial Officer Andrew Nocella, who was also previously at American, said in the memo that Raja "has become a trusted sounding board on loyalty, media and MileagePlus."
+The current head of the frequent flyer program, Jarad Fisher, will become the carrier's first dedicated negotiator for the next credit card deal with United partner JPMorgan Chase, Nocella's memo said.
+Co-branded credit cards helped bring in $11.5 billion in ancillary revenue last year for United, the most of any airline globally for the third year in a row, according to an analysis published in September by IdeaWorksCompany.
+Nocella said Patrick Quayle, who also previously worked at American and currently oversees United's network planning and alliances, will add management of food and lounges to his responsibilities.
+United and other airlines have been investing heavily in growing business-class and premium economy cabins and lounges, and many have been requiring passengers to spend more for loyalty program perks in a bid to increase revenue.
 
 </details>
 
 
 ---
 
-## Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations
+## No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027
 
 来源：CNBC
 
-链接：https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html
+链接：https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html
 
-正文长度：4333
+正文长度：2351
 
-摘要：The company specifically cited a $5 billion year-over-year revenue hit next year from the loss of exclusivity of certain older products.
+摘要：Cox Automotive forecasts 16.2 million U.S. new vehicle sales in 2027, up slightly from an estimated 16.08 million in 2026.
 
 <details>
 <summary><b>👉 点击展开 / 收起正文</b></summary>
 
-> Pfizer on Tuesday forecast 2027 guidance that came in slightly below some expectations, signaling another transition year as patent expirations for older drugs and other headwinds pull total revenue down despite the growth of newer products.
-The company sees a sales decline next year primarily due to a $5 billion year-over-year revenue hit from the loss of exclusivity of certain older products, which will expose them to generic and biosimilar competition in specific markets.
-The company said that's primarily driven by patent expirations outside the U.S. for the blood thinner Eliquis, which it co-markets with Bristol Myers Squibb. To a lesser extent, the impact also reflects the Vynda drug franchise for an inherited heart muscle disease, which faced key European patent expirations in 2026.
-Pfizer said it anticipates a smaller sales hit in 2027 due to its declining Covid business and global drug pricing dynamics.
-The drugmaker expects adjusted earnings to come in at $2.70 to $2.90 per share next year. But that's slightly below analysts' consensus estimate of $2.95 per share for the year, according to LSEG.
-Pfizer expects revenue to total between $58 billion and $61 billion. That would be a decline compared with Pfizer's most recent 2026 sales guidance of $62 billion to $64 billion, which the company reaffirmed Tuesday alongside its earnings outlook for this year.
-Analysts were expecting 2027 sales of $60.82 billion, LSEG estimates said.
-Pfizer said during a presentation Tuesday it expects the impact of patent expirations to be even larger in 2028, forecasting a $7.5 billion year-over-year revenue hit from 2027. Eliquis will have a disproportionate impact on Pfizer's gross margin, which the company expects to be a few percentage points lower than in 2027. The blood thinner will see generic competition launch in the U.S. April 2028.
-"We are really looking at 2028 as being the trough, both in terms of revenue and in terms of margin," Pfizer's new CFO, Cecile Guegan, told investors during a call on Tuesday. "Fast forward to post-2028, obviously the continued growth and opportunity on our launched and acquired products"
-She also pointed to a boost from pipeline products expected to be approved by the end of 2028, with key data readouts and catalysts over the next 12 to 18 months.
-Shares of Pfizer fell around 4% in morning trading Tuesday.
-The pharmaceutical giant is working to return to sustainable growth after the pandemic-era windfall from its Covid vaccine and antiviral pill evaporated. In addition to sweeping cost-cutting measures, Pfizer CEO Albert Bourla has deployed tens of billions of dollars into business development, headlined by its $43 billion bet on cancer drugmaker Seagen in 2023 and its push into the booming obesity market through the acquisition of Metsera last year.
-Some of those bets are starting to pay off. Pfizer's 2027 guidance includes roughly 20% operational revenue growth from its newly launched and acquired products, primarily driven by its cancer drug Padcev from Seagen, migraine treatment Nurtec from Biohaven, and internally developed lung cancer drug Lorbrena.
-"Maximizing their value has been one of our top priorities this year, and we expect them to contribute to our long-term growth as we move through the loss of exclusivity for several key products," Bourla said during the call on Tuesday.
-"We believe we're positioned to build on this momentum in 2027," he added.
-Still, the drugmaker faces another hurdle: several patent expirations next year and through the early 2030s. Two major cancer therapies, Xtandi and Ibrance, lose U.S. exclusivity in 2027, followed in 2028 by a key U.S. patent expiration for its mega-blockbuster blood thinner Eliquis, which Pfizer co-markets with Bristol Myers Squibb. Eliquis also faced patent expirations in Japan and Europe this year, and lower prices in Medicare after negotiations with the U.S. government as part of the Inflation Reduction Act.
-Those three products alone raked in roughly $14.3 billion in sales for Pfizer in 2025, which made up 23% of the company's total sales last year.
-The announcement was the first preview of Pfizer's 2027 outlook delivered by Guegan, who has held various finance leadership roles at the company over the last two decades and stepped into the CFO role earlier this year.
+> DETROIT — U.S. new vehicle sales are expected to slightly improve next year compared with 2026, as Asia-based automakers made notable gains on General Motors and Ford Motor.
+Cox Automotive on Wednesday forecast new vehicle sales in 2027 will hit 16.2 million in the U.S., which would be a 0.8% increase compared with estimates of 16.08 million vehicles in 2026.
+"No boom, but there's also no bust. It's a slow growth year," Cox Automotive Chief Economist Jeremy Robb told media Wednesday, citing a relatively stable market.
+Stability was not a trend for automakers this year. They saw relatively significant swings in market share, led by sales of hybrid and lower-end vehicles, according to Cox.
+Major Asia-based automakers such as Hyundai Motor, including Kia, and Honda Motor are estimated to have gained 0.6 percentage points of U.S. market share each in 2026. Toyota Motor — the world's largest automaker — is also forecast to have gained 0.4 percentage points for the year.
+Meanwhile, Detroit automakers, which offer fewer hybrids and low-end vehicles, are expected to either maintain or lose market share. Cox estimates GM and Ford each lost 0.8 percentage points of market share, while Chrysler parent Stellantis maintained its 7.6% U.S. share.
+Together, Cox said, Toyota and Hyundai's gains point to a broader reshuffling of the U.S. new vehicle market, with combined sales of the traditional "Detroit Three" falling to approximately 37%, the lowest level in Kelley Blue Book data. Cox estimates GM's 2026 market share at 16.6% and Ford's at 12.6%.
+Despite the share losses, GM is expected to maintain its No. 1 U.S. sales position over Toyota, which Cox estimates will only be roughly 135,000 units behind the Detroit automaker. The gap was nearly 323,000 units in 2025.
+Tesla's 2026 U.S. market share is estimated to be 3.3%, down 0.3 percentage points compared with last year, Cox estimates.
+Robb said Cox expects borrowing costs to keep rising into 2027, with average loan rates for new vehicles approaching 8% around midyear. He noted inflation easing could help lower-income buyers, even as financing remains expensive amid affordability concerns.
+"Our outlook may be sounding a little bit rosier than people would feel right now, but there are some real reasons that we have tried to include in driving all of this forward," Robb said.
 
 </details>
 
 
 ---
 
-## Boeing to cut more than 800 workers in Washington state
+## Universal is bringing a Sphere venue to its Orlando Epic Universe park
 
 来源：CNBC
 
-链接：https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html
+链接：https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html
 
-正文长度：1393
+正文长度：2672
 
-摘要：The news comes after the company announced plans to cut 5% of its commercial airline workforce in November.
+摘要：The 18,000-seat venue will sit next to Universal's newest theme park, Epic Universe, in Orlando.
 
 <details>
 <summary><b>👉 点击展开 / 收起正文</b></summary>
 
-> Boeing will lay off about 835 employees at its Washington state location, according to a notice the company issued that was dated last week.
-A majority of the cuts are expected to begin on Feb. 12, with some beginning on Jan. 22, according to the notice.
-The workforce reductions will affect positions including engineers, mechanics and equipment operators, Boeing said. The company employed roughly 182,000 people as of the end of last year, with its biggest concentration of workers in Washington state, at 65,024 employees.
-The cuts come after the company announced in November plans to reduce its commercial airplane workforce by 5% as a result of slower-than-expected production.
-Boeing stock was down nearly 4% as of Monday afternoon.
-Boeing shares were also taking a hit after supplier GE Aerospace said it was changing its approach to address an issue with its GE9X engine — which could further delay certification of Boeing's 777-9 jets.
-"GE Aerospace recently informed us that new test results failed to validate GE's design to address the mid-seal durability issue. We are working to better understand the test results and the implications to the program. In the meantime, we continue to safely conduct 777-9 certification flight testing with existing protocols including recurring engine inspections," Boeing said in a statement.
-— CNBC's Leslie Josephs contributed to this report.
+> Universal Destinations & Experiences and Sphere Entertainment announced Wednesday plans to develop a Sphere in Orlando, Florida.
+The proposed entertainment venue will operate next to Universal's newest theme park, Epic Universe, and will have space for about 18,000 seats.
+The venue will host immersive productions, live residencies and marquee events, according to an announcement. The press release teased that these events may include combat sports, conferences and product launches.
+Sphere Entertainment's first venue opened in Las Vegas in 2023. That space has since hosted residencies of musical legends, including U2 and the Eagles, and 4D-style experiences of films including "The Wizard of Oz" featuring physical effects like moving seats or custom scents.
+Billboard ranked the Sphere in Las Vegas first on its list of the world's top-grossing venues in 2026, according to the press release Wednesday. Sphere Entertainment, which also houses MSG Networks, reported $1.22 billion in revenue for the full year of 2025, up 8% compared with 2024.
+The company has previously announced plans to open Sphere sites in Abu Dhabi and National Harbor in Maryland.
+"Our vision has always been to create a global network of Spheres in cities that value entertainment, technology and creative ambition, making Orlando a competitive location in the site selection process," James Dolan, CEO of Sphere Entertainment, said in the release.
+Universal Destinations & Experiences' latest investment comes despite continued headwinds at its theme park locations.
+Comcast, Universal's parent company, reported that revenue fell 4.4% in its theme park division in the third quarter of 2026. The slowdown follows softer attendance at the Orlando parks in the company's second quarter, despite the opening of Epic Universe in May 2025.
+Epic cost an estimated $7 billion to build, according to numbers provided by the University of Central Florida.
+"The opportunity to collaborate with Sphere Entertainment and blend these two world-class assets reflects our approach to continually innovate and expand immersive entertainment, attract new audiences, and create more reasons for guests to visit and stay longer," Mark Woodbury, chairman and CEO of Universal Destinations & Experiences, said in the release. "This will be a force multiplier for Universal Orlando Resort."
+VICI Properties has agreed to provide financing for the proposed venue, dependent on certain agreements, according to the release.
+The companies did not announce a construction timeline or opening date.
+NBCUniversal is set to spin out from parent company Comcast in mid-2027 and will trade as a separate public company.
 
 </details>
 
 
 ---
 
-## Imperial Brands rejects takeover bid from Altria and Japan Tobacco - Financial Times
+## Chinese researcher uses OpenAI’s new model to find cracks in encryption - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQSFJMYWxtWFBWUTZDcjlyNE1YN1UyWGQxZFZLTVBvWXNsTGYta1dSZjZOaWRTdjRfLWtONnA3MGo3STh2clhnUEd5NTNCLXJySENTRUpGazNtdHRsSnFQWjFOaDFYdVhBcmJyZlA4ZGpFYnpBa0UwcHRpVXBHOXgtMjZkbmc?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNLVVIdmptS3RDX3RzaGZ0OEE5T0g1MlhQRWVlcWEwZEVCN3k5bC1HZTBFZ2xBUk1MSFl0V212bEZoSWdEZkRQODZCRHEzMU81OXRVLWtXb1hoVllHR1lxenlQMHUzZ2xDdGROa1ByRXU2NnN1ZDhpdnVGUTNtdmFoZFdxSE8?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQSFJMYWxtWFBWUTZDcjlyNE1YN1UyWGQxZFZLTVBvWXNsTGYta1dSZjZOaWRTdjRfLWtONnA3MGo3STh2clhnUEd5NTNCLXJySENTRUpGazNtdHRsSnFQWjFOaDFYdVhBcmJyZlA4ZGpFYnpBa0UwcHRpVXBHOXgtMjZkbmc?oc=5" target="_blank">Imperial Brands rejects takeover bid from Altria and Japan Tobacco</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNLVVIdmptS3RDX3RzaGZ0OEE5T0g1MlhQRWVlcWEwZEVCN3k5bC1HZTBFZ2xBUk1MSFl0V212bEZoSWdEZkRQODZCRHEzMU81OXRVLWtXb1hoVllHR1lxenlQMHUzZ2xDdGROa1ByRXU2NnN1ZDhpdnVGUTNtdmFoZFdxSE8?oc=5" target="_blank">Chinese researcher uses OpenAI’s new model to find cracks in encryption</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Partners Group blames State Street for fund reporting error - Financial Times
+## Alleged conman inserted himself into US-Iran talks - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNdF85ZkNnLWRfMmtUNEdGZ045OUR1bDB5XzZOWVBBWWdMa2hvdkdqUm5RUWRSMFJOSFYtZzhDdTcwNHNBLVNnaWowQUNrbEltT1Jvd3Y3R0tOWnNEY0oyYW8tdFhWRGxFMjE3U2x4SG9NdnpieXM4ZnNlM2pyNmYzREJ6dG4?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPSnBOZExCNkhqSlRyQXUyTGludm11RUs4LUg2WXJZUEZMa3VxZEFCeXVndFViQ05NZE1lVU9YYnkxXzU0WExDS1hUc05DamtGc0lRVVd4cVk3cWY2TVhOekNYMmdjLVIzd0tWNkNEeWFGY0pEOWphVEVibTRUbGt4OGh4Ujc?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNdF85ZkNnLWRfMmtUNEdGZ045OUR1bDB5XzZOWVBBWWdMa2hvdkdqUm5RUWRSMFJOSFYtZzhDdTcwNHNBLVNnaWowQUNrbEltT1Jvd3Y3R0tOWnNEY0oyYW8tdFhWRGxFMjE3U2x4SG9NdnpieXM4ZnNlM2pyNmYzREJ6dG4?oc=5" target="_blank">Partners Group blames State Street for fund reporting error</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPSnBOZExCNkhqSlRyQXUyTGludm11RUs4LUg2WXJZUEZMa3VxZEFCeXVndFViQ05NZE1lVU9YYnkxXzU0WExDS1hUc05DamtGc0lRVVd4cVk3cWY2TVhOekNYMmdjLVIzd0tWNkNEeWFGY0pEOWphVEVibTRUbGt4OGh4Ujc?oc=5" target="_blank">Alleged conman inserted himself into US-Iran talks</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Four takeaways from Trump’s G20 summit - Financial Times
+## Howard Lutnick: Donald Trump’s hard-charging dealmaker in the hot seat over Nvidia - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMicEFVX3lxTE1iU1BiZm9IeDVtYm90RmwycU5PZzBCRVhJeG4tR2NYckpQa3BBdUFvX0dWNmE4VHZmYWczOUt5YXlwRDdwMWl1bkFEX3pwMlRfLWRMakhnQmUwVHdiTnJpaXN4amN2dWRfc3A3dXFEZkY?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQS2w3Q2E3dDcwVlJsUlpKU0dfd0lEbjhIZXNRZmhKRFRya3l5TzBucnF3RlhpTUJJaTdPQmxLb1QxemRsWEp5TUc2WWtlcEpzdDZIc2dSazJ5TlV5Z0huN25DWFFfb0JMcDQzdTFQM3BXZVFxc1RDd1lBek5NVXROQ2p3T20?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE1iU1BiZm9IeDVtYm90RmwycU5PZzBCRVhJeG4tR2NYckpQa3BBdUFvX0dWNmE4VHZmYWczOUt5YXlwRDdwMWl1bkFEX3pwMlRfLWRMakhnQmUwVHdiTnJpaXN4amN2dWRfc3A3dXFEZkY?oc=5" target="_blank">Four takeaways from Trump’s G20 summit</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQS2w3Q2E3dDcwVlJsUlpKU0dfd0lEbjhIZXNRZmhKRFRya3l5TzBucnF3RlhpTUJJaTdPQmxLb1QxemRsWEp5TUc2WWtlcEpzdDZIc2dSazJ5TlV5Z0huN25DWFFfb0JMcDQzdTFQM3BXZVFxc1RDd1lBek5NVXROQ2p3T20?oc=5" target="_blank">Howard Lutnick: Donald Trump’s hard-charging dealmaker in the hot seat over Nvidia</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Nvidia gives Amazon ‘buy now, pay later’ deal on chips - Financial Times
+## Nvidia stock halves from October’s record high - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOSGg1eUM0SFlpUlNkU241bkp6WW1nUHNFWUd2YUxhVGI0aUtSZ0dQYjFwWjlwSklZblczcDNBU3BRcmRaazBwd1VYRVh3eDItQ0t5R1I0VkhRaHprUmQ4ZU1faklUbTlXeG9TcER6YUl1LTlPZDdpOUNGeW1BV3JTUEY5ekc?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ1V5RjlpOFRESVVSOXlGVlNSZGxDTWJ1U3N1OXdYQzlUNjhSaGtaR3pFOFZJSGJGRUpLRTgyUWptS2tUWlctRkRLcUxFczhiNFR1WFVQSUFpOHhKVTU4cHNLaE10d1hlQ2ltZ1MxaWFTMW1tRFdoUE11c1B4WEIyQmd4NUw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOSGg1eUM0SFlpUlNkU241bkp6WW1nUHNFWUd2YUxhVGI0aUtSZ0dQYjFwWjlwSklZblczcDNBU3BRcmRaazBwd1VYRVh3eDItQ0t5R1I0VkhRaHprUmQ4ZU1faklUbTlXeG9TcER6YUl1LTlPZDdpOUNGeW1BV3JTUEY5ekc?oc=5" target="_blank">Nvidia gives Amazon ‘buy now, pay later’ deal on chips</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ1V5RjlpOFRESVVSOXlGVlNSZGxDTWJ1U3N1OXdYQzlUNjhSaGtaR3pFOFZJSGJGRUpLRTgyUWptS2tUWlctRkRLcUxFczhiNFR1WFVQSUFpOHhKVTU4cHNLaE10d1hlQ2ltZ1MxaWFTMW1tRFdoUE11c1B4WEIyQmd4NUw?oc=5" target="_blank">Nvidia stock halves from October’s record high</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## State Street explores deals for UBS businesses - Financial Times
+## Donald Trump’s tawdry G20 summit - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOaDgzZDJ5M3Z1SWV4WmhwcnhCRDk4cnVrMzdZLTcxSjJRWWt6ZkVfbkoxS01DRDFIR2pjYmNnM1ZpSk14QTgyeXR2UU1uMEwxOUs5dm1lbjBDRXVRaVhiaXpGUVltZ3ZqVkliTUVoMWl3ekE4b1AzVW5WN0p3amJQUEhlMjc?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPRlo4amROeUc0RmpiSVJNVm9XT1Byb3FNdFM4WmNPanpyTkRrb09yWU1ZdDkwcTBiakxwZzNMdE5qc1V2ZTQtMDBtVGRVYWtiemZIRHc2WWgwTGQteFV6dE9ycWw0SkkwOE11SkhyY25JYmhaSTVKQmJmV2pIQXhmalZjUEo?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOaDgzZDJ5M3Z1SWV4WmhwcnhCRDk4cnVrMzdZLTcxSjJRWWt6ZkVfbkoxS01DRDFIR2pjYmNnM1ZpSk14QTgyeXR2UU1uMEwxOUs5dm1lbjBDRXVRaVhiaXpGUVltZ3ZqVkliTUVoMWl3ekE4b1AzVW5WN0p3amJQUEhlMjc?oc=5" target="_blank">State Street explores deals for UBS businesses</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPRlo4amROeUc0RmpiSVJNVm9XT1Byb3FNdFM4WmNPanpyTkRrb09yWU1ZdDkwcTBiakxwZzNMdE5qc1V2ZTQtMDBtVGRVYWtiemZIRHc2WWgwTGQteFV6dE9ycWw0SkkwOE11SkhyY25JYmhaSTVKQmJmV2pIQXhmalZjUEo?oc=5" target="_blank">Donald Trump’s tawdry G20 summit</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## TSMC picks Texas for new $22.6 billion chip campus, governor says - Reuters
+## US Justice Department targeted in AI-powered cyberattacks, Forbes reports - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiswFBVV95cUxQTWhDQ0lzWEVKbF9GejJNQ1hCVEFzRk5HbWp5cDByVzFac3p4ejExWGdzSmJvbXdyVS1idnlnM2g5ODE2bWR2b2NoMzFQelBWV2huNGpMTDV5QXJ3UEl1M1Z1VjhUczd2ODZIeVI3WGdnWi1SeTByVFdhYTVoaXkzQ01vb2ZqbWp6ZUVBNHdqS3FIYVJGSTMxaUJzU09ta2lDdkpKbEt2SlRNd2lpNmx3X0RuNA?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMisAFBVV95cUxQdTViOXJyaUdoaDhEN0tyYms1SXBKLVJVZldlWTBkM05TdkhrWURnVFJ3Z0YtWXRyWERQVmxyY1lyZFItaXo2N2tyODRZRWthNURMWF94WW4ySTVIMkE3NEhiWnk3Zk15M0VsdnQ4Qi1KeEZxMVBaZjJKelFaUTBkWlFHRUI2eXZGNkhjRmN0WEZJU051UnBxUGt2YXlCeFVSbXJMR3hfSWl2UklPX0xPZw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxQTWhDQ0lzWEVKbF9GejJNQ1hCVEFzRk5HbWp5cDByVzFac3p4ejExWGdzSmJvbXdyVS1idnlnM2g5ODE2bWR2b2NoMzFQelBWV2huNGpMTDV5QXJ3UEl1M1Z1VjhUczd2ODZIeVI3WGdnWi1SeTByVFdhYTVoaXkzQ01vb2ZqbWp6ZUVBNHdqS3FIYVJGSTMxaUJzU09ta2lDdkpKbEt2SlRNd2lpNmx3X0RuNA?oc=5" target="_blank">TSMC picks Texas for new $22.6 billion chip campus, governor says</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQdTViOXJyaUdoaDhEN0tyYms1SXBKLVJVZldlWTBkM05TdkhrWURnVFJ3Z0YtWXRyWERQVmxyY1lyZFItaXo2N2tyODRZRWthNURMWF94WW4ySTVIMkE3NEhiWnk3Zk15M0VsdnQ4Qi1KeEZxMVBaZjJKelFaUTBkWlFHRUI2eXZGNkhjRmN0WEZJU051UnBxUGt2YXlCeFVSbXJMR3hfSWl2UklPX0xPZw?oc=5" target="_blank">US Justice Department targeted in AI-powered cyberattacks, Forbes reports</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Nvidia CEO Huang acknowledged more affairs with foreigners, sources say - Reuters
+## Law requiring release of Epstein files takes effect at midnight without Trump action - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMivAFBVV95cUxNczBzc3ljMm0wR3drM2tlSG9Nc0ZNS0NjU1N4REY5WUZsZDVmSHdzTTMzdmJyaDRVVFlRbG5ZaEJyN1JDV1Y4ZThoVDFwcGRDTThsd1BhaVR1SWxuOGhkY2FYWG5yTTkxbGJ3Nm95dkhHQXdsdkZaWUg3aENyTzF2RkViR2Q4ZmhZcC11ZkxZS1FNTC1rYUhyZk9xWnJuR1AyWmV3a3ZaWDVXV2J6Z3ZfUjg5eUt5RURWMGN5ag?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5" target="_blank">Nvidia CEO Huang acknowledged more affairs with foreigners, sources say</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxNczBzc3ljMm0wR3drM2tlSG9Nc0ZNS0NjU1N4REY5WUZsZDVmSHdzTTMzdmJyaDRVVFlRbG5ZaEJyN1JDV1Y4ZThoVDFwcGRDTThsd1BhaVR1SWxuOGhkY2FYWG5yTTkxbGJ3Nm95dkhHQXdsdkZaWUg3aENyTzF2RkViR2Q4ZmhZcC11ZkxZS1FNTC1rYUhyZk9xWnJuR1AyWmV3a3ZaWDVXV2J6Z3ZfUjg5eUt5RURWMGN5ag?oc=5" target="_blank">Law requiring release of Epstein files takes effect at midnight without Trump action</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Gold slips on Fed rate-hike bets - Reuters
+## EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5" target="_blank">Gold slips on Fed rate-hike bets</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5" target="_blank">EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Oil rebounds on US inventory draw, shipping tensions - Reuters
+## Anthropic in talks for $17 billion financing to buy Nvidia chips, source says - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5" target="_blank">Oil rebounds on US inventory draw, shipping tensions</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5" target="_blank">Anthropic in talks for $17 billion financing to buy Nvidia chips, source says</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## EXCLUSIVE: Inspur-linked firms shipped $4 billion in servers to ByteDance after US blacklist, records show - Reuters
+## Norway's parliament formally ousts head of Nobel Peace Prize body - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMivwFBVV95cUxNaEJPNzhkaF9XWFFDQXQ0R1JBcDZPS0tudV9JOGZpcTJlLXRRb21jM1lmYWRsbFlXR1UxZUlFZjQ3czhnR3ZFOTFTdHdXQUdfMFVBQW56R1UySXJlNDJGVXk0cXBpcXhXWnQ5UFNhODJiOXhfRDB1SXNBdFByZHZhaENCanVJWE9nMFlMUThfMFNoSXFFMzdjdFNEX1dvREJWX3BtMkJ0dXVXX19JZHBBSEFTeGVmNUo3UlN4OEViZw?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMirwFBVV95cUxPNVptdkE4T0dmd044aE9vRTNSemprRVk3MlpxWk10bzMtYW05MjlTM0IzMzRPem56aHpZVjVPWDBtbWY0bm1oOFlRU2lIdzh3MzdNNjNCTkNKUGI4VzhMbGRubldWXzhUT0h1MW5HSjhRdGpqUW9xUEhEb3dvdzBzZTZ3aW9HRWQ4R01HZ1ZfWWpkOGZ4R0NBc053Y2xVU2xsUExGU0RoWFY5c0lmcVFJ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxNaEJPNzhkaF9XWFFDQXQ0R1JBcDZPS0tudV9JOGZpcTJlLXRRb21jM1lmYWRsbFlXR1UxZUlFZjQ3czhnR3ZFOTFTdHdXQUdfMFVBQW56R1UySXJlNDJGVXk0cXBpcXhXWnQ5UFNhODJiOXhfRDB1SXNBdFByZHZhaENCanVJWE9nMFlMUThfMFNoSXFFMzdjdFNEX1dvREJWX3BtMkJ0dXVXX19JZHBBSEFTeGVmNUo3UlN4OEViZw?oc=5" target="_blank">EXCLUSIVE: Inspur-linked firms shipped $4 billion in servers to ByteDance after US blacklist, records show</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxPNVptdkE4T0dmd044aE9vRTNSemprRVk3MlpxWk10bzMtYW05MjlTM0IzMzRPem56aHpZVjVPWDBtbWY0bm1oOFlRU2lIdzh3MzdNNjNCTkNKUGI4VzhMbGRubldWXzhUT0h1MW5HSjhRdGpqUW9xUEhEb3dvdzBzZTZ3aW9HRWQ4R01HZ1ZfWWpkOGZ4R0NBc053Y2xVU2xsUExGU0RoWFY5c0lmcVFJ?oc=5" target="_blank">Norway's parliament formally ousts head of Nobel Peace Prize body</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
