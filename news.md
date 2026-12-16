@@ -1,45 +1,6 @@
 # 每日财经新闻
 
-更新时间：2026-12-15 09:52:42
-
-## UBS Sees ‘Attractive Value’ in Fixed Income
-
-来源：彭博社
-
-链接：https://www.bloomberg.com/news/videos/2026-12-15/ubs-sees-attractive-value-in-fixed-income-video
-
-正文长度：0
-
-摘要：Mark Andersen, global asset allocation co-head at UBS Wealth Management, shares his outlook for fixed income heading into 2027. “I think with these current levels of yields, basically, we look at the whole spectrum, there’s really an attractive value in fixed income at this point in time,” Andersen tells Bloomberg Television. (Source: Bloomberg)
-
-
----
-
-## India Top Court Seeks Air India Crash Report in Sealed Cover
-
-来源：彭博社
-
-链接：https://www.bloomberg.com/news/articles/2026-12-15/india-s-top-court-seeks-air-india-crash-report-in-sealed-cover
-
-正文长度：0
-
-摘要：India’s top court asked the government to submit its investigation report into the June 2025 Air India crash in a sealed cover.
-
-
----
-
-## US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap
-
-来源：彭博社
-
-链接：https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates
-
-正文长度：0
-
-摘要：US equity-index futures rose after better-than-expected results from Oracle Corp. offered some relief to investors rattled by doubts over the sustainability of the artificial intelligence boom.
-
-
----
+更新时间：2026-12-16 05:46:26
 
 ## Brussels' Latest Startup Lobby Wants One European Market
 
@@ -49,20 +10,189 @@
 
 正文长度：0
 
-摘要：Kat Borlongan, Co-Chair and Board Member at newly-launched lobby group Startups for Europe, joins Bloomberg's Tom Mackenzie, Guy Johnson, and Anna Edwards on "The Opening Trade." "With startups being one of the only really viable engines for growth at a time where Europe's traditional industries are not doing so well," startups want to step up, she says. "Part of that means shaping the environment where they can really thrive." (Source: Bloomberg)
+摘要：Kat Borlongan, co-chair and board member at newly-launched lobby group Startups for Europe, joins Bloomberg's Tom Mackenzie, Guy Johnson, and Anna Edwards on "The Opening Trade." "With startups being one of the only really viable engines for growth at a time where Europe's traditional industries are not doing so well," startups want to step up, she says. "Part of that means shaping the environment where they can really thrive." (Source: Bloomberg)
 
 
 ---
 
-## Senegal’s President Passes Budget by Decree
+## Poland’s Stock Boom Set to Cool as Election Risk Clouds Outlook
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-15/senegal-s-president-passes-budget-by-decree-video
+链接：https://www.bloomberg.com/news/articles/2026-12-16/poland-s-stock-boom-set-to-cool-as-election-risk-clouds-outlook
 
 正文长度：0
 
-摘要：Senegalese President Bassirou Diomaye Faye approved the 2027 budget by decree, bringing the country a step closer to securing an International Monetary Fund bailout. But the move risks widening the rift between Faye and Ousmane Sonko of the Pastef party. Chief Africa Correspondent Jennifer Zabasajja explains on “Horizons: Middle East and Africa.” (Source: Bloomberg)
+摘要：The rally in Polish stocks that doubled valuations since a late 2023 election is set to moderate, according to brokers, as next year’s parliamentary ballot emerges as a key risk for investors.
+
+
+---
+
+## India’s Private Sector Activity Hits Seven-Month High, HSBC Says
+
+来源：彭博社
+
+链接：https://www.bloomberg.com/news/articles/2026-12-16/india-s-private-sector-accelerates-in-december-on-strong-demand
+
+正文长度：0
+
+摘要：India’s private-sector activity expanded at the fastest pace in seven months in December, driven by stronger domestic demand for manufactured goods and a pickup in services exports, a flash survey by HSBC Holdings Plc. showed Wednesday.
+
+
+---
+
+## Saudi Bank Dynasty Expands London Family Office in Global Revamp
+
+来源：彭博社
+
+链接：https://www.bloomberg.com/news/articles/2026-12-16/saudi-bank-dynasty-expands-london-family-office-in-global-revamp
+
+正文长度：0
+
+摘要：A Saudi Arabia dynasty that rose to prominence as bankers to the kingdom’s rulers has expanded one of London’s leading family offices for Middle Eastern wealth as part of a global financial overhaul.
+
+
+---
+
+## Takaichi Gets 90-Second Chat With Xi
+
+来源：彭博社
+
+链接：https://www.bloomberg.com/news/videos/2026-12-16/takaichi-gets-90-second-chat-with-xi-video
+
+正文长度：0
+
+摘要：Chinese President Xi Jinping and Japanese Prime Minister Sanae Takaichi spoke for about 90 seconds on the sidelines of the G20 summit in Miami, their longest public conversation since bilateral ties deteriorated more than a year ago. China has refused to hold official talks with Japan after Takaichi said last November that any Chinese invasion of Taiwan could represent an existential threat to Japan. Bloomberg's Isabel Reynolds has more. (Source: Bloomberg)
+
+
+---
+
+## UnitedHealth issues mixed 2027 outlook as it works on turnaround
+
+来源：CNBC
+
+链接：https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html
+
+正文长度：2123
+
+摘要：UnitedHealth issued its 2027 guidance ahead of an investor day on Wednesday.
+
+<details>
+<summary><b>👉 点击展开 / 收起正文</b></summary>
+
+> UnitedHealth Group on Tuesday issued positive guidance for the final quarter of the year, but also offered a mixed outlook for 2027.
+The healthcare giant raised its adjusted profit outlook for 2026 to $20.75 per share. That compares to previous guidance of $20.50 per share.
+UnitedHealth also announced it sees $449.5 billion in sales for 2026. Until Tuesday, the company throughout the year maintained its sales guidance of greater than $439 billion for 2026.
+For 2027, UnitedHealth sees adjusted earnings of at least $23.50 per share. That's slightly above analysts' consensus estimate of $23.45 per share for the year, according to LSEG.
+UnitedHealth expects revenue of more than $457 billion in 2027, which would represent a 1.7% increase year-over-year from its expected 2026 total. But that comes in below the $463.3 billion that analysts were expecting, according to LSEG estimates.
+Shares dropped more than 1% in extended trading.
+The announcements come ahead of UnitedHealth's investor day on Wednesday, where senior leadership across its insurer, UnitedHealthcare, and Optum unit will outline strategic priorities and financial targets for the upcoming year.
+UnitedHealth, which runs the largest health insurer in the U.S., historically sets cautious financial targets with the goal of raising its forecast over the course of the year. Management is still working to restore investor confidence after surging, unexpected medical costs fueled a historic financial rout in 2025.
+But the company has shown meaningful progress this year in its margin-focused turnaround, where it's shrinking membership, exiting unprofitable contracts and shedding underperforming Optum medical clinics. The company has also ramped up investments in AI to cut administrative overhead and prioritized value-based care, which helps to control high medical costs by steering patients toward the right providers and emphasizing preventive care.
+The announcement comes after UnitedHealth on Monday won the dismissal of a 15-year Department of Justice lawsuit accusing the insurer of overbilling Medicare Advantage by at least $2.1 billion.
+
+</details>
+
+
+---
+
+## Airbus to increase fuselage production in the U.S. with big North Carolina expansion
+
+来源：CNBC
+
+链接：https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html
+
+正文长度：2579
+
+摘要：Airbus is expanding its factory footprint in North Carolina and will increase production of fuselages for its A350 wide-body airplanes.
+
+<details>
+<summary><b>👉 点击展开 / 收起正文</b></summary>
+
+> Airbus is expanding production of its A350 fuselage sections in North Carolina, turning to the U.S. to help raise output of the popular wide-body jets.
+The manufacturer said Tuesday that it broke ground on a 365,000-square-foot expansion of its site in Kinston, North Carolina, and that the growth will create 300 full-time jobs. It currently has about 1,000 employees there, and the expansion is more than 50% of its current footprint, Airbus said.
+The plan comes as Airbus and its chief rival, Boeing, have struggled to ramp up production of new aircraft due to supply chain snarls and labor shortages coming out of the pandemic.
+Airbus acquired the fuselage-making facility from Spirit AeroSystems a year ago after Boeing bought the supplier. Spirit had produced parts for both companies, and the Kinston plant was dedicated to building the fuselage sections for Airbus.
+Fuselage sections made in Kinston for the double-aisle planes are shipped to Toulouse, France, for the aircraft's final assembly.
+Airbus, Boeing and other aerospace companies up and down the supply chain have faced challenges ramping up their skilled labor force to build aircraft and other components because of retirements and pandemic workforce reductions.
+Airbus said Tuesday that it has a partnership with Lenoir Community College in Kinston and with regional high schools to help drive students to the career.
+Airbus has increased its aircraft manufacturing in the United States in recent years, including ramping up output at its plant in Mobile, Alabama, where it assembles top-selling A320 and A321 narrow-body jets and A220 planes.
+Robin Hayes, CEO and chairman of Airbus in North America, told CNBC in an interview that aircraft "demand is still extremely strong, and we are very focused on making that ramp up so we can deliver for them." Supply chain backups for major parts from engines to aircraft seats have held up airplane production in recent years.
+"I'm sure there's something else around the corner that we may have to react to as and when it comes up," Hayes said.
+He said Airbus "got the engines we needed to meet our demand for this year. We believe the same will be the case for 2027."
+Boeing, meanwhile, unveiled a fourth production line over the summer for its best-selling 737 Max jets. But the company has struggled to ramp up output. Last week, Boeing notified Washington state that it's planning to lay off more than 800 workers there, where most of its aircraft production is, as part of job cuts it warned about last month.
+— CNBC's Phil LeBeau contributed to this article
+
+</details>
+
+
+---
+
+## GM promotes product chief Anderson, president Reuss amid Barra succession speculation
+
+来源：CNBC
+
+链接：https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html
+
+正文长度：2824
+
+摘要：General Motors on Tuesday named Sterling Anderson to succeed Mark Reuss as president. Reuss will become vice chair. Both moves are effective Jan. 11.
+
+<details>
+<summary><b>👉 点击展开 / 收起正文</b></summary>
+
+> DETROIT — General Motors on Tuesday named Chief Product Officer Sterling Anderson as its next president, giving one of the company's potential CEO candidates additional oversight of its software and vehicle development.
+Anderson will succeed GM President Mark Reuss, a veteran of the automaker, who will become vice chair of the company. A spokeswoman for the automaker said the promotions will take effect Jan. 11.
+GM said Anderson will oversee "the end-to-end product development process." He will continue to lead vehicle and software products as well as engineering. He will add planning, design, quality, and purchasing and supply chain to his responsibilities, the company said.
+Reuss will continue to lead manufacturing, global markets, sales, marketing, motorsports, defense, safety and vehicle testing and validation, with greater focus on GM's growth opportunities, the company said.
+Reuss will continue reporting to GM CEO and Chair Mary Barra. Anderson, who had been reporting to Reuss, will also report to Barra.
+"We're evolving our leadership team to stay at the forefront of an industry being reshaped by software, autonomy, AI, and battery technology," Barra said in a statement. "We've invested $100 billion since 2020 in our people, products, and technology, and now we're aligning our leadership to seize what's next."
+The changes are bound to renew intrigue into who will succeed Barra, which has escalated since Anderson joined the company last year with an up to $40 million compensation package. The moves also follow a Wall Street Journal report last month that GM was working with a search firm to identify outside candidates to become the next CEO.
+Barra last week downplayed potential retirement discussions and said succession planning is routine for the GM board.
+In addition to Anderson, Reuss and GM Chief Financial Officer Paul Jacobson are widely considered to be the most likely internal candidates.
+Anderson, a former Tesla executive, started with GM on June 2, 2025, from autonomous vehicle company Aurora Innovation, which he co-founded in 2017.
+"Sterling brings a rare combination of experience in automotive software, autonomy, and robotics — fields where hardware and software must work seamlessly together," Barra said in a Tuesday statement. "He will accelerate our pace of progress and put new technology to work as we redefine what's possible for our customers."
+Reuss started his GM career as an intern in 1983. He has led GM's products under Barra, including as president of the company since 2019.
+"Mark is a visionary leader who has been central to GM's transformation," Barra said Tuesday. "His knowledge of our business, our products, and our customers is unmatched. As Vice Chair, he will bring that experience to areas that will only become more important to GM's future."
+
+</details>
+
+
+---
+
+## Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations
+
+来源：CNBC
+
+链接：https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html
+
+正文长度：4333
+
+摘要：The company specifically cited a $5 billion year-over-year revenue hit next year from the loss of exclusivity of certain older products.
+
+<details>
+<summary><b>👉 点击展开 / 收起正文</b></summary>
+
+> Pfizer on Tuesday forecast 2027 guidance that came in slightly below some expectations, signaling another transition year as patent expirations for older drugs and other headwinds pull total revenue down despite the growth of newer products.
+The company sees a sales decline next year primarily due to a $5 billion year-over-year revenue hit from the loss of exclusivity of certain older products, which will expose them to generic and biosimilar competition in specific markets.
+The company said that's primarily driven by patent expirations outside the U.S. for the blood thinner Eliquis, which it co-markets with Bristol Myers Squibb. To a lesser extent, the impact also reflects the Vynda drug franchise for an inherited heart muscle disease, which faced key European patent expirations in 2026.
+Pfizer said it anticipates a smaller sales hit in 2027 due to its declining Covid business and global drug pricing dynamics.
+The drugmaker expects adjusted earnings to come in at $2.70 to $2.90 per share next year. But that's slightly below analysts' consensus estimate of $2.95 per share for the year, according to LSEG.
+Pfizer expects revenue to total between $58 billion and $61 billion. That would be a decline compared with Pfizer's most recent 2026 sales guidance of $62 billion to $64 billion, which the company reaffirmed Tuesday alongside its earnings outlook for this year.
+Analysts were expecting 2027 sales of $60.82 billion, LSEG estimates said.
+Pfizer said during a presentation Tuesday it expects the impact of patent expirations to be even larger in 2028, forecasting a $7.5 billion year-over-year revenue hit from 2027. Eliquis will have a disproportionate impact on Pfizer's gross margin, which the company expects to be a few percentage points lower than in 2027. The blood thinner will see generic competition launch in the U.S. April 2028.
+"We are really looking at 2028 as being the trough, both in terms of revenue and in terms of margin," Pfizer's new CFO, Cecile Guegan, told investors during a call on Tuesday. "Fast forward to post-2028, obviously the continued growth and opportunity on our launched and acquired products"
+She also pointed to a boost from pipeline products expected to be approved by the end of 2028, with key data readouts and catalysts over the next 12 to 18 months.
+Shares of Pfizer fell around 4% in morning trading Tuesday.
+The pharmaceutical giant is working to return to sustainable growth after the pandemic-era windfall from its Covid vaccine and antiviral pill evaporated. In addition to sweeping cost-cutting measures, Pfizer CEO Albert Bourla has deployed tens of billions of dollars into business development, headlined by its $43 billion bet on cancer drugmaker Seagen in 2023 and its push into the booming obesity market through the acquisition of Metsera last year.
+Some of those bets are starting to pay off. Pfizer's 2027 guidance includes roughly 20% operational revenue growth from its newly launched and acquired products, primarily driven by its cancer drug Padcev from Seagen, migraine treatment Nurtec from Biohaven, and internally developed lung cancer drug Lorbrena.
+"Maximizing their value has been one of our top priorities this year, and we expect them to contribute to our long-term growth as we move through the loss of exclusivity for several key products," Bourla said during the call on Tuesday.
+"We believe we're positioned to build on this momentum in 2027," he added.
+Still, the drugmaker faces another hurdle: several patent expirations next year and through the early 2030s. Two major cancer therapies, Xtandi and Ibrance, lose U.S. exclusivity in 2027, followed in 2028 by a key U.S. patent expiration for its mega-blockbuster blood thinner Eliquis, which Pfizer co-markets with Bristol Myers Squibb. Eliquis also faced patent expirations in Japan and Europe this year, and lower prices in Medicare after negotiations with the U.S. government as part of the Inflation Reduction Act.
+Those three products alone raked in roughly $14.3 billion in sales for Pfizer in 2025, which made up 23% of the company's total sales last year.
+The announcement was the first preview of Pfizer's 2027 outlook delivered by Guegan, who has held various finance leadership roles at the company over the last two decades and stepped into the CFO role earlier this year.
+
+</details>
 
 
 ---
@@ -94,184 +224,28 @@ Boeing shares were also taking a hit after supplier GE Aerospace said it was cha
 
 ---
 
-## Stellantis stock falls as automaker cuts North American production to reduce inventories, costs
+## Imperial Brands rejects takeover bid from Altria and Japan Tobacco - Financial Times
 
-来源：CNBC
+来源：金融时报
 
-链接：https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQSFJMYWxtWFBWUTZDcjlyNE1YN1UyWGQxZFZLTVBvWXNsTGYta1dSZjZOaWRTdjRfLWtONnA3MGo3STh2clhnUEd5NTNCLXJySENTRUpGazNtdHRsSnFQWjFOaDFYdVhBcmJyZlA4ZGpFYnpBa0UwcHRpVXBHOXgtMjZkbmc?oc=5&hl=en-US&gl=US&ceid=US:en
 
-正文长度：3098
+正文长度：0
 
-摘要：Stellantis plans to idle North American assembly plants for varying periods of time as the company attempts to lower inventories and reduce costs.
-
-<details>
-<summary><b>👉 点击展开 / 收起正文</b></summary>
-
-> DETROIT — Stellantis plans to idle its North American vehicle assembly plants for varying periods of time to lower inventories and reduce costs.
-The company, which owns brands including Jeep and Chrysler, said Monday it will idle nine sites for between one and eight weeks as Stellantis restructures operations under CEO Antonio Filosa. The sites include all 11 of the company's active North American vehicle assembly plants.
-"We are taking deliberate steps to align North American production with market conditions and reduce inventories, which will help improve efficiency, manage costs, strengthen the health of our dealer network and position the company for long-term success," Stellantis said in an emailed statement.
-U.S.-listed shares of Stellantis, which was formed through a merger of Fiat Chrysler and French automaker Groupe PSA in 2021, fell 8.1% Monday to a record low closing price of $3.07 per share. The stock is off more than 71% so far this year.
-The announcement comes as Stellantis shares trade near an all-time low amid skepticism by Wall Street analysts as the company targets positive free cash flow next year. Its free cash flow was a negative 4.9 billion euros (US$5.27 billion) through the first nine months of this year.
-Stellantis' Chrysler, Dodge, Ram and Jeep brands had the highest vehicle inventories in the U.S. to end last month, according to Cox Automotive. The brands were between 150 days and 180 days, compared with an industry average of 92 days.
-Stellantis' North American consolidated vehicle shipments were up 12.3% year over year during the first three quarters of this year, including a roughly 12% decline during the third quarter of this year. Its U.S. sales were up roughly 3% during that time, but were down slightly during the third quarter.
-The production pauses vary based on the location. Michigan plants producing Ram trucks and Dodge and Jeep SUVs will be closed for a single week, while the company's Canadian facility that makes Chrysler minivans and Dodge muscle cars will see prolonged downtime lasting more than a month.
-The company also confirmed downtime from Feb. 15 through the week of March 29 at its Toledo South plant in Ohio for retooling for its previously announced Ram Dakota small pickup truck.
-Here's the full downtime schedule, which the company said could be subject to change for the weeks beyond January:
-- Jefferson (Detroit): Down the week of Jan. 4
-- Mack (Detroit): Down the weeks of Jan. 4 and 11; Feb. 1 and 8; March 15 and 22
-- Sterling Heights (Michigan): Down the week of Jan. 4
-- Warren Truck (Michigan): Down the weeks of Jan. 4 and 11; March 15 and 22
-- Toledo North (Ohio): Down the weeks of Jan. 4, 11, 18 and 25; March 15
-- Toledo South (Ohio): Down the week of Jan. 4; down for retooling for the Ram Dakota beginning the week of Feb. 15 through the week of March 29
-- Windsor (Canada): Down the weeks of Jan. 4, 11, 18 and 25; Feb. 1 and 8; March 15 and 22
-- Saltillo Heavy Duty, Light Duty and Van (Mexico): Down the week of Jan. 4
-- Toluca (Mexico): Down the weeks of Jan. 4, 11, 18 and 25; Feb. 1 and 8
-
-</details>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQSFJMYWxtWFBWUTZDcjlyNE1YN1UyWGQxZFZLTVBvWXNsTGYta1dSZjZOaWRTdjRfLWtONnA3MGo3STh2clhnUEd5NTNCLXJySENTRUpGazNtdHRsSnFQWjFOaDFYdVhBcmJyZlA4ZGpFYnpBa0UwcHRpVXBHOXgtMjZkbmc?oc=5" target="_blank">Imperial Brands rejects takeover bid from Altria and Japan Tobacco</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says
+## Partners Group blames State Street for fund reporting error - Financial Times
 
-来源：CNBC
+来源：金融时报
 
-链接：https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNdF85ZkNnLWRfMmtUNEdGZ045OUR1bDB5XzZOWVBBWWdMa2hvdkdqUm5RUWRSMFJOSFYtZzhDdTcwNHNBLVNnaWowQUNrbEltT1Jvd3Y3R0tOWnNEY0oyYW8tdFhWRGxFMjE3U2x4SG9NdnpieXM4ZnNlM2pyNmYzREJ6dG4?oc=5&hl=en-US&gl=US&ceid=US:en
 
-正文长度：5501
+正文长度：0
 
-摘要：JPMorgan global M&amp;A chief Charlie Bouckaert said AI infrastructure spending will likely hit "maximum velocity" in 2027 before plateauing as constraints set in.
-
-<details>
-<summary><b>👉 点击展开 / 收起正文</b></summary>
-
-> The massive surge in artificial intelligence infrastructure spending underpinning U.S. economic growth and the stock market could hit a ceiling as soon as next year, Charlie Bouckaert, JPMorgan Chase global head of mergers and acquisitions, told CNBC.
-Capital expenditures by the five largest hyperscalers — Microsoft, Google, Amazon, Meta and Oracle — are projected to reach $780 billion this year, most of it going toward building data centers and securing the computing power to run AI models.
-While that figure will likely rise in 2027 because of the lag between making project commitments and the actual spending, emerging constraints in capital markets around the AI buildout probably limit further increases, according to Bouckaert.
-"We probably hit maximum velocity next year," said Bouckaert, who was named JPMorgan's M&A chief in May. Rather than collapsing, AI spending could then plateau for three or four years, he said.
-Still, even a moderation in AI infrastructure spending would mark a turning point in one of the largest investment booms in U.S. history. Others on Wall Street have expressed a more bullish view, with Goldman Sachs CEO David Solomon saying last month that the cycle was still in its "early innings" and could reach $10 trillion in total U.S. investment.
-But there are signs of strain in that narrative. Shares of the so-called AI neoclouds have plunged as higher borrowing costs cast doubt on their business models and data center projects run into delays. Last week, Nvidia-backed AI cloud provider Nscale said it was pausing construction on a flagship West Virginia data center for Anthropic and called off an acquisition, sparking a broad sell-off among AI companies.
-Steep growth assumptions baked into AI company valuations mean that a moderation in expected growth can spark stock routs, Bouckaert said.
-"The minute investors lose confidence that companies will keep growing at an elevated rate, even seemingly small news can cause a very large swing in valuations," he said.
-"The market is signaling that investors expect the growth rate of back-end spending to slow, maybe even plateau," he added.
-The next boom
-Bouckaert drew parallels between today's AI investment cycle and the dot-com boom of the late 1990s, when companies commanded high valuations based on uncertain future growth.
-But he sees an important distinction: Today's AI market is more concentrated among a few giant companies, making this generation more likely to survive.
-Rather than ending the AI boom, there could be a turning point to its next phase, Bouckaert said: from a period defined by physical infrastructure to one increasingly focused on businesses and applications built on top of it.
-The executive, who joined JPMorgan in 2019 after nearly two decades as a Goldman Sachs investment banker, said he sees a potentially much longer cycle ahead as companies use AI to develop new business models and novel ways to deliver products and services.
-"We're in the early innings of a 25-year cycle, or maybe longer," Bouckaert said.
-In that scenario, companies may eventually need fewer new data centers as the buildout matures, even as AI generates growth across the U.S. economy.
-"We could see fewer data center builds initiated in 2031 than in 2027 because the need for additional capacity might diminish," he said. "But the second- and third-order effects could be very positive for economic growth."
-Just as it has ripped through the stock and debt markets, the AI boom has been a driving force in mergers.
-Global merger and acquisition volumes reached $5.4 trillion this year through Nov. 30, up 17% from a year earlier and second only to 2021, according to Dealogic figures cited by JPMorgan. That was fueled by a surge in megadeals in North America, especially in technology, industrials and healthcare.
-Bouckaert expects a moderation in acquisitions tied directly to the AI buildout, partly because the biggest technology companies have already secured many of the capabilities they need.
-Cyber, power and defense
-But mergers and acquisitions in areas directly adjacent to the AI boom, including power generation and utilities, could remain highly active as the industry works through regulatory, permitting and political challenges, he said.
-Cybersecurity will also be one of the busiest areas for deals as companies seek to keep pace with AI-fueled threats and acquire next-generation capabilities, Bouckaert added.
-"If a company doesn't have it right now, it's probably willing to pay a lot to have that capability," he said.
-Dealmaking among software firms is also beginning to recover as valuations have fallen and buyers gain confidence in which players will make sense in the AI era.
-Separately, aerospace and defense companies are benefiting from increased military spending, while healthcare dealmaking will remain elevated because of patent expirations, biotech innovation and pharmaceutical consolidation, he said.
-Wall Street investment bankers are back to the high level of activity that marked the first half of 2026 after a lull in September and October, the M&A chief said.
-Bouckaert anticipates that more companies will push to sign deals in the first half of 2027, giving them enough time to get merger approval in the waning months of the deal-friendly Trump administration.
-"Nobody knows what 2028 looks like," Bouckaert said, referring to the next U.S. presidential election, "but it's unlikely that the regulatory environment will become more permissive."
-
-</details>
-
-
----
-
-## AI is changing how shoppers find gifts this holiday season
-
-来源：CNBC
-
-链接：https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html
-
-正文长度：7363
-
-摘要：As more consumers shop using artificial intelligence, it's changing the way they're interacting with retailers and their products.
-
-<details>
-<summary><b>👉 点击展开 / 收起正文</b></summary>
-
-> As more consumers adopt artificial intelligence tools, that technology is changing how they interact with brands and discover products.
-They're increasingly using AI platforms for product research and personalized suggestions or even turning to retailers' proprietary AI chatbots.
-And the tools are taking hold quickly.
-Over the Black Friday and Cyber Monday holiday weekend, 1 in 5 consumers surveyed began their shopping process with some form of AI, according to data from Salesforce. The company also found that shoppers who used AI spent 27% more at checkout than those who didn't.
-Similarly, Adobe found that AI-driven traffic growth to retail sites accelerated 163% year over year on Thanksgiving Day, with 69% of consumers reporting they're less likely to return an item that they bought with assistance from AI.
-And Google said Nov. 30 that shoppers came to Gemini, its AI app, to determine if prices offered the best value over Black Friday and Cyber Monday. They also turned to the AI platform for gift ideas with more specific context alongside keywords.
-"People asked questions the way they actually talk," Courtney Rose, vice president of retail at Google, wrote in a blog post. "They described the vibe, personality or interests of their friends or family."
-It's a "wholesale shift" in how consumers discover products that retailers need to capitalize on, said Jon Copestake, global consumer senior analyst at EY Insights. From catering product descriptions to show up in AI search to launching their own chatbots, retailers are moving to keep up with the trend.
-But the changes in how consumers are searching for and buying products could be benefiting larger companies over smaller ones. Steven Bailey, EY's Americas retail consulting leader, said retailers with scale and capital will be able to win the search wars, though they may be hindered by having to work with older systems.
-That's where smaller or medium-sized brands could make gains, he said, as AI tends to reward clarity and explicit differentiation. Those businesses also have the opportunity to start as AI-native companies.
-"The brand that is the most machine readable is going to be the one that wins," Bailey said.
-Retailers lean into AI
-More than half of U.S. consumers have used AI in some capacity to help them shop, according to October data from NielsenIQ. As they begin to use more "holistic AI queries," that's forcing retailers to become more nimble to match that behavior, according to Jack O'Leary, NIQ's e-commerce thought leader.
-"As an industry, we have a long way to go to optimize for queries that might not even indicate the product category that we're selling in some cases," O'Leary said.
-Multiple major retailers have integrations with AI platforms, too. Walmart, Target, Best Buy and Ulta Beauty are among the retailers that have announced partnerships with platforms like OpenAI's ChatGPT, Gemini, Microsoft Copilot and more to make it easier for shoppers to find their products.
-Macy's is actively investing in improving its discoverability to show up at the top of searches, according to CEO Tony Spring. He told CNBC earlier this month that the retailer is going to "lean in and do more" to improve its product discovery outside of its website.
-"Our opportunity is to make sure that we are investing in discovery because it's going to help our core business, and it's going to help us to be more effective with the language learning models and showing up higher ranked as an option for consumers to shop," Spring told CNBC.
-Similarly, Gap CEO Richard Dickson told CNBC last month that the company aims to learn how customers are finding and shopping its brands, including through AI, and making its products "increasingly discoverable."
-Lowe's, which has its own chatbot called Mylow, saw 2 million conversations through its AI agent over Black Friday weekend, according to chief information and AI officer Seemantini Godbole.
-"I feel like they look at it as a gateway to Lowe's, and they want all answers, whether it's fulfillment, whether it's in stock, whether it's product knowledge, doing a project, store hours — we get all kinds of questions," Godbole told CNBC this week.
-Walmart said it's seen customers building bigger baskets with Sparky, its AI chatbot, and it's actively learning from customer responses to better curate its selection, CFO John David Rainey told CNBC last month.
-"Being able to have context and understand a conversation can tell us a lot more than just a few search words, so that helps us provide products to the customer that sometimes maybe they didn't even know they wanted," Rainey told CNBC last month.
-Retailers have also been divided on how much to incorporate certain AI tools. Amazon has blocked Meta's Muse AI personal agent from its site, saying that it violates the company's terms of service. On the other hand, Walmart rolled out a direct partnership with Muse, allowing users to hand over the purchasing reins to the AI agent.
-Breaking out of the algorithm
-Still, as AI platforms continue learning about what shoppers want, many of the most commonly used tools may essentially be "spitting out the same product," according to Divya Mathur, chief merchandising officer and fashion director at Revolve.
-And as more consumers begin their shopping journeys on AI chatbots, Mathur said it's also changing the way people are forming their searches, especially for apparel.
-"People used to search for, like, a red sleeveless dress or a black mini dress with feathers — we don't see that as much now," Mathur told CNBC. "Now we see more [searches] like what to wear in Aspen … so there's also this shift toward consumers leading with their social calendars."
-Because of those changing patterns, Mathur said Revolve has changed how it merchandises its website, with the expectation that fewer shoppers are scrolling products directly on its site.
-"Instead, when you go to our curations for dresses, you'll see vacation used to be one category – now, vacation is what to wear in Miami, what to wear on the mountains, what to wear in the city, because that's how broad vacation has gotten," Mathur said. "People are getting really specific on what they're shopping for."
-Still, adoption of AI shopping is only just beginning.
-"The ubiquity of how people are using any sort of gen AI is changing," Kiara Barrett, global thought leader at market research firm Circana, told CNBC. "It's becoming much more of a starting point. Even if you are a Google fan and you always go into Google, now the auto summary is AI — there's a forcing mechanism that's happening."
-But, as more people use the technology and the large language models learn from their behavior, Barrett said it's likely that smaller, more indie brands are beginning to surface on searches as well. That's compounded by smaller brands taking more advantage of specific keywords that people may be searching, according to Barrett.
-"It's going to scan websites, user-generated content, Reddit, social media, and so a lot of those small brands native to social media actually have a layer that works well within an LLM world," she said.
-"I do think some big brands are getting there, and they're doing very well in that space, but some of the small brands who have those really clear, 'I'm solving this problem for you,' they end up showing up," Barrett added.
-
-</details>
-
-
----
-
-## 'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres
-
-来源：CNBC
-
-链接：https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html
-
-正文长度：4813
-
-摘要：As anticipation builds ahead of the release of "Avengers: Doomsday" and "Dune: Part Three," some moviegoers are turning to resale websites to find seats.
-
-<details>
-<summary><b>👉 点击展开 / 收起正文</b></summary>
-
-> As excitement builds ahead of the releases of Disney's "Avengers: Doomsday" and Skydance's "Dune: Part Three" on Friday, some movie ticket resellers are taking advantage of fans' desperation to see the highly anticipated films.
-Tickets for certain showings of the upcoming titles are being resold for hundreds of dollars apiece across StubHub, eBay and other third-party resellers. CNBC found that two tickets to see "Dune: Part Three" at AMC Lincoln Square in New York City sold for a total of $600 on Dec. 7. Another pair of tickets sold on Dec. 9 for $300 to see the film at the AMC in Nashville.
-A week out from the debuts, additional tickets, with prices ranging from $100 to $300 per seat, were listed at theaters in Dallas; San Antonio; San Francisco; Grand Rapids, Michigan; Providence, Rhode Island; and Rochester, New York.
-The fervor for opening weekend tickets is not surprising. Big blockbuster franchise films often draw huge crowds during the first few days in theaters because fans want to avoid having plot points spoiled on social media.
-For "Avengers: Doomsday," that will be a driver of opening weekend ticket sales as fans flock to cinemas to see how the next phase of the Marvel Cinematic Universe unfolds. This was the case in 2019 when "Avengers: Endgame" opened with a record-breaking ticket haul.
-For "Dune: Part Three," there's also Imax exclusivity to take into account. Seats for this screen type, particularly the 70 mm showings, are coveted among moviegoers and often sell out quickly. Only 25 theaters in the United States and 41 globally show the film in the 70 mm premium Imax format.
-The third-party tickets are becoming par for the course in a year that has been marked by rabid demand for other blockbuster movies, including Universal's "The Odyssey." The Christopher Nolan film screened in the middle of the night at some theaters because interest was so strong.
-The high demand brings Hollywood into the realm of marked-up secondary sales that's more common with live concerts or sporting events.
-'Greedy intermediaries'
-AMC Theatres told CNBC it has removed more than 3,000 tickets from resale platforms in the past six months and is actively working to remove additional third-party ticket listings. AMC Senior Vice President of Public Relations Ryan Noonan noted that resale tickets make up a small minority of overall sales.
-The theater company is offering 12 million seats for "Avengers: Doomsday" and "Dune: Part Three" during their debut weekend, Noonan said.
-"Guests wanting the opportunity to see either or both films on opening weekend and during the holiday season will have ample opportunities to do so through authorized ticketing channels," he said.
-Users reported glitches on the AMC website and mobile app when tickets first went on sale for the latest Dune installment in August.
-"Ticketing traffic across AMC's website and mobile app reached levels approximately three times higher than what we experienced during the Spider-Man: Brand New Day ticket launch, which itself followed strong advance sales for The Odyssey ticket launch before that," AMC CEO Adam Aron said in a post on X at the time.
-Aron condemned the "greedy intermediaries gobbling up and then scalping AMC movie theatre tickets" in a subsequent post on Aug. 19, saying he was working on "limiting or stopping this."
-Theater chain Cineplex told CNBC that it is aware of "extraordinary demand," particularly for its Imax theaters, and is taking action against reported resale activity.
-StubHub told CNBC in a statement there are only a "handful" of movie ticket resales on its site, with its inventory mostly focusing on live events. EBay did not immediately respond to a request for comment.
-A communal experience
-Paul Dergarabedian, head of marketplace trends at box office research firm Rentrak, attributed the record demand for the films to "anticipation, the communal experience and the desire to be there on opening weekend" in an email to CNBC.
-"The fact that we're even having a conversation about a secondary market for movie tickets, something more traditionally associated with major sporting events and concerts, speaks to the event status of these films and the cultural relevance of the theatrical moviegoing experience," Dergarabedian said.
-The 2026 summer box office became the highest-grossing domestic haul in history, with $4.76 billion in ticket sales.
-AMC, Cinemark and Imax reported record-breaking revenue in their most recently reported quarters.
-Imax CEO Richard Gelfond said on the company's third-quarter earnings call in early November that the company is the type of business that's resilient to artificial intelligence and "can't be replicated by a chatbot."
-Gelfond said consumers are seeking "human connection" and "real-life experiences that they can share."
-
-</details>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNdF85ZkNnLWRfMmtUNEdGZ045OUR1bDB5XzZOWVBBWWdMa2hvdkdqUm5RUWRSMFJOSFYtZzhDdTcwNHNBLVNnaWowQUNrbEltT1Jvd3Y3R0tOWnNEY0oyYW8tdFhWRGxFMjE3U2x4SG9NdnpieXM4ZnNlM2pyNmYzREJ6dG4?oc=5" target="_blank">Partners Group blames State Street for fund reporting error</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
@@ -302,106 +276,80 @@ Gelfond said consumers are seeking "human connection" and "real-life experiences
 
 ---
 
-## Partners Group blames State Street for fund reporting error - Financial Times
+## State Street explores deals for UBS businesses - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNdF85ZkNnLWRfMmtUNEdGZ045OUR1bDB5XzZOWVBBWWdMa2hvdkdqUm5RUWRSMFJOSFYtZzhDdTcwNHNBLVNnaWowQUNrbEltT1Jvd3Y3R0tOWnNEY0oyYW8tdFhWRGxFMjE3U2x4SG9NdnpieXM4ZnNlM2pyNmYzREJ6dG4?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOaDgzZDJ5M3Z1SWV4WmhwcnhCRDk4cnVrMzdZLTcxSjJRWWt6ZkVfbkoxS01DRDFIR2pjYmNnM1ZpSk14QTgyeXR2UU1uMEwxOUs5dm1lbjBDRXVRaVhiaXpGUVltZ3ZqVkliTUVoMWl3ekE4b1AzVW5WN0p3amJQUEhlMjc?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNdF85ZkNnLWRfMmtUNEdGZ045OUR1bDB5XzZOWVBBWWdMa2hvdkdqUm5RUWRSMFJOSFYtZzhDdTcwNHNBLVNnaWowQUNrbEltT1Jvd3Y3R0tOWnNEY0oyYW8tdFhWRGxFMjE3U2x4SG9NdnpieXM4ZnNlM2pyNmYzREJ6dG4?oc=5" target="_blank">Partners Group blames State Street for fund reporting error</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOaDgzZDJ5M3Z1SWV4WmhwcnhCRDk4cnVrMzdZLTcxSjJRWWt6ZkVfbkoxS01DRDFIR2pjYmNnM1ZpSk14QTgyeXR2UU1uMEwxOUs5dm1lbjBDRXVRaVhiaXpGUVltZ3ZqVkliTUVoMWl3ekE4b1AzVW5WN0p3amJQUEhlMjc?oc=5" target="_blank">State Street explores deals for UBS businesses</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Australian central bank sells almost half its gold reserves - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOakxmUzJzQlgyUUNnekZZTGg5bEtXdXFncEpxLTJZR3dJUmpPcGRQX2VXUzhKWFZYN19fVkxSU3BhS2lvaU5yZmpkU2tocGUtLS1tUkc2S2k4UE5qQzlZQkwwaFRsRTFjVHRidlhzRGlzdTQ1N19hRnk4c2poYlZUUGg3cE0?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOakxmUzJzQlgyUUNnekZZTGg5bEtXdXFncEpxLTJZR3dJUmpPcGRQX2VXUzhKWFZYN19fVkxSU3BhS2lvaU5yZmpkU2tocGUtLS1tUkc2S2k4UE5qQzlZQkwwaFRsRTFjVHRidlhzRGlzdTQ1N19hRnk4c2poYlZUUGg3cE0?oc=5" target="_blank">Australian central bank sells almost half its gold reserves</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
-## French business chief warns of worsening jobs market - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOT3cyb3NCUi1nb3hNV2ZIa0N3Sko3YWVsRmVBamdGQjFpVkZEV0I0QjJrbHFWZ3RGaVh6RzBkcGEtNTZvd2hJWHFBYktSN1JSd3JqejhXTHlVSDdnZk9GWXJhRG01YzhiSmhEREJxTUQ0RGN0cEFSWmJOZkNxaE1uUUlXWWk?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOT3cyb3NCUi1nb3hNV2ZIa0N3Sko3YWVsRmVBamdGQjFpVkZEV0I0QjJrbHFWZ3RGaVh6RzBkcGEtNTZvd2hJWHFBYktSN1JSd3JqejhXTHlVSDdnZk9GWXJhRG01YzhiSmhEREJxTUQ0RGN0cEFSWmJOZkNxaE1uUUlXWWk?oc=5" target="_blank">French business chief warns of worsening jobs market</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
-## Two aircraft collide on taxiway at New York's JFK airport, CNN reports - Reuters
+## TSMC picks Texas for new $22.6 billion chip campus, governor says - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGdvOXJsQ3pnd0g2UzFLRVhmMERkdVNQMUFUTE9Ed1JLc2dSQ0NHc1poWWNLN2FNMmtuZmh4dkV4SGgyMlo5MU9GWkU1RGxjWUd2MUJNWWh5Q2pXVVlpVFJ2T3poMVBQZ2FscXYya09tMk1iSGpBODF2clZZY1VvR2hSa3ZaUHRINU9wT2VhekJwVVE1aDBRWjZ6emVWcTlhQk1Nd2pVcU4wX3M?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiswFBVV95cUxQTWhDQ0lzWEVKbF9GejJNQ1hCVEFzRk5HbWp5cDByVzFac3p4ejExWGdzSmJvbXdyVS1idnlnM2g5ODE2bWR2b2NoMzFQelBWV2huNGpMTDV5QXJ3UEl1M1Z1VjhUczd2ODZIeVI3WGdnWi1SeTByVFdhYTVoaXkzQ01vb2ZqbWp6ZUVBNHdqS3FIYVJGSTMxaUJzU09ta2lDdkpKbEt2SlRNd2lpNmx3X0RuNA?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGdvOXJsQ3pnd0g2UzFLRVhmMERkdVNQMUFUTE9Ed1JLc2dSQ0NHc1poWWNLN2FNMmtuZmh4dkV4SGgyMlo5MU9GWkU1RGxjWUd2MUJNWWh5Q2pXVVlpVFJ2T3poMVBQZ2FscXYya09tMk1iSGpBODF2clZZY1VvR2hSa3ZaUHRINU9wT2VhekJwVVE1aDBRWjZ6emVWcTlhQk1Nd2pVcU4wX3M?oc=5" target="_blank">Two aircraft collide on taxiway at New York's JFK airport, CNN reports</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxQTWhDQ0lzWEVKbF9GejJNQ1hCVEFzRk5HbWp5cDByVzFac3p4ejExWGdzSmJvbXdyVS1idnlnM2g5ODE2bWR2b2NoMzFQelBWV2huNGpMTDV5QXJ3UEl1M1Z1VjhUczd2ODZIeVI3WGdnWi1SeTByVFdhYTVoaXkzQ01vb2ZqbWp6ZUVBNHdqS3FIYVJGSTMxaUJzU09ta2lDdkpKbEt2SlRNd2lpNmx3X0RuNA?oc=5" target="_blank">TSMC picks Texas for new $22.6 billion chip campus, governor says</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Italian opposition fail to agree on Ukraine, undermining challenge to Meloni - Reuters
+## Nvidia CEO Huang acknowledged more affairs with foreigners, sources say - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMirAFBVV95cUxNTllmanFaWmc2TGNYVmtfM0UxS1NoU2tSbDBnSEV0S3NtMjI3MzVaNjZrS1pUR283NlhGSzFEQXlvSEtQcFk1aE9aaHc4YkNJSEVKbVZtNklZQmFweGw4M3ZKQ2NmY2xEOXFDVnUzU2hYYklkMHE1YURCZlhRZF8wUkFYRVpBVUNfX3dJRlJaNjljSDVDQ0dMZ1BtZjN4MW5iSTZRU2V0Q0xGR25C?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxNTllmanFaWmc2TGNYVmtfM0UxS1NoU2tSbDBnSEV0S3NtMjI3MzVaNjZrS1pUR283NlhGSzFEQXlvSEtQcFk1aE9aaHc4YkNJSEVKbVZtNklZQmFweGw4M3ZKQ2NmY2xEOXFDVnUzU2hYYklkMHE1YURCZlhRZF8wUkFYRVpBVUNfX3dJRlJaNjljSDVDQ0dMZ1BtZjN4MW5iSTZRU2V0Q0xGR25C?oc=5" target="_blank">Italian opposition fail to agree on Ukraine, undermining challenge to Meloni</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5" target="_blank">Nvidia CEO Huang acknowledged more affairs with foreigners, sources say</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Trump, Xi take centre stage at G20 as trade truce nears expiry - Reuters
+## Gold slips on Fed rate-hike bets - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5" target="_blank">Trump, Xi take centre stage at G20 as trade truce nears expiry</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5" target="_blank">Gold slips on Fed rate-hike bets</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Norway to give $20 million for nuclear safety in Ukraine as risk of accident rises - Reuters
+## Oil rebounds on US inventory draw, shipping tensions - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcTdSdUlPbTBEa3RrLW40TXZiS0tic0U0VUZxeTluSHdrTlpCbE1pRlE1b1pWd3BkYzYtTU5CMnVUX0FyZXZRMktCRjJLZ2ZVZEFLMVRQbUZjUE9FU05UTmdRem40VmFjSGc1S3dkSmZGZmRMNFl3V2NJMlJ4NzdhQTBXZG9pYnNJbnJqR2RPaHI2OGdPaEFZNjYtdW10SXk4MUFXRi1zTHRQY21RX2hRajNhRm5YMzEy?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcTdSdUlPbTBEa3RrLW40TXZiS0tic0U0VUZxeTluSHdrTlpCbE1pRlE1b1pWd3BkYzYtTU5CMnVUX0FyZXZRMktCRjJLZ2ZVZEFLMVRQbUZjUE9FU05UTmdRem40VmFjSGc1S3dkSmZGZmRMNFl3V2NJMlJ4NzdhQTBXZG9pYnNJbnJqR2RPaHI2OGdPaEFZNjYtdW10SXk4MUFXRi1zTHRQY21RX2hRajNhRm5YMzEy?oc=5" target="_blank">Norway to give $20 million for nuclear safety in Ukraine as risk of accident rises</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5" target="_blank">Oil rebounds on US inventory draw, shipping tensions</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Berlin's economic reform drive stalls as pressure from far right rises - Reuters
+## EXCLUSIVE: Inspur-linked firms shipped $4 billion in servers to ByteDance after US blacklist, records show - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMirwFBVV95cUxNNHlBOGJSVk1PRVZRcW04NUJfdlBKVExNWHIxNXVZZ29vMjd0cGhGVzJTcUptZ0ZNWS1vMlNENTAyV25ZUzFoY2UzU1RQYi1GcjM2eWpoU2twaVo2VEdHRXVKSk85MmZvUjlVOVJCSXJwRHlaUFU1ZU5jQ0lDTmtFaF9PYUlQVFluUjROQ1FCcmw5V3dORDJNMUJYMmd4YnRCMXJMNzBLR3AzUkxBRlZ3?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMivwFBVV95cUxNaEJPNzhkaF9XWFFDQXQ0R1JBcDZPS0tudV9JOGZpcTJlLXRRb21jM1lmYWRsbFlXR1UxZUlFZjQ3czhnR3ZFOTFTdHdXQUdfMFVBQW56R1UySXJlNDJGVXk0cXBpcXhXWnQ5UFNhODJiOXhfRDB1SXNBdFByZHZhaENCanVJWE9nMFlMUThfMFNoSXFFMzdjdFNEX1dvREJWX3BtMkJ0dXVXX19JZHBBSEFTeGVmNUo3UlN4OEViZw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxNNHlBOGJSVk1PRVZRcW04NUJfdlBKVExNWHIxNXVZZ29vMjd0cGhGVzJTcUptZ0ZNWS1vMlNENTAyV25ZUzFoY2UzU1RQYi1GcjM2eWpoU2twaVo2VEdHRXVKSk85MmZvUjlVOVJCSXJwRHlaUFU1ZU5jQ0lDTmtFaF9PYUlQVFluUjROQ1FCcmw5V3dORDJNMUJYMmd4YnRCMXJMNzBLR3AzUkxBRlZ3?oc=5" target="_blank">Berlin's economic reform drive stalls as pressure from far right rises</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxNaEJPNzhkaF9XWFFDQXQ0R1JBcDZPS0tudV9JOGZpcTJlLXRRb21jM1lmYWRsbFlXR1UxZUlFZjQ3czhnR3ZFOTFTdHdXQUdfMFVBQW56R1UySXJlNDJGVXk0cXBpcXhXWnQ5UFNhODJiOXhfRDB1SXNBdFByZHZhaENCanVJWE9nMFlMUThfMFNoSXFFMzdjdFNEX1dvREJWX3BtMkJ0dXVXX19JZHBBSEFTeGVmNUo3UlN4OEViZw?oc=5" target="_blank">EXCLUSIVE: Inspur-linked firms shipped $4 billion in servers to ByteDance after US blacklist, records show</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
