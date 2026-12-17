@@ -1,386 +1,433 @@
 # 每日财经新闻
 
-更新时间：2026-12-17 05:22:24
+更新时间：2026-12-17 17:49:45
 
-## Gold Rises as Rally in Tech Stocks Tempers Fed Rate-Hike Bets
+## Ukraine Central Bank Faces Growing Exodus As Governor Quits
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-16/gold-edges-higher-on-dip-buying-after-falling-on-dollar-strength
+链接：https://www.bloomberg.com/news/articles/2026-12-17/outgoing-ukraine-central-banker-says-he-was-pressured-to-quit
 
 正文长度：0
 
-摘要：Gold rose as a rally in equities fueled by renewed optimism in the tech sector countered concerns over the Federal Reserve’s interest rate path, which had pushed the precious metal lower on Wednesday.
+摘要：The exodus from the Ukrainian central bank gathered pace with a second board member likely to quit after the governor was forced out citing political pressure.
 
 
 ---
 
-## Iran Broadens Tanker Attacks But Oil Flows Holding
+## US Sentinel Nuclear Missile Program Delayed by Five Years
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-17/iran-broadens-tanker-attacks-but-oil-flows-holding-video
+链接：https://www.bloomberg.com/news/articles/2026-12-16/us-sentinel-nuclear-missile-program-delayed-by-five-years
 
 正文长度：0
 
-摘要：Iran has broadened its attacks on merchant shipping in the Middle East, though oil flows from the region remain robust despite increased targeting of vital ship-to-ship transfers. At least four vessels reported attacks earlier this week, the highest daily level since November. Bloomberg's Abeer Abu Omar has more on the broader outlook in the region. (Source: Bloomberg)
+摘要：The Pentagon’s new intercontinental ballistic missile program won’t be rolled out until the early-to-mid 2030s, roughly five years later than scheduled, the Air Force said on Wednesday.
 
 
 ---
 
-## Latest Oil Market News and Analysis for Dec. 17
+## US Stocks Soar on Exuberance Around AI Trade: Markets Wrap
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-16/latest-oil-market-news-and-analysis-for-dec-17
+链接：https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap
 
 正文长度：0
 
-摘要：Oil rose for a second day, as mounting hostilities in the Middle East threatened resilient flows out of the region.
+摘要：US stocks extended gains, with the technology sector driving a second upbeat session as a spate of updates on various artificial-intelligence endeavors boosted sentiment.
 
 
 ---
 
-## Former NATO Chief on War, Putin and Trump
+## Petroperu Closes Up to $2 Billion Financing Deal Led by JPMorgan, Citi
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-17/former-nato-chief-on-war-putin-and-trump-video
+链接：https://www.bloomberg.com/news/articles/2026-12-17/petroperu-closes-up-to-2-billion-financing-deal-led-by-jpmorgan-citi
 
 正文长度：0
 
-摘要：Former NATO Secretary General Jens Stoltenberg speaks with Francine Lacqua about the war in Ukraine, Vladimir Putin, Donald Trump and what Europe must do to strengthen its defenses. (Source: Bloomberg)
+摘要：Peru closed a financing deal worth up to $2 billion with international banks to help ease a liquidity crunch at ailing state-owned oil company Petroperu.
 
 
 ---
 
-## Tourists Chasing Santa and Northern Lights Push One City to Its Limit
+## La sequía provocada por El Niño agrava la escasez de gas natural en Colombia
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-17/tourists-chasing-santa-and-northern-lights-push-one-city-to-its-limit
+链接：https://www.bloomberg.com/news/videos/2026-12-17/el-nino-lleva-al-limite-el-sistema-energetico-colombiano-video
 
 正文长度：0
 
-摘要：Record crowds are flocking to Finnish Lapland to glimpse Santa Claus and the northern lights — and locals are paying the price.
-
-Kirsi Heikel explains how one town is being pushed to its limit by a tourism boom. (Source: Bloomberg)
+摘要：Colombia importa cantidades récord de gas natural mientras El Niño reduce la generación hidroeléctrica. Algunas industrias ya están recortando su producción o recurriendo al carbón. (Source: Bloomberg)
 
 
 ---
 
-## Senate passes bill banning Chinese automakers in U.S. through at least 2042
+## Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel
 
 来源：CNBC
 
-链接：https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html
+链接：https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html
 
-正文长度：3049
+正文长度：10460
 
-摘要：The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.
+摘要：Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.
 
 <details>
 <summary><b>👉 点击展开 / 收起正文</b></summary>
 
-> The Senate approved a bill Wednesday night banning Chinese vehicles from being imported into, sold in or manufactured in the U.S. through at least 2042.
-The bipartisan bill, known as the Connected Vehicle Security Act of 2026, is a significant protectionist step for the country's automotive industry, which has been rapidly losing market share to Chinese automakers globally this decade.
-The House of Representatives approved the bill last week, but the version the Senate passed reportedly amended ownership thresholds of foreign entities of concern, such as China.
-The amendments raised the foreign ownership or control thresholds companies were allowed to have by 5 percentage points, to more than 25% by Dec. 31, 2029, and more than 20% by Jan. 1, 2030.
-The legislation the House passed applied to automakers with ties to foreign adversaries such as China and Russia, as well as ownership by entities in those countries, including more than 20% Chinese ownership until 2029, followed by more than 15% by 2030.
+> Floor-to-ceiling windows, open spaces flooded with natural light, outdoor areas, ample seating, local art. And a water feature.
+Airport terminals being built these days sound more like luxury apartments than the crowded hubs that then-presidential hopeful Donald Trump and then-Vice President Joe Biden each described as "third world" more than a decade ago.
+But these gleaming new terminals — which some airlines are paying for, at least partially — won't solve the costly delays that continue to frustrate passengers and carriers across the country. Delays have become longer and haven't improved from 20 years ago, according to federal data, even as airlines pad their schedules in anticipation of long taxi times or other holdups.
+This year through September, 23.4% of flights departed late, the biggest percentage since at least 1995, according to the Transportation Department's Bureau of Transportation Statistics. The on-time arrival rate of 74.7% for that period is the lowest since 2007.
+"It's a nicer place to wait," Robert Mann, president of aviation consulting firm R.W. Mann & Co., said of some of the new airports.
+Limits to changes
+U.S. airport terminals had been long due for upgrades, and they're a big improvement for travelers who were stressed by older, crowded, dated and unpleasant airports.
+In 2019, New York's LaGuardia Airport ranked dead last of 27 "large" North American airports in JD Power's annual customer satisfaction study. In September 2026, after a roughly $8 billion overhaul, the airport ranked fourth among "mega" airports after it moved to a category of larger facilities.
+But fixing flight delays is far more complicated than building nicer terminals, requiring more infrastructure such as runways and more efficient taxiways, and, of course, billions of dollars in investment to modernize aging air traffic control systems and resolve the yearslong shortage of controllers.
+A spokesperson for the Port Authority of New York and New Jersey, which oversees the New York City area's airports, said the latest LaGuardia Airport overhaul increased taxiway space by 40 acres and that the "biggest obstacles to improving flight operations at our airports are controller shortages and antiquated federal air traffic control technology."
+Major runway additions aren't as common as rebuilt and improved terminals in the United States, though there are exceptions, such as at Charlotte Douglas International Airport, which is getting a fourth runway.
+For the most part, it's expensive to add new ones and it takes years of environmental study. Nearby residents are also likely to complain about noise and other factors that come with potentially added traffic.
+Congested airspace, taxiways and high-demand gate space also limit airlines. One solution to the crowding has been to fly bigger planes that seat more passengers, which new gates can accommodate.
+Today's domestic flights seat almost 129 people on average, according to aviation-data firm Cirium, up from an average of 115.5 passengers in 2019. At the same time, there are 265,000 fewer domestic flights scheduled this year compared with seven years ago, Cirium data shows.
+"So you're getting good at increasing those volumes without needing to add that runway," said Jeffrey Lack, senior director at Fitch Ratings, where he focuses on transportation infrastructure and public finance.
+"Charlotte is a really good example of an airport and just total infrastructure that was busting at the seams," Lack said.
+Adding to airline costs
+The average age of the 30 busiest airports in the U.S. is 85 years old, according to the Federal Aviation Administration. The last all-new airport, Denver International, opened in 1995.
+Many airports, including in New York, Pittsburgh and Kansas City, have rebuilt or renovated terminals over the years. Still, the average terminal among the country's busiest airports is 40 years old, according to industry figures from the trade group Airports Council International – North America.
+The dropped ceilings and too-narrow corridors are gone or on their way out. Natural light is in, as are wide terminals with bright, new signage, more seats, outlets that work and better lighting.
+Meanwhile, airport lounges have become monstrous in order to accommodate the masses with premium credit cards and expensive tickets.
+The new and improved airports have also added to airline costs. Airlines pay airports takeoff and landing fees, as well as rent.
+In the first nine months of the year, JetBlue Airways' landing fees and rent were up more than 8% from the same period of 2025 to more than $550 million, while capacity expanded about 1%, according to its last quarterly filing.
+"Part of how you make fares affordable is to drive a level of fiscal responsibility in our airports," JetBlue CEO Joanna Geraghty said in an interview in October. "I think many of the airport authorities could spend some time trying to drive more efficiency there."
+The costs, she said, are "so meaningful that we canceled LaGuardia-Boston service because the cost of paying the Port Authority made those flights incredibly unprofitable."
+The FAA limits flights in congested areas such as New York.
+The Port Authority spokesperson said those limitations "have left our airports handling fewer flights than they did just a few years ago, spreading the largely fixed costs of operating and maintaining our airports across fewer flights."
+"Safely restoring historical flight volumes and ending repeated waivers that allow airlines to hold onto unused slots rather than making them available to other carriers would allow for greater competition and lower costs for both airlines and travelers," it said.
+Funding improvements
+According to Airports Council International, U.S. airports will need more than $70 billion to upgrade gates and concourses.
+Historically, the money for those kinds of improvements has come from government grants and bonds. Now, some airports and the U.S. Department of Transportation are exploring the idea of private capital firms raising the money in exchange for a cut of the profits from the new terminals.
+"If you look at airports, a lot of them can look to private capital," Secretary of Transportation Sean Duffy told CNBC in November. "I think it's going to be a partnership of tax money but also looking at the private sector to help fund these massive builds."
+United Airlines, along with nearly every U.S. carrier, is spending billions of its own money to upgrade terminals so travelers have more space, improved concessions and, hopefully, a better experience.
+United CEO Scott Kirby said he doesn't like the idea of private capital funding airport terminals.
+"When that has happened in other places around the world, it just leads to massively escalating costs," he said.
+Whatever the funding source, Geraghty said in November that she believes a new or renovated terminal has to be affordable for airlines and travelers.
+"How do we make sure there's a place for smaller carriers, a place for carriers that are more price sensitive, that have customers that are more price sensitive," she said.
+Airlines have hiked fares more than 20% this year, pointing to the surge in fuel since the Iran war began in February. But airline executives have said they've been hit with higher costs overall, such as airport fees, as well as increases in other expenses such as labor and maintenance. That could keep fares elevated even if the price of oil comes down next year, especially if airlines remain conservative on growth plans.
+Brett Snyder, who writes the Cranky Flier airline industry blog, said short-haul flights could be at risk of cuts unless airlines can funnel enough passengers through a hub onto another region such as Europe, which would be a much higher fare than the shorter leg.
+Secondary airports look attractive
+The congestion and high costs at large airports — which handle 70% of the U.S. commercial air traffic — have some airlines and travelers looking elsewhere.
+Breeze Airways, founded by JetBlue's founder David Neeleman, started flying in May 2021 and focuses on leisure travelers in secondary airports, such as Islip, New York, on Long Island; Akron, Ohio; and Hartford, Connecticut.
+"Our busiest route is ... flying Orange County in southern California to Provo, Utah. You just have this huge traffic down to resorts and theme parks," said Lukas Johnson, Breeze's chief commercial officer. "Provo is an example of a secondary airport."
+The crowds and long lines at major airports have also led to a rise in companies such as JSX. The public charter carrier serves 29 cities with a fleet of smaller planes that often fly in and out of smaller airports such as Burbank and Santa Monica, in California.
+"The list of markets we want to fly is much bigger than the list of markets we do fly today," JSX CEO Alex Wilcox told CNBC on the tarmac of Santa Monica Airport. "The list of markets we want to fly is in the hundreds."
+Tickets on JSX typically cost more than the coach fares offered by legacy carriers on comparable routes, though they often cost less than a business-class seat on that same route.
+A couple dozen passengers waited recently at Burbank Airport to go through security and board a flight to Oakland, California.
+One passenger, Emma Ismagilova, said she saved well over an hour flying out of Burbank instead of Los Angeles International Airport.
+"I don't have to deal with parking," she said. "I don't have to deal with long security lines. It's just very convenient."
+Wilcox said he believes JSX will continue expanding around the country, in part because the carrier offers a quicker experience from the airport curb to the airplane seat.
+"When you look at the total trip costs, both in terms of dollars and time, JSX is going to beat you," said Wilcox.
+Marc Ricks, CEO of AvPorts, which runs airports around the country, said smaller airports have room to attract many more travelers and be more cost-effective for airlines, which are dealing with higher expenses after the U.S. built what he called "modern palaces" at major hubs.
+"The country clearly underinvested in its airport terminals for many decades, and the result was these, in many cases, really run-down facilities that provided for a subpar passenger experience," he said. "We didn't merely upgrade those terminals. We invested in them to such an extent that we led to wildly inflating cost per enplanement at many U.S. airports."
+
+</details>
+
+
+---
+
+## Congress passes bill banning Chinese vehicles in U.S., sends to Trump
+
+来源：CNBC
+
+链接：https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html
+
+正文长度：5085
+
+摘要：The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry.
+
+<details>
+<summary><b>👉 点击展开 / 收起正文</b></summary>
+
+> Congress passed a bill Thursday banning Chinese vehicles from the United States for at least the next 15 years, sending the legislation to President Donald Trump to be signed into law.
+The bipartisan measure, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry. Legislators and companies have argued the restrictions are necessary because of security concerns about connected vehicles and what they describe as unfair business practices by Chinese automakers.
+Opponents of the bill have contended it runs counter to free-market principles and will limit U.S. innovation and competitiveness. It also has drawn the ire of China, which has become the world's largest exporter of vehicles as its domestic market has become oversaturated.
+The bill bars vehicles from China, Russia, Iran and North Korea until at least 2042, with leeway for the Commerce Department to offer exemptions and extend the ban's time period. None of the countries other than China have a viable global automotive industry.
+The restrictions would cover vehicles primarily designed or manufactured in one of the four countries or by a designated foreign entity, including vehicles sold through partnerships such as joint ventures, according to the bill. If signed into law, the whole-vehicle restrictions would take effect Jan. 1, with separate phase-ins for software used in vehicle connectivity and automated driving systems.
+The White House did not immediately respond to CNBC's request for comment on the bill, but Reuters reported Wednesday that lawmakers expect Trump to sign the legislation. That's despite Trump earlier this year expressing an openness to allowing Chinese automakers into the U.S. as a way to boost manufacturing and jobs.
+The House of Representatives approved the bill last week, but it was amended before unanimously being approved by the Senate on Wednesday night. The amended version was sent back to the House and approved Thursday morning with 405 votes in support and seven against. A two-thirds majority support was needed.
+The revised bill raised the foreign ownership or control thresholds companies are allowed to have by the covered countries or affiliated parties by 5 percentage points. That means automakers cannot have more than 25% of such ownership or control by Dec. 31, 2029, and no more than 20% by Jan. 1, 2030.
+The legislation that the House originally passed applied to automakers with ties to foreign adversaries, as well as ownership by entities in those countries, including more than 20% Chinese ownership until 2029, followed by more than 15% by 2030.
 That percentage is important, as CNBC first reported that such legislation could potentially ban German automaker Mercedes-Benz from operating in the U.S. Mercedes-Benz has just under 20% Chinese ownership, including nearly 10% stakes each by state-owned Chinese automaker BAIC Group and by Li Shufu, chair of Chinese automaker Geely.
-The amended bill is now expected to return to the House for a vote.
-Its fate in the Senate had been uncertain as it needed unanimous approval under a fast-track process, and Sen. Rand Paul, R-Ky., was a holdout.
-Paul previously told Politico that he didn't "like banning any trade" but that he's opposed to a system that provides waivers to companies with passive investors from China or other adversarial countries.
-Paul's spokespeople did not immediately respond for comment.
-Proponents say the legislation is needed to protect the U.S. automotive industry from unfair labor and trade practices and government subsidies that have helped China become the world's largest producer of vehicles.
-"This issue is about national security and our economic security. We cannot have the communist Chinese government destroy our domestic auto industry," Rep. Debbie Dingell, D-Mich., a sponsor of the bill, told media last week.
-Global market share for Chinese brands jumped nearly 70% from 2020 to 2025, according to market research and consulting firm GlobalData.
-Opponents have argued the bill is anti-free market and will limit domestic innovation and competitiveness.
-There's no guarantee President Donald Trump will sign the measure into law if it reaches his desk. He has attacked China for some unfair trade practices but also has expressed an openness to allowing the country into the U.S. as a way to boost manufacturing and jobs.
-"If China wanted to come in and open a plant to build their cars here, I'd be OK with that," Trump said in a September interview on Fox News.
-The bill is being fast-tracked by legislators to take effect on Jan. 1, before the new Democratic-controlled Congress starts.
+Prior to the amendment, Mercedes-Benz said it "fully supports the proposed Connected Vehicle Security Act" in a statement last week to CNBC. A company spokesperson did not immediately respond to a request for comment about the revised bill.
+The measure also has been backed by auto industry lobby groups that represent nearly all major facets of the domestic market — from suppliers and dealers to domestic and foreign automakers.
+Automakers in the U.S. have warned that rapid market-share gains by Chinese brands around the world are undercutting prices and hurting domestic production. Government-backed Chinese automotive companies have aggressively increased exports amid overcapacity and slowing sales in their home market.
+"Lawmakers drew a line today and said the U.S. auto market won't be China's golden ticket to global auto dominance – giving America's auto industry a chance to remain globally competitive while protecting the livelihoods of the millions of Americans who work in the auto industry," John Bozzella, president and CEO of Alliance for Automotive Innovation, said in a release.
+Chinese Foreign Ministry spokesman Guo Jiakun on Thursday said China will "take measures to resolutely safeguard the legitimate rights and interests of Chinese companies." He urged the U.S. to stop "politicizing or weaponizing trade issues" and "overstretching the concept of national security."
+China's vehicle exports have accelerated from roughly 960,000 vehicles in 2020 to an expected 11.7 million this year, according to automotive advisory firm Dunne Insights.
+"If we do not act, China will drive our manufacturers and suppliers out of business and our workers out of jobs. We are witnessing it in Europe right now," Rep. Debbie Dingell, D-Mich., said Wednesday night when discussing the bill.
+Global market share for Chinese brands jumped nearly 70% from 2020 to 2025, according to market research and consulting firm GlobalData. Chinese brands accounted for 13.6% of new-car registrations in Europe in October, roughly one in seven, according to Dataforce figures reported by Bloomberg.
 
 </details>
 
 
 ---
 
-## Can the government, and billions of dollars, make flying safer and more efficient?
+## Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains
 
 来源：CNBC
 
-链接：https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html
+链接：https://www.cnbc.com/2026/12/17/chipotle-nonstick-grill-liners.html
 
-正文长度：6056
+正文长度：5778
 
-摘要：The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient.
+摘要：While Chipotle is getting rid of nonstick grill liners, there's no guarantee other chains that use them will follow suit.
 
 <details>
 <summary><b>👉 点击展开 / 收起正文</b></summary>
 
-> Statistically speaking, flying is very safe.
-You're more likely to die from a dog bite than in an airplane accident, according to Embry-Riddle Aeronautical University.
-"When things happen, it's reported all over the place, as it should be, and it's investigated thoroughly, as it should be," said Kristy Kiernan, an associate professor at Embry-Riddle. "The visibility of that should not obscure the actual risk, which is very low."
-But several incidents in recent years have raised concerns among travelers about the air travel industry.
-Deadly accidents caused by congestion and communication issues include the midair collision of an American Airlines regional plane and a military helicopter near Washington, D.C.'s Reagan National Airport in 2025 that killed 67 people and a runway collision at New York's LaGuardia Airport in March that resulted in the death of two pilots.
-U.S. flights were also abruptly halted in November when the Federal Aviation Administration issued the longest nationwide ground stop since 9/11 after a technology issue.
-"With respect to safety in general, I think we have to be very careful of just looking at individual accidents and incidents," said Jennifer Homendy, chair of the National Transportation Safety Board. "The real measure of safety isn't the number of those accidents or incidents. It's really, are we identifying risk in our aviation system?"
-The NTSB investigates all aviation accidents and incidents in the U.S. and issues a final report identifying the cause or causes of an accident.
-Based on those findings, the NTSB may also make recommendations to the FAA, Department of Transportation and other government agencies about procedures or equipment that should be changed to avoid similar accidents in the future. Following its investigation of the midlair collision near Reagan National Airport, the NTSB issued 50 recommendations. Almost none of them have been mandated.
-"It's frustrating for us, because we know what would prevent disaster if it's implemented. But it's also more heartbreaking and frustrating for the families who are fighting for change now in the name of their loved ones," Homendy said.
-One recommendation the NTSB pushed for again after the American Airlines crash investigation last year is actually close to becoming a requirement.
-The Senate has passed legislation requiring Automatic Dependent Surveillance-Broadcast system, or ADS-B, technology be installed in all commercial airplanes by the end of 2031. It would also mandate that all aircraft, including military aircraft, that broadcast their position using a feature known as "ADS-B Out" also be able to receive those signals with "ADS-B In," which would allow pilots to see signals from other aircraft flying nearby.
-While the House of Representatives still needs to pass the bill before ADS-B In technology is mandated by the FAA, Transportation Secretary Sean Duffy said he expects the change to finally take place soon.
-Lithium battery threat
-Perhaps the biggest threat to safe flights on commercial airplanes is the growing number of incidents where a lithium battery catches fire or emits smoke, such as when a cellphone or laptop battery is overheating.
-"This really is my greatest concern, because it's something that it's difficult for the airline, the aviation industry, to control," Kiernan said.
-Airlines are aware of the threat and have taken steps to keep lithium batteries from causing fires, including banning them from being packed in checked luggage. Carriers also have fire-suppression bags to quickly respond when a battery overheats in the passenger cabin.
-Still, through early December, the FAA has recorded 100 lithium battery incidents in 2026, a record high for one year.
-"The airline can handle it if they know. If they don't know, it's an unmitigated threat," Kiernan said.
-Easing congestion, rebuilding air traffic control
-The nationwide ground stop in November led to more than 17,000 flight cancellations and highlighted how old and fragile the national airspace system, or NAS, has become.
-The four-hour ground stop resulted when pilots had problems communicating with air traffic controllers, in part because a new router was being installed at an FAA telecommunications site in Arkansas.
-During a hearing on Capitol Hill, FAA Administrator Bryan Bedford said the router incident is emblematic of the larger issue: The air traffic control system must be updated.
-"There are hundreds of breaks in the system every day," Bedford told the House Transportation and Infrastructure Committee. "Fortunately, we have enough redundancies where it doesn't cause a ground stop."
-The Department of Transportation wants $50.1 billion to rebuild the NAS with a digital mesh network that will be faster and more resilient than the agency's current telecommunications network.
-Beyond that, the FAA is using artificial intelligence and predictive analytics called SMART — or Strategic Management of Airspace, Routes and Trajectories — to ease flight delays and airport congestion.
-At the Department of Transportation's SMART Center in Washington, D.C., Bedford demonstrated how the new technology is suggesting routes and spacing of aircraft to flight controllers around the country. Human flight controllers still make the final decision about changing the parameters for flights, to better navigate around and above storms.
-The technology is also being used to prevent congestion at airports where flights from various destinations are scheduled to land at the same time.
-"With the SMART System, we can ultimately say, 'We would like you guys to speed up five knots and here we would like you guys to slow down five knots,'" Bedford said. "We can sort this all out before the controller sees it two hours from now."
-Since the FAA started using the technology in September, it said, air traffic controllers have used predictive analytics to reroute 784 flights, shaving an average of 12 minutes off those flight times.
-"It's all very, very doable, and it's all ready to pull together now," Bedford said.
+> Chipotle Mexican Grill's decision to remove nonstick grill liners at about 2,000 restaurants is putting a spotlight on how major chains cook their food and what they tell diners about the equipment they use.
+Chipotle said Monday it would keep its dual-sided grills and cook without the polytetrafluoroethylene, or PTFE, liners after online criticism of the flavor and texture of the chicken cooked with the equipment. The nonstick grills also sparked concerns about exposure to per- and polyfluoroalkyl substances, or PFAS, often called "forever chemicals."
+The company said third-party tests of chicken and steak cooked on the grills found no detectable levels of the PFAS compounds tested. It also said the equipment operates below temperatures associated with the breakdown of nonstick materials.
+"Even though third-party testing supports the safety of these grills, our guests' trust matters most to us," said Chief Corporate Affairs Officer Laurie Schalow in a statement shared with CNBC.
+For chains that emphasize natural ingredients and healthy preparations, the attention on Chipotle's grills raises fresh questions about how much customers want to know about what goes into their meals. The episode comes as high costs of living and an increasing focus on healthy eating make many diners more discerning about where they will spend their dollars.
+A separate announcement from Sweetgreen underscored how the perception of natural ingredients and preparation plays into the strategies of some chains. CEO Jonathan Neman announced in an X post Tuesday that the company will swap plastic cutting boards with custom paper composite versions that "last twice as long."
+"We spend a lot of time thinking about what goes into your bowl, wrap or plate," Neman said.
+Equipment like those cutting boards and grills is used throughout the industry. Restaurant equipment suppliers sell nonstick release sheets made with Teflon material for commercial grills from several manufacturers like Garland, Taylor and Vulcan. While there's no clear public tally of how many U.S. fast-food locations use them, they've been integrated by some of the largest chains.
+Public operating manuals for grills used by McDonald's and Wendy's describe removable release sheets and give instructions for cleaning and replacing worn liners. The manuals do not set out which materials the chains should use across their U.S. restaurants, and the extent of their food testing for potential transfer is unclear.
+Following the backlash over Chipotle's equipment, Wendy's said it had not recently tweaked its grills.
+"Wendy's restaurants in the U.S. use a few established grill platforms, including flat grills and double-sided grills," a Wendy's spokesperson told CNBC. "We have not made any recent changes to our grill platforms."
+McDonald's did not respond to CNBC's request for comment.
+The debate over what goes into cookware was already playing out in state legislatures. Maryland lawmakers considered a bill this year that would have barred sales of cookware made with intentionally added PFAS starting in 2028. The North American Association of Food Equipment Manufacturers joined the Maryland Chamber of Commerce and other trade groups in opposing the measure, which did not pass.
+Meanwhile, a Minnesota ban on sales of cookware made with intentionally added PFAS took effect in January 2025.
+The Food and Drug Administration permits certain PFAS in nonstick cookware coatings and says studies show negligible transfer into food under intended use.
+Charlie Souhrada, vice president of regulatory and technical affairs at the North American Association of Food Equipment Manufacturers, said equipment makers rely on third-party testing before products go on the market, and that it's harder to oversee how restaurants use the equipment once it's in their kitchens. 
+"We need to continue to educate about what is safe and what isn't safe," Souhrada said. "It's about communicating not only to legislators but also the operator community to make sure we're helping people remain healthy."
+What the switch means for Chipotle's lunch rush
+Chipotle's decision on the nonstick grills highlights a proposition that can sometimes be tricky for chains: They want to make their restaurants more efficient without losing the trust that brings diners to them.
+Chipotle began introducing the dual-sided grills in 2023. They're part of a broader kitchen upgrade that cost about $100,000 to install per existing restaurant. The company's Chief Financial Officer Adam Rymer has said the upgrades are designed to help crews serve more customers during the lunch and dinner rushes.
+On its October earnings call, Chipotle said restaurants with the full equipment package including the grills served more than two additional entrees during their busiest 15 minutes.
+"Our high-efficiency equipment package is showing how targeted investments in our restaurants can drive better outcomes for our guests, our teams and our business," CEO Scott Boatwright said on the call.
+In an October note, Bernstein analyst Danilo Gargiulo said the full equipment package could lift same-store sales growth by about 2%. If the new cooking procedure without the nonstick sheets, which Chipotle has yet to detail, takes longer or requires more hands-on work, it could eat into those gains.
+Stephens analyst Jim Salera wrote Tuesday that much of the online criticism appeared to focus on the flavor and char of the chicken, another test for the new procedure.
+Chipotle has not disclosed what it paid for the grills alone or what the switch will cost. As a point of comparison, a restaurant equipment dealer lists two commercial Garland clamshell models for roughly $32,000 and $42,500 before installation, with Teflon sheets sold separately.
 
 </details>
 
 
 ---
 
-## Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken
+## JPMorgan's bankers for the ultra rich are getting a small army of AI agents
 
 来源：CNBC
 
-链接：https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html
+链接：https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html
 
-正文长度：5019
+正文长度：3241
 
-摘要：U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.
+摘要：JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.
 
 <details>
 <summary><b>👉 点击展开 / 收起正文</b></summary>
 
-> U.S. Attorney for the District of Columbia Jeanine Pirro on Wednesday accused JPMorgan Chase and Capital One of improperly cutting off services to President Donald Trump after he lost the 2020 election, while acknowledging that the banks didn't violate any federal laws.
-In a press conference and 38-page report from the Department of Justice, Pirro said her office had uncovered evidence that five of the biggest U.S. lenders had denied banking services to Americans because of their political or religious beliefs. The investigation found alleged cases involving JPMorgan, Capital One, Bank of America, Wells Fargo and TD Bank.
-Pirro told reporters that the most striking finding was that Trump and his businesses were allegedly debanked by JPMorgan and Capital One "following the political climate around January 2020 election." That echoes allegations Trump and his affiliates have made in private lawsuits against the banks.
-"Now, did this behavior violate federal law? No," Pirro said. "There are no federal laws that protect Americans from the discrimination and the outrageous, arbitrary behavior that I've been talking about."
-The findings complicate Trump's campaign against debanking. The president has repeatedly called banks' decisions to cut off customers over political and religious beliefs discriminatory and unlawful, and he issued an executive order in August 2025 that directed regulators to investigate and address potentially illegal debanking.
-But Pirro said Wednesday it is up to Congress to decide whether to create new protections for customers based on their political or religious beliefs.
-Her office sent its report to the House Financial Services Committee, Pirro added. The panel will be chaired next year by Rep. Maxine Waters, D-Calif., who has clashed with Trump over his administration's efforts to hobble the Consumer Financial Protection Bureau.
-'We agree with the administration'
-The report, which cited subpoenas to seven major banks and a review of tens of thousands of internal documents, said it found evidence that JPMorgan and Capital One considered political views in decisions about whether to maintain banking relationships.
-Pirro said the cases involved mostly right-leaning organizations, including businesses, religious nonprofits and advocacy groups.
-The most prominent findings involved Trump, whose banking relationships with JPMorgan and Capital One were terminated in 2021 following the Jan. 6 attack on the Capitol.
-JPMorgan decided to exit accounts beneficially owned by Trump on Jan. 21, 2021, the day after he left office, according to the report. Internal bank records said the review was escalated because of negative media attention surrounding Trump's alleged involvement in the Jan. 6 riot.
-Eleven senior JPMorgan executives participated in a meeting about terminating Trump's accounts, including Chief Risk Officer Ashley Bacon, General Counsel Stacey Friedman and Mary Erdoes, the head of the bank's asset and wealth management business, the DOJ found.
-JPMorgan sent Trump a termination letter on Feb. 19, 2021, giving him until April 19 to move his accounts, according to the report. The bank did not provide an explanation for the decision, the report said.
-"As we said months ago when this information was made public by the OCC, our policies prohibit discrimination against customers based on political or religious views," a JPMorgan spokeswoman said in an emailed statement.
-"The report also discusses a limited number of historical interactions among the nearly 90 million customers and small businesses we serve across the country and around the world," the bank said. "We take this seriously, learned from it, and improved the way we do business."
-"We agree with the Administration on a broader point: years of operating in a regulatory environment that often second-guessed decisions contributed to a culture of caution across the banking industry. That system needs fixing," JPMorgan said.
-Lost donations
-Capital One moved to terminate Trump's accounts on Feb. 25, 2021, and notified Trump and his businesses on March 8 that it would close more than 300 personal and commercial accounts, the DOJ report found.
-Capital One cited anti-money-laundering concerns in its internal recommendation. The report characterized that rationale as a pretext for a decision driven by the political environment following the election.
-A Capital One spokesman declined to comment on Wednesday.
-The report also identified cases involving Bank of America, Wells Fargo and TD Bank. Among them, Wells Fargo asked a third-party payments processor to stop serving a religious nonprofit after providing information about the organization's opposition to same-sex marriage, despite the processor initially finding no violation of its policies.
-Wells Fargo declined to comment.
-Pirro said the investigation found that customers suffered financial disruptions and lost donations and had to scramble to establish new banking relationships, sometimes with little warning.
+> JPMorgan Chase is rolling out a new artificial intelligence platform that gives each of its nearly 11,000 wealth management advisors more than 25 specialized agents to boost the productivity of its workforce, CNBC has learned.
+The agents will assist advisors with most aspects of wealth management, from helping underwrite loans or credit lines to portfolio analysis, trust administration and tax strategies, according to Mo Khalifa, head of AI and innovation at J.P. Morgan Private Bank.
+"It appears as one tool for users, but behind it, it's more than 25 agents, each with its own capabilities," Khalifa told CNBC.
+The launch offers a glimpse into JPMorgan CEO Jamie Dimon's broader vision for employees to have personalized AI assistants that help them navigate their workdays. By taking on time-consuming tasks, the tools are expected to give advisors more time to focus on clients and growing their book of business.
+JPMorgan has 10,893 advisors across its private bank, which caters to high- and ultra-high-net-worth individuals and families, and its in-branch wealth management operation. Together, the businesses oversaw $5.01 trillion in client assets as of September, 15% more than a year earlier, according to the company's third-quarter results.
+At the heart of the new system is an AI-powered coordinator that determines which agents and models to use for a given task, including frontier models for complex problems or lighter-weight versions for straightforward ones, Khalifa said.
+What makes this platform — the latest version of a system that began at JPMorgan in 2023 as a simple chatbot — different from previous iterations is that it was designed to mimic how JPMorgan's best bankers and investors break down problems, according to the company.
+"We're trying to make every advisor operate like our best advisors," Khalifa said. "With this, you don't need to sit next to an experienced banker in New York to be able to access their knowledge, which was always the old way of doing things."
+Proactive pings
+For example, by using patterns in how top advisors typically respond to market-moving news like a change in the benchmark interest rate, the AI system will proactively nudge advisors with ideas like reaching out to clients with specific messages, Khalifa said.
+That approach, he said, will speed the development of new hires and junior bankers and help them navigate what had been a byzantine system.
+Ultimately, the effort could give the bank an edge by making its average advisor more effective, rather than relying on individual star performers — a potential advantage in a business where firms have long competed to recruit top advisors.
+Most agents are run by internal departments, though JPMorgan can also incorporate outside agents and tools when they offer capabilities or data that the bank doesn't have, Khalifa said.
+Some on Wall Street worry that by absorbing the behaviors of their workforce, employers get closer to replacing even their client-facing staff. But the winning model involves human advisors wielding AI, according to JPMorgan.
+"The opportunity is not to replace what makes a great advisor great, but to amplify it," David Frame, global CEO of J.P. Morgan Private Bank, said in a statement.
 
 </details>
 
 
 ---
 
-## United Airlines taps former American exec Raja to run lucrative loyalty program
+## 'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend
 
 来源：CNBC
 
-链接：https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html
+链接：https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html
 
-正文长度：1699
+正文长度：6422
 
-摘要：United Airlines is appointing Vasu Raja, who was ousted from American in 2024, to run its loyalty program.
+摘要："Avengers: Doomsday," from Disney and Marvel, and "Dune: Part Three" from Warner Bros. both debut in theaters on Friday.
 
 <details>
 <summary><b>👉 点击展开 / 收起正文</b></summary>
 
-> Another former American Airlines executive is rising through the ranks at United Airlines.
-United has appointed American's former commercial chief, Vasu Raja, to run its lucrative MileagePlus loyalty program, according to an internal memo the company sent Wednesday, which was seen by CNBC. United CEO Scott Kirby was also let go by American a decade ago and was scooped up by United shortly after.
-Raja, whom American ousted in 2024, oversaw a business travel sales strategy at American that backfired.
-He has been consulting at United for about a year on its Kinective Media platform, which aims to connect brands with passengers through personalized ads. United Chief Commercial Officer Andrew Nocella, who was also previously at American, said in the memo that Raja "has become a trusted sounding board on loyalty, media and MileagePlus."
-The current head of the frequent flyer program, Jarad Fisher, will become the carrier's first dedicated negotiator for the next credit card deal with United partner JPMorgan Chase, Nocella's memo said.
-Co-branded credit cards helped bring in $11.5 billion in ancillary revenue last year for United, the most of any airline globally for the third year in a row, according to an analysis published in September by IdeaWorksCompany.
-Nocella said Patrick Quayle, who also previously worked at American and currently oversees United's network planning and alliances, will add management of food and lounges to his responsibilities.
-United and other airlines have been investing heavily in growing business-class and premium economy cabins and lounges, and many have been requiring passengers to spend more for loyalty program perks in a bid to increase revenue.
+> Two of Hollywood's biggest film franchises are about to go head-to-head at the box office this weekend.
+"Avengers: Doomsday," from Disney and Marvel, and "Dune: Part Three" from Warner Bros. both debut in theaters on Friday, a double-feature scenario reminiscent of 2023's blockbuster "Barbenheimer" phenomenon.
+This latest doubleheader was no accident. Disney announced the Dec. 18, 2026, release of the Avengers installment about a year after Warner Bros. staked its claim on the date.
+The overlap poses a risk, as Hollywood analysts note that similarities between the films could lead fans to choose one over the other during opening weekend. Where "Barbenheimer" — or the combination of "Barbie" and "Oppenheimer" — offered a meme-worthy contrast in genre, tone and aesthetic, "Dunesday," as this weekend has been dubbed, features two action-packed adventure films with science fiction elements.
+Still, it's expected to shatter box office records.
+"Avengers: Doomsday" is projected to exceed $300 million domestically during its first few days in theaters, chasing the then-record $357 million that "Avengers: Endgame" captured in 2019. Globally, the film could exceed $1 billion in its debut, box office experts predict.
+And "Dune: Part Three" is poised to hold its own, with analysts expecting a $90 million domestic opening weekend, which would be a record for the franchise. Globally, the film is forecast to drive nearly $200 million in ticket sales during its first few days of screenings.
+AMC Theatres alone has reported more than $100 million in combined global opening-weekend presales for the two titles. And some coveted seats were going for as much as $300 apiece on third-party resale sites in the week leading up to the openings.
+"Long-lead pre-sales and marketing have helped establish each film individually, and their paired release date, as part of another viral moviegoing moment in pop culture," Shawn Robbins, director of analytics at Fandango and founder of Box Office Theory, told CNBC. "This is a unique case that won't be repeatable with just any other movies ... and it may result in the biggest moviegoing weekend of all time."
+Third time's the charm for Dune
+Despite the strong overall indications for opening weekend, "Dune: Part Three" comes into the matchup as the underdog.
+Denis Villeneuve, who directed all three films in the Dune franchise, was "deeply disappointed" when Disney put its "mammoth" of a movie on the calendar alongside his third installment, he told Time last month.
+The director had already faced two difficult theatrical releases with previous Dune films. The first launched in October 2021, when theaters were still battling pandemic headwinds, and the sequel's release was delayed because of the Hollywood actors' strike.
+"The third time, I said to myself, 'Finally, there is no pandemic, no strike in sight. We will have a normal release.' Then Disney put the biggest franchise of all time against us," Villeneuve told Time.
+Villeneuve and Warner Bros. considered moving the title to a different date, but commitments to Imax made it "impossible" to move, the director told Time.
+The film has a three-week exclusivity window with the premium large format, keeping "Avengers: Doomsday" locked out of Imax screens.
+"It's pretty incredible that Marvel made a calculated choice to move onto the 'Dune: Part Three' date after Warner Bros. had planted its flag on that weekend," Paul Dergarabedian, head of marketplace trends at Rentrak, told CNBC. "Warner Bros. certainly has to be given credit as well for not jumping off that date once the release date game of chicken got underway."
+Dergarabedian suggested the studios could have been looking to the success of the double feature phenomenon three years prior in deciding whether to duke it out.
+"Perhaps, given the positive 'Barbenheimer' results, both studios made the calculation that going head-to-head would only serve to raise awareness, excitement and anticipation for this moviegoing weekend to unprecedented heights, which it most certainly appears to have done," he said.
+Disney's theatrical invasion
+Disney shuffled the date for its latest Marvel Cinematic Universe films several times between 2022 and 2025, first because of production shutdowns from the Hollywood labor strikes in 2023 and then later because it fired the actor that was supposed to lead the film.
+In 2024, Disney brought back Joe and Anthony Russo — the writing and directing duo behind "Captain America: The Winter Soldier," "Captain America: Civil War," "Avengers: Infinity War" and "Avengers: Endgame" — and tapped Iron Man himself, Robert Downey Jr., to take on the role of Doctor Doom.
+That same year, the studio announced the title change from "Avengers: The Kang Dynasty" to "Avengers: Doomsday." Then, a year later, the company vacated its May 2026 release date to join "Dune: Part Three" in December 2026.
+"The theoretical risks were always apparent, but the potential gains from such a high-profile pairing are equally as viable," Fandango's Robbins said. "If any two films at any point on the calendar are going to make this work, why not these two with their respective popularity? Work and school vacations effectively turn the end of the year into an 18-day weekend starting Friday. Like summer, this is a corridor when casual moviegoers are most likely to visit the theater more than once."
+One of those risks for Disney is the fact that it won't have access to Imax screens for at least three weeks. Without this coveted format the studio created a certification for premium large format theaters that it calls "Infinity Vision." Essentially, Disney is promoting cinemas that have big screens, "bright images and outstanding sound."
+It's even dangling an extra carrot for moviegoers to see the film in Infinity Vision by only playing post credit scenes in theaters that are certified under this banner. For Marvel fans, post credit scenes have become essential viewing as they often tease future stories in the cinematic universe.
+And this won't be the last time that Disney and Warner Bros. face off during the holiday season. Next year, the follow-up to "Doomsday," "Avengers: Secret Wars" will debut on the same date as "The Lord of the Rings: The Hunt for Gollum."
+"I don't know what they're going to call that, maybe Secret Gollum?" Dergarabedian joked.
+Disclosure: CNBC and Fandango are divisions of Versant Media.
 
 </details>
 
 
 ---
 
-## No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027
-
-来源：CNBC
-
-链接：https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html
-
-正文长度：2351
-
-摘要：Cox Automotive forecasts 16.2 million U.S. new vehicle sales in 2027, up slightly from an estimated 16.08 million in 2026.
-
-<details>
-<summary><b>👉 点击展开 / 收起正文</b></summary>
-
-> DETROIT — U.S. new vehicle sales are expected to slightly improve next year compared with 2026, as Asia-based automakers made notable gains on General Motors and Ford Motor.
-Cox Automotive on Wednesday forecast new vehicle sales in 2027 will hit 16.2 million in the U.S., which would be a 0.8% increase compared with estimates of 16.08 million vehicles in 2026.
-"No boom, but there's also no bust. It's a slow growth year," Cox Automotive Chief Economist Jeremy Robb told media Wednesday, citing a relatively stable market.
-Stability was not a trend for automakers this year. They saw relatively significant swings in market share, led by sales of hybrid and lower-end vehicles, according to Cox.
-Major Asia-based automakers such as Hyundai Motor, including Kia, and Honda Motor are estimated to have gained 0.6 percentage points of U.S. market share each in 2026. Toyota Motor — the world's largest automaker — is also forecast to have gained 0.4 percentage points for the year.
-Meanwhile, Detroit automakers, which offer fewer hybrids and low-end vehicles, are expected to either maintain or lose market share. Cox estimates GM and Ford each lost 0.8 percentage points of market share, while Chrysler parent Stellantis maintained its 7.6% U.S. share.
-Together, Cox said, Toyota and Hyundai's gains point to a broader reshuffling of the U.S. new vehicle market, with combined sales of the traditional "Detroit Three" falling to approximately 37%, the lowest level in Kelley Blue Book data. Cox estimates GM's 2026 market share at 16.6% and Ford's at 12.6%.
-Despite the share losses, GM is expected to maintain its No. 1 U.S. sales position over Toyota, which Cox estimates will only be roughly 135,000 units behind the Detroit automaker. The gap was nearly 323,000 units in 2025.
-Tesla's 2026 U.S. market share is estimated to be 3.3%, down 0.3 percentage points compared with last year, Cox estimates.
-Robb said Cox expects borrowing costs to keep rising into 2027, with average loan rates for new vehicles approaching 8% around midyear. He noted inflation easing could help lower-income buyers, even as financing remains expensive amid affordability concerns.
-"Our outlook may be sounding a little bit rosier than people would feel right now, but there are some real reasons that we have tried to include in driving all of this forward," Robb said.
-
-</details>
-
-
----
-
-## Alleged conman inserted himself into US-Iran talks - Financial Times
+## AI’s new model: Breaking windows and then getting paid to fix them - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPSnBOZExCNkhqSlRyQXUyTGludm11RUs4LUg2WXJZUEZMa3VxZEFCeXVndFViQ05NZE1lVU9YYnkxXzU0WExDS1hUc05DamtGc0lRVVd4cVk3cWY2TVhOekNYMmdjLVIzd0tWNkNEeWFGY0pEOWphVEVibTRUbGt4OGh4Ujc?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOZlZFWGUzblZER0xvVVpNMklBdENXb1NRZ2Z5Zl9tSnNYN2NvRW81VHdoTzZrc3FhdElRQ3pqS3drblhrZDJvVUp3MkJLNF9JMWdPNHpzMGVPXzZWV19GSmVLSXBvbDVBZ0psU3NyeUFnY19kbVVTWDdRQkQzb0k5aVozX2Q?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPSnBOZExCNkhqSlRyQXUyTGludm11RUs4LUg2WXJZUEZMa3VxZEFCeXVndFViQ05NZE1lVU9YYnkxXzU0WExDS1hUc05DamtGc0lRVVd4cVk3cWY2TVhOekNYMmdjLVIzd0tWNkNEeWFGY0pEOWphVEVibTRUbGt4OGh4Ujc?oc=5" target="_blank">Alleged conman inserted himself into US-Iran talks</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOZlZFWGUzblZER0xvVVpNMklBdENXb1NRZ2Z5Zl9tSnNYN2NvRW81VHdoTzZrc3FhdElRQ3pqS3drblhrZDJvVUp3MkJLNF9JMWdPNHpzMGVPXzZWV19GSmVLSXBvbDVBZ0psU3NyeUFnY19kbVVTWDdRQkQzb0k5aVozX2Q?oc=5" target="_blank">AI’s new model: Breaking windows and then getting paid to fix them</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Chinese researcher uses OpenAI’s new model to find cracks in encryption - Financial Times
+## Auditor BDO admits error in its own accounts - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNLVVIdmptS3RDX3RzaGZ0OEE5T0g1MlhQRWVlcWEwZEVCN3k5bC1HZTBFZ2xBUk1MSFl0V212bEZoSWdEZkRQODZCRHEzMU81OXRVLWtXb1hoVllHR1lxenlQMHUzZ2xDdGROa1ByRXU2NnN1ZDhpdnVGUTNtdmFoZFdxSE8?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQVXFzWUNGLWl3Rk1JZU5Db0J2RHJiVjlqZ1pEUE9lc1V6YkkyTzJDMDV5Q2N3c0hOVVRsMWR2MnJ4czBwT1c1TEVhRlVTemNkbkctQ0NBZFpGaXdPWGY2cXBYZXQ0ZTdHMndHcHZvTHpSeHZIQmI2VTVvUi1TcU9pbUpSaGI?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNLVVIdmptS3RDX3RzaGZ0OEE5T0g1MlhQRWVlcWEwZEVCN3k5bC1HZTBFZ2xBUk1MSFl0V212bEZoSWdEZkRQODZCRHEzMU81OXRVLWtXb1hoVllHR1lxenlQMHUzZ2xDdGROa1ByRXU2NnN1ZDhpdnVGUTNtdmFoZFdxSE8?oc=5" target="_blank">Chinese researcher uses OpenAI’s new model to find cracks in encryption</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQVXFzWUNGLWl3Rk1JZU5Db0J2RHJiVjlqZ1pEUE9lc1V6YkkyTzJDMDV5Q2N3c0hOVVRsMWR2MnJ4czBwT1c1TEVhRlVTemNkbkctQ0NBZFpGaXdPWGY2cXBYZXQ0ZTdHMndHcHZvTHpSeHZIQmI2VTVvUi1TcU9pbUpSaGI?oc=5" target="_blank">Auditor BDO admits error in its own accounts</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Donald Trump’s tawdry G20 summit - Financial Times
+## House votes to override Trump’s veto on Epstein bill - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPRlo4amROeUc0RmpiSVJNVm9XT1Byb3FNdFM4WmNPanpyTkRrb09yWU1ZdDkwcTBiakxwZzNMdE5qc1V2ZTQtMDBtVGRVYWtiemZIRHc2WWgwTGQteFV6dE9ycWw0SkkwOE11SkhyY25JYmhaSTVKQmJmV2pIQXhmalZjUEo?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQdlk3bjlUSlJxRVl4QWRhVmdpVE9oaUNMR1lXUHFMYXNMV3JLejZ4QlpfbS1jYXI2TjhNZlV2bW8zOGJqY3o1VkxTTTI1SmFJeHRCcmV2VjNBVVI5dU93bEEwTnpfOF84YXhSVUk4UFJPQzc0Z0hhaWRVTExGbEFCRzNjSlU?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPRlo4amROeUc0RmpiSVJNVm9XT1Byb3FNdFM4WmNPanpyTkRrb09yWU1ZdDkwcTBiakxwZzNMdE5qc1V2ZTQtMDBtVGRVYWtiemZIRHc2WWgwTGQteFV6dE9ycWw0SkkwOE11SkhyY25JYmhaSTVKQmJmV2pIQXhmalZjUEo?oc=5" target="_blank">Donald Trump’s tawdry G20 summit</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQdlk3bjlUSlJxRVl4QWRhVmdpVE9oaUNMR1lXUHFMYXNMV3JLejZ4QlpfbS1jYXI2TjhNZlV2bW8zOGJqY3o1VkxTTTI1SmFJeHRCcmV2VjNBVVI5dU93bEEwTnpfOF84YXhSVUk4UFJPQzc0Z0hhaWRVTExGbEFCRzNjSlU?oc=5" target="_blank">House votes to override Trump’s veto on Epstein bill</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Nvidia stock halves from October’s record high - Financial Times
+## RBC aims to elbow in to Wall Street’s lucrative hedge fund servicing business - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ1V5RjlpOFRESVVSOXlGVlNSZGxDTWJ1U3N1OXdYQzlUNjhSaGtaR3pFOFZJSGJGRUpLRTgyUWptS2tUWlctRkRLcUxFczhiNFR1WFVQSUFpOHhKVTU4cHNLaE10d1hlQ2ltZ1MxaWFTMW1tRFdoUE11c1B4WEIyQmd4NUw?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOMW1qWjRoNjR6TnpyTW9yMVJKR0lFQVpfaUYyT2cwYzAzN1plYlpxczNYM21ybE9IbUl2cy1aVm1wWEg5akdwT0VOVU1SWGdrNTRFalFzQlp1VVk5bFFVS3NuUGhCdGQtRE5ZVHNwUDlRNHVaaFJLaE9rQUFsVzZfUERKdGk?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ1V5RjlpOFRESVVSOXlGVlNSZGxDTWJ1U3N1OXdYQzlUNjhSaGtaR3pFOFZJSGJGRUpLRTgyUWptS2tUWlctRkRLcUxFczhiNFR1WFVQSUFpOHhKVTU4cHNLaE10d1hlQ2ltZ1MxaWFTMW1tRFdoUE11c1B4WEIyQmd4NUw?oc=5" target="_blank">Nvidia stock halves from October’s record high</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOMW1qWjRoNjR6TnpyTW9yMVJKR0lFQVpfaUYyT2cwYzAzN1plYlpxczNYM21ybE9IbUl2cy1aVm1wWEg5akdwT0VOVU1SWGdrNTRFalFzQlp1VVk5bFFVS3NuUGhCdGQtRE5ZVHNwUDlRNHVaaFJLaE9rQUFsVzZfUERKdGk?oc=5" target="_blank">RBC aims to elbow in to Wall Street’s lucrative hedge fund servicing business</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## ‘The pure Trump show’: US rebuffs Ukraine in fractious G20 summit - Financial Times
+## CVC sues rival investors alleging they seized UK outdoor furniture business - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQalhRMGh0Nl9XclYxTkFGbmZWa3lIQlVYcloyY1JGOGZ3dGtWYllnQ1FfdHFfZjhLeVRtLUhULVNDYmRITmxsQjBOVzIwM1A0RW9hV3c0M3RCV1JpdWRCY2lFdkJGNkxoOFBCM3piR3lIWXI2b2xaZHE0UWdlZzB1dmlfV3k?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPbEgtVTNHSVBmOUZ0UzFlTTBqVVBiUnRqbFhyS04tdlhZU3BGOWc4aGhFSHRqbzc2Z3VyamdIRzNSaTBKSWFLaXZPdTlKWl96SmJuQ1J5cC1XZkFtWGU3UVhCcjlXLVpzeDBQOHZma1NWT0pCR3ZYUnl0b2pwdkM2cVlLcmQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQalhRMGh0Nl9XclYxTkFGbmZWa3lIQlVYcloyY1JGOGZ3dGtWYllnQ1FfdHFfZjhLeVRtLUhULVNDYmRITmxsQjBOVzIwM1A0RW9hV3c0M3RCV1JpdWRCY2lFdkJGNkxoOFBCM3piR3lIWXI2b2xaZHE0UWdlZzB1dmlfV3k?oc=5" target="_blank">‘The pure Trump show’: US rebuffs Ukraine in fractious G20 summit</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPbEgtVTNHSVBmOUZ0UzFlTTBqVVBiUnRqbFhyS04tdlhZU3BGOWc4aGhFSHRqbzc2Z3VyamdIRzNSaTBKSWFLaXZPdTlKWl96SmJuQ1J5cC1XZkFtWGU3UVhCcjlXLVpzeDBQOHZma1NWT0pCR3ZYUnl0b2pwdkM2cVlLcmQ?oc=5" target="_blank">CVC sues rival investors alleging they seized UK outdoor furniture business</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Trump says Taiwan wasn't discussed much in his meeting with China's Xi - Reuters
+## Iran hits at least eight oil tankers in a day, sources say - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiswFBVV95cUxQT2k0bElBaG1qdURKcmI1MTBLTUVTSjRJNWo5RE9kVWlwWGlsLUhkYno4WmF4T1lJb0dZaHZicFQyckRnOXlBVElHSUhvZm5tQWRXOUJQUFNXcUxLM3ZHenNOQ0dIeTA3a3A3bm9Hc1VrYktfYTlrbzhUeVppVUFtamRCV1d4LWRiVlR5ZWMtbjJXRFRYTzR6Y0NpbzNuR1ppcHVVbGtwYWVaZnhpNldxX1owSQ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFU5VDMxWFU4aXgwaUR4QlhqRjFBdkU5THZGSjVhdWh3RlZfNmpOdTFhQVQtYmowR3FGODVXR200ZTdkTG5rdEVSdE9sUDdhU0RmbW90Q1FoZTQxc2RnbHgyVWF1TGdLbUtwTDk2ODVHcEl3SDZMZjZDbWU5a1lPU3BSb0VOeE5qYUg0Q0xnSDVqbE9RaWFBdU9jWkRhSGFPQ2xn?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxQT2k0bElBaG1qdURKcmI1MTBLTUVTSjRJNWo5RE9kVWlwWGlsLUhkYno4WmF4T1lJb0dZaHZicFQyckRnOXlBVElHSUhvZm5tQWRXOUJQUFNXcUxLM3ZHenNOQ0dIeTA3a3A3bm9Hc1VrYktfYTlrbzhUeVppVUFtamRCV1d4LWRiVlR5ZWMtbjJXRFRYTzR6Y0NpbzNuR1ppcHVVbGtwYWVaZnhpNldxX1owSQ?oc=5" target="_blank">Trump says Taiwan wasn't discussed much in his meeting with China's Xi</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFU5VDMxWFU4aXgwaUR4QlhqRjFBdkU5THZGSjVhdWh3RlZfNmpOdTFhQVQtYmowR3FGODVXR200ZTdkTG5rdEVSdE9sUDdhU0RmbW90Q1FoZTQxc2RnbHgyVWF1TGdLbUtwTDk2ODVHcEl3SDZMZjZDbWU5a1lPU3BSb0VOeE5qYUg0Q0xnSDVqbE9RaWFBdU9jWkRhSGFPQ2xn?oc=5" target="_blank">Iran hits at least eight oil tankers in a day, sources say</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters
+## Micron deepens US chipmaking push with $25 billion New York investment - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMipAFBVV95cUxNbDRKNG1HVmZYeWRQLU5oN2U2MGEzNDhxbTgxVk9pa1ZtTWc4YmJZTnkzWnZfSE1LZjFxV2VPQmRYd3M3VlhweDdXQ0xTc045UnJDTTZudHd2RmNVN3F6WGNJek9jSDVBcnRtTnVCZWp2VnhrZmt2RVZQVTZia0dteVZ2eURDbjFPYllLTkFGdm9OenNOSEtKMjhreGY1bzF3YVZpTQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5" target="_blank">Oil prices extend gains as Middle East tanker attacks fan supply concerns</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxNbDRKNG1HVmZYeWRQLU5oN2U2MGEzNDhxbTgxVk9pa1ZtTWc4YmJZTnkzWnZfSE1LZjFxV2VPQmRYd3M3VlhweDdXQ0xTc045UnJDTTZudHd2RmNVN3F6WGNJek9jSDVBcnRtTnVCZWp2VnhrZmt2RVZQVTZia0dteVZ2eURDbjFPYllLTkFGdm9OenNOSEtKMjhreGY1bzF3YVZpTQ?oc=5" target="_blank">Micron deepens US chipmaking push with $25 billion New York investment</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Trump says Amazon, Microsoft will be allowed to sign White House Accord - Reuters
+## US weekly jobless claims lowest in more than 57 years - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMixwFBVV95cUxNMmk3SGxQTkt3TTJJbm1wVmpJNjVCZTNzTXljNGJjSi1BMVlrOG5fWDlBWG13N1dQRWE1M3h6bFN6UjIyemFDR2luTnNaLVozdlR6UW5mdzl1OEk4VHRfa1ZnSkJhTWJMWGhOU2RMc1RFdnlDVmZxV3pXV0Ezd00tOEdXdl91S0xmcXo1LTlqcW8yTWkySXJULVVIZmN6cWZkQVAxeV8zLXFOaThPVEhDNnFmRllBRXRQb1RaVExzcWRMek80UHJn?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMimwFBVV95cUxPSXNUUWtWVVpKYmtsVmlGRklJbVVVQzV3Qm04a3hEX2xYUnBHV09ud0drTGJrcXpuWGhjXzY2bEpRbExNUHJBQ3hLSXdOX3FtLVRiNTNVdzNzcnlRczJCMUJiaUctMExQRHMtdFRuMVBhZGN4OXJuY3F3QVFxZm1Sc0lQMGRMRHozXzFpVFAtLVJ2VE90RHMxSmRpZw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxNMmk3SGxQTkt3TTJJbm1wVmpJNjVCZTNzTXljNGJjSi1BMVlrOG5fWDlBWG13N1dQRWE1M3h6bFN6UjIyemFDR2luTnNaLVozdlR6UW5mdzl1OEk4VHRfa1ZnSkJhTWJMWGhOU2RMc1RFdnlDVmZxV3pXV0Ezd00tOEdXdl91S0xmcXo1LTlqcW8yTWkySXJULVVIZmN6cWZkQVAxeV8zLXFOaThPVEhDNnFmRllBRXRQb1RaVExzcWRMek80UHJn?oc=5" target="_blank">Trump says Amazon, Microsoft will be allowed to sign White House Accord</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxPSXNUUWtWVVpKYmtsVmlGRklJbVVVQzV3Qm04a3hEX2xYUnBHV09ud0drTGJrcXpuWGhjXzY2bEpRbExNUHJBQ3hLSXdOX3FtLVRiNTNVdzNzcnlRczJCMUJiaUctMExQRHMtdFRuMVBhZGN4OXJuY3F3QVFxZm1Sc0lQMGRMRHozXzFpVFAtLVJ2VE90RHMxSmRpZw?oc=5" target="_blank">US weekly jobless claims lowest in more than 57 years</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## US Senate passes Chinese car ban through at least 2042 - Reuters
+## Trump vows to repeatedly veto Epstein files bill even though US Constitution says he can't - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmhUZGZpa0ZtZDF5QkNKY04yTW1EWUxPRWVhMGdfYzVZOVMwQ195eU0za2poOVRRSXFSWUg3QmNwd004RkdkZl95dnlsUS14dkRBUVlWN0Y3V2ZvdnZIcGdlZ2ROVzhQTmtXRWhpUkZKWElNNXZzMjQwWjZxLVNjOEw4TmUzSDZaVllESFlJN3V2eDZyRHlkZg?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMivAFBVV95cUxOYmE2VHdEWHB3b3laZXRMM1BHR25CY0hydmlxODdseWRMd2k2UWc0T2JvNHIxV2p1TllQN2tLNmthLXdYcGxkaHkwa3pEQUFNRi15M2s2d1B6cXgzOEF6Y1ZyY0o2cWE2S0NZaklKTEtvbUtHZ3ZxSkFncFExWHJvRDY3UDV6RGpJT3ZkVjBQYXhNRHphcnlrRTRsRDhMdzQzSDAxQjR2UVZ4UWpYWGE0WFRhd3hocnhSanV3Sg?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmhUZGZpa0ZtZDF5QkNKY04yTW1EWUxPRWVhMGdfYzVZOVMwQ195eU0za2poOVRRSXFSWUg3QmNwd004RkdkZl95dnlsUS14dkRBUVlWN0Y3V2ZvdnZIcGdlZ2ROVzhQTmtXRWhpUkZKWElNNXZzMjQwWjZxLVNjOEw4TmUzSDZaVllESFlJN3V2eDZyRHlkZg?oc=5" target="_blank">US Senate passes Chinese car ban through at least 2042</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxOYmE2VHdEWHB3b3laZXRMM1BHR25CY0hydmlxODdseWRMd2k2UWc0T2JvNHIxV2p1TllQN2tLNmthLXdYcGxkaHkwa3pEQUFNRi15M2s2d1B6cXgzOEF6Y1ZyY0o2cWE2S0NZaklKTEtvbUtHZ3ZxSkFncFExWHJvRDY3UDV6RGpJT3ZkVjBQYXhNRHphcnlrRTRsRDhMdzQzSDAxQjR2UVZ4UWpYWGE0WFRhd3hocnhSanV3Sg?oc=5" target="_blank">Trump vows to repeatedly veto Epstein files bill even though US Constitution says he can't</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports - Reuters
+## UPS orders 20 Boeing 777 freighters to support rising air cargo demand - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMivAFBVV95cUxNeUkzREEwLTZtc1RQSHZ4YkwyZktpWG5VWUdLUkNNSUJLQTFEZ1M0ellSYUNGaWppT0VvOG5aNk9heklkYnI0bTgyS3ItUEY1LUdtTnc4MjJMS210a2dzSDFPVDQ0RzdWbWRlV1RfbFF2RmRHQndBZjNaTk1idUxjRmN2UHBYampfb3NHX0FQRFBNQVBVYUI1RFo4aXJ5QW5mZU82N3NyNktVUHdvbmwxU1AwUGJLRkg0cFprXw?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMizgFBVV95cUxPN08wdFJWM1Z5RWNVeTJ2RmlZYUc0ZXBsU2EycDVIeVl5aE9qbEFRM3pjVlV3TFdGaDlUbkFwd0tyZ2tUTDZzRjQ3MHpUdFVMdy1FcHA0WnFRQ0p4ZFQxYzRXMmhTT1lOMGVYVUxtY2hOeV9ybktPbkE1TmxLSnZ5OUV3YlZvSXZlWndnUXpvMFRjV2hnazFBWU4zZFRxR25WS2VqdVNSR1VDNmFSX3J5NVZTWEFXX2pwSWZvdEl0bjYyaVNXM0llcXJmME9IUQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxNeUkzREEwLTZtc1RQSHZ4YkwyZktpWG5VWUdLUkNNSUJLQTFEZ1M0ellSYUNGaWppT0VvOG5aNk9heklkYnI0bTgyS3ItUEY1LUdtTnc4MjJMS210a2dzSDFPVDQ0RzdWbWRlV1RfbFF2RmRHQndBZjNaTk1idUxjRmN2UHBYampfb3NHX0FQRFBNQVBVYUI1RFo4aXJ5QW5mZU82N3NyNktVUHdvbmwxU1AwUGJLRkg0cFprXw?oc=5" target="_blank">Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxPN08wdFJWM1Z5RWNVeTJ2RmlZYUc0ZXBsU2EycDVIeVl5aE9qbEFRM3pjVlV3TFdGaDlUbkFwd0tyZ2tUTDZzRjQ3MHpUdFVMdy1FcHA0WnFRQ0p4ZFQxYzRXMmhTT1lOMGVYVUxtY2hOeV9ybktPbkE1TmxLSnZ5OUV3YlZvSXZlWndnUXpvMFRjV2hnazFBWU4zZFRxR25WS2VqdVNSR1VDNmFSX3J5NVZTWEFXX2pwSWZvdEl0bjYyaVNXM0llcXJmME9IUQ?oc=5" target="_blank">UPS orders 20 Boeing 777 freighters to support rising air cargo demand</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
