@@ -1,69 +1,106 @@
 # 每日财经新闻
 
-更新时间：2026-12-16 20:55:49
+更新时间：2026-12-17 05:22:24
 
-## Bruce Richards Sees 'Winner-Take-All' Market
+## Gold Rises as Rally in Tech Stocks Tempers Fed Rate-Hike Bets
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-16/bruce-richards-sees-winner-take-all-market-video
+链接：https://www.bloomberg.com/news/articles/2026-12-16/gold-edges-higher-on-dip-buying-after-falling-on-dollar-strength
 
 正文长度：0
 
-摘要：Bruce Richards, managing partner and head of CVC Marathon, says market dispersion is creating opportunities in opportunistic credit, but success depends heavily on choosing the right manager. He speaks with Romaine Bostick on "Bloomberg The Close." (Source: Bloomberg)
+摘要：Gold rose as a rally in equities fueled by renewed optimism in the tech sector countered concerns over the Federal Reserve’s interest rate path, which had pushed the precious metal lower on Wednesday.
 
 
 ---
 
-## Illiquidity Risk Underappreciated in Alts: Yoseloff
+## Iran Broadens Tanker Attacks But Oil Flows Holding
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-16/illiquidity-risk-underappreciated-in-alts-yoseloff-video
+链接：https://www.bloomberg.com/news/videos/2026-12-17/iran-broadens-tanker-attacks-but-oil-flows-holding-video
 
 正文长度：0
 
-摘要：Tony Yoseloff, CIO and managing partner of Davidson Kempner, joins Dani Burger on “Bloomberg Deals.” They discuss the firm’s recent report on liquidity concerns tied to alternatives.
- (Source: Bloomberg)
+摘要：Iran has broadened its attacks on merchant shipping in the Middle East, though oil flows from the region remain robust despite increased targeting of vital ship-to-ship transfers. At least four vessels reported attacks earlier this week, the highest daily level since November. Bloomberg's Abeer Abu Omar has more on the broader outlook in the region. (Source: Bloomberg)
 
 
 ---
 
-## US Stocks Extend Gains; Treasuries Decline: Markets Wrap
+## Latest Oil Market News and Analysis for Dec. 17
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates
+链接：https://www.bloomberg.com/news/articles/2026-12-16/latest-oil-market-news-and-analysis-for-dec-17
 
 正文长度：0
 
-摘要：Chipmakers propelled US stocks higher on Wednesday, with a spate of updates boosting faith in the artificial intelligence trade after two consecutive gloomy sessions.
+摘要：Oil rose for a second day, as mounting hostilities in the Middle East threatened resilient flows out of the region.
 
 
 ---
 
-## US Sentinel Nuclear Missile Program Delayed by Five Years
+## Former NATO Chief on War, Putin and Trump
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-16/us-sentinel-nuclear-missile-program-delayed-by-five-years
+链接：https://www.bloomberg.com/news/videos/2026-12-17/former-nato-chief-on-war-putin-and-trump-video
 
 正文长度：0
 
-摘要：The Pentagon’s new intercontinental ballistic missile program won’t be rolled out until the early-to-mid 2030s, roughly five years later than scheduled, the Air Force said on Wednesday.
+摘要：Former NATO Secretary General Jens Stoltenberg speaks with Francine Lacqua about the war in Ukraine, Vladimir Putin, Donald Trump and what Europe must do to strengthen its defenses. (Source: Bloomberg)
 
 
 ---
 
-## New York AG James Launches Probe of Nvidia and Huang Scandal
+## Tourists Chasing Santa and Northern Lights Push One City to Its Limit
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-16/new-york-ag-james-launches-probe-of-nvidia-and-huang-scandal
+链接：https://www.bloomberg.com/news/videos/2026-12-17/tourists-chasing-santa-and-northern-lights-push-one-city-to-its-limit
 
 正文长度：0
 
-摘要：New York Attorney General Letitia James has launched an investigation into what Nvidia Corp.’s board knew about Chief Executive Officer Jensen Huang’s relationship with a woman reportedly suspected of being a Chinese intelligence asset, according to a person familiar with the matter.
+摘要：Record crowds are flocking to Finnish Lapland to glimpse Santa Claus and the northern lights — and locals are paying the price.
+
+Kirsi Heikel explains how one town is being pushed to its limit by a tourism boom. (Source: Bloomberg)
+
+
+---
+
+## Senate passes bill banning Chinese automakers in U.S. through at least 2042
+
+来源：CNBC
+
+链接：https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html
+
+正文长度：3049
+
+摘要：The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.
+
+<details>
+<summary><b>👉 点击展开 / 收起正文</b></summary>
+
+> The Senate approved a bill Wednesday night banning Chinese vehicles from being imported into, sold in or manufactured in the U.S. through at least 2042.
+The bipartisan bill, known as the Connected Vehicle Security Act of 2026, is a significant protectionist step for the country's automotive industry, which has been rapidly losing market share to Chinese automakers globally this decade.
+The House of Representatives approved the bill last week, but the version the Senate passed reportedly amended ownership thresholds of foreign entities of concern, such as China.
+The amendments raised the foreign ownership or control thresholds companies were allowed to have by 5 percentage points, to more than 25% by Dec. 31, 2029, and more than 20% by Jan. 1, 2030.
+The legislation the House passed applied to automakers with ties to foreign adversaries such as China and Russia, as well as ownership by entities in those countries, including more than 20% Chinese ownership until 2029, followed by more than 15% by 2030.
+That percentage is important, as CNBC first reported that such legislation could potentially ban German automaker Mercedes-Benz from operating in the U.S. Mercedes-Benz has just under 20% Chinese ownership, including nearly 10% stakes each by state-owned Chinese automaker BAIC Group and by Li Shufu, chair of Chinese automaker Geely.
+The amended bill is now expected to return to the House for a vote.
+Its fate in the Senate had been uncertain as it needed unanimous approval under a fast-track process, and Sen. Rand Paul, R-Ky., was a holdout.
+Paul previously told Politico that he didn't "like banning any trade" but that he's opposed to a system that provides waivers to companies with passive investors from China or other adversarial countries.
+Paul's spokespeople did not immediately respond for comment.
+Proponents say the legislation is needed to protect the U.S. automotive industry from unfair labor and trade practices and government subsidies that have helped China become the world's largest producer of vehicles.
+"This issue is about national security and our economic security. We cannot have the communist Chinese government destroy our domestic auto industry," Rep. Debbie Dingell, D-Mich., a sponsor of the bill, told media last week.
+Global market share for Chinese brands jumped nearly 70% from 2020 to 2025, according to market research and consulting firm GlobalData.
+Opponents have argued the bill is anti-free market and will limit domestic innovation and competitiveness.
+There's no guarantee President Donald Trump will sign the measure into law if it reaches his desk. He has attacked China for some unfair trade practices but also has expressed an openness to allowing the country into the U.S. as a way to boost manufacturing and jobs.
+"If China wanted to come in and open a plant to build their cars here, I'd be OK with that," Trump said in a September interview on Fox News.
+The bill is being fast-tracked by legislators to take effect on Jan. 1, before the new Democratic-controlled Congress starts.
+
+</details>
 
 
 ---
@@ -124,7 +161,7 @@ Since the FAA started using the technology in September, it said, air traffic co
 
 链接：https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html
 
-正文长度：5014
+正文长度：5019
 
 摘要：U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.
 
@@ -132,7 +169,7 @@ Since the FAA started using the technology in September, it said, air traffic co
 <summary><b>👉 点击展开 / 收起正文</b></summary>
 
 > U.S. Attorney for the District of Columbia Jeanine Pirro on Wednesday accused JPMorgan Chase and Capital One of improperly cutting off services to President Donald Trump after he lost the 2020 election, while acknowledging that the banks didn't violate any federal laws.
-In a press conference and 38-page report from the Department of Justice, Pirro said her office had uncovered evidence that five of the biggest U.S. banks had denied banking services to Americans because of their political or religious beliefs. The investigation found alleged cases involving JPMorgan, Capital One, Bank of America, Wells Fargo and TD Bank.
+In a press conference and 38-page report from the Department of Justice, Pirro said her office had uncovered evidence that five of the biggest U.S. lenders had denied banking services to Americans because of their political or religious beliefs. The investigation found alleged cases involving JPMorgan, Capital One, Bank of America, Wells Fargo and TD Bank.
 Pirro told reporters that the most striking finding was that Trump and his businesses were allegedly debanked by JPMorgan and Capital One "following the political climate around January 2020 election." That echoes allegations Trump and his affiliates have made in private lawsuits against the banks.
 "Now, did this behavior violate federal law? No," Pirro said. "There are no federal laws that protect Americans from the discrimination and the outrageous, arbitrary behavior that I've been talking about."
 The findings complicate Trump's campaign against debanking. The president has repeatedly called banks' decisions to cut off customers over political and religious beliefs discriminatory and unlawful, and he issued an executive order in August 2025 that directed regulators to investigate and address potentially illegal debanking.
@@ -152,7 +189,7 @@ Lost donations
 Capital One moved to terminate Trump's accounts on Feb. 25, 2021, and notified Trump and his businesses on March 8 that it would close more than 300 personal and commercial accounts, the DOJ report found.
 Capital One cited anti-money-laundering concerns in its internal recommendation. The report characterized that rationale as a pretext for a decision driven by the political environment following the election.
 A Capital One spokesman declined to comment on Wednesday.
-The report also identified cases involving Bank of America, Wells Fargo and TD Bank. Among them, Wells Fargo asked a third-party payments processor to terminate a religious nonprofit after providing information about the organization's opposition to same-sex marriage, despite the processor initially finding no violation of its policies.
+The report also identified cases involving Bank of America, Wells Fargo and TD Bank. Among them, Wells Fargo asked a third-party payments processor to stop serving a religious nonprofit after providing information about the organization's opposition to same-sex marriage, despite the processor initially finding no violation of its policies.
 Wells Fargo declined to comment.
 Pirro said the investigation found that customers suffered financial disruptions and lost donations and had to scramble to establish new banking relationships, sometimes with little warning.
 
@@ -218,35 +255,15 @@ Robb said Cox expects borrowing costs to keep rising into 2027, with average loa
 
 ---
 
-## Universal is bringing a Sphere venue to its Orlando Epic Universe park
+## Alleged conman inserted himself into US-Iran talks - Financial Times
 
-来源：CNBC
+来源：金融时报
 
-链接：https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPSnBOZExCNkhqSlRyQXUyTGludm11RUs4LUg2WXJZUEZMa3VxZEFCeXVndFViQ05NZE1lVU9YYnkxXzU0WExDS1hUc05DamtGc0lRVVd4cVk3cWY2TVhOekNYMmdjLVIzd0tWNkNEeWFGY0pEOWphVEVibTRUbGt4OGh4Ujc?oc=5&hl=en-US&gl=US&ceid=US:en
 
-正文长度：2672
+正文长度：0
 
-摘要：The 18,000-seat venue will sit next to Universal's newest theme park, Epic Universe, in Orlando.
-
-<details>
-<summary><b>👉 点击展开 / 收起正文</b></summary>
-
-> Universal Destinations & Experiences and Sphere Entertainment announced Wednesday plans to develop a Sphere in Orlando, Florida.
-The proposed entertainment venue will operate next to Universal's newest theme park, Epic Universe, and will have space for about 18,000 seats.
-The venue will host immersive productions, live residencies and marquee events, according to an announcement. The press release teased that these events may include combat sports, conferences and product launches.
-Sphere Entertainment's first venue opened in Las Vegas in 2023. That space has since hosted residencies of musical legends, including U2 and the Eagles, and 4D-style experiences of films including "The Wizard of Oz" featuring physical effects like moving seats or custom scents.
-Billboard ranked the Sphere in Las Vegas first on its list of the world's top-grossing venues in 2026, according to the press release Wednesday. Sphere Entertainment, which also houses MSG Networks, reported $1.22 billion in revenue for the full year of 2025, up 8% compared with 2024.
-The company has previously announced plans to open Sphere sites in Abu Dhabi and National Harbor in Maryland.
-"Our vision has always been to create a global network of Spheres in cities that value entertainment, technology and creative ambition, making Orlando a competitive location in the site selection process," James Dolan, CEO of Sphere Entertainment, said in the release.
-Universal Destinations & Experiences' latest investment comes despite continued headwinds at its theme park locations.
-Comcast, Universal's parent company, reported that revenue fell 4.4% in its theme park division in the third quarter of 2026. The slowdown follows softer attendance at the Orlando parks in the company's second quarter, despite the opening of Epic Universe in May 2025.
-Epic cost an estimated $7 billion to build, according to numbers provided by the University of Central Florida.
-"The opportunity to collaborate with Sphere Entertainment and blend these two world-class assets reflects our approach to continually innovate and expand immersive entertainment, attract new audiences, and create more reasons for guests to visit and stay longer," Mark Woodbury, chairman and CEO of Universal Destinations & Experiences, said in the release. "This will be a force multiplier for Universal Orlando Resort."
-VICI Properties has agreed to provide financing for the proposed venue, dependent on certain agreements, according to the release.
-The companies did not announce a construction timeline or opening date.
-NBCUniversal is set to spin out from parent company Comcast in mid-2027 and will trade as a separate public company.
-
-</details>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPSnBOZExCNkhqSlRyQXUyTGludm11RUs4LUg2WXJZUEZMa3VxZEFCeXVndFViQ05NZE1lVU9YYnkxXzU0WExDS1hUc05DamtGc0lRVVd4cVk3cWY2TVhOekNYMmdjLVIzd0tWNkNEeWFGY0pEOWphVEVibTRUbGt4OGh4Ujc?oc=5" target="_blank">Alleged conman inserted himself into US-Iran talks</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
@@ -264,28 +281,15 @@ NBCUniversal is set to spin out from parent company Comcast in mid-2027 and will
 
 ---
 
-## Alleged conman inserted himself into US-Iran talks - Financial Times
+## Donald Trump’s tawdry G20 summit - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPSnBOZExCNkhqSlRyQXUyTGludm11RUs4LUg2WXJZUEZMa3VxZEFCeXVndFViQ05NZE1lVU9YYnkxXzU0WExDS1hUc05DamtGc0lRVVd4cVk3cWY2TVhOekNYMmdjLVIzd0tWNkNEeWFGY0pEOWphVEVibTRUbGt4OGh4Ujc?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPRlo4amROeUc0RmpiSVJNVm9XT1Byb3FNdFM4WmNPanpyTkRrb09yWU1ZdDkwcTBiakxwZzNMdE5qc1V2ZTQtMDBtVGRVYWtiemZIRHc2WWgwTGQteFV6dE9ycWw0SkkwOE11SkhyY25JYmhaSTVKQmJmV2pIQXhmalZjUEo?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPSnBOZExCNkhqSlRyQXUyTGludm11RUs4LUg2WXJZUEZMa3VxZEFCeXVndFViQ05NZE1lVU9YYnkxXzU0WExDS1hUc05DamtGc0lRVVd4cVk3cWY2TVhOekNYMmdjLVIzd0tWNkNEeWFGY0pEOWphVEVibTRUbGt4OGh4Ujc?oc=5" target="_blank">Alleged conman inserted himself into US-Iran talks</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
-## Howard Lutnick: Donald Trump’s hard-charging dealmaker in the hot seat over Nvidia - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQS2w3Q2E3dDcwVlJsUlpKU0dfd0lEbjhIZXNRZmhKRFRya3l5TzBucnF3RlhpTUJJaTdPQmxLb1QxemRsWEp5TUc2WWtlcEpzdDZIc2dSazJ5TlV5Z0huN25DWFFfb0JMcDQzdTFQM3BXZVFxc1RDd1lBek5NVXROQ2p3T20?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQS2w3Q2E3dDcwVlJsUlpKU0dfd0lEbjhIZXNRZmhKRFRya3l5TzBucnF3RlhpTUJJaTdPQmxLb1QxemRsWEp5TUc2WWtlcEpzdDZIc2dSazJ5TlV5Z0huN25DWFFfb0JMcDQzdTFQM3BXZVFxc1RDd1lBek5NVXROQ2p3T20?oc=5" target="_blank">Howard Lutnick: Donald Trump’s hard-charging dealmaker in the hot seat over Nvidia</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPRlo4amROeUc0RmpiSVJNVm9XT1Byb3FNdFM4WmNPanpyTkRrb09yWU1ZdDkwcTBiakxwZzNMdE5qc1V2ZTQtMDBtVGRVYWtiemZIRHc2WWgwTGQteFV6dE9ycWw0SkkwOE11SkhyY25JYmhaSTVKQmJmV2pIQXhmalZjUEo?oc=5" target="_blank">Donald Trump’s tawdry G20 summit</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
@@ -303,80 +307,80 @@ NBCUniversal is set to spin out from parent company Comcast in mid-2027 and will
 
 ---
 
-## Donald Trump’s tawdry G20 summit - Financial Times
+## ‘The pure Trump show’: US rebuffs Ukraine in fractious G20 summit - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPRlo4amROeUc0RmpiSVJNVm9XT1Byb3FNdFM4WmNPanpyTkRrb09yWU1ZdDkwcTBiakxwZzNMdE5qc1V2ZTQtMDBtVGRVYWtiemZIRHc2WWgwTGQteFV6dE9ycWw0SkkwOE11SkhyY25JYmhaSTVKQmJmV2pIQXhmalZjUEo?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQalhRMGh0Nl9XclYxTkFGbmZWa3lIQlVYcloyY1JGOGZ3dGtWYllnQ1FfdHFfZjhLeVRtLUhULVNDYmRITmxsQjBOVzIwM1A0RW9hV3c0M3RCV1JpdWRCY2lFdkJGNkxoOFBCM3piR3lIWXI2b2xaZHE0UWdlZzB1dmlfV3k?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPRlo4amROeUc0RmpiSVJNVm9XT1Byb3FNdFM4WmNPanpyTkRrb09yWU1ZdDkwcTBiakxwZzNMdE5qc1V2ZTQtMDBtVGRVYWtiemZIRHc2WWgwTGQteFV6dE9ycWw0SkkwOE11SkhyY25JYmhaSTVKQmJmV2pIQXhmalZjUEo?oc=5" target="_blank">Donald Trump’s tawdry G20 summit</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQalhRMGh0Nl9XclYxTkFGbmZWa3lIQlVYcloyY1JGOGZ3dGtWYllnQ1FfdHFfZjhLeVRtLUhULVNDYmRITmxsQjBOVzIwM1A0RW9hV3c0M3RCV1JpdWRCY2lFdkJGNkxoOFBCM3piR3lIWXI2b2xaZHE0UWdlZzB1dmlfV3k?oc=5" target="_blank">‘The pure Trump show’: US rebuffs Ukraine in fractious G20 summit</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## US Justice Department targeted in AI-powered cyberattacks, Forbes reports - Reuters
+## Trump says Taiwan wasn't discussed much in his meeting with China's Xi - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMisAFBVV95cUxQdTViOXJyaUdoaDhEN0tyYms1SXBKLVJVZldlWTBkM05TdkhrWURnVFJ3Z0YtWXRyWERQVmxyY1lyZFItaXo2N2tyODRZRWthNURMWF94WW4ySTVIMkE3NEhiWnk3Zk15M0VsdnQ4Qi1KeEZxMVBaZjJKelFaUTBkWlFHRUI2eXZGNkhjRmN0WEZJU051UnBxUGt2YXlCeFVSbXJMR3hfSWl2UklPX0xPZw?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiswFBVV95cUxQT2k0bElBaG1qdURKcmI1MTBLTUVTSjRJNWo5RE9kVWlwWGlsLUhkYno4WmF4T1lJb0dZaHZicFQyckRnOXlBVElHSUhvZm5tQWRXOUJQUFNXcUxLM3ZHenNOQ0dIeTA3a3A3bm9Hc1VrYktfYTlrbzhUeVppVUFtamRCV1d4LWRiVlR5ZWMtbjJXRFRYTzR6Y0NpbzNuR1ppcHVVbGtwYWVaZnhpNldxX1owSQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQdTViOXJyaUdoaDhEN0tyYms1SXBKLVJVZldlWTBkM05TdkhrWURnVFJ3Z0YtWXRyWERQVmxyY1lyZFItaXo2N2tyODRZRWthNURMWF94WW4ySTVIMkE3NEhiWnk3Zk15M0VsdnQ4Qi1KeEZxMVBaZjJKelFaUTBkWlFHRUI2eXZGNkhjRmN0WEZJU051UnBxUGt2YXlCeFVSbXJMR3hfSWl2UklPX0xPZw?oc=5" target="_blank">US Justice Department targeted in AI-powered cyberattacks, Forbes reports</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxQT2k0bElBaG1qdURKcmI1MTBLTUVTSjRJNWo5RE9kVWlwWGlsLUhkYno4WmF4T1lJb0dZaHZicFQyckRnOXlBVElHSUhvZm5tQWRXOUJQUFNXcUxLM3ZHenNOQ0dIeTA3a3A3bm9Hc1VrYktfYTlrbzhUeVppVUFtamRCV1d4LWRiVlR5ZWMtbjJXRFRYTzR6Y0NpbzNuR1ppcHVVbGtwYWVaZnhpNldxX1owSQ?oc=5" target="_blank">Trump says Taiwan wasn't discussed much in his meeting with China's Xi</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Law requiring release of Epstein files takes effect at midnight without Trump action - Reuters
+## Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMivAFBVV95cUxNczBzc3ljMm0wR3drM2tlSG9Nc0ZNS0NjU1N4REY5WUZsZDVmSHdzTTMzdmJyaDRVVFlRbG5ZaEJyN1JDV1Y4ZThoVDFwcGRDTThsd1BhaVR1SWxuOGhkY2FYWG5yTTkxbGJ3Nm95dkhHQXdsdkZaWUg3aENyTzF2RkViR2Q4ZmhZcC11ZkxZS1FNTC1rYUhyZk9xWnJuR1AyWmV3a3ZaWDVXV2J6Z3ZfUjg5eUt5RURWMGN5ag?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxNczBzc3ljMm0wR3drM2tlSG9Nc0ZNS0NjU1N4REY5WUZsZDVmSHdzTTMzdmJyaDRVVFlRbG5ZaEJyN1JDV1Y4ZThoVDFwcGRDTThsd1BhaVR1SWxuOGhkY2FYWG5yTTkxbGJ3Nm95dkhHQXdsdkZaWUg3aENyTzF2RkViR2Q4ZmhZcC11ZkxZS1FNTC1rYUhyZk9xWnJuR1AyWmV3a3ZaWDVXV2J6Z3ZfUjg5eUt5RURWMGN5ag?oc=5" target="_blank">Law requiring release of Epstein files takes effect at midnight without Trump action</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5" target="_blank">Oil prices extend gains as Middle East tanker attacks fan supply concerns</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement - Reuters
+## Trump says Amazon, Microsoft will be allowed to sign White House Accord - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMixwFBVV95cUxNMmk3SGxQTkt3TTJJbm1wVmpJNjVCZTNzTXljNGJjSi1BMVlrOG5fWDlBWG13N1dQRWE1M3h6bFN6UjIyemFDR2luTnNaLVozdlR6UW5mdzl1OEk4VHRfa1ZnSkJhTWJMWGhOU2RMc1RFdnlDVmZxV3pXV0Ezd00tOEdXdl91S0xmcXo1LTlqcW8yTWkySXJULVVIZmN6cWZkQVAxeV8zLXFOaThPVEhDNnFmRllBRXRQb1RaVExzcWRMek80UHJn?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5" target="_blank">EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxNMmk3SGxQTkt3TTJJbm1wVmpJNjVCZTNzTXljNGJjSi1BMVlrOG5fWDlBWG13N1dQRWE1M3h6bFN6UjIyemFDR2luTnNaLVozdlR6UW5mdzl1OEk4VHRfa1ZnSkJhTWJMWGhOU2RMc1RFdnlDVmZxV3pXV0Ezd00tOEdXdl91S0xmcXo1LTlqcW8yTWkySXJULVVIZmN6cWZkQVAxeV8zLXFOaThPVEhDNnFmRllBRXRQb1RaVExzcWRMek80UHJn?oc=5" target="_blank">Trump says Amazon, Microsoft will be allowed to sign White House Accord</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Anthropic in talks for $17 billion financing to buy Nvidia chips, source says - Reuters
+## US Senate passes Chinese car ban through at least 2042 - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmhUZGZpa0ZtZDF5QkNKY04yTW1EWUxPRWVhMGdfYzVZOVMwQ195eU0za2poOVRRSXFSWUg3QmNwd004RkdkZl95dnlsUS14dkRBUVlWN0Y3V2ZvdnZIcGdlZ2ROVzhQTmtXRWhpUkZKWElNNXZzMjQwWjZxLVNjOEw4TmUzSDZaVllESFlJN3V2eDZyRHlkZg?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5" target="_blank">Anthropic in talks for $17 billion financing to buy Nvidia chips, source says</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmhUZGZpa0ZtZDF5QkNKY04yTW1EWUxPRWVhMGdfYzVZOVMwQ195eU0za2poOVRRSXFSWUg3QmNwd004RkdkZl95dnlsUS14dkRBUVlWN0Y3V2ZvdnZIcGdlZ2ROVzhQTmtXRWhpUkZKWElNNXZzMjQwWjZxLVNjOEw4TmUzSDZaVllESFlJN3V2eDZyRHlkZg?oc=5" target="_blank">US Senate passes Chinese car ban through at least 2042</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Norway's parliament formally ousts head of Nobel Peace Prize body - Reuters
+## Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMirwFBVV95cUxPNVptdkE4T0dmd044aE9vRTNSemprRVk3MlpxWk10bzMtYW05MjlTM0IzMzRPem56aHpZVjVPWDBtbWY0bm1oOFlRU2lIdzh3MzdNNjNCTkNKUGI4VzhMbGRubldWXzhUT0h1MW5HSjhRdGpqUW9xUEhEb3dvdzBzZTZ3aW9HRWQ4R01HZ1ZfWWpkOGZ4R0NBc053Y2xVU2xsUExGU0RoWFY5c0lmcVFJ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMivAFBVV95cUxNeUkzREEwLTZtc1RQSHZ4YkwyZktpWG5VWUdLUkNNSUJLQTFEZ1M0ellSYUNGaWppT0VvOG5aNk9heklkYnI0bTgyS3ItUEY1LUdtTnc4MjJMS210a2dzSDFPVDQ0RzdWbWRlV1RfbFF2RmRHQndBZjNaTk1idUxjRmN2UHBYampfb3NHX0FQRFBNQVBVYUI1RFo4aXJ5QW5mZU82N3NyNktVUHdvbmwxU1AwUGJLRkg0cFprXw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxPNVptdkE4T0dmd044aE9vRTNSemprRVk3MlpxWk10bzMtYW05MjlTM0IzMzRPem56aHpZVjVPWDBtbWY0bm1oOFlRU2lIdzh3MzdNNjNCTkNKUGI4VzhMbGRubldWXzhUT0h1MW5HSjhRdGpqUW9xUEhEb3dvdzBzZTZ3aW9HRWQ4R01HZ1ZfWWpkOGZ4R0NBc053Y2xVU2xsUExGU0RoWFY5c0lmcVFJ?oc=5" target="_blank">Norway's parliament formally ousts head of Nobel Peace Prize body</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxNeUkzREEwLTZtc1RQSHZ4YkwyZktpWG5VWUdLUkNNSUJLQTFEZ1M0ellSYUNGaWppT0VvOG5aNk9heklkYnI0bTgyS3ItUEY1LUdtTnc4MjJMS210a2dzSDFPVDQ0RzdWbWRlV1RfbFF2RmRHQndBZjNaTk1idUxjRmN2UHBYampfb3NHX0FQRFBNQVBVYUI1RFo4aXJ5QW5mZU82N3NyNktVUHdvbmwxU1AwUGJLRkg0cFprXw?oc=5" target="_blank">Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
