@@ -1,68 +1,68 @@
 # 每日财经新闻
 
-更新时间：2026-12-17 17:49:45
+更新时间：2026-12-18 04:49:08
 
-## Ukraine Central Bank Faces Growing Exodus As Governor Quits
+## Asian Stock Rally Cools, Yen Holds Gains After BOJ: Markets Wrap
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-17/outgoing-ukraine-central-banker-says-he-was-pressured-to-quit
+链接：https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates
 
 正文长度：0
 
-摘要：The exodus from the Ukrainian central bank gathered pace with a second board member likely to quit after the governor was forced out citing political pressure.
+摘要：An early rally in Asian stocks lost steam and US futures dropped after a strong session on Wall Street Thursday, as Micron Technology Inc.’s revenue outlook failed to impress investors.
 
 
 ---
 
-## US Sentinel Nuclear Missile Program Delayed by Five Years
+## China National Team Changes Stock-Buying Strategy, Citic Says
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-16/us-sentinel-nuclear-missile-program-delayed-by-five-years
+链接：https://www.bloomberg.com/news/articles/2026-12-18/china-national-team-changes-stock-buying-strategy-citic-says
 
 正文长度：0
 
-摘要：The Pentagon’s new intercontinental ballistic missile program won’t be rolled out until the early-to-mid 2030s, roughly five years later than scheduled, the Air Force said on Wednesday.
+摘要：China’s so-called national team has changed the way it supports the equity market in recent weeks, making smaller, more frequent purchases and buying more small-capitalization stocks, according to Citic Securities.
 
 
 ---
 
-## US Stocks Soar on Exuberance Around AI Trade: Markets Wrap
+## India’s Modi Meets With Zelenskyy, Discusses Black Sea Security
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap
+链接：https://www.bloomberg.com/news/articles/2026-12-18/india-s-modi-meets-with-zelenskyy-discusses-black-sea-security
 
 正文长度：0
 
-摘要：US stocks extended gains, with the technology sector driving a second upbeat session as a spate of updates on various artificial-intelligence endeavors boosted sentiment.
+摘要：Indian Prime Minister Narendra Modi held talks with Ukrainian President Volodymyr Zelenskyy on the sidelines of a European Council meeting in Brussels, where the two leaders discussed security issues related to the Black Sea.
 
 
 ---
 
-## Petroperu Closes Up to $2 Billion Financing Deal Led by JPMorgan, Citi
+## Fee Squeeze Leaves Bankers With Little to Cheer India IPO Boom
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-17/petroperu-closes-up-to-2-billion-financing-deal-led-by-jpmorgan-citi
+链接：https://www.bloomberg.com/news/articles/2026-12-18/fee-squeeze-leaves-bankers-with-little-to-cheer-india-ipo-boom
 
 正文长度：0
 
-摘要：Peru closed a financing deal worth up to $2 billion with international banks to help ease a liquidity crunch at ailing state-owned oil company Petroperu.
+摘要：India’s equity capital market bankers are collecting smaller fees in a year of record share sales, as heavyweight issuers push down underwriting rates.
 
 
 ---
 
-## La sequía provocada por El Niño agrava la escasez de gas natural en Colombia
+## Latest Oil Market News and Analysis for Dec. 18
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-17/el-nino-lleva-al-limite-el-sistema-energetico-colombiano-video
+链接：https://www.bloomberg.com/news/articles/2026-12-17/latest-oil-market-news-and-analysis-for-dec-18
 
 正文长度：0
 
-摘要：Colombia importa cantidades récord de gas natural mientras El Niño reduce la generación hidroeléctrica. Algunas industrias ya están recortando su producción o recurriendo al carbón. (Source: Bloomberg)
+摘要：Oil held its biggest two-day gain in more than three months, as attacks in the Middle East threaten flows out of the region.
 
 
 ---
@@ -139,13 +139,42 @@ Marc Ricks, CEO of AvPorts, which runs airports around the country, said smaller
 
 ---
 
+## Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise
+
+来源：CNBC
+
+链接：https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html
+
+正文长度：1878
+
+摘要：Stellantis said it "firmly denies the rumors of a capital increase" and is "not considering a capital increase."
+
+<details>
+<summary><b>👉 点击展开 / 收起正文</b></summary>
+
+> DETROIT — Stellantis on Thursday contested "press reports and market speculation" about a potential capital raise and deferrals of payments to suppliers amid a major decline in shares of the transatlantic automaker.
+The company said it "firmly denies the rumors of a capital increase" and is "not considering a capital increase."
+The statement follows shares of the company trading at all-time lows this week as investor confidence wanes about the automaker's ability to execute CEO Antonio Filosa's turnaround plan that includes achieving positive industrial free cash flow by next year.
+After the company issued its statement Thursday morning, Stellantis' stock moved from negative to positive and closed at $2.82 per share, up 3.3%. Paris- and Milan-listed rose rose roughly 2% during Thursday trading.
+"Stellantis does not normally comment on market rumors and is issuing this statement in light of the recent speculation," the company said Thursday.
+Even with the slight boost, U.S. shares of Stellantis, which owns brands such as Jeep, Fiat and Chrysler, have tumbled roughly 74% this year, including falling more than 12% during the past five trading days.
+Stellantis on Thursday also downplayed a Bloomberg report that the automaker was deferring some supplier payments into 2027, citing such changes as routine business.
+"It is normal course of business that the Company discusses payment terms with individual supplier partners," the company said. "Stellantis remains committed to maintaining open and transparent communication and strong relationships with its supplier partners."
+The company announced earlier this week that it would have significant downtimes at North American plants next year amid an estimated industry-leading days' supply of vehicles.
+Stellantis' stock also was downgraded Monday to underweight/underperform by Barclays and RBC Capital Markets.
+
+</details>
+
+
+---
+
 ## Congress passes bill banning Chinese vehicles in U.S., sends to Trump
 
 来源：CNBC
 
 链接：https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html
 
-正文长度：5085
+正文长度：5890
 
 摘要：The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry.
 
@@ -154,22 +183,25 @@ Marc Ricks, CEO of AvPorts, which runs airports around the country, said smaller
 
 > Congress passed a bill Thursday banning Chinese vehicles from the United States for at least the next 15 years, sending the legislation to President Donald Trump to be signed into law.
 The bipartisan measure, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry. Legislators and companies have argued the restrictions are necessary because of security concerns about connected vehicles and what they describe as unfair business practices by Chinese automakers.
-Opponents of the bill have contended it runs counter to free-market principles and will limit U.S. innovation and competitiveness. It also has drawn the ire of China, which has become the world's largest exporter of vehicles as its domestic market has become oversaturated.
+Opponents of the bill have contended it runs counter to free market principles and will limit U.S. innovation and competitiveness. It also has drawn the ire of China, which has become the world's largest exporter of vehicles as its domestic market has become oversaturated.
+The White House did not immediately respond to CNBC's request for comment on the bill, but Sen. Bernie Moreno, R-Ohio, a sponsor of the bill, said Thursday that he expects Trump to sign the legislation, potentially Monday. That's despite Trump earlier this year expressing an openness to allowing Chinese automakers into the U.S. as a way to boost manufacturing and jobs.
 The bill bars vehicles from China, Russia, Iran and North Korea until at least 2042, with leeway for the Commerce Department to offer exemptions and extend the ban's time period. None of the countries other than China have a viable global automotive industry.
 The restrictions would cover vehicles primarily designed or manufactured in one of the four countries or by a designated foreign entity, including vehicles sold through partnerships such as joint ventures, according to the bill. If signed into law, the whole-vehicle restrictions would take effect Jan. 1, with separate phase-ins for software used in vehicle connectivity and automated driving systems.
-The White House did not immediately respond to CNBC's request for comment on the bill, but Reuters reported Wednesday that lawmakers expect Trump to sign the legislation. That's despite Trump earlier this year expressing an openness to allowing Chinese automakers into the U.S. as a way to boost manufacturing and jobs.
-The House of Representatives approved the bill last week, but it was amended before unanimously being approved by the Senate on Wednesday night. The amended version was sent back to the House and approved Thursday morning with 405 votes in support and seven against. A two-thirds majority support was needed.
+The House of Representatives approved the bill last week, but it was amended before unanimously being approved by the Senate on Wednesday night. The amended version was sent back to the House and approved Thursday morning with 405 votes in support and 7 against. A two-thirds majority support was needed.
 The revised bill raised the foreign ownership or control thresholds companies are allowed to have by the covered countries or affiliated parties by 5 percentage points. That means automakers cannot have more than 25% of such ownership or control by Dec. 31, 2029, and no more than 20% by Jan. 1, 2030.
 The legislation that the House originally passed applied to automakers with ties to foreign adversaries, as well as ownership by entities in those countries, including more than 20% Chinese ownership until 2029, followed by more than 15% by 2030.
-That percentage is important, as CNBC first reported that such legislation could potentially ban German automaker Mercedes-Benz from operating in the U.S. Mercedes-Benz has just under 20% Chinese ownership, including nearly 10% stakes each by state-owned Chinese automaker BAIC Group and by Li Shufu, chair of Chinese automaker Geely.
+Moreno on Thursday called the change "immaterial," however that percentage is important. As CNBC first reported that such legislation could potentially ban German automaker Mercedes-Benz from operating in the U.S. Mercedes-Benz has just under 20% Chinese ownership, including nearly 10% stakes each by state-owned Chinese automaker BAIC Group and by Li Shufu, chair of Chinese automaker Geely.
 Prior to the amendment, Mercedes-Benz said it "fully supports the proposed Connected Vehicle Security Act" in a statement last week to CNBC. A company spokesperson did not immediately respond to a request for comment about the revised bill.
-The measure also has been backed by auto industry lobby groups that represent nearly all major facets of the domestic market — from suppliers and dealers to domestic and foreign automakers.
-Automakers in the U.S. have warned that rapid market-share gains by Chinese brands around the world are undercutting prices and hurting domestic production. Government-backed Chinese automotive companies have aggressively increased exports amid overcapacity and slowing sales in their home market.
+The measure also has been backed by the United Auto Workers union and auto industry lobby groups that represent nearly all major facets of the domestic market — from suppliers and dealers to domestic and foreign automakers.
+"The UAW worked for months to ensure that this bill not only protects blue-collar America, but that it sets the stage for an auto industry that works for the working class," the union said Thursday in a statement.
+The UAW also criticized Sen. Rand Paul, R-Ky., who refrained from supporting the bill until the ownership amendments were made. Paul called the ownership threshold a "massive problem," referring to it as "Big Labor language" in a post Wednesday on X.
+Automakers in the U.S. have warned that rapid market share gains by Chinese brands around the world are undercutting prices and hurting domestic production. Government-backed Chinese automotive companies have aggressively increased exports amid overcapacity and slowing sales in their home market.
 "Lawmakers drew a line today and said the U.S. auto market won't be China's golden ticket to global auto dominance – giving America's auto industry a chance to remain globally competitive while protecting the livelihoods of the millions of Americans who work in the auto industry," John Bozzella, president and CEO of Alliance for Automotive Innovation, said in a release.
 Chinese Foreign Ministry spokesman Guo Jiakun on Thursday said China will "take measures to resolutely safeguard the legitimate rights and interests of Chinese companies." He urged the U.S. to stop "politicizing or weaponizing trade issues" and "overstretching the concept of national security."
+Sen. Elissa Slotkin, D-Mich., a co-sponsor of the bill with Moreno, called those comments "Chinese propaganda," noting there are strict restrictions on how U.S. automakers are allowed to operate in China.
 China's vehicle exports have accelerated from roughly 960,000 vehicles in 2020 to an expected 11.7 million this year, according to automotive advisory firm Dunne Insights.
 "If we do not act, China will drive our manufacturers and suppliers out of business and our workers out of jobs. We are witnessing it in Europe right now," Rep. Debbie Dingell, D-Mich., said Wednesday night when discussing the bill.
-Global market share for Chinese brands jumped nearly 70% from 2020 to 2025, according to market research and consulting firm GlobalData. Chinese brands accounted for 13.6% of new-car registrations in Europe in October, roughly one in seven, according to Dataforce figures reported by Bloomberg.
+Global market share for Chinese brands jumped nearly 70% from 2020 to 2025, according to market research and consulting firm GlobalData. Chinese brands accounted for 13.6% of new-car registrations in Europe in October, roughly 1 in 7, according to Dataforce figures reported by Bloomberg.
 
 </details>
 
@@ -254,50 +286,15 @@ Some on Wall Street worry that by absorbing the behaviors of their workforce, em
 
 ---
 
-## 'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend
+## Congress overrides Trump veto for first time in president’s second term over Epstein bill - Financial Times
 
-来源：CNBC
+来源：金融时报
 
-链接：https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQdlk3bjlUSlJxRVl4QWRhVmdpVE9oaUNMR1lXUHFMYXNMV3JLejZ4QlpfbS1jYXI2TjhNZlV2bW8zOGJqY3o1VkxTTTI1SmFJeHRCcmV2VjNBVVI5dU93bEEwTnpfOF84YXhSVUk4UFJPQzc0Z0hhaWRVTExGbEFCRzNjSlU?oc=5&hl=en-US&gl=US&ceid=US:en
 
-正文长度：6422
+正文长度：0
 
-摘要："Avengers: Doomsday," from Disney and Marvel, and "Dune: Part Three" from Warner Bros. both debut in theaters on Friday.
-
-<details>
-<summary><b>👉 点击展开 / 收起正文</b></summary>
-
-> Two of Hollywood's biggest film franchises are about to go head-to-head at the box office this weekend.
-"Avengers: Doomsday," from Disney and Marvel, and "Dune: Part Three" from Warner Bros. both debut in theaters on Friday, a double-feature scenario reminiscent of 2023's blockbuster "Barbenheimer" phenomenon.
-This latest doubleheader was no accident. Disney announced the Dec. 18, 2026, release of the Avengers installment about a year after Warner Bros. staked its claim on the date.
-The overlap poses a risk, as Hollywood analysts note that similarities between the films could lead fans to choose one over the other during opening weekend. Where "Barbenheimer" — or the combination of "Barbie" and "Oppenheimer" — offered a meme-worthy contrast in genre, tone and aesthetic, "Dunesday," as this weekend has been dubbed, features two action-packed adventure films with science fiction elements.
-Still, it's expected to shatter box office records.
-"Avengers: Doomsday" is projected to exceed $300 million domestically during its first few days in theaters, chasing the then-record $357 million that "Avengers: Endgame" captured in 2019. Globally, the film could exceed $1 billion in its debut, box office experts predict.
-And "Dune: Part Three" is poised to hold its own, with analysts expecting a $90 million domestic opening weekend, which would be a record for the franchise. Globally, the film is forecast to drive nearly $200 million in ticket sales during its first few days of screenings.
-AMC Theatres alone has reported more than $100 million in combined global opening-weekend presales for the two titles. And some coveted seats were going for as much as $300 apiece on third-party resale sites in the week leading up to the openings.
-"Long-lead pre-sales and marketing have helped establish each film individually, and their paired release date, as part of another viral moviegoing moment in pop culture," Shawn Robbins, director of analytics at Fandango and founder of Box Office Theory, told CNBC. "This is a unique case that won't be repeatable with just any other movies ... and it may result in the biggest moviegoing weekend of all time."
-Third time's the charm for Dune
-Despite the strong overall indications for opening weekend, "Dune: Part Three" comes into the matchup as the underdog.
-Denis Villeneuve, who directed all three films in the Dune franchise, was "deeply disappointed" when Disney put its "mammoth" of a movie on the calendar alongside his third installment, he told Time last month.
-The director had already faced two difficult theatrical releases with previous Dune films. The first launched in October 2021, when theaters were still battling pandemic headwinds, and the sequel's release was delayed because of the Hollywood actors' strike.
-"The third time, I said to myself, 'Finally, there is no pandemic, no strike in sight. We will have a normal release.' Then Disney put the biggest franchise of all time against us," Villeneuve told Time.
-Villeneuve and Warner Bros. considered moving the title to a different date, but commitments to Imax made it "impossible" to move, the director told Time.
-The film has a three-week exclusivity window with the premium large format, keeping "Avengers: Doomsday" locked out of Imax screens.
-"It's pretty incredible that Marvel made a calculated choice to move onto the 'Dune: Part Three' date after Warner Bros. had planted its flag on that weekend," Paul Dergarabedian, head of marketplace trends at Rentrak, told CNBC. "Warner Bros. certainly has to be given credit as well for not jumping off that date once the release date game of chicken got underway."
-Dergarabedian suggested the studios could have been looking to the success of the double feature phenomenon three years prior in deciding whether to duke it out.
-"Perhaps, given the positive 'Barbenheimer' results, both studios made the calculation that going head-to-head would only serve to raise awareness, excitement and anticipation for this moviegoing weekend to unprecedented heights, which it most certainly appears to have done," he said.
-Disney's theatrical invasion
-Disney shuffled the date for its latest Marvel Cinematic Universe films several times between 2022 and 2025, first because of production shutdowns from the Hollywood labor strikes in 2023 and then later because it fired the actor that was supposed to lead the film.
-In 2024, Disney brought back Joe and Anthony Russo — the writing and directing duo behind "Captain America: The Winter Soldier," "Captain America: Civil War," "Avengers: Infinity War" and "Avengers: Endgame" — and tapped Iron Man himself, Robert Downey Jr., to take on the role of Doctor Doom.
-That same year, the studio announced the title change from "Avengers: The Kang Dynasty" to "Avengers: Doomsday." Then, a year later, the company vacated its May 2026 release date to join "Dune: Part Three" in December 2026.
-"The theoretical risks were always apparent, but the potential gains from such a high-profile pairing are equally as viable," Fandango's Robbins said. "If any two films at any point on the calendar are going to make this work, why not these two with their respective popularity? Work and school vacations effectively turn the end of the year into an 18-day weekend starting Friday. Like summer, this is a corridor when casual moviegoers are most likely to visit the theater more than once."
-One of those risks for Disney is the fact that it won't have access to Imax screens for at least three weeks. Without this coveted format the studio created a certification for premium large format theaters that it calls "Infinity Vision." Essentially, Disney is promoting cinemas that have big screens, "bright images and outstanding sound."
-It's even dangling an extra carrot for moviegoers to see the film in Infinity Vision by only playing post credit scenes in theaters that are certified under this banner. For Marvel fans, post credit scenes have become essential viewing as they often tease future stories in the cinematic universe.
-And this won't be the last time that Disney and Warner Bros. face off during the holiday season. Next year, the follow-up to "Doomsday," "Avengers: Secret Wars" will debut on the same date as "The Lord of the Rings: The Hunt for Gollum."
-"I don't know what they're going to call that, maybe Secret Gollum?" Dergarabedian joked.
-Disclosure: CNBC and Fandango are divisions of Versant Media.
-
-</details>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQdlk3bjlUSlJxRVl4QWRhVmdpVE9oaUNMR1lXUHFMYXNMV3JLejZ4QlpfbS1jYXI2TjhNZlV2bW8zOGJqY3o1VkxTTTI1SmFJeHRCcmV2VjNBVVI5dU93bEEwTnpfOF84YXhSVUk4UFJPQzc0Z0hhaWRVTExGbEFCRzNjSlU?oc=5" target="_blank">Congress overrides Trump veto for first time in president’s second term over Epstein bill</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
@@ -315,6 +312,19 @@ Disclosure: CNBC and Fandango are divisions of Versant Media.
 
 ---
 
+## Trump’s allies turn on each other as president’s grip on Washington slips - Financial Times
+
+来源：金融时报
+
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPY05Oa245WE9oemw0MHJXYTAzQmJjUFdSa2pjX2tfR3N1UTU3dDdFQjZIalprRHZLRFR3OV8ycFFPQVNCQ0V1b0h0RHc0SmgyZGMzUzRfcEgwT0FKZUFyVkNHcVNoLVRZeFY5R1JuSEM3SE42Z1IyRzBFQmg0aGMwVnNsaHo?oc=5&hl=en-US&gl=US&ceid=US:en
+
+正文长度：0
+
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPY05Oa245WE9oemw0MHJXYTAzQmJjUFdSa2pjX2tfR3N1UTU3dDdFQjZIalprRHZLRFR3OV8ycFFPQVNCQ0V1b0h0RHc0SmgyZGMzUzRfcEgwT0FKZUFyVkNHcVNoLVRZeFY5R1JuSEM3SE42Z1IyRzBFQmg0aGMwVnNsaHo?oc=5" target="_blank">Trump’s allies turn on each other as president’s grip on Washington slips</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+
+
+---
+
 ## Auditor BDO admits error in its own accounts - Financial Times
 
 来源：金融时报
@@ -328,106 +338,80 @@ Disclosure: CNBC and Fandango are divisions of Versant Media.
 
 ---
 
-## House votes to override Trump’s veto on Epstein bill - Financial Times
+## Sergey Brin’s remaking of Google - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQdlk3bjlUSlJxRVl4QWRhVmdpVE9oaUNMR1lXUHFMYXNMV3JLejZ4QlpfbS1jYXI2TjhNZlV2bW8zOGJqY3o1VkxTTTI1SmFJeHRCcmV2VjNBVVI5dU93bEEwTnpfOF84YXhSVUk4UFJPQzc0Z0hhaWRVTExGbEFCRzNjSlU?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPbWt2NlVqMlh1MHpETUo4bFFGY1ZUSnJ1c2xhSkJiVFctdHNxT2tjMUM5N3hmQ0c0Z251ZFZMNHZSTnl3VktWMnpQb3laR05xTm1qdldlUDdTdFhFVlZiWnh0b2lEU2o3RVhJakY1YTlla3RXUHVTUF8yWndEWjFub0tid2I?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQdlk3bjlUSlJxRVl4QWRhVmdpVE9oaUNMR1lXUHFMYXNMV3JLejZ4QlpfbS1jYXI2TjhNZlV2bW8zOGJqY3o1VkxTTTI1SmFJeHRCcmV2VjNBVVI5dU93bEEwTnpfOF84YXhSVUk4UFJPQzc0Z0hhaWRVTExGbEFCRzNjSlU?oc=5" target="_blank">House votes to override Trump’s veto on Epstein bill</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPbWt2NlVqMlh1MHpETUo4bFFGY1ZUSnJ1c2xhSkJiVFctdHNxT2tjMUM5N3hmQ0c0Z251ZFZMNHZSTnl3VktWMnpQb3laR05xTm1qdldlUDdTdFhFVlZiWnh0b2lEU2o3RVhJakY1YTlla3RXUHVTUF8yWndEWjFub0tid2I?oc=5" target="_blank">Sergey Brin’s remaking of Google</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## RBC aims to elbow in to Wall Street’s lucrative hedge fund servicing business - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOMW1qWjRoNjR6TnpyTW9yMVJKR0lFQVpfaUYyT2cwYzAzN1plYlpxczNYM21ybE9IbUl2cy1aVm1wWEg5akdwT0VOVU1SWGdrNTRFalFzQlp1VVk5bFFVS3NuUGhCdGQtRE5ZVHNwUDlRNHVaaFJLaE9rQUFsVzZfUERKdGk?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOMW1qWjRoNjR6TnpyTW9yMVJKR0lFQVpfaUYyT2cwYzAzN1plYlpxczNYM21ybE9IbUl2cy1aVm1wWEg5akdwT0VOVU1SWGdrNTRFalFzQlp1VVk5bFFVS3NuUGhCdGQtRE5ZVHNwUDlRNHVaaFJLaE9rQUFsVzZfUERKdGk?oc=5" target="_blank">RBC aims to elbow in to Wall Street’s lucrative hedge fund servicing business</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
-## CVC sues rival investors alleging they seized UK outdoor furniture business - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPbEgtVTNHSVBmOUZ0UzFlTTBqVVBiUnRqbFhyS04tdlhZU3BGOWc4aGhFSHRqbzc2Z3VyamdIRzNSaTBKSWFLaXZPdTlKWl96SmJuQ1J5cC1XZkFtWGU3UVhCcjlXLVpzeDBQOHZma1NWT0pCR3ZYUnl0b2pwdkM2cVlLcmQ?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPbEgtVTNHSVBmOUZ0UzFlTTBqVVBiUnRqbFhyS04tdlhZU3BGOWc4aGhFSHRqbzc2Z3VyamdIRzNSaTBKSWFLaXZPdTlKWl96SmJuQ1J5cC1XZkFtWGU3UVhCcjlXLVpzeDBQOHZma1NWT0pCR3ZYUnl0b2pwdkM2cVlLcmQ?oc=5" target="_blank">CVC sues rival investors alleging they seized UK outdoor furniture business</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
-## Iran hits at least eight oil tankers in a day, sources say - Reuters
+## Gold set for second weekly fall as Fed rate concerns loom - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFU5VDMxWFU4aXgwaUR4QlhqRjFBdkU5THZGSjVhdWh3RlZfNmpOdTFhQVQtYmowR3FGODVXR200ZTdkTG5rdEVSdE9sUDdhU0RmbW90Q1FoZTQxc2RnbHgyVWF1TGdLbUtwTDk2ODVHcEl3SDZMZjZDbWU5a1lPU3BSb0VOeE5qYUg0Q0xnSDVqbE9RaWFBdU9jWkRhSGFPQ2xn?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFU5VDMxWFU4aXgwaUR4QlhqRjFBdkU5THZGSjVhdWh3RlZfNmpOdTFhQVQtYmowR3FGODVXR200ZTdkTG5rdEVSdE9sUDdhU0RmbW90Q1FoZTQxc2RnbHgyVWF1TGdLbUtwTDk2ODVHcEl3SDZMZjZDbWU5a1lPU3BSb0VOeE5qYUg0Q0xnSDVqbE9RaWFBdU9jWkRhSGFPQ2xn?oc=5" target="_blank">Iran hits at least eight oil tankers in a day, sources say</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5" target="_blank">Gold set for second weekly fall as Fed rate concerns loom</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Micron deepens US chipmaking push with $25 billion New York investment - Reuters
+## Congress overrode Trump’s veto of Epstein transparency bill. Now what? - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMipAFBVV95cUxNbDRKNG1HVmZYeWRQLU5oN2U2MGEzNDhxbTgxVk9pa1ZtTWc4YmJZTnkzWnZfSE1LZjFxV2VPQmRYd3M3VlhweDdXQ0xTc045UnJDTTZudHd2RmNVN3F6WGNJek9jSDVBcnRtTnVCZWp2VnhrZmt2RVZQVTZia0dteVZ2eURDbjFPYllLTkFGdm9OenNOSEtKMjhreGY1bzF3YVZpTQ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaGdqclZzcWZWejBhMjNzdU84U3dnQWxyMC1FSHp1Ym1TTnYwVDc2eWtrUFcwN2lBLXQ2eldMaFJMTDNFWU1BdTI0OUhwZElKeFp0UWpVcWRQaEUxZER6V0p0c1ZVV2pqRmJpaDdSWDlHbFFHNGhYaWI4Z21mM2ZWZmtUUUtZOFdzbU4xVFQtWmJIdGNwY1AxSjFGTGVEOTN3eERVamVZTGo2eEMzRVpNQWo5MnVnR3Nh?oc=5
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxNbDRKNG1HVmZYeWRQLU5oN2U2MGEzNDhxbTgxVk9pa1ZtTWc4YmJZTnkzWnZfSE1LZjFxV2VPQmRYd3M3VlhweDdXQ0xTc045UnJDTTZudHd2RmNVN3F6WGNJek9jSDVBcnRtTnVCZWp2VnhrZmt2RVZQVTZia0dteVZ2eURDbjFPYllLTkFGdm9OenNOSEtKMjhreGY1bzF3YVZpTQ?oc=5" target="_blank">Micron deepens US chipmaking push with $25 billion New York investment</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaGdqclZzcWZWejBhMjNzdU84U3dnQWxyMC1FSHp1Ym1TTnYwVDc2eWtrUFcwN2lBLXQ2eldMaFJMTDNFWU1BdTI0OUhwZElKeFp0UWpVcWRQaEUxZER6V0p0c1ZVV2pqRmJpaDdSWDlHbFFHNGhYaWI4Z21mM2ZWZmtUUUtZOFdzbU4xVFQtWmJIdGNwY1AxSjFGTGVEOTN3eERVamVZTGo2eEMzRVpNQWo5MnVnR3Nh?oc=5" target="_blank">Congress overrode Trump’s veto of Epstein transparency bill. Now what?</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## US weekly jobless claims lowest in more than 57 years - Reuters
+## US says China inaccurately quoted Trump on Taiwan - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMimwFBVV95cUxPSXNUUWtWVVpKYmtsVmlGRklJbVVVQzV3Qm04a3hEX2xYUnBHV09ud0drTGJrcXpuWGhjXzY2bEpRbExNUHJBQ3hLSXdOX3FtLVRiNTNVdzNzcnlRczJCMUJiaUctMExQRHMtdFRuMVBhZGN4OXJuY3F3QVFxZm1Sc0lQMGRMRHozXzFpVFAtLVJ2VE90RHMxSmRpZw?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzBjbHB0azJoM1VIQ1Z1TVladTJVeFJqb2tSaEQ1VFU5S29xU1Q5VlZMT3diQ1pHZENTWHhpbFlwdGY5LW50cThiUFlIZldqSk5iNTFvSEJ4SEJxWHpFVXJTVDVlOFJQeU1ONElZbkp4bElNUVNyd0FiQi11UTFHaFpoamQxSUdqM2RJS0JUcTlMQUJPOEh4d2VodjdGU3VKLTNQTjNGdGlzU2Uxd01pRHVn?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxPSXNUUWtWVVpKYmtsVmlGRklJbVVVQzV3Qm04a3hEX2xYUnBHV09ud0drTGJrcXpuWGhjXzY2bEpRbExNUHJBQ3hLSXdOX3FtLVRiNTNVdzNzcnlRczJCMUJiaUctMExQRHMtdFRuMVBhZGN4OXJuY3F3QVFxZm1Sc0lQMGRMRHozXzFpVFAtLVJ2VE90RHMxSmRpZw?oc=5" target="_blank">US weekly jobless claims lowest in more than 57 years</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzBjbHB0azJoM1VIQ1Z1TVladTJVeFJqb2tSaEQ1VFU5S29xU1Q5VlZMT3diQ1pHZENTWHhpbFlwdGY5LW50cThiUFlIZldqSk5iNTFvSEJ4SEJxWHpFVXJTVDVlOFJQeU1ONElZbkp4bElNUVNyd0FiQi11UTFHaFpoamQxSUdqM2RJS0JUcTlMQUJPOEh4d2VodjdGU3VKLTNQTjNGdGlzU2Uxd01pRHVn?oc=5" target="_blank">US says China inaccurately quoted Trump on Taiwan</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Trump vows to repeatedly veto Epstein files bill even though US Constitution says he can't - Reuters
+## Cuba bolsters defenses as US military surveillance intensifies - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMivAFBVV95cUxOYmE2VHdEWHB3b3laZXRMM1BHR25CY0hydmlxODdseWRMd2k2UWc0T2JvNHIxV2p1TllQN2tLNmthLXdYcGxkaHkwa3pEQUFNRi15M2s2d1B6cXgzOEF6Y1ZyY0o2cWE2S0NZaklKTEtvbUtHZ3ZxSkFncFExWHJvRDY3UDV6RGpJT3ZkVjBQYXhNRHphcnlrRTRsRDhMdzQzSDAxQjR2UVZ4UWpYWGE0WFRhd3hocnhSanV3Sg?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMirwFBVV95cUxPQnlYaFh2OTJ2MGNfUUROcWZHLV9Mc3JJZEUxSTBiRllYV1lva01XNnBtbTIxN0hxQ0lSZHZCVmpucVdQQWd5LWxBQ3hhYWo4QWJwZkhMY2doWXRnN2hmY2hnM2hvc09KNER1SmdqVHFEZ1FKdmNkTnQwbXhlc0xURDF3RDdIc3Z4U1FlUExPWVVhNTdobVBQV1c5SEdjNWM4cEVEY2tRYjhqeDhuZnMw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxOYmE2VHdEWHB3b3laZXRMM1BHR25CY0hydmlxODdseWRMd2k2UWc0T2JvNHIxV2p1TllQN2tLNmthLXdYcGxkaHkwa3pEQUFNRi15M2s2d1B6cXgzOEF6Y1ZyY0o2cWE2S0NZaklKTEtvbUtHZ3ZxSkFncFExWHJvRDY3UDV6RGpJT3ZkVjBQYXhNRHphcnlrRTRsRDhMdzQzSDAxQjR2UVZ4UWpYWGE0WFRhd3hocnhSanV3Sg?oc=5" target="_blank">Trump vows to repeatedly veto Epstein files bill even though US Constitution says he can't</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxPQnlYaFh2OTJ2MGNfUUROcWZHLV9Mc3JJZEUxSTBiRllYV1lva01XNnBtbTIxN0hxQ0lSZHZCVmpucVdQQWd5LWxBQ3hhYWo4QWJwZkhMY2doWXRnN2hmY2hnM2hvc09KNER1SmdqVHFEZ1FKdmNkTnQwbXhlc0xURDF3RDdIc3Z4U1FlUExPWVVhNTdobVBQV1c5SEdjNWM4cEVEY2tRYjhqeDhuZnMw?oc=5" target="_blank">Cuba bolsters defenses as US military surveillance intensifies</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## UPS orders 20 Boeing 777 freighters to support rising air cargo demand - Reuters
+## Arkansas Supreme Court suspends chief justice amid bar exam scandal - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMizgFBVV95cUxPN08wdFJWM1Z5RWNVeTJ2RmlZYUc0ZXBsU2EycDVIeVl5aE9qbEFRM3pjVlV3TFdGaDlUbkFwd0tyZ2tUTDZzRjQ3MHpUdFVMdy1FcHA0WnFRQ0p4ZFQxYzRXMmhTT1lOMGVYVUxtY2hOeV9ybktPbkE1TmxLSnZ5OUV3YlZvSXZlWndnUXpvMFRjV2hnazFBWU4zZFRxR25WS2VqdVNSR1VDNmFSX3J5NVZTWEFXX2pwSWZvdEl0bjYyaVNXM0llcXJmME9IUQ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMivAFBVV95cUxQNFRWUUV2SXZSbnVkdjZ0MkFkZmtLRXlDWjVvbjJfMUhGaU56NkVJcmNSOUZTVzcwbTI2YWxnRTB2VEgxTURqQ2wtaUVaNjRmbUI0T2t1NGhIREpGTlBXSXdWNU5vSW9yTjc3cXFNR2JseDR5SUpkUUdZd0plSG1WV1pWWlBRZ0p4TzBFT1ZlRE44aWowdEtScHcwMnAyZ0o4dTFNQllTNmlJS213TFo2R01aSFBjamVicVZyVA?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxPN08wdFJWM1Z5RWNVeTJ2RmlZYUc0ZXBsU2EycDVIeVl5aE9qbEFRM3pjVlV3TFdGaDlUbkFwd0tyZ2tUTDZzRjQ3MHpUdFVMdy1FcHA0WnFRQ0p4ZFQxYzRXMmhTT1lOMGVYVUxtY2hOeV9ybktPbkE1TmxLSnZ5OUV3YlZvSXZlWndnUXpvMFRjV2hnazFBWU4zZFRxR25WS2VqdVNSR1VDNmFSX3J5NVZTWEFXX2pwSWZvdEl0bjYyaVNXM0llcXJmME9IUQ?oc=5" target="_blank">UPS orders 20 Boeing 777 freighters to support rising air cargo demand</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxQNFRWUUV2SXZSbnVkdjZ0MkFkZmtLRXlDWjVvbjJfMUhGaU56NkVJcmNSOUZTVzcwbTI2YWxnRTB2VEgxTURqQ2wtaUVaNjRmbUI0T2t1NGhIREpGTlBXSXdWNU5vSW9yTjc3cXFNR2JseDR5SUpkUUdZd0plSG1WV1pWWlBRZ0p4TzBFT1ZlRE44aWowdEtScHcwMnAyZ0o4dTFNQllTNmlJS213TFo2R01aSFBjamVicVZyVA?oc=5" target="_blank">Arkansas Supreme Court suspends chief justice amid bar exam scandal</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
