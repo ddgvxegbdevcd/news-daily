@@ -1,8 +1,24 @@
 # 每日财经新闻
 
-更新时间：2026-12-18 04:49:08
+更新时间：2026-12-18 17:34:24
 
-## Asian Stock Rally Cools, Yen Holds Gains After BOJ: Markets Wrap
+## On Books: The Classic Western Finding A New Audience
+
+来源：彭博社
+
+链接：https://www.bloomberg.com/news/videos/2026-12-18/on-books-the-classic-western-finding-a-new-audience-video
+
+正文长度：0
+
+摘要：A 40-year-old Western is flying off shelves thanks to BookTok — even though readers are missing its darkest point.
+
+Bloomberg books editor James Tarmy unpacks the revival of Lonesome Dove and this week’s most notable reads.
+ (Source: Bloomberg)
+
+
+---
+
+## US Stocks Extend Gains as Traders Look Past Micron: Markets Wrap
 
 来源：彭博社
 
@@ -10,59 +26,192 @@
 
 正文长度：0
 
-摘要：An early rally in Asian stocks lost steam and US futures dropped after a strong session on Wall Street Thursday, as Micron Technology Inc.’s revenue outlook failed to impress investors.
+摘要：US stocks pushed higher for a third day as traders looked past Micron Technology Inc.’s underwhelming outlook and cheered the largely positive updates on artificial intelligence projects they’ve been receiving throughout the week.
 
 
 ---
 
-## China National Team Changes Stock-Buying Strategy, Citic Says
+## How Burnham Should Handle Donald Trump
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-18/china-national-team-changes-stock-buying-strategy-citic-says
+链接：https://www.bloomberg.com/news/videos/2026-12-18/how-burnham-should-handle-donald-trump-video
 
 正文长度：0
 
-摘要：China’s so-called national team has changed the way it supports the equity market in recent weeks, making smaller, more frequent purchases and buying more small-capitalization stocks, according to Citic Securities.
+摘要：Andy Burnham “got lucky” with his first big meeting with Donald Trump — but the UK leader’s diplomatic balancing act is just beginning, Alastair Campbell tells Mishal Husain.
+ (Source: Bloomberg)
 
 
 ---
 
-## India’s Modi Meets With Zelenskyy, Discusses Black Sea Security
+## Quebec Asks Banks to Review Processes After Alphabet, Amazon Bond Deals
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-18/india-s-modi-meets-with-zelenskyy-discusses-black-sea-security
+链接：https://www.bloomberg.com/news/articles/2026-12-18/quebec-asks-banks-to-review-processes-after-alphabet-amazon-bond-deals
 
 正文长度：0
 
-摘要：Indian Prime Minister Narendra Modi held talks with Ukrainian President Volodymyr Zelenskyy on the sidelines of a European Council meeting in Brussels, where the two leaders discussed security issues related to the Black Sea.
+摘要：Quebec has asked the banks that regularly sell its debt to review their internal processes to avoid “potential collision” on future bond deals after a wave of financing by US hyperscalers disrupted Canada’s relatively small market.
 
 
 ---
 
-## Fee Squeeze Leaves Bankers With Little to Cheer India IPO Boom
+## Why Chicken Tikka Is The New Signature Dish Of Dallas
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-18/fee-squeeze-leaves-bankers-with-little-to-cheer-india-ipo-boom
+链接：https://www.bloomberg.com/news/videos/2026-12-18/why-chicken-tikka-is-the-new-signature-dish-of-dallas-video
 
 正文长度：0
 
-摘要：India’s equity capital market bankers are collecting smaller fees in a year of record share sales, as heavyweight issuers push down underwriting rates.
+摘要：Forget brisket and Tex-Mex. In modern Dallas, tandoor-charred chicken tikka is the dish that best captures the city’s rapid transformation.
+
+Joe Lovinger explains the rise of “Dallaspuram.”
+ (Source: Bloomberg)
 
 
 ---
 
-## Latest Oil Market News and Analysis for Dec. 18
+## Airlines bet on the rich like never before to fuel profits for years to come
 
-来源：彭博社
+来源：CNBC
 
-链接：https://www.bloomberg.com/news/articles/2026-12-17/latest-oil-market-news-and-analysis-for-dec-18
+链接：https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html
 
-正文长度：0
+正文长度：9579
 
-摘要：Oil held its biggest two-day gain in more than three months, as attacks in the Middle East threaten flows out of the region.
+摘要：Airlines including United and Delta say premium travel is the key to steady profits in the future.
+
+<details>
+<summary><b>👉 点击展开 / 收起正文</b></summary>
+
+> Airlines are shrinking their coach cabins to make room for growing numbers of travelers who will pay double, if not more, to fly, catering to high spenders in ways not seen since the middle of the last century.
+Airline executives say this shift is the key to steady profits, something that has eluded large carriers' first 100 years in business.
+"I can't change the configuration of my aircraft fast enough," United Airlines CFO Mike Leskinen said at a luncheon at the Wings Club, a nonprofit aviation society, in New York on Nov. 19.
+United has shrunk coach cabin footprints on its aircraft from about 76.5% in 2022 to close to 74% this year, more than other major U.S. airlines, according to aviation data firm Cirium.
+While coach has gotten smaller, airlines have grown business class and premium economy sections as more flyers are shelling out for seats that carriers used to give away through free upgrades for frequent flyers.
+The class divide in the sky has become even more pronounced this year as air travel has become less affordable for many. Airlines have hiked fares nearly 30% year over year, according to the latest inflation data for November, which hasn't fully covered skyrocketing fuel prices from the Iran war and other costs.
+In the second quarter, U.S. fares averaged $445, according to the latest available data from the Transportation Department. That's about 35% of the median weekly wage in the U.S. of $1,258, based on data from the Federal Reserve Bank of St. Louis for that period. A year earlier, tickets were going for $386 on average, or 32% of median wages at the time. Those fares don't include seat fees or baggage fees, which airlines also raised this year.
+Additionally, Spirit Airlines, which was once the largest budget carrier in the U.S. and frequently offered lower fares than larger competitors, collapsed in May.
+Fewer people are passing through U.S. airports this year. Through Dec. 9, 7.4 million fewer people have gone through Transportation Security Administration checkpoints than in the same period of 2025. It's the first annual decline since 2020, the height of the Covid-19 pandemic.
+Next year could be worse for carriers. The International Air Transport Association industry group estimated last week that, globally, airlines' net profit would total $13.9 billion in 2027, down from its forecast of $21.6 billion in net profits this year.
+Still, airline executives have brushed this off, because while fuel has shaved billions off their profits, revenue and fares have surged.
+Sardine-can pushback
+Airlines' priority was long on packing planes, even if they had to cut fares to get there. Cheap fuel during the peak of the fracking boom in the mid-2010s encouraged airlines to expand rapidly.
+"For 20 years the focus was on getting more people onto the plane, and they did it by putting on more seats, and they made every seat the same. It was complete commoditization," said Samuel Engel, a senior lecturer in marketing at Boston University's Questrom School of Business and a senior vice president at consulting firm ICF.
+But then something shifted, and it can be traced back to one American Airlines earnings call in the summer of 2017.
+The carrier was taking heat for Project Oasis, its plan to reduce legroom from 30 inches to 29 inches in a few rows to make space for more extra-legroom seats. It would have been the smallest pitch — the distance from one point of a seat to the same point of the seat in front of it — of any mainstream carrier.
+"We got a lot of pushback from our customers and, most notably, from our team members," then-CEO Doug Parker said on the 2017 earnings call. "While we can convince ourselves that that might be able to produce somewhat higher revenues on the aircraft, what it was doing to our perception with our team wasn't worth it."
+American scrapped the plan.
+Not only were customers irked by ever-cramped cabins, airlines were increasingly finding — especially in the wake of the pandemic — that travelers were willing to pay to fly more comfortably.
+Now airlines are generating more revenue from the front of the plane than before.
+American CEO Robert Isom said at an investor conference in September that 30% of American's seats account for 50% of its revenue.
+Premium ticket revenue, which includes first-class seats, accounted for 44% of Delta Air Lines' passenger revenue in the first nine months of this year, up from a 37% share in the same period of 2022, according to company filings.
+The trend is influencing which aircraft airlines buy and how they configure them as they work to fit more premium seats onboard. Premium economy sections — which sit between economy and business class and have roomier seats, bigger entertainment screens and plated meals — have also become a priority.
+"The biggest 'aha' in the last, I would say, six or seven years, has been premium economy," said Darren Hulst, vice president of sales marketing for North America at plane-maker Boeing. "A dedicated premium economy cabin between coach and business has paid for itself."
+Premium leisure travel
+Spirit at one point had the best margins in the industry and goaded airlines such as United into fare wars to the delight of millions of budget-conscious travelers and the frustration of Wall Street. Those bare-bones tickets came with additional charges for extras such as choosing a seat or checking a bag.
+Eventually, large competitors launched their own basic economy fares, attracting customers with their bigger networks and other perks. United, Delta and other airlines are bringing that model to the front of the cabin now, too.
+But United's Leskinen said customers have changed and now want more premium options.
+The airline has more international service than any U.S. carrier and has added destinations such as Sapporo, Japan, and Bilbao, Spain, to capture customers who have already visited major world capitals.
+Jen Kramer is one of those travelers.
+"Growing up ... I didn't fly anywhere internationally," said Kramer, a software sales director who lives in Jackson Hole, Wyoming. Now, she said, she flies abroad three or four times a year.
+"We went to Japan in January, going to Europe this fall," Kramer said in November.
+She said when possible she flies in premium cabins such as United's Polaris cabin, as she did outbound to Japan. "It made a huge difference in terms of jet lag," she said.
+Rise of the mega-lounge
+Airlines are also catering to wealthier customers even before they board a plane. Enter the mega-lounge.
+Perhaps nowhere is the premium airline revolution more visible than in Houston, where United has opened a 54,000-square-foot club. It's the largest airport lounge in the Americas, though Southwest Airlines said it will open a 70,000-square-foot club in Denver in 2029.
+"I was never a fan of [airport] clubs when I was flying. When I was at JPMorgan, I went to get to the airport five minutes before the flight," said United's Leskinen, who was executive director at JPMorgan's Asset Management business from 2013 to 2017. "But our customers love the clubs."
+American Airlines is now building its biggest Admirals Club at its Charlotte, North Carolina, hub and is expanding its footprints in Dallas, Chicago and elsewhere.
+"Given the slope of the line and people paying for premium experience, wanting a lounge as part of that, credit card ubiquity with it as well ... it just screams for bigger facilities," American Chief Commercial Officer Nat Pieper told CNBC in November.
+Can it continue?
+Delta is the most profitable airline in the U.S. It has positioned itself as the country's luxury carrier and has long bet that travelers will pay more to fly.
+"We believe there's tremendous growth ahead yet in premium overall experience and service," Delta CEO Ed Bastian said in an interview in October. "And remember that just because someone says they're going to be premium doesn't make them a premium experience in the customer's eyes."
+Bastian has noted that this bet on premium travel is backed by an increase in household wealth in recent years.
+As of the end of the third quarter, U.S. household net worth stood at $154.1 trillion, even stripping out real estate equity, up from $116.8 trillion in 2022, according to the U.S. Federal Reserve Bank of St. Louis. Wealth gains in recent years have been particularly sharp for older households, handing airlines a demographic that has both money and time to travel.
+The question is whether that demand for higher-priced options will continue.
+Removing this year's surge in ticket prices, air travel has become more affordable compared with decades ago.
+"In the so-called golden age, especially in the 1960s and '70s, it may have been comfortable [but] it would be much more costly in today's dollars," said Henry Harteveldt, founder of Atmosphere Research Group. "Air travel is also a lot more accessible. We have budget airlines. We have value airlines like JetBlue and Southwest."
+But airline executives said premium travel is here to stay as consumers make travel a more central part of their spending.
+"This is an evolution of the American consumer," Leskinen said. "They want a better experience, just like you see in hotels. And so I don't think we're anywhere close to satiating the demand for the premium cabin."
+Others aren't so sure.
+"Airlines have a history of jumping in the pool just as the water's draining out," said Engel, the lecturer at Boston University. "On the one hand, on the backdrop you have the K-shaped economy, but … we don't know what it looks like when the asset prices deflate."
+
+</details>
+
+
+---
+
+## Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound
+
+来源：CNBC
+
+链接：https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html
+
+正文长度：3476
+
+摘要：Darden Restaurants reported same-store sales growth of 3% for its fiscal second quarter.
+
+<details>
+<summary><b>👉 点击展开 / 收起正文</b></summary>
+
+> Darden Restaurants on Friday announced an exclusive partnership with Uber and reported better-than-expected quarterly same-store sales growth for Olive Garden, its largest restaurant chain.
+The restaurant company's deal with Uber comes years after many of its industry rivals made the jump to third-party delivery. After first exploring delivery through a test with Uber Direct in late 2024, Olive Garden will be the first one of Darden's brands to roll out on Uber Eats, starting in early 2027.
+For the first time, customers will be able to order through the Uber Eats marketplace as well as Olive Garden's app and website. They will also receive "unique ride offers," CEO Rick Cardenas said on the company's earnings conference call.
+"We are first and foremost a full-service restaurant company, and we've been patient in finding a partner that shares that view," Cardenas said in a statement.
+Delivery customers tend to skew younger and wealthier, helping Darden expand its customer base and reach new diners who may have never eaten Olive Garden's fettuccine alfredo.
+Shares of the company rose about 5% in morning trading.
+The announcement came as Darden also posted fiscal second-quarter results on Friday.
+Here's what the company reported for the quarter ended Nov. 29 compared with what Wall Street was expecting, based on a survey of analysts by LSEG:
+- Earnings per share: $2.21 adjusted vs. $2.26 expected
+- Revenue: $3.29 billion vs. $3.27 billion expected
+Darden's net sales rose 6% to $3.29 billion. Its same-store sales increased 3% on a fiscal calendar basis, which includes a one week shift in timing compared with the year-ago quarter.
+Diners' behavior is largely unchanged from recent quarters, although the company has seen a slight uptick in sales from both younger consumers and those with incomes under $50,000, Cardenas said on the company's earnings conference call.
+Darden reported fiscal second-quarter net income of $250.5 million, or $2.21 per share, up from $237.2 million, or $2.03 per share, a year earlier.
+Olive Garden saw same-store sales growth of 3.7%, topping Wall Street estimates of 2.7%, according to a survey of analysts by StreetAccount. The chain's popular Never Ending Pasta Bowl promotion returned, driving traffic to its restaurants, executives said on the company's conference call.
+The company's fine-dining division, which includes Ruth's Chris and The Capital Grille, reported same-store sales growth of 2.2%. Wall Street was projecting same-store sales to increase just 1.6%. The Thanksgiving holiday fueled the business unit's growth and resulted in the highest-ever sales day for The Capital Grille.
+LongHorn Steakhouse was the only underperformer in the portfolio. The chain reported same-store sales growth of 1.9%, falling short of StreetAccount estimates of 4.1%. In recent quarters, the casual steakhouse had been growing faster than Olive Garden, although it still accounts for a smaller portion of Darden's overall revenue.
+Darden's "other business" division, which includes Cheddar's Scratch Kitchen and Yard House, saw same-store sales rise 3.1%, narrowly beating estimates of 2.9%.
+For fiscal 2027, Darden changed its outlook for net earnings per share from continuing operations to a range of $11.20 to $11.35, narrowing its prior estimated range of $11.10 to $11.35. It also updated its revenue forecast to $13.75 billion, which is on the high end of its previous projection of $13.6 billion to $13.75 billion.
+
+</details>
+
+
+---
+
+## Nike misses earnings and revenue estimates as sales drop in all key markets
+
+来源：CNBC
+
+链接：https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html
+
+正文长度：2567
+
+摘要：Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.
+
+<details>
+<summary><b>👉 点击展开 / 收起正文</b></summary>
+
+> Nike on Thursday posted quarterly earnings and revenue that narrowly missed expectations as sales slid in all of its major markets.
+Even so, the sportswear retailer reaffirmed its full fiscal year outlook. Nike said it expects revenue will fall by a high single-digit percentage. It also anticipates adjusted earnings per share will come in between $1.15 and $1.35 for the year.
+"We believe we are taking the right steps, and we have an achievable plan," CEO Elliott Hill said on a call with analysts. "Now, it's about execution and delivering on the financial targets we set."
+Hill said on the call that the company is prioritizing quality of revenue over volume and trying to execute its strategy to make Nike "more epic" for its customers.
+Here's what Nike reported for its fiscal second quarter compared with what Wall Street was expecting, based on a survey of analysts from LSEG:
+- Earnings per share: 37 cents vs. 38 cents expected
+- Revenue: $11.02 billion vs. $11.10 billion expected
+Companywide revenue dropped 11% to $11.02 billion for the quarter.
+The company posted net income of $543 million, or 37 cents per share, down from $792 million, or 53 cents per share, in the prior-year period.
+Nike said its revenue in North America fell 8% to $5.21 billion during the period. Meanwhile, revenue for its struggling Greater China segment plunged 29% to $1.01 billion.
+The company also said revenues for its Converse brand were down 27%, coming in at $218 million, with declines across all territories.
+The drop in sales comes as Nike tries to pull off a turnaround under Hill. As it reported its fiscal first-quarter earnings, Nike announced a restructuring, which resulted in its third round of layoffs announced this year. The timing for those layoffs has not yet been announced.
+The company also said it would reorganize into three geographic segments and open a global campus in India as part of its new strategy, dubbed Pace. Nike has said Pace is expected to drive roughly $2.5 billion in annualized run-rate savings by fiscal 2031.
+Hill said on the Thursday call that Nike has identified 23 priority countries that the company expects to drive roughly 90% of its revenue growth through fiscal year 2031.
+At its investor day last month, its first in nine years, the company said it's targeting roughly $5 billion in incremental revenue growth from fiscal 2027 through fiscal 2031. Executives said higher-quality revenue, gross margin expansion and productivity improvements would help it reach its goals.
+Shares of Nike have fallen nearly 50% this year.
+
+</details>
 
 
 ---
@@ -131,7 +280,7 @@ One passenger, Emma Ismagilova, said she saved well over an hour flying out of B
 "I don't have to deal with parking," she said. "I don't have to deal with long security lines. It's just very convenient."
 Wilcox said he believes JSX will continue expanding around the country, in part because the carrier offers a quicker experience from the airport curb to the airplane seat.
 "When you look at the total trip costs, both in terms of dollars and time, JSX is going to beat you," said Wilcox.
-Marc Ricks, CEO of AvPorts, which runs airports around the country, said smaller airports have room to attract many more travelers and be more cost-effective for airlines, which are dealing with higher expenses after the U.S. built what he called "modern palaces" at major hubs.
+Marc Ricks, CEO of Avports, which runs airports around the country, said smaller airports have room to attract many more travelers and be more cost-effective for airlines, which are dealing with higher expenses after the U.S. built what he called "modern palaces" at major hubs.
 "The country clearly underinvested in its airport terminals for many decades, and the result was these, in many cases, really run-down facilities that provided for a subpar passenger experience," he said. "We didn't merely upgrade those terminals. We invested in them to such an extent that we led to wildly inflating cost per enplanement at many U.S. airports."
 
 </details>
@@ -168,250 +317,132 @@ Stellantis' stock also was downgraded Monday to underweight/underperform by Barc
 
 ---
 
-## Congress passes bill banning Chinese vehicles in U.S., sends to Trump
-
-来源：CNBC
-
-链接：https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html
-
-正文长度：5890
-
-摘要：The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry.
-
-<details>
-<summary><b>👉 点击展开 / 收起正文</b></summary>
-
-> Congress passed a bill Thursday banning Chinese vehicles from the United States for at least the next 15 years, sending the legislation to President Donald Trump to be signed into law.
-The bipartisan measure, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry. Legislators and companies have argued the restrictions are necessary because of security concerns about connected vehicles and what they describe as unfair business practices by Chinese automakers.
-Opponents of the bill have contended it runs counter to free market principles and will limit U.S. innovation and competitiveness. It also has drawn the ire of China, which has become the world's largest exporter of vehicles as its domestic market has become oversaturated.
-The White House did not immediately respond to CNBC's request for comment on the bill, but Sen. Bernie Moreno, R-Ohio, a sponsor of the bill, said Thursday that he expects Trump to sign the legislation, potentially Monday. That's despite Trump earlier this year expressing an openness to allowing Chinese automakers into the U.S. as a way to boost manufacturing and jobs.
-The bill bars vehicles from China, Russia, Iran and North Korea until at least 2042, with leeway for the Commerce Department to offer exemptions and extend the ban's time period. None of the countries other than China have a viable global automotive industry.
-The restrictions would cover vehicles primarily designed or manufactured in one of the four countries or by a designated foreign entity, including vehicles sold through partnerships such as joint ventures, according to the bill. If signed into law, the whole-vehicle restrictions would take effect Jan. 1, with separate phase-ins for software used in vehicle connectivity and automated driving systems.
-The House of Representatives approved the bill last week, but it was amended before unanimously being approved by the Senate on Wednesday night. The amended version was sent back to the House and approved Thursday morning with 405 votes in support and 7 against. A two-thirds majority support was needed.
-The revised bill raised the foreign ownership or control thresholds companies are allowed to have by the covered countries or affiliated parties by 5 percentage points. That means automakers cannot have more than 25% of such ownership or control by Dec. 31, 2029, and no more than 20% by Jan. 1, 2030.
-The legislation that the House originally passed applied to automakers with ties to foreign adversaries, as well as ownership by entities in those countries, including more than 20% Chinese ownership until 2029, followed by more than 15% by 2030.
-Moreno on Thursday called the change "immaterial," however that percentage is important. As CNBC first reported that such legislation could potentially ban German automaker Mercedes-Benz from operating in the U.S. Mercedes-Benz has just under 20% Chinese ownership, including nearly 10% stakes each by state-owned Chinese automaker BAIC Group and by Li Shufu, chair of Chinese automaker Geely.
-Prior to the amendment, Mercedes-Benz said it "fully supports the proposed Connected Vehicle Security Act" in a statement last week to CNBC. A company spokesperson did not immediately respond to a request for comment about the revised bill.
-The measure also has been backed by the United Auto Workers union and auto industry lobby groups that represent nearly all major facets of the domestic market — from suppliers and dealers to domestic and foreign automakers.
-"The UAW worked for months to ensure that this bill not only protects blue-collar America, but that it sets the stage for an auto industry that works for the working class," the union said Thursday in a statement.
-The UAW also criticized Sen. Rand Paul, R-Ky., who refrained from supporting the bill until the ownership amendments were made. Paul called the ownership threshold a "massive problem," referring to it as "Big Labor language" in a post Wednesday on X.
-Automakers in the U.S. have warned that rapid market share gains by Chinese brands around the world are undercutting prices and hurting domestic production. Government-backed Chinese automotive companies have aggressively increased exports amid overcapacity and slowing sales in their home market.
-"Lawmakers drew a line today and said the U.S. auto market won't be China's golden ticket to global auto dominance – giving America's auto industry a chance to remain globally competitive while protecting the livelihoods of the millions of Americans who work in the auto industry," John Bozzella, president and CEO of Alliance for Automotive Innovation, said in a release.
-Chinese Foreign Ministry spokesman Guo Jiakun on Thursday said China will "take measures to resolutely safeguard the legitimate rights and interests of Chinese companies." He urged the U.S. to stop "politicizing or weaponizing trade issues" and "overstretching the concept of national security."
-Sen. Elissa Slotkin, D-Mich., a co-sponsor of the bill with Moreno, called those comments "Chinese propaganda," noting there are strict restrictions on how U.S. automakers are allowed to operate in China.
-China's vehicle exports have accelerated from roughly 960,000 vehicles in 2020 to an expected 11.7 million this year, according to automotive advisory firm Dunne Insights.
-"If we do not act, China will drive our manufacturers and suppliers out of business and our workers out of jobs. We are witnessing it in Europe right now," Rep. Debbie Dingell, D-Mich., said Wednesday night when discussing the bill.
-Global market share for Chinese brands jumped nearly 70% from 2020 to 2025, according to market research and consulting firm GlobalData. Chinese brands accounted for 13.6% of new-car registrations in Europe in October, roughly 1 in 7, according to Dataforce figures reported by Bloomberg.
-
-</details>
-
-
----
-
-## Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains
-
-来源：CNBC
-
-链接：https://www.cnbc.com/2026/12/17/chipotle-nonstick-grill-liners.html
-
-正文长度：5778
-
-摘要：While Chipotle is getting rid of nonstick grill liners, there's no guarantee other chains that use them will follow suit.
-
-<details>
-<summary><b>👉 点击展开 / 收起正文</b></summary>
-
-> Chipotle Mexican Grill's decision to remove nonstick grill liners at about 2,000 restaurants is putting a spotlight on how major chains cook their food and what they tell diners about the equipment they use.
-Chipotle said Monday it would keep its dual-sided grills and cook without the polytetrafluoroethylene, or PTFE, liners after online criticism of the flavor and texture of the chicken cooked with the equipment. The nonstick grills also sparked concerns about exposure to per- and polyfluoroalkyl substances, or PFAS, often called "forever chemicals."
-The company said third-party tests of chicken and steak cooked on the grills found no detectable levels of the PFAS compounds tested. It also said the equipment operates below temperatures associated with the breakdown of nonstick materials.
-"Even though third-party testing supports the safety of these grills, our guests' trust matters most to us," said Chief Corporate Affairs Officer Laurie Schalow in a statement shared with CNBC.
-For chains that emphasize natural ingredients and healthy preparations, the attention on Chipotle's grills raises fresh questions about how much customers want to know about what goes into their meals. The episode comes as high costs of living and an increasing focus on healthy eating make many diners more discerning about where they will spend their dollars.
-A separate announcement from Sweetgreen underscored how the perception of natural ingredients and preparation plays into the strategies of some chains. CEO Jonathan Neman announced in an X post Tuesday that the company will swap plastic cutting boards with custom paper composite versions that "last twice as long."
-"We spend a lot of time thinking about what goes into your bowl, wrap or plate," Neman said.
-Equipment like those cutting boards and grills is used throughout the industry. Restaurant equipment suppliers sell nonstick release sheets made with Teflon material for commercial grills from several manufacturers like Garland, Taylor and Vulcan. While there's no clear public tally of how many U.S. fast-food locations use them, they've been integrated by some of the largest chains.
-Public operating manuals for grills used by McDonald's and Wendy's describe removable release sheets and give instructions for cleaning and replacing worn liners. The manuals do not set out which materials the chains should use across their U.S. restaurants, and the extent of their food testing for potential transfer is unclear.
-Following the backlash over Chipotle's equipment, Wendy's said it had not recently tweaked its grills.
-"Wendy's restaurants in the U.S. use a few established grill platforms, including flat grills and double-sided grills," a Wendy's spokesperson told CNBC. "We have not made any recent changes to our grill platforms."
-McDonald's did not respond to CNBC's request for comment.
-The debate over what goes into cookware was already playing out in state legislatures. Maryland lawmakers considered a bill this year that would have barred sales of cookware made with intentionally added PFAS starting in 2028. The North American Association of Food Equipment Manufacturers joined the Maryland Chamber of Commerce and other trade groups in opposing the measure, which did not pass.
-Meanwhile, a Minnesota ban on sales of cookware made with intentionally added PFAS took effect in January 2025.
-The Food and Drug Administration permits certain PFAS in nonstick cookware coatings and says studies show negligible transfer into food under intended use.
-Charlie Souhrada, vice president of regulatory and technical affairs at the North American Association of Food Equipment Manufacturers, said equipment makers rely on third-party testing before products go on the market, and that it's harder to oversee how restaurants use the equipment once it's in their kitchens. 
-"We need to continue to educate about what is safe and what isn't safe," Souhrada said. "It's about communicating not only to legislators but also the operator community to make sure we're helping people remain healthy."
-What the switch means for Chipotle's lunch rush
-Chipotle's decision on the nonstick grills highlights a proposition that can sometimes be tricky for chains: They want to make their restaurants more efficient without losing the trust that brings diners to them.
-Chipotle began introducing the dual-sided grills in 2023. They're part of a broader kitchen upgrade that cost about $100,000 to install per existing restaurant. The company's Chief Financial Officer Adam Rymer has said the upgrades are designed to help crews serve more customers during the lunch and dinner rushes.
-On its October earnings call, Chipotle said restaurants with the full equipment package including the grills served more than two additional entrees during their busiest 15 minutes.
-"Our high-efficiency equipment package is showing how targeted investments in our restaurants can drive better outcomes for our guests, our teams and our business," CEO Scott Boatwright said on the call.
-In an October note, Bernstein analyst Danilo Gargiulo said the full equipment package could lift same-store sales growth by about 2%. If the new cooking procedure without the nonstick sheets, which Chipotle has yet to detail, takes longer or requires more hands-on work, it could eat into those gains.
-Stephens analyst Jim Salera wrote Tuesday that much of the online criticism appeared to focus on the flavor and char of the chicken, another test for the new procedure.
-Chipotle has not disclosed what it paid for the grills alone or what the switch will cost. As a point of comparison, a restaurant equipment dealer lists two commercial Garland clamshell models for roughly $32,000 and $42,500 before installation, with Teflon sheets sold separately.
-
-</details>
-
-
----
-
-## JPMorgan's bankers for the ultra rich are getting a small army of AI agents
-
-来源：CNBC
-
-链接：https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html
-
-正文长度：3241
-
-摘要：JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.
-
-<details>
-<summary><b>👉 点击展开 / 收起正文</b></summary>
-
-> JPMorgan Chase is rolling out a new artificial intelligence platform that gives each of its nearly 11,000 wealth management advisors more than 25 specialized agents to boost the productivity of its workforce, CNBC has learned.
-The agents will assist advisors with most aspects of wealth management, from helping underwrite loans or credit lines to portfolio analysis, trust administration and tax strategies, according to Mo Khalifa, head of AI and innovation at J.P. Morgan Private Bank.
-"It appears as one tool for users, but behind it, it's more than 25 agents, each with its own capabilities," Khalifa told CNBC.
-The launch offers a glimpse into JPMorgan CEO Jamie Dimon's broader vision for employees to have personalized AI assistants that help them navigate their workdays. By taking on time-consuming tasks, the tools are expected to give advisors more time to focus on clients and growing their book of business.
-JPMorgan has 10,893 advisors across its private bank, which caters to high- and ultra-high-net-worth individuals and families, and its in-branch wealth management operation. Together, the businesses oversaw $5.01 trillion in client assets as of September, 15% more than a year earlier, according to the company's third-quarter results.
-At the heart of the new system is an AI-powered coordinator that determines which agents and models to use for a given task, including frontier models for complex problems or lighter-weight versions for straightforward ones, Khalifa said.
-What makes this platform — the latest version of a system that began at JPMorgan in 2023 as a simple chatbot — different from previous iterations is that it was designed to mimic how JPMorgan's best bankers and investors break down problems, according to the company.
-"We're trying to make every advisor operate like our best advisors," Khalifa said. "With this, you don't need to sit next to an experienced banker in New York to be able to access their knowledge, which was always the old way of doing things."
-Proactive pings
-For example, by using patterns in how top advisors typically respond to market-moving news like a change in the benchmark interest rate, the AI system will proactively nudge advisors with ideas like reaching out to clients with specific messages, Khalifa said.
-That approach, he said, will speed the development of new hires and junior bankers and help them navigate what had been a byzantine system.
-Ultimately, the effort could give the bank an edge by making its average advisor more effective, rather than relying on individual star performers — a potential advantage in a business where firms have long competed to recruit top advisors.
-Most agents are run by internal departments, though JPMorgan can also incorporate outside agents and tools when they offer capabilities or data that the bank doesn't have, Khalifa said.
-Some on Wall Street worry that by absorbing the behaviors of their workforce, employers get closer to replacing even their client-facing staff. But the winning model involves human advisors wielding AI, according to JPMorgan.
-"The opportunity is not to replace what makes a great advisor great, but to amplify it," David Frame, global CEO of J.P. Morgan Private Bank, said in a statement.
-
-</details>
-
-
----
-
-## Congress overrides Trump veto for first time in president’s second term over Epstein bill - Financial Times
+## FT People of the Year: Dario and Daniela Amodei - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQdlk3bjlUSlJxRVl4QWRhVmdpVE9oaUNMR1lXUHFMYXNMV3JLejZ4QlpfbS1jYXI2TjhNZlV2bW8zOGJqY3o1VkxTTTI1SmFJeHRCcmV2VjNBVVI5dU93bEEwTnpfOF84YXhSVUk4UFJPQzc0Z0hhaWRVTExGbEFCRzNjSlU?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOUDB5d3VjV0FKbkN1WlVvUEdzRGF4bWhEa3JMWmVpVW9jN0ZrTVJPSDhsM1ZMenRSR1ZmTDRSeHc4WThHbnJwOFZBZnRWeE03bGNOTFk5LW81c3hvUzBnSFVOakxlSmFCM0hpc29lUkZZQnkxYWJDMTRVa3ZPZVJIUnNvTEY?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQdlk3bjlUSlJxRVl4QWRhVmdpVE9oaUNMR1lXUHFMYXNMV3JLejZ4QlpfbS1jYXI2TjhNZlV2bW8zOGJqY3o1VkxTTTI1SmFJeHRCcmV2VjNBVVI5dU93bEEwTnpfOF84YXhSVUk4UFJPQzc0Z0hhaWRVTExGbEFCRzNjSlU?oc=5" target="_blank">Congress overrides Trump veto for first time in president’s second term over Epstein bill</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOUDB5d3VjV0FKbkN1WlVvUEdzRGF4bWhEa3JMWmVpVW9jN0ZrTVJPSDhsM1ZMenRSR1ZmTDRSeHc4WThHbnJwOFZBZnRWeE03bGNOTFk5LW81c3hvUzBnSFVOakxlSmFCM0hpc29lUkZZQnkxYWJDMTRVa3ZPZVJIUnNvTEY?oc=5" target="_blank">FT People of the Year: Dario and Daniela Amodei</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## AI’s new model: Breaking windows and then getting paid to fix them - Financial Times
+## Kering boss Luca de Meo turns on Gucci staff in blistering town hall - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOZlZFWGUzblZER0xvVVpNMklBdENXb1NRZ2Z5Zl9tSnNYN2NvRW81VHdoTzZrc3FhdElRQ3pqS3drblhrZDJvVUp3MkJLNF9JMWdPNHpzMGVPXzZWV19GSmVLSXBvbDVBZ0psU3NyeUFnY19kbVVTWDdRQkQzb0k5aVozX2Q?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxORVhCMnJjSFZOXzIwQ0FQWG9LemMtcW9mcWNhcWpoX1h2WW02Mkp5bEZ2ejJfa05BUGh3TW9HMzEtR0ZlZUM3N21pZF9XN0MySlE4bkhvYldpaHdtZlJ5bnVHVDgtdUtUeE5hbmlmUllrM3UwTm9tNE9BbjBPaDZ2ZmxHUHk?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOZlZFWGUzblZER0xvVVpNMklBdENXb1NRZ2Z5Zl9tSnNYN2NvRW81VHdoTzZrc3FhdElRQ3pqS3drblhrZDJvVUp3MkJLNF9JMWdPNHpzMGVPXzZWV19GSmVLSXBvbDVBZ0psU3NyeUFnY19kbVVTWDdRQkQzb0k5aVozX2Q?oc=5" target="_blank">AI’s new model: Breaking windows and then getting paid to fix them</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxORVhCMnJjSFZOXzIwQ0FQWG9LemMtcW9mcWNhcWpoX1h2WW02Mkp5bEZ2ejJfa05BUGh3TW9HMzEtR0ZlZUM3N21pZF9XN0MySlE4bkhvYldpaHdtZlJ5bnVHVDgtdUtUeE5hbmlmUllrM3UwTm9tNE9BbjBPaDZ2ZmxHUHk?oc=5" target="_blank">Kering boss Luca de Meo turns on Gucci staff in blistering town hall</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Trump’s allies turn on each other as president’s grip on Washington slips - Financial Times
+## Freshfields partners quit after leaked comments about Middle East - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPY05Oa245WE9oemw0MHJXYTAzQmJjUFdSa2pjX2tfR3N1UTU3dDdFQjZIalprRHZLRFR3OV8ycFFPQVNCQ0V1b0h0RHc0SmgyZGMzUzRfcEgwT0FKZUFyVkNHcVNoLVRZeFY5R1JuSEM3SE42Z1IyRzBFQmg0aGMwVnNsaHo?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQZGxjOUQyNzRZVEVpVnQxbUVkSGlCa2JEaW5xX18xbTJKWmhBNEozVjUyR1AzZm5Vck9iQTlFNm03NHNxQVBhbmpOaXQ1NzI1Njh6dWp1ay16d2xkYWhRYmliclVuV0FWTk1KekRtOXBxRmE1b2VaVVROdDlVTEdJSllsSzM?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPY05Oa245WE9oemw0MHJXYTAzQmJjUFdSa2pjX2tfR3N1UTU3dDdFQjZIalprRHZLRFR3OV8ycFFPQVNCQ0V1b0h0RHc0SmgyZGMzUzRfcEgwT0FKZUFyVkNHcVNoLVRZeFY5R1JuSEM3SE42Z1IyRzBFQmg0aGMwVnNsaHo?oc=5" target="_blank">Trump’s allies turn on each other as president’s grip on Washington slips</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQZGxjOUQyNzRZVEVpVnQxbUVkSGlCa2JEaW5xX18xbTJKWmhBNEozVjUyR1AzZm5Vck9iQTlFNm03NHNxQVBhbmpOaXQ1NzI1Njh6dWp1ay16d2xkYWhRYmliclVuV0FWTk1KekRtOXBxRmE1b2VaVVROdDlVTEdJSllsSzM?oc=5" target="_blank">Freshfields partners quit after leaked comments about Middle East</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Auditor BDO admits error in its own accounts - Financial Times
+## Private equity investor Hg explores selling software businesses - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQVXFzWUNGLWl3Rk1JZU5Db0J2RHJiVjlqZ1pEUE9lc1V6YkkyTzJDMDV5Q2N3c0hOVVRsMWR2MnJ4czBwT1c1TEVhRlVTemNkbkctQ0NBZFpGaXdPWGY2cXBYZXQ0ZTdHMndHcHZvTHpSeHZIQmI2VTVvUi1TcU9pbUpSaGI?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPcUFQSFVQek1TblhtS1lwYTVzdU4zcGdOdEJXLWhKM1k5ejAzV2NwVFJ4bExDbFhmLWVURzRaODlkQUZiOVNuTGpvdktPSkR5RnhjOVhtUE9vSEt6em5oa3gyWlI3OHY5VTRlOW5zWm4tR25ieFNDX2RKVmppcFV2czRaR24?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQVXFzWUNGLWl3Rk1JZU5Db0J2RHJiVjlqZ1pEUE9lc1V6YkkyTzJDMDV5Q2N3c0hOVVRsMWR2MnJ4czBwT1c1TEVhRlVTemNkbkctQ0NBZFpGaXdPWGY2cXBYZXQ0ZTdHMndHcHZvTHpSeHZIQmI2VTVvUi1TcU9pbUpSaGI?oc=5" target="_blank">Auditor BDO admits error in its own accounts</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPcUFQSFVQek1TblhtS1lwYTVzdU4zcGdOdEJXLWhKM1k5ejAzV2NwVFJ4bExDbFhmLWVURzRaODlkQUZiOVNuTGpvdktPSkR5RnhjOVhtUE9vSEt6em5oa3gyWlI3OHY5VTRlOW5zWm4tR25ieFNDX2RKVmppcFV2czRaR24?oc=5" target="_blank">Private equity investor Hg explores selling software businesses</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Sergey Brin’s remaking of Google - Financial Times
+## Forget ‘M&Ms and cheap wine’: UFC owners bet £4.5bn on transforming theatre - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPbWt2NlVqMlh1MHpETUo4bFFGY1ZUSnJ1c2xhSkJiVFctdHNxT2tjMUM5N3hmQ0c0Z251ZFZMNHZSTnl3VktWMnpQb3laR05xTm1qdldlUDdTdFhFVlZiWnh0b2lEU2o3RVhJakY1YTlla3RXUHVTUF8yWndEWjFub0tid2I?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOSmpvVGxFQ1VaY25LT1FCbmwyb016R3pNcXBnRDdmQi16bUNYNWNIeFBCLVAtQXR1SUVXT2hqdDRSZURTd0EtOEVYc1dHMTkzN1JJSUFCUkZxWWNzVnpIWm5jeWpfV0ZyYkJFVmVndHNZUUpKN1pOZ0htNFF5UllHbWN2MVU?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPbWt2NlVqMlh1MHpETUo4bFFGY1ZUSnJ1c2xhSkJiVFctdHNxT2tjMUM5N3hmQ0c0Z251ZFZMNHZSTnl3VktWMnpQb3laR05xTm1qdldlUDdTdFhFVlZiWnh0b2lEU2o3RVhJakY1YTlla3RXUHVTUF8yWndEWjFub0tid2I?oc=5" target="_blank">Sergey Brin’s remaking of Google</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOSmpvVGxFQ1VaY25LT1FCbmwyb016R3pNcXBnRDdmQi16bUNYNWNIeFBCLVAtQXR1SUVXT2hqdDRSZURTd0EtOEVYc1dHMTkzN1JJSUFCUkZxWWNzVnpIWm5jeWpfV0ZyYkJFVmVndHNZUUpKN1pOZ0htNFF5UllHbWN2MVU?oc=5" target="_blank">Forget ‘M&amp;Ms and cheap wine’: UFC owners bet £4.5bn on transforming theatre</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Gold set for second weekly fall as Fed rate concerns loom - Reuters
+## Tsunami threat lifted after magnitude 7.1 earthquake strikes near Hokkaido, Japan - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMivwFBVV95cUxPWFdrRW9vVm1ueWY2cWNnbTlZTHA4bl9kRGtMM3dUR3dlSVdTRjNJT2FLS0VzX3dES3NXb2RtaVF0dFZ4WndEZG82bWN3eDVCZFl5SVlXeG9jU1Rqajg3MGFyejlQdjZXSnhkNTBWRGNwekZaNE1QQ3pCRW5FYUJKNDMwYzdrWURYR2hXY0RJODVqb3RKd2VjeFR6WDBYOXdYQS13cFRrajF4Z0ZTYlItVmJQeFY2VnVyX3FvWGM4NA?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5" target="_blank">Gold set for second weekly fall as Fed rate concerns loom</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxPWFdrRW9vVm1ueWY2cWNnbTlZTHA4bl9kRGtMM3dUR3dlSVdTRjNJT2FLS0VzX3dES3NXb2RtaVF0dFZ4WndEZG82bWN3eDVCZFl5SVlXeG9jU1Rqajg3MGFyejlQdjZXSnhkNTBWRGNwekZaNE1QQ3pCRW5FYUJKNDMwYzdrWURYR2hXY0RJODVqb3RKd2VjeFR6WDBYOXdYQS13cFRrajF4Z0ZTYlItVmJQeFY2VnVyX3FvWGM4NA?oc=5" target="_blank">Tsunami threat lifted after magnitude 7.1 earthquake strikes near Hokkaido, Japan</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Congress overrode Trump’s veto of Epstein transparency bill. Now what? - Reuters
+## Paris luxury hotels offer discounts as unrest deters tourists - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaGdqclZzcWZWejBhMjNzdU84U3dnQWxyMC1FSHp1Ym1TTnYwVDc2eWtrUFcwN2lBLXQ2eldMaFJMTDNFWU1BdTI0OUhwZElKeFp0UWpVcWRQaEUxZER6V0p0c1ZVV2pqRmJpaDdSWDlHbFFHNGhYaWI4Z21mM2ZWZmtUUUtZOFdzbU4xVFQtWmJIdGNwY1AxSjFGTGVEOTN3eERVamVZTGo2eEMzRVpNQWo5MnVnR3Nh?oc=5
+链接：https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ2FNSXJRX3VvZm90NEphZTlQaGFsZEZsQWlxQzN4ODdESkNfV1R5cVFnSUNjUHhDcG5FOWVWWU02TTZBMVJxSGpVZVFFZjlqWm1wcjB4WVVkY0lTc25oWHI5WVZ2UWk4dGNqWlRLazFPcFFtQjFXd2lHUVFQU2FPOVhSSDJtdGtybkRVaHVta205bnljdTY2WGRzelhaN09iempDUmVaLUFMS09ZanFpbTIxNkFrS3hMU3NB?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaGdqclZzcWZWejBhMjNzdU84U3dnQWxyMC1FSHp1Ym1TTnYwVDc2eWtrUFcwN2lBLXQ2eldMaFJMTDNFWU1BdTI0OUhwZElKeFp0UWpVcWRQaEUxZER6V0p0c1ZVV2pqRmJpaDdSWDlHbFFHNGhYaWI4Z21mM2ZWZmtUUUtZOFdzbU4xVFQtWmJIdGNwY1AxSjFGTGVEOTN3eERVamVZTGo2eEMzRVpNQWo5MnVnR3Nh?oc=5" target="_blank">Congress overrode Trump’s veto of Epstein transparency bill. Now what?</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ2FNSXJRX3VvZm90NEphZTlQaGFsZEZsQWlxQzN4ODdESkNfV1R5cVFnSUNjUHhDcG5FOWVWWU02TTZBMVJxSGpVZVFFZjlqWm1wcjB4WVVkY0lTc25oWHI5WVZ2UWk4dGNqWlRLazFPcFFtQjFXd2lHUVFQU2FPOVhSSDJtdGtybkRVaHVta205bnljdTY2WGRzelhaN09iempDUmVaLUFMS09ZanFpbTIxNkFrS3hMU3NB?oc=5" target="_blank">Paris luxury hotels offer discounts as unrest deters tourists</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## US says China inaccurately quoted Trump on Taiwan - Reuters
+## Gaza’s new gunmen: Inside the Palestinian militias working for Israel - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzBjbHB0azJoM1VIQ1Z1TVladTJVeFJqb2tSaEQ1VFU5S29xU1Q5VlZMT3diQ1pHZENTWHhpbFlwdGY5LW50cThiUFlIZldqSk5iNTFvSEJ4SEJxWHpFVXJTVDVlOFJQeU1ONElZbkp4bElNUVNyd0FiQi11UTFHaFpoamQxSUdqM2RJS0JUcTlMQUJPOEh4d2VodjdGU3VKLTNQTjNGdGlzU2Uxd01pRHVn?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEV6N1R4R1NWYWFZQ2Znb1I3RmZQUEttZjB4WkpXYldHTmpZcDB5bUEzcVJZOVJ6cjZaZUZpVHpBZnBESmZtRHhpazgzTkNTcklYWXpjekNBWVE0VmhkSDZrSjZrZkhYcVJSZEx5enpMZHIya1BOVWtZUDNVMlBkcFhWT3Nmb1d5OHRpZ3lDY1pKMVo5U2R3SGJVX0V6bmdOUlpHaFFreVVldllYNVc4?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzBjbHB0azJoM1VIQ1Z1TVladTJVeFJqb2tSaEQ1VFU5S29xU1Q5VlZMT3diQ1pHZENTWHhpbFlwdGY5LW50cThiUFlIZldqSk5iNTFvSEJ4SEJxWHpFVXJTVDVlOFJQeU1ONElZbkp4bElNUVNyd0FiQi11UTFHaFpoamQxSUdqM2RJS0JUcTlMQUJPOEh4d2VodjdGU3VKLTNQTjNGdGlzU2Uxd01pRHVn?oc=5" target="_blank">US says China inaccurately quoted Trump on Taiwan</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEV6N1R4R1NWYWFZQ2Znb1I3RmZQUEttZjB4WkpXYldHTmpZcDB5bUEzcVJZOVJ6cjZaZUZpVHpBZnBESmZtRHhpazgzTkNTcklYWXpjekNBWVE0VmhkSDZrSjZrZkhYcVJSZEx5enpMZHIya1BOVWtZUDNVMlBkcFhWT3Nmb1d5OHRpZ3lDY1pKMVo5U2R3SGJVX0V6bmdOUlpHaFFreVVldllYNVc4?oc=5" target="_blank">Gaza’s new gunmen: Inside the Palestinian militias working for Israel</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Cuba bolsters defenses as US military surveillance intensifies - Reuters
+## Former German chancellor Schroeder leaves Russian company board after EU sanctions - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMirwFBVV95cUxPQnlYaFh2OTJ2MGNfUUROcWZHLV9Mc3JJZEUxSTBiRllYV1lva01XNnBtbTIxN0hxQ0lSZHZCVmpucVdQQWd5LWxBQ3hhYWo4QWJwZkhMY2doWXRnN2hmY2hnM2hvc09KNER1SmdqVHFEZ1FKdmNkTnQwbXhlc0xURDF3RDdIc3Z4U1FlUExPWVVhNTdobVBQV1c5SEdjNWM4cEVEY2tRYjhqeDhuZnMw?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMixwFBVV95cUxQLVZCb09ES2FGTVdwWTJ2UHZ4R1o5QmJjLVFXVWtzVlJVdGwxTjJVU0Q3aGlpcjNFXzZjZVVVdDJGZWlsQUhxeUI4MENmd2xzTkZMQnBtdUFJTEk4d3lVVkh0ZWJMODdFUGh3S3BRcGF5cTNGeGRYZDFTOUJONEZLOXhOQ2RzeXhKWjVLRlpNUl9iRHlSV19UUlNrbmcxWUVlb1RmbEdoWVZaVmpMX2RsU1dKR2ROakp4ZDZZaVFMSHVCZmJFN3A4?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxPQnlYaFh2OTJ2MGNfUUROcWZHLV9Mc3JJZEUxSTBiRllYV1lva01XNnBtbTIxN0hxQ0lSZHZCVmpucVdQQWd5LWxBQ3hhYWo4QWJwZkhMY2doWXRnN2hmY2hnM2hvc09KNER1SmdqVHFEZ1FKdmNkTnQwbXhlc0xURDF3RDdIc3Z4U1FlUExPWVVhNTdobVBQV1c5SEdjNWM4cEVEY2tRYjhqeDhuZnMw?oc=5" target="_blank">Cuba bolsters defenses as US military surveillance intensifies</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxQLVZCb09ES2FGTVdwWTJ2UHZ4R1o5QmJjLVFXVWtzVlJVdGwxTjJVU0Q3aGlpcjNFXzZjZVVVdDJGZWlsQUhxeUI4MENmd2xzTkZMQnBtdUFJTEk4d3lVVkh0ZWJMODdFUGh3S3BRcGF5cTNGeGRYZDFTOUJONEZLOXhOQ2RzeXhKWjVLRlpNUl9iRHlSV19UUlNrbmcxWUVlb1RmbEdoWVZaVmpMX2RsU1dKR2ROakp4ZDZZaVFMSHVCZmJFN3A4?oc=5" target="_blank">Former German chancellor Schroeder leaves Russian company board after EU sanctions</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Arkansas Supreme Court suspends chief justice amid bar exam scandal - Reuters
+## EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMivAFBVV95cUxQNFRWUUV2SXZSbnVkdjZ0MkFkZmtLRXlDWjVvbjJfMUhGaU56NkVJcmNSOUZTVzcwbTI2YWxnRTB2VEgxTURqQ2wtaUVaNjRmbUI0T2t1NGhIREpGTlBXSXdWNU5vSW9yTjc3cXFNR2JseDR5SUpkUUdZd0plSG1WV1pWWlBRZ0p4TzBFT1ZlRE44aWowdEtScHcwMnAyZ0o4dTFNQllTNmlJS213TFo2R01aSFBjamVicVZyVA?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjltc0VjNDBEQmpXdWJjMTFqTjNNci1OTGRROWJ4UDV1cGJmWjRkSmg2UHFaRGNiaDdPR01KVV91TFZZWEpQeW1TX3dTRWNYLVF5bC1tdE5tTS1ranN6UHNKc3Q0Z05FX3Q4RnFDbmx4eVc1dEpjaWFhTWxnbDhwNXM2X1lpSEJTelZxTFJZOGFlUFc1dE9sbDc0bXRiUFgxTm0tMWZXWkpzSVJPczE5R0N6MV9icGxKRXZ3QmJWd04?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxQNFRWUUV2SXZSbnVkdjZ0MkFkZmtLRXlDWjVvbjJfMUhGaU56NkVJcmNSOUZTVzcwbTI2YWxnRTB2VEgxTURqQ2wtaUVaNjRmbUI0T2t1NGhIREpGTlBXSXdWNU5vSW9yTjc3cXFNR2JseDR5SUpkUUdZd0plSG1WV1pWWlBRZ0p4TzBFT1ZlRE44aWowdEtScHcwMnAyZ0o4dTFNQllTNmlJS213TFo2R01aSFBjamVicVZyVA?oc=5" target="_blank">Arkansas Supreme Court suspends chief justice amid bar exam scandal</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjltc0VjNDBEQmpXdWJjMTFqTjNNci1OTGRROWJ4UDV1cGJmWjRkSmg2UHFaRGNiaDdPR01KVV91TFZZWEpQeW1TX3dTRWNYLVF5bC1tdE5tTS1ranN6UHNKc3Q0Z05FX3Q4RnFDbmx4eVc1dEpjaWFhTWxnbDhwNXM2X1lpSEJTelZxTFJZOGFlUFc1dE9sbDc0bXRiUFgxTm0tMWZXWkpzSVJPczE5R0N6MV9icGxKRXZ3QmJWd04?oc=5" target="_blank">EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
