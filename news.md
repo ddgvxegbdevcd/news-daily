@@ -1,75 +1,68 @@
 # 每日财经新闻
 
-更新时间：2026-12-18 17:34:24
+更新时间：2026-12-19 04:40:19
 
-## On Books: The Classic Western Finding A New Audience
+## First Brands’ Trustee Objects to Weil’s $165 Million Case Fees
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-18/on-books-the-classic-western-finding-a-new-audience-video
+链接：https://www.bloomberg.com/news/articles/2026-12-19/first-brands-trustee-objects-to-weil-s-165-million-case-fees
 
 正文长度：0
 
-摘要：A 40-year-old Western is flying off shelves thanks to BookTok — even though readers are missing its darkest point.
-
-Bloomberg books editor James Tarmy unpacks the revival of Lonesome Dove and this week’s most notable reads.
- (Source: Bloomberg)
+摘要：First Brands Group’s Chapter 7 trustee has objected to the $165 million in fees and expenses law firm Weil, Gotshal &amp; Manges is seeking for its work in the bankruptcy of the defunct auto-parts supplier.
 
 
 ---
 
-## US Stocks Extend Gains as Traders Look Past Micron: Markets Wrap
+## VietJet to Take Delivery of 14 New Aircraft After Legal Dispute
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates
+链接：https://www.bloomberg.com/news/articles/2026-12-19/vietjet-to-take-delivery-of-14-new-aircraft-after-legal-dispute
 
 正文长度：0
 
-摘要：US stocks pushed higher for a third day as traders looked past Micron Technology Inc.’s underwhelming outlook and cheered the largely positive updates on artificial intelligence projects they’ve been receiving throughout the week.
+摘要：VietJet Aviation JSC is set to take delivery of 14 new aircraft over the next two weeks as it seeks to put a long-running leasing dispute that has overshadowed its ambitious expansion plans behind it.
 
 
 ---
 
-## How Burnham Should Handle Donald Trump
+## China Returns to Fiscal Austerity With Growth Goal in Reach
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-18/how-burnham-should-handle-donald-trump-video
+链接：https://www.bloomberg.com/news/articles/2026-12-18/china-returns-to-fiscal-austerity-with-2026-growth-goal-in-reach
 
 正文长度：0
 
-摘要：Andy Burnham “got lucky” with his first big meeting with Donald Trump — but the UK leader’s diplomatic balancing act is just beginning, Alastair Campbell tells Mishal Husain.
- (Source: Bloomberg)
+摘要：China cut budget expenditure again in November after providing a brief relief to the economy in the previous month, as policymakers likely held back resources for next year with growth on track to hit their 2026 target.
 
 
 ---
 
-## Quebec Asks Banks to Review Processes After Alphabet, Amazon Bond Deals
+## Blackstone Mortgage Trust Foreclosing on Debt of NYC’s Terminal Warehouse
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-18/quebec-asks-banks-to-review-processes-after-alphabet-amazon-bond-deals
+链接：https://www.bloomberg.com/news/articles/2026-12-19/blackstone-mortgage-trust-foreclosing-on-debt-of-nyc-s-terminal-warehouse
 
 正文长度：0
 
-摘要：Quebec has asked the banks that regularly sell its debt to review their internal processes to avoid “potential collision” on future bond deals after a wave of financing by US hyperscalers disrupted Canada’s relatively small market.
+摘要：Blackstone Mortgage Trust Inc. is foreclosing on a $244 million loan on a redevelopment project near Manhattan’s Hudson Yards where an ownership group including an affiliate of Pacific Investment Management Co. has invested roughly $2 billion.
 
 
 ---
 
-## Why Chicken Tikka Is The New Signature Dish Of Dallas
+## Soldier Found Guilty of Wire Fraud in Maduro Betting Case
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-18/why-chicken-tikka-is-the-new-signature-dish-of-dallas-video
+链接：https://www.bloomberg.com/news/articles/2026-12-18/soldier-found-guilty-of-wire-fraud-in-maduro-betting-case
 
 正文长度：0
 
-摘要：Forget brisket and Tex-Mex. In modern Dallas, tandoor-charred chicken tikka is the dish that best captures the city’s rapid transformation.
-
-Joe Lovinger explains the rise of “Dallaspuram.”
- (Source: Bloomberg)
+摘要：A US soldier who made bets on Polymarket tied to the capture of then-Venezuelan President Nicolás Maduro was found guilty of wire fraud and acquitted of other charges in the first criminal trial over alleged insider trading on a prediction market.
 
 
 ---
@@ -138,6 +131,51 @@ But airline executives said premium travel is here to stay as consumers make tra
 "This is an evolution of the American consumer," Leskinen said. "They want a better experience, just like you see in hotels. And so I don't think we're anywhere close to satiating the demand for the premium cabin."
 Others aren't so sure.
 "Airlines have a history of jumping in the pool just as the water's draining out," said Engel, the lecturer at Boston University. "On the one hand, on the backdrop you have the K-shaped economy, but … we don't know what it looks like when the asset prices deflate."
+
+</details>
+
+
+---
+
+## Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend
+
+来源：CNBC
+
+链接：https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html
+
+正文长度：5405
+
+摘要：Disney's and Marvel's "Avengers: Doomsday" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.
+
+<details>
+<summary><b>👉 点击展开 / 收起正文</b></summary>
+
+> Disney's star-studded tentpole "Avengers: Doomsday" is bringing more gloom than Doom ahead of its opening weekend.
+The 39th entrant in the Marvel Cinematic Universe has generated the lowest Rotten Tomatoes score in franchise history — a lackluster 42% from critics as of Friday morning. It's one of only four films under the Marvel banner to be considered "rotten" on the review aggregation site.
+However, the underwhelming industry response is buoyed by an 84% audience score and likely won't affect the film's projected record-breaking opening weekend, box office analysts say.
+"Avengers: Doomsday" collected an all-time-high $75 million in Thursday domestic preview sales and has already secured nearly $250 million from international markets, Disney reported Friday. The film is projected to exceed $300 million in domestic box office across the full weekend, with some experts anticipating closer to $375 million, which would be the highest opening weekend in domestic box office history.
+Fan excitement for "Doomsday" led many moviegoers to purchase tickets well in advance of the Dec. 18 release date — some for as much as $300 per ticket on third-party resale sites. And poor reviews likely won't deter those enthusiasts from seeing the film.
+"Pent-up fan demand likely overrides softer critic reviews [with] strong pre-sales," Sean Diffley, an analyst at Morgan Stanley, wrote in a research note published Wednesday.
+Diffley said critic reviews typically have a low correlation with box office success, noting that around 25% of billion-dollar franchises have Rotten Tomatoes scores of under 60%.
+Warner Bros.' and Legendary's "Dune: Part Three" also hits theaters this weekend and is similarly underwhelming critics, with a franchise-low Rotten Tomatoes rating of 78% as of Friday.
+Still, "Dune: Part Three" captured $20 million in Thursday preview ticket sales, according to Warner Bros., notching a new franchise high.
+The dual release of "Doomsday" and "Dune" — dubbed "Dunesday" in a "Barbenheimer"-esque double-feature event — could fuel a record $485 million weekend at the box office, according to Diffley.
+The previous all-time high was set in July when "Spider-Man: Brand New Day" opened to the tune of $360.1 million, leading the weekend to $437.4 million in total box office receipts.
+Where reviews might start to bite
+Where "Doomsday" and the Marvel Cinematic Universe, or MCU, as a whole could be impacted by weaker reviews is in the movie's longer run at the box office and overall fan perception, Doug Creutz of TD Cowen wrote in a note published Tuesday.
+The true test will come in the film's second-week sales.
+Major tentpole features traditionally see a 50% to 70% drop in ticket sales after their opening weekend. However, if audience sentiment and word of mouth are poor, that decline could be much sharper and, ultimately, lead to fewer people venturing out to see the movie.
+The most recent team-up film in the franchise, 2019's "Avengers: Endgame," benefited from repeat viewing, which helped prolong its success in theaters for weeks and even months. Even the most loyal fans are less likely to see an underwhelming film more than once.
+"Putting a disappointing film in front of those fans risks damage to one of Disney's most important brands," Creutz wrote. "We also worry that the quality misfire on Doomsday could inject an element of uncertainty into the future MCU slate."
+Marvel reignited fervor for the franchise back in 2024 when it announced the return of Joe and Anthony Russo — the directing duo behind "Captain America: The Winter Soldier," "Captain America: Civil War," "Avengers: Infinity War" and "Avengers: Endgame" — and tapped Iron Man himself, Robert Downey Jr., to take on the role of Doctor Doom.
+"Beyond negatively impacting what we still expect to be a profitable theatrical run, the poor reviews could also further diminish the Marvel brand and cause issues for the timing of the future Marvel slate, including [three] films currently slated for [full-year 2028]," Creutz wrote.
+Next on the docket is "Avengers: Secret Wars," due in theaters December 2027. Then comes an X-Men film in May 2028, a Ghost Rider flick in July 2028 and a third Black Panther feature in December 2028.
+"We believe Disney currently faces an unappealing choice: stick with the existing plan and risk further damage to the MCU brand, or go with a reset to the current slate timing in order to give Secret Wars a better (but not guaranteed) chance of living up to Marvel's fading track record of excellence," Creutz added.
+Also fueling Marvel's brand issues is a decision by the studio to restrict which audiences have access to end-credit scenes for "Doomsday." For Marvel fans, post-credit scenes have become essential viewing as they often showcase future stories in the cinematic universe.
+After shifting the release of "Doomsday" to the same date as "Dune: Part Three," Disney was unable to secure any Imax screens and, instead, created its own certification for premium large-format theaters that it calls "Infinity Vision."
+Only moviegoers who purchased tickets for these PLF screens will be able to see the MCU teaser at the end of the film.
+More than 4,000 domestic theaters will play "Doomsday" this weekend, including around 1,500 individual screens that are certified as "Infinity Vision."
+Disclosure: Versant is the parent company of CNBC and Rotten Tomatoes.
 
 </details>
 
@@ -288,31 +326,15 @@ Marc Ricks, CEO of Avports, which runs airports around the country, said smaller
 
 ---
 
-## Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise
+## Former Ukraine army chief resigns from role as ambassador to UK - Financial Times
 
-来源：CNBC
+来源：金融时报
 
-链接：https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWpOLW1QVWZ2aF9QYk5NTFdscm02YTdiRU1kdFdPZ25mSGI3eFgyS1U0bk5Na2dxUDRza1g5cDNnWnhzdU1aaGJkUnkxeWRVQUZYZU5TRmxaZXdZNjUwYTliZTJmcWhrQzhsbW9uM21IWlFiNU5aYWQxQmhaMTNRU3Q1MUg?oc=5&hl=en-US&gl=US&ceid=US:en
 
-正文长度：1878
+正文长度：0
 
-摘要：Stellantis said it "firmly denies the rumors of a capital increase" and is "not considering a capital increase."
-
-<details>
-<summary><b>👉 点击展开 / 收起正文</b></summary>
-
-> DETROIT — Stellantis on Thursday contested "press reports and market speculation" about a potential capital raise and deferrals of payments to suppliers amid a major decline in shares of the transatlantic automaker.
-The company said it "firmly denies the rumors of a capital increase" and is "not considering a capital increase."
-The statement follows shares of the company trading at all-time lows this week as investor confidence wanes about the automaker's ability to execute CEO Antonio Filosa's turnaround plan that includes achieving positive industrial free cash flow by next year.
-After the company issued its statement Thursday morning, Stellantis' stock moved from negative to positive and closed at $2.82 per share, up 3.3%. Paris- and Milan-listed rose rose roughly 2% during Thursday trading.
-"Stellantis does not normally comment on market rumors and is issuing this statement in light of the recent speculation," the company said Thursday.
-Even with the slight boost, U.S. shares of Stellantis, which owns brands such as Jeep, Fiat and Chrysler, have tumbled roughly 74% this year, including falling more than 12% during the past five trading days.
-Stellantis on Thursday also downplayed a Bloomberg report that the automaker was deferring some supplier payments into 2027, citing such changes as routine business.
-"It is normal course of business that the Company discusses payment terms with individual supplier partners," the company said. "Stellantis remains committed to maintaining open and transparent communication and strong relationships with its supplier partners."
-The company announced earlier this week that it would have significant downtimes at North American plants next year amid an estimated industry-leading days' supply of vehicles.
-Stellantis' stock also was downgraded Monday to underweight/underperform by Barclays and RBC Capital Markets.
-
-</details>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWpOLW1QVWZ2aF9QYk5NTFdscm02YTdiRU1kdFdPZ25mSGI3eFgyS1U0bk5Na2dxUDRza1g5cDNnWnhzdU1aaGJkUnkxeWRVQUZYZU5TRmxaZXdZNjUwYTliZTJmcWhrQzhsbW9uM21IWlFiNU5aYWQxQmhaMTNRU3Q1MUg?oc=5" target="_blank">Former Ukraine army chief resigns from role as ambassador to UK</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
@@ -330,6 +352,32 @@ Stellantis' stock also was downgraded Monday to underweight/underperform by Barc
 
 ---
 
+## EU targets Hollywood in crackdown on British loophole - Financial Times
+
+来源：金融时报
+
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxORTc3VWRkY2xQMmtnVFhBWlJrdU9WT3dPWEhMdTBEY3pweS0tRENiajZ5WUhyY3d5M3U0a2tfWWEyekdhYlZMb18wVXFCMHFZZmtnVDl5OEF1Q1NkX1lJWGY0bXozTFNtRWNyeV9Qd0tDQ1Ric0ZiWDU5TG9IU3hEbWpybk4?oc=5&hl=en-US&gl=US&ceid=US:en
+
+正文长度：0
+
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxORTc3VWRkY2xQMmtnVFhBWlJrdU9WT3dPWEhMdTBEY3pweS0tRENiajZ5WUhyY3d5M3U0a2tfWWEyekdhYlZMb18wVXFCMHFZZmtnVDl5OEF1Q1NkX1lJWGY0bXozTFNtRWNyeV9Qd0tDQ1Ric0ZiWDU5TG9IU3hEbWpybk4?oc=5" target="_blank">EU targets Hollywood in crackdown on British loophole</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+
+
+---
+
+## How the cyber hackers stole Australian Christmas - Financial Times
+
+来源：金融时报
+
+链接：https://news.google.com/rss/articles/CBMicEFVX3lxTE5EVlZVeWp5Y2RPYm5aek05NFAwREw5c3BpQkNib1FkTTFQaF9CZ3Y2akpFZnhocWt2U0dHaDFWZjZPYUdHS2IwNzhaV3VOalh2aS02aHM1S3VwaDdaUWxlMFRRQjZ4eFdORTJQSnNWWkw?oc=5&hl=en-US&gl=US&ceid=US:en
+
+正文长度：0
+
+摘要：<a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE5EVlZVeWp5Y2RPYm5aek05NFAwREw5c3BpQkNib1FkTTFQaF9CZ3Y2akpFZnhocWt2U0dHaDFWZjZPYUdHS2IwNzhaV3VOalh2aS02aHM1S3VwaDdaUWxlMFRRQjZ4eFdORTJQSnNWWkw?oc=5" target="_blank">How the cyber hackers stole Australian Christmas</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+
+
+---
+
 ## Kering boss Luca de Meo turns on Gucci staff in blistering town hall - Financial Times
 
 来源：金融时报
@@ -343,106 +391,67 @@ Stellantis' stock also was downgraded Monday to underweight/underperform by Barc
 
 ---
 
-## Freshfields partners quit after leaked comments about Middle East - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQZGxjOUQyNzRZVEVpVnQxbUVkSGlCa2JEaW5xX18xbTJKWmhBNEozVjUyR1AzZm5Vck9iQTlFNm03NHNxQVBhbmpOaXQ1NzI1Njh6dWp1ay16d2xkYWhRYmliclVuV0FWTk1KekRtOXBxRmE1b2VaVVROdDlVTEdJSllsSzM?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQZGxjOUQyNzRZVEVpVnQxbUVkSGlCa2JEaW5xX18xbTJKWmhBNEozVjUyR1AzZm5Vck9iQTlFNm03NHNxQVBhbmpOaXQ1NzI1Njh6dWp1ay16d2xkYWhRYmliclVuV0FWTk1KekRtOXBxRmE1b2VaVVROdDlVTEdJSllsSzM?oc=5" target="_blank">Freshfields partners quit after leaked comments about Middle East</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
-## Private equity investor Hg explores selling software businesses - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPcUFQSFVQek1TblhtS1lwYTVzdU4zcGdOdEJXLWhKM1k5ejAzV2NwVFJ4bExDbFhmLWVURzRaODlkQUZiOVNuTGpvdktPSkR5RnhjOVhtUE9vSEt6em5oa3gyWlI3OHY5VTRlOW5zWm4tR25ieFNDX2RKVmppcFV2czRaR24?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPcUFQSFVQek1TblhtS1lwYTVzdU4zcGdOdEJXLWhKM1k5ejAzV2NwVFJ4bExDbFhmLWVURzRaODlkQUZiOVNuTGpvdktPSkR5RnhjOVhtUE9vSEt6em5oa3gyWlI3OHY5VTRlOW5zWm4tR25ieFNDX2RKVmppcFV2czRaR24?oc=5" target="_blank">Private equity investor Hg explores selling software businesses</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
-## Forget ‘M&Ms and cheap wine’: UFC owners bet £4.5bn on transforming theatre - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOSmpvVGxFQ1VaY25LT1FCbmwyb016R3pNcXBnRDdmQi16bUNYNWNIeFBCLVAtQXR1SUVXT2hqdDRSZURTd0EtOEVYc1dHMTkzN1JJSUFCUkZxWWNzVnpIWm5jeWpfV0ZyYkJFVmVndHNZUUpKN1pOZ0htNFF5UllHbWN2MVU?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOSmpvVGxFQ1VaY25LT1FCbmwyb016R3pNcXBnRDdmQi16bUNYNWNIeFBCLVAtQXR1SUVXT2hqdDRSZURTd0EtOEVYc1dHMTkzN1JJSUFCUkZxWWNzVnpIWm5jeWpfV0ZyYkJFVmVndHNZUUpKN1pOZ0htNFF5UllHbWN2MVU?oc=5" target="_blank">Forget ‘M&amp;Ms and cheap wine’: UFC owners bet £4.5bn on transforming theatre</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
-## Tsunami threat lifted after magnitude 7.1 earthquake strikes near Hokkaido, Japan - Reuters
+## FAA imposes ground stop at Los Angeles airport over radar outage - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMivwFBVV95cUxPWFdrRW9vVm1ueWY2cWNnbTlZTHA4bl9kRGtMM3dUR3dlSVdTRjNJT2FLS0VzX3dES3NXb2RtaVF0dFZ4WndEZG82bWN3eDVCZFl5SVlXeG9jU1Rqajg3MGFyejlQdjZXSnhkNTBWRGNwekZaNE1QQ3pCRW5FYUJKNDMwYzdrWURYR2hXY0RJODVqb3RKd2VjeFR6WDBYOXdYQS13cFRrajF4Z0ZTYlItVmJQeFY2VnVyX3FvWGM4NA?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnNoTTIwRVhPZjQyOHlRblFrejU1M2dQem92VGg4NkhlLWZlQk5HXzhtQ0JJMWFtdHRKS2U3V3BZemRNNWNpbU5YTC1sWFV2Z3A3aTNyemhOYVYwLTFtWGU0SUtoc1lab1BzUldMQ1U0eVhsNC15ZzlJWlZTdHE5cVZ4U21Udkh6eGRhazhOS3FiZGpNY1RRdDY3Q3VOejBQYXVucHoyZlREZw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxPWFdrRW9vVm1ueWY2cWNnbTlZTHA4bl9kRGtMM3dUR3dlSVdTRjNJT2FLS0VzX3dES3NXb2RtaVF0dFZ4WndEZG82bWN3eDVCZFl5SVlXeG9jU1Rqajg3MGFyejlQdjZXSnhkNTBWRGNwekZaNE1QQ3pCRW5FYUJKNDMwYzdrWURYR2hXY0RJODVqb3RKd2VjeFR6WDBYOXdYQS13cFRrajF4Z0ZTYlItVmJQeFY2VnVyX3FvWGM4NA?oc=5" target="_blank">Tsunami threat lifted after magnitude 7.1 earthquake strikes near Hokkaido, Japan</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnNoTTIwRVhPZjQyOHlRblFrejU1M2dQem92VGg4NkhlLWZlQk5HXzhtQ0JJMWFtdHRKS2U3V3BZemRNNWNpbU5YTC1sWFV2Z3A3aTNyemhOYVYwLTFtWGU0SUtoc1lab1BzUldMQ1U0eVhsNC15ZzlJWlZTdHE5cVZ4U21Udkh6eGRhazhOS3FiZGpNY1RRdDY3Q3VOejBQYXVucHoyZlREZw?oc=5" target="_blank">FAA imposes ground stop at Los Angeles airport over radar outage</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Paris luxury hotels offer discounts as unrest deters tourists - Reuters
+## Anthropic expands Claude safeguards on AI research - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ2FNSXJRX3VvZm90NEphZTlQaGFsZEZsQWlxQzN4ODdESkNfV1R5cVFnSUNjUHhDcG5FOWVWWU02TTZBMVJxSGpVZVFFZjlqWm1wcjB4WVVkY0lTc25oWHI5WVZ2UWk4dGNqWlRLazFPcFFtQjFXd2lHUVFQU2FPOVhSSDJtdGtybkRVaHVta205bnljdTY2WGRzelhaN09iempDUmVaLUFMS09ZanFpbTIxNkFrS3hMU3NB?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ2FNSXJRX3VvZm90NEphZTlQaGFsZEZsQWlxQzN4ODdESkNfV1R5cVFnSUNjUHhDcG5FOWVWWU02TTZBMVJxSGpVZVFFZjlqWm1wcjB4WVVkY0lTc25oWHI5WVZ2UWk4dGNqWlRLazFPcFFtQjFXd2lHUVFQU2FPOVhSSDJtdGtybkRVaHVta205bnljdTY2WGRzelhaN09iempDUmVaLUFMS09ZanFpbTIxNkFrS3hMU3NB?oc=5" target="_blank">Paris luxury hotels offer discounts as unrest deters tourists</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5" target="_blank">Anthropic expands Claude safeguards on AI research</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Gaza’s new gunmen: Inside the Palestinian militias working for Israel - Reuters
+## Once shunned, Chinese brands become prized tenants at Shanghai's luxury malls - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEV6N1R4R1NWYWFZQ2Znb1I3RmZQUEttZjB4WkpXYldHTmpZcDB5bUEzcVJZOVJ6cjZaZUZpVHpBZnBESmZtRHhpazgzTkNTcklYWXpjekNBWVE0VmhkSDZrSjZrZkhYcVJSZEx5enpMZHIya1BOVWtZUDNVMlBkcFhWT3Nmb1d5OHRpZ3lDY1pKMVo5U2R3SGJVX0V6bmdOUlpHaFFreVVldllYNVc4?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMizgFBVV95cUxPVDhnSEFyZnFkVmdscDNXUU5qV3BIWFNjRHZiSjI2b2V5SjZfV3psX3ltV3VfVjhmZTc1LUpTRWhtUWg3MkNCdTRUZTlEQlFBU2o0UHZhSEZybjlqUjh6Q3FRMUNUT1RaUVdfUVVQSERaV1VhNHU2NEZTdElsNllYcTFMOVF5bi1Oem9obDloVWlZLTRLbkcyVGRxcjluVkRkbXRDZlpGY2hrMlpYWTl5Uk5vaU4zUW4xa0Y2b3Y4Nnp3bmpmSmt1Z2N5cVBGQQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEV6N1R4R1NWYWFZQ2Znb1I3RmZQUEttZjB4WkpXYldHTmpZcDB5bUEzcVJZOVJ6cjZaZUZpVHpBZnBESmZtRHhpazgzTkNTcklYWXpjekNBWVE0VmhkSDZrSjZrZkhYcVJSZEx5enpMZHIya1BOVWtZUDNVMlBkcFhWT3Nmb1d5OHRpZ3lDY1pKMVo5U2R3SGJVX0V6bmdOUlpHaFFreVVldllYNVc4?oc=5" target="_blank">Gaza’s new gunmen: Inside the Palestinian militias working for Israel</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxPVDhnSEFyZnFkVmdscDNXUU5qV3BIWFNjRHZiSjI2b2V5SjZfV3psX3ltV3VfVjhmZTc1LUpTRWhtUWg3MkNCdTRUZTlEQlFBU2o0UHZhSEZybjlqUjh6Q3FRMUNUT1RaUVdfUVVQSERaV1VhNHU2NEZTdElsNllYcTFMOVF5bi1Oem9obDloVWlZLTRLbkcyVGRxcjluVkRkbXRDZlpGY2hrMlpYWTl5Uk5vaU4zUW4xa0Y2b3Y4Nnp3bmpmSmt1Z2N5cVBGQQ?oc=5" target="_blank">Once shunned, Chinese brands become prized tenants at Shanghai's luxury malls</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Former German chancellor Schroeder leaves Russian company board after EU sanctions - Reuters
+## Republican-led state becomes first to sue DOJ over Epstein after Trump veto override - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMixwFBVV95cUxQLVZCb09ES2FGTVdwWTJ2UHZ4R1o5QmJjLVFXVWtzVlJVdGwxTjJVU0Q3aGlpcjNFXzZjZVVVdDJGZWlsQUhxeUI4MENmd2xzTkZMQnBtdUFJTEk4d3lVVkh0ZWJMODdFUGh3S3BRcGF5cTNGeGRYZDFTOUJONEZLOXhOQ2RzeXhKWjVLRlpNUl9iRHlSV19UUlNrbmcxWUVlb1RmbEdoWVZaVmpMX2RsU1dKR2ROakp4ZDZZaVFMSHVCZmJFN3A4?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVDQzUzVmQUF3aWZBczI2ZU9zTl9NVDhQXzI1NF9EUXVITm05UmlBZnFNV092ZFhkUE9GWUxFeFdjMnlYZ0lIdUdEeHFYQkRwVTliV0NFMUhQdzVsVEl3c3NITTNPU1VSM1JncHR4emNtLXJmNmE2TFhkRHZzQUxFY2ZtWTNXcjYyUmxQdEJsUWZ6TmU4RWtiTWVzSkM2ekt3UV8wandWZUlkcW9yU2RleG9pLWdrc2tWbC1HWmk5MlpMSGM?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxQLVZCb09ES2FGTVdwWTJ2UHZ4R1o5QmJjLVFXVWtzVlJVdGwxTjJVU0Q3aGlpcjNFXzZjZVVVdDJGZWlsQUhxeUI4MENmd2xzTkZMQnBtdUFJTEk4d3lVVkh0ZWJMODdFUGh3S3BRcGF5cTNGeGRYZDFTOUJONEZLOXhOQ2RzeXhKWjVLRlpNUl9iRHlSV19UUlNrbmcxWUVlb1RmbEdoWVZaVmpMX2RsU1dKR2ROakp4ZDZZaVFMSHVCZmJFN3A4?oc=5" target="_blank">Former German chancellor Schroeder leaves Russian company board after EU sanctions</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVDQzUzVmQUF3aWZBczI2ZU9zTl9NVDhQXzI1NF9EUXVITm05UmlBZnFNV092ZFhkUE9GWUxFeFdjMnlYZ0lIdUdEeHFYQkRwVTliV0NFMUhQdzVsVEl3c3NITTNPU1VSM1JncHR4emNtLXJmNmE2TFhkRHZzQUxFY2ZtWTNXcjYyUmxQdEJsUWZ6TmU4RWtiTWVzSkM2ekt3UV8wandWZUlkcW9yU2RleG9pLWdrc2tWbC1HWmk5MlpMSGM?oc=5" target="_blank">Republican-led state becomes first to sue DOJ over Epstein after Trump veto override</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe - Reuters
+## UN to pick caretaker chief after no deal on secretary-general, diplomat says - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjltc0VjNDBEQmpXdWJjMTFqTjNNci1OTGRROWJ4UDV1cGJmWjRkSmg2UHFaRGNiaDdPR01KVV91TFZZWEpQeW1TX3dTRWNYLVF5bC1tdE5tTS1ranN6UHNKc3Q0Z05FX3Q4RnFDbmx4eVc1dEpjaWFhTWxnbDhwNXM2X1lpSEJTelZxTFJZOGFlUFc1dE9sbDc0bXRiUFgxTm0tMWZXWkpzSVJPczE5R0N6MV9icGxKRXZ3QmJWd04?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMjVrcG00a3FQYjhSckFVYWVSeXhGcWE3WUZqeEtESE51dE5WaDJSNHJVZUVBbmJ0V1pCRmxuNjRkUF9Rb0RrTm9LdzVjdm5ERHk1bFFrRVY5Z2lYazd1WWxyem1aUXFKMUdteV92SjRqdWctczFDSzZ1bW8tTndEUzI1aVdmWWhUR2tiOW1SUzdtZHVIc3g4djJwRWRQTUxKdjBIQUpBbkRHNldmUjl4UTBpYVppVkYw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjltc0VjNDBEQmpXdWJjMTFqTjNNci1OTGRROWJ4UDV1cGJmWjRkSmg2UHFaRGNiaDdPR01KVV91TFZZWEpQeW1TX3dTRWNYLVF5bC1tdE5tTS1ranN6UHNKc3Q0Z05FX3Q4RnFDbmx4eVc1dEpjaWFhTWxnbDhwNXM2X1lpSEJTelZxTFJZOGFlUFc1dE9sbDc0bXRiUFgxTm0tMWZXWkpzSVJPczE5R0N6MV9icGxKRXZ3QmJWd04?oc=5" target="_blank">EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMjVrcG00a3FQYjhSckFVYWVSeXhGcWE3WUZqeEtESE51dE5WaDJSNHJVZUVBbmJ0V1pCRmxuNjRkUF9Rb0RrTm9LdzVjdm5ERHk1bFFrRVY5Z2lYazd1WWxyem1aUXFKMUdteV92SjRqdWctczFDSzZ1bW8tTndEUzI1aVdmWWhUR2tiOW1SUzdtZHVIc3g4djJwRWRQTUxKdjBIQUpBbkRHNldmUjl4UTBpYVppVkYw?oc=5" target="_blank">UN to pick caretaker chief after no deal on secretary-general, diplomat says</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
