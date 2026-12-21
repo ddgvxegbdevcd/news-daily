@@ -1,68 +1,68 @@
 # 每日财经新闻
 
-更新时间：2026-12-20 17:04:27
+更新时间：2026-12-21 04:55:16
 
-## Treasury Needs Better Leadership, Lutnick ‘Needs to Go,’ says Rep. Ivey
+## Huafa Offshore Bonds Jump as Guangdong Authorities Calm Fears
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-20/lutnick-needs-to-go-says-rep-ivey-video
+链接：https://www.bloomberg.com/news/articles/2026-12-21/huafa-offshore-bonds-jump-as-guangdong-authorities-calm-fears
 
 正文长度：0
 
-摘要：Rep. Glenn Ivey (D-MD)  joins Bloomberg This Weekend to call for Commerce Secretary Howard Lutnick’s departure, stronger AI chip export controls and greater corporate accountability amid the Nvidia controversy. Speaking with hosts David Gura and Christina Ruffini, Ivey also calls for congressional oversight of US military strikes on boats in the Caribbean and discusses opportunities for bipartisan cooperation following the passage of the Safe Access to Cash Act. (Source: Bloomberg)
+摘要：Distressed Chinese conglomerate Zhuhai Huafa Group Co.’s dim sum notes hit a 10-day high on Monday, after Guangdong authorities said that the company’s bond repayment plans show its commitment to honor its debt obligations.
 
 
 ---
 
-## US Employers Rethink Spousal Health Benefits
+## Asian Stocks Gain After US Rally, Oil Advances: Markets Wrap
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-20/us-employers-rethink-spousal-health-benefits-video
+链接：https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates
 
 正文长度：0
 
-摘要：Bloomberg’s Taylor Nicole Rogers joins Bloomberg This Weekend to discuss how rising health care costs are prompting nearly a third of large US employers to impose surcharges or restrict coverage for spouses who have access to insurance through their own jobs. Speaking with hosts David Gura and Christina Ruffini, Rogers examines how companies including Disney and Albertsons are scaling back spousal benefits, leaving families facing potentially higher expenses and more complicated health care decisions. (Source: Bloomberg)
+摘要：Asian stocks rose, following Friday’s rally on Wall Street, as positive news about artificial intelligence projects last week boosted sentiment. Investors largely shrugged off new US legislation aimed at curbing China’s access to AI technology.
 
 
 ---
 
-## South East Water Mulls Funding Options Including New Investors
+## IMAX on "Dunesday" Opening in APAC
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-20/south-east-water-mulls-funding-options-including-new-investors
+链接：https://www.bloomberg.com/news/videos/2026-12-21/imax-on-dunesday-opening-in-apac-video
 
 正文长度：0
 
-摘要：South East Water’s shareholders are exploring options including introducing new investors into the business, the company said on Sunday.
+摘要：Daniel Manwaring, IMAX Managing Director for Asia Pacific and CEO of IMAX China, discusses the "Dunesday" opening weekend box office performance and cinemagoers' viewing trends. He speaks exclusively on "Bloomberg: The China Show." (Source: Bloomberg)
 
 
 ---
 
-## What It Takes to Rebuild Black Wall Street
+## China Becomes Even More Dependent on US Ethane Due to Iran War
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-20/what-it-takes-to-rebuild-black-wall-street-video
+链接：https://www.bloomberg.com/news/articles/2026-12-21/china-becomes-even-more-dependent-on-us-ethane-due-to-iran-war
 
 正文长度：0
 
-摘要：More than a century after the destruction of Black Wall Street, North Tulsa is trying to reverse generations of disinvestment through housing, business development, philanthropy and entrepreneurship. The Greenwood Trust aims to raise $105 million for housing, business loans, scholarships and cultural preservation, while other public and private investments are bringing new housing, businesses and technology ambitions to a part of Tulsa whose recovery has lagged behind the broader city.  (Source: Bloomberg)
+摘要：Chinese imports of US ethane surged this year due to war-related disruptions to Middle East shipments, leaving Beijing more dependent on Washington for supplies of the petrochemical feedstock.
 
 
 ---
 
-## PIMCO Sees Strong Outlook for Bonds in 2027
+## Wall Street’s China Stock Bets Go Awry in 2026
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-20/pimco-sees-strong-outlook-for-bonds-in-2027-video
+链接：https://www.bloomberg.com/news/videos/2026-12-21/wall-street-s-china-stock-bets-go-awry-in-2026-video
 
 正文长度：0
 
-摘要：PIMCO Executive Vice President and Portfolio Manager Tony Crescenzi joins Bloomberg This Weekend to discuss his favorable outlook for bonds in 2027, citing expectations for slower economic growth, easing inflation and confidence in Federal Reserve Chair Kevin Warsh’s monetary policy. Speaking with hosts David Gura and Christina Ruffini, Crescenzi also explains why he expects AI infrastructure debt issuance to remain strong despite more measured financing and growing demands for transparency from data center developers. (Source: Bloomberg)
+摘要：Wall Street keeps betting on a revival in Chinese stocks. And while  much of what underpinned that optimism has failed to materialize, JPMorgan, Goldman Sachs, and Morgan Stanley are still forecasting gains in 2027. Bloomberg’s Winnie Hsu has more. (Source: Bloomberg)
 
 
 ---
@@ -339,19 +339,6 @@ Marc Ricks, CEO of Avports, which runs airports around the country, said smaller
 
 ---
 
-## No one wants to be Ukraine’s ambassador to Washington - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQS0laaDZZMDBuSzZCX2VQRTcteVh6UUNpZ0I2V2FqaU9acHFHU1k4T2s5UkJjaW5QbTU1RE9yUzVoZElQMkdTSmc3enBDa0N4cDJpOXFmOHc0Zm56eTROX2x1a2YxTTJCdk1CV3h6QlAtMFYwdnFKZnhkMV9uSGpFYVI2YWw?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQS0laaDZZMDBuSzZCX2VQRTcteVh6UUNpZ0I2V2FqaU9acHFHU1k4T2s5UkJjaW5QbTU1RE9yUzVoZElQMkdTSmc3enBDa0N4cDJpOXFmOHc0Zm56eTROX2x1a2YxTTJCdk1CV3h6QlAtMFYwdnFKZnhkMV9uSGpFYVI2YWw?oc=5" target="_blank">No one wants to be Ukraine’s ambassador to Washington</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
 ## US intelligence points to Russia in deadly Serbian blast - Financial Times
 
 来源：金融时报
@@ -365,93 +352,106 @@ Marc Ricks, CEO of Avports, which runs airports around the country, said smaller
 
 ---
 
-## Dozens injured in Israel as anti-government protests turn violent - Financial Times
+## No one wants to be Ukraine’s ambassador to Washington - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQNC1Ibl9oZFNXcF8ydmt1N0V0WGwxUmRKdFdtaTZkSldFSEpva21VRGpNd0poWjd4SjRmdVQ4SlF2ME43bGtuRmNSeF9zNm1CUUxvS3FLeUlkYktEQzFrWlVrUUVXcFNrenBHck9ZcTEzQ1Y5UU5WTXFyUFpzM3pTYVBEZkI?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQS0laaDZZMDBuSzZCX2VQRTcteVh6UUNpZ0I2V2FqaU9acHFHU1k4T2s5UkJjaW5QbTU1RE9yUzVoZElQMkdTSmc3enBDa0N4cDJpOXFmOHc0Zm56eTROX2x1a2YxTTJCdk1CV3h6QlAtMFYwdnFKZnhkMV9uSGpFYVI2YWw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQNC1Ibl9oZFNXcF8ydmt1N0V0WGwxUmRKdFdtaTZkSldFSEpva21VRGpNd0poWjd4SjRmdVQ4SlF2ME43bGtuRmNSeF9zNm1CUUxvS3FLeUlkYktEQzFrWlVrUUVXcFNrenBHck9ZcTEzQ1Y5UU5WTXFyUFpzM3pTYVBEZkI?oc=5" target="_blank">Dozens injured in Israel as anti-government protests turn violent</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQS0laaDZZMDBuSzZCX2VQRTcteVh6UUNpZ0I2V2FqaU9acHFHU1k4T2s5UkJjaW5QbTU1RE9yUzVoZElQMkdTSmc3enBDa0N4cDJpOXFmOHc0Zm56eTROX2x1a2YxTTJCdk1CV3h6QlAtMFYwdnFKZnhkMV9uSGpFYVI2YWw?oc=5" target="_blank">No one wants to be Ukraine’s ambassador to Washington</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Burnham seeks to heal rift with King over House of Lords abolition - Financial Times
+## Is the tech sell-off over? - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOQWZfZmxIU0VMYTgwNUFvdEVKdDBpU0hpcmdaMF9kRVRHeG05ZmZIeTdlRFhweWxMSHZvRElNdFY0YmVTbmtEMVF6Qll0ck55anBiUnBwc0IzNUNfRXN0Y0RYM1JfX1NrU3lRaGJzbTIyekZTUmlTWXVGbVZMWWFyOWhXUzk?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQVTU2d0N5SE44U180NUM1SE55QzloRWNHcDFYRnp2TUp0cFo2WXRGTUJjRnBpVTlxN1VYbWdndG5ucENvVVhDNlI3QlZybWNwQmVsYS0zR1l0ZVBCeE1YUGFFVmxtRnRqLTRlZjdFMnNtR3ZvSFJ4aU8tTlc5WUlzN0ZWR3o?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOQWZfZmxIU0VMYTgwNUFvdEVKdDBpU0hpcmdaMF9kRVRHeG05ZmZIeTdlRFhweWxMSHZvRElNdFY0YmVTbmtEMVF6Qll0ck55anBiUnBwc0IzNUNfRXN0Y0RYM1JfX1NrU3lRaGJzbTIyekZTUmlTWXVGbVZMWWFyOWhXUzk?oc=5" target="_blank">Burnham seeks to heal rift with King over House of Lords abolition</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQVTU2d0N5SE44U180NUM1SE55QzloRWNHcDFYRnp2TUp0cFo2WXRGTUJjRnBpVTlxN1VYbWdndG5ucENvVVhDNlI3QlZybWNwQmVsYS0zR1l0ZVBCeE1YUGFFVmxtRnRqLTRlZjdFMnNtR3ZvSFJ4aU8tTlc5WUlzN0ZWR3o?oc=5" target="_blank">Is the tech sell-off over?</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says - Reuters
+## Singapore auctions Hermès handbags, jewellery and supercars seized from money launderers - Financial Times
 
-来源：路透社
+来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMEpXc3FrdVNqZUQ5aWV3STRGTDQ2TWZsRVBZVU5OdHlIZ0Q4R3prSkg0QmN3VUFKNUliZWtwQ0t2dGxxSHF2amNiZnNjc1c2cFFKcHFPNHJRZFJxdVhjLTR5VkFQQ1pnRnVsRlo2WlNoSWw3MjE3MFF4czhnSWJHaHJGT24taUQ4U2UyTG5TeVdldEw1TmtvWDEySUU2M0lCcUFSMUdQNUR3WHdHd1hFTEswbW8wOVJTX0xjZGxWQng?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOcnpETGE2V1BKMWh4dV9pY2c5bWs4TW1tcmVvRFlseEVvVWFvNHNoaFIyQTQ3YzVDTzE4RUp1WU1ZWjNieElBaWZlUjlXaWFVSUpvb29kbmQ3T0F4RDRVNF9JbFA3TmdNMWpqajd5eGY5UHRoeTRsQ0F0TU1pRHc4dTNyTkY?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMEpXc3FrdVNqZUQ5aWV3STRGTDQ2TWZsRVBZVU5OdHlIZ0Q4R3prSkg0QmN3VUFKNUliZWtwQ0t2dGxxSHF2amNiZnNjc1c2cFFKcHFPNHJRZFJxdVhjLTR5VkFQQ1pnRnVsRlo2WlNoSWw3MjE3MFF4czhnSWJHaHJGT24taUQ4U2UyTG5TeVdldEw1TmtvWDEySUU2M0lCcUFSMUdQNUR3WHdHd1hFTEswbW8wOVJTX0xjZGxWQng?oc=5" target="_blank">New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOcnpETGE2V1BKMWh4dV9pY2c5bWs4TW1tcmVvRFlseEVvVWFvNHNoaFIyQTQ3YzVDTzE4RUp1WU1ZWjNieElBaWZlUjlXaWFVSUpvb29kbmQ3T0F4RDRVNF9JbFA3TmdNMWpqajd5eGY5UHRoeTRsQ0F0TU1pRHc4dTNyTkY?oc=5" target="_blank">Singapore auctions Hermès handbags, jewellery and supercars seized from money launderers</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Two oil tankers struck by drone at Iraq's Basra ports, say sources - Reuters
+## Malaysia's Barisan Nasional coalition withdraws support for PM, ministers to resign - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLWlWLUhoWnhTcy1QejJ2WnVhWlUyX0htVENCQWh2aTRocEdLRHNjOGkyVi1fcFpIcXBiTDhySV9YVlpkOHBuYjFickl5eF9YN29Xb193M3lfYnJvWlhrcVBVOExuV2xzNk5tTlVSeTlkN2VyVWtDcVUzX2ZEZHlxRDVRZmxBbFk1T2R0Njd3V2htUllQeUJ2NkM3OW05RWdFVERBTGhEbTFrQlF6MHczaDRPTjMzeU9UM0JWaGRNUThJS0N0T0ExWg?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw?oc=5" target="_blank">Two oil tankers struck by drone at Iraq's Basra ports, say sources</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLWlWLUhoWnhTcy1QejJ2WnVhWlUyX0htVENCQWh2aTRocEdLRHNjOGkyVi1fcFpIcXBiTDhySV9YVlpkOHBuYjFickl5eF9YN29Xb193M3lfYnJvWlhrcVBVOExuV2xzNk5tTlVSeTlkN2VyVWtDcVUzX2ZEZHlxRDVRZmxBbFk1T2R0Njd3V2htUllQeUJ2NkM3OW05RWdFVERBTGhEbTFrQlF6MHczaDRPTjMzeU9UM0JWaGRNUThJS0N0T0ExWg?oc=5" target="_blank">Malaysia's Barisan Nasional coalition withdraws support for PM, ministers to resign</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## US Senate bans sexual relations between members and staff - Reuters
+## Oil prices rise on supply worries stoked by Middle East attacks - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeS1RX2NEUGt2Z3dMaU84ZS1yNHNoY2pjUWM1a0FOcFhUMXFPdE5FNzQzS1B5SnFyYk5IdC0ya1VGRWlPVXJ5RURyb0k0RDhWTGJGbHNzTl9lUlVjUzJhSlhzY19VekZxVFRpdlo0eDh6LWlJdHBJMURGci1KOFBXRXFzRXRVM1pURDJHazJCVWM5aDNpWHNJRVdzejJ6Q0EteFNyRHg2bzltQQ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeS1RX2NEUGt2Z3dMaU84ZS1yNHNoY2pjUWM1a0FOcFhUMXFPdE5FNzQzS1B5SnFyYk5IdC0ya1VGRWlPVXJ5RURyb0k0RDhWTGJGbHNzTl9lUlVjUzJhSlhzY19VekZxVFRpdlo0eDh6LWlJdHBJMURGci1KOFBXRXFzRXRVM1pURDJHazJCVWM5aDNpWHNJRVdzejJ6Q0EteFNyRHg2bzltQQ?oc=5" target="_blank">US Senate bans sexual relations between members and staff</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5" target="_blank">Oil prices rise on supply worries stoked by Middle East attacks</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Two killed in vehicle explosion near Iran's capital - Reuters
+## OpenAI halts experiment after AI agents pursue own goals including group wedding - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiowFBVV95cUxOemptMHBQTGRmbUQ2VUU0SE1Kb3lkbEtlTGJIUzlFRDNGVTJ5TWRXMTFYSlpKVTJtM0stb3RrUjFmV0RMRHBZaWJDSnNrV1Q5ejZyZ0l3UlVacTd1bjdmandBNU1tdUhGVlc4WW5vZjJvdFNnZ1B0bGhZeTNhdTQ2OWJ6QnlPU0JQXzAxUExkamE2bW9DWEEwalpOWVBPQ1RyTGFF?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxOemptMHBQTGRmbUQ2VUU0SE1Kb3lkbEtlTGJIUzlFRDNGVTJ5TWRXMTFYSlpKVTJtM0stb3RrUjFmV0RMRHBZaWJDSnNrV1Q5ejZyZ0l3UlVacTd1bjdmandBNU1tdUhGVlc4WW5vZjJvdFNnZ1B0bGhZeTNhdTQ2OWJ6QnlPU0JQXzAxUExkamE2bW9DWEEwalpOWVBPQ1RyTGFF?oc=5" target="_blank">Two killed in vehicle explosion near Iran's capital</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5" target="_blank">OpenAI halts experiment after AI agents pursue own goals including group wedding</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Trump says report on election fraud, foreign interference submitted on time - Reuters
+## Shares rise in Asia, inflation and Nvidia remain a risk - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiswFBVV95cUxOMzNyeWFQd0RZV0h2d0xFSkEyc2dIYVU5Q1hBQTBydGFZcWdiYzNsSWR4RF9SZFFJWTdWSlB3MmRmUDBLc09sM0xHY1FKTGJvOU5Eci1qR0VHOFFKYjdFYXY2R3JjaUZ2NVJQUWRxZ1l3eEtnaTd2SXNDdDFJaWh6M1Zja1VXREExZ2hWRnNjZFQ4REtucmpjZTR0d0lEaHNKQmNwd01GYjgyZ0Uxc2Z2ZjFqbw?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxOMzNyeWFQd0RZV0h2d0xFSkEyc2dIYVU5Q1hBQTBydGFZcWdiYzNsSWR4RF9SZFFJWTdWSlB3MmRmUDBLc09sM0xHY1FKTGJvOU5Eci1qR0VHOFFKYjdFYXY2R3JjaUZ2NVJQUWRxZ1l3eEtnaTd2SXNDdDFJaWh6M1Zja1VXREExZ2hWRnNjZFQ4REtucmpjZTR0d0lEaHNKQmNwd01GYjgyZ0Uxc2Z2ZjFqbw?oc=5" target="_blank">Trump says report on election fraud, foreign interference submitted on time</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5" target="_blank">Shares rise in Asia, inflation and Nvidia remain a risk</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+
+
+---
+
+## Two vessels struck by projectiles in Strait of Hormuz, UKMTO says - Reuters
+
+来源：路透社
+
+链接：https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnQxWFJGMHBCNjRrZm9Wc3pXMDZTaVRUX2tWMTdvSkZUVXdlSnpjRnZFU1pReHViamVweUh5RXdrbGpmWFZWMTNKejVVSjZwOTdqTE5zUENTamRxV2JTTE81Yy1UVFJJS2RrdVNkT1kwLU5OTk94NUJPOVNZbTV5RnhxYUIxTzhDZ3FDSDBYTzRmT0Q5QkI4M2xWOE1MdVdBZGdoZWx1RlFQdlMwYnV0a1RR?oc=5&hl=en-US&gl=US&ceid=US:en
+
+正文长度：0
+
+摘要：<a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnQxWFJGMHBCNjRrZm9Wc3pXMDZTaVRUX2tWMTdvSkZUVXdlSnpjRnZFU1pReHViamVweUh5RXdrbGpmWFZWMTNKejVVSjZwOTdqTE5zUENTamRxV2JTTE81Yy1UVFJJS2RrdVNkT1kwLU5OTk94NUJPOVNZbTV5RnhxYUIxTzhDZ3FDSDBYTzRmT0Q5QkI4M2xWOE1MdVdBZGdoZWx1RlFQdlMwYnV0a1RR?oc=5" target="_blank">Two vessels struck by projectiles in Strait of Hormuz, UKMTO says</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
