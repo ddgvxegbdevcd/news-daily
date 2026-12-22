@@ -1,21 +1,8 @@
 # 每日财经新闻
 
-更新时间：2026-12-22 06:11:41
+更新时间：2026-12-22 18:59:39
 
-## Top Polish Arms Producer PGZ Eyes Takeovers on NATO’s Eastern Flank
-
-来源：彭博社
-
-链接：https://www.bloomberg.com/news/articles/2026-12-22/poland-defense-producer-pgz-adam-leszkiewicz-takeovers-nato-eastern-flank
-
-正文长度：0
-
-摘要：PGZ SA is looking for acquisitions on NATO’s eastern flank as Poland’s largest arms producer sees revenue reaching record highs on rising military army orders.
-
-
----
-
-## Asian Chip Stocks Drop as Investors Rotate Away: Markets Wrap
+## Stocks Fall on Chip Curbs as Nvidia Rating Is Cut: Markets Wrap
 
 来源：彭博社
 
@@ -23,46 +10,93 @@
 
 正文长度：0
 
-摘要：Asian chip stocks dropped as investors rotated out of semiconductors and into other sectors, echoing a shift seen on Wall Street, where large technology companies were the main beneficiaries. The dollar edged higher.
+摘要：US stocks fell as the prospect of tighter rules on chip exports to China spurred a selloff in the industry that has powered the bull market.
 
 
 ---
 
-## Copper Wavers Near $12,000 a Ton as Traders Weigh Supply Risks
+## Alexandra Grant & Blanca Molina Launch Second Edition of Love Wine
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-22/copper-steadies-above-12-000-as-supply-concerns-offer-support
+链接：https://www.bloomberg.com/news/videos/2026-12-22/alexandra-grant-blanca-molina-launch-2nd-love-wine-video
 
 正文长度：0
 
-摘要：Copper wavered around $12,000 a ton, as traders weighed mounting concerns over supplies from Chile to Congo.
+摘要：Alexandra Grant’s grantLOVE initiative partnered with J Vineyards and Winery on a second edition of Love Wine, featuring a label by graphic designer and illustrator Blanca Molina. Molina, who grew up in California wine country after being born in Guadalajara, described combining her Mexican heritage, art and design training, and family ties to vineyard work in her career creating wine labels and other community art. The two speak with Isabelle Lee & Tim Stenovec on "Bloomberg Markets." (Source: Bloomberg)
 
 
 ---
 
-## Hungary’s Sizzling Shares Head Into 2027 With Gains Seen Slowing
+## Rip Van CEO Todd Tillemans Bets on Low-Sugar, High-Fiber Sweets
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-22/hungary-peter-magyar-2027-valuations-corporate-profits-bux-index
+链接：https://www.bloomberg.com/news/videos/2026-12-22/rip-van-ceo-todd-tillemans-bets-on-low-sugar-sweets-video
 
 正文长度：0
 
-摘要：Hungary’s rocketing stock market is heading into 2027 with brokers and asset managers predicting further gains, albeit at a slower pace amid rising valuations and concerns about corporate profits.
+摘要：Todd Tillemans, CEO of Rip Van and Former President of Hershey US, discusses the brand’s strategy for offering indulgent snacks with nutritional benefits, including low-sugar, high-fiber waffles, wafers and cookies. He says consumers want to reduce or eliminate sugar without giving up treat rituals, especially during the holidays, and pointed to growing interest in fiber and digestive health. Tillemans speaks with Isabelle Lee & Tim Stenovec on "Bloomberg Markets." (Source: Bloomberg)
 
 
 ---
 
-## Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks
+## Nvidia’s Credit Rating Cut by S&P on Senior Management ‘Failure’
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks
+链接：https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure
 
 正文长度：0
 
-摘要：Gold extended losses as a recent rise in energy prices stoked inflation concerns, lifting US Treasury yields and expectations for further Federal Reserve rate hikes.
+摘要：S&amp;P Global Ratings cut Nvidia Corp’s credit rating by one notch on Tuesday, the latest fallout from a series of scandals tied to Chief Executive Officer Jensen Huang’s infidelity and the company’s alleged failure to prevent chip smuggling.
+
+
+---
+
+## Nasdaq 100 Set to Snap Four-Day Run as AI Chip Rules Jolt Stocks
+
+来源：彭博社
+
+链接：https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules
+
+正文长度：0
+
+摘要：The Nasdaq 100 Index dropped on Tuesday, led by steep declines in Nvidia Corp. and other big semiconductor companies as Congress moved to restrict China’s ability to access artificial-intelligence chips, risking reprisal by Beijing.
+
+
+---
+
+## Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik
+
+来源：CNBC
+
+链接：https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html
+
+正文长度：2754
+
+摘要：Len Blavatnik's AI Media Investments will own a 33.3% share of voting power in the media company.
+
+<details>
+<summary><b>👉 点击展开 / 收起正文</b></summary>
+
+> Comcast co-CEO Brian Roberts is selling his Versant stake to billionaire Len Blavatnik, according to a press release on Tuesday.
+BRCC LLC, an investment entity controlled by Roberts, will sell all of its Class B common stock in the media company to Blavatnik's AI Media Investments, an affiliate of Access Industries, the release said. After the sale, AI Media Investments will own a 33.3% share of voting power in the company.
+Shares of Versant gained about 3% in early trading Tuesday.
+The transaction is expected to close in the first quarter of 2027. Terms of the deal were not disclosed. The stake gives Access no role in Versant operations.
+Roberts said in a statement that Comcast's planned spinout of NBCUniversal made it the "right moment" to sell his Versant stake and to "focus on those two companies." Roberts will remain actively involved in both Comcast and NBCUniversal after the split, according to a press release. The spinoff is expected to be completed in mid-2027.
+"I have great confidence in Versant, its Board, and its management team," Roberts said in the statement. "I look forward to watching Versant grow, succeed, and deliver for its employees and shareholders."
+Roberts previously oversaw many of Versant's assets, including CNBC and MS NOW, when they were part of Comcast. Versant spun out from Comcast and began trading as its own publicly traded company in January.
+Blavatnik said in a statement Versant has a "respected brand portfolio, trusted independent journalism, and an extraordinary position in the market."
+Born in Ukraine, Blavatnik made his fortune in the 1990s by acquiring newly privatized oil and aluminum assets in Russia. He sold his stake in Russian oil firm TNK-BP in 2013 for a reported $7 billion.
+He's now worth $35.1 billion by Forbes' estimate and has diversified his wealth with big bets in chemicals, clean energy, media and technology. He acquired Warner Music Group in 2011 for $3.3 billion and took it public in 2020 through his holding firm, Access Industries.
+Access Industries also has investments in sports streaming service DAZN and independent film studio A24. More recently, Access Industries has invested in domestic battery technology firm Coreshell Technologies and SirenOpt, an AI-powered sensor technology startup.
+Versant CEO Mark Lazarus said in a memo to employees on Tuesday, "This is a change in one of our shareholders, not a change in our direction."
+"We will continue to execute against our strategy, and our priorities remain the same," Lazarus said, adding, "Our new relationship with Len and Access Industries may even open new opportunities for growth."
+— CNBC's Hayley Cuccinello contributed to this report.
+Disclosure: Versant Media Group is the parent company of CNBC.
+
+</details>
 
 
 ---
@@ -244,44 +278,33 @@ Disclosure: Versant is the parent company of CNBC and Rotten Tomatoes.
 
 ---
 
-## Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound
+## Chip stocks fall on US export curbs - Financial Times
 
-来源：CNBC
+来源：金融时报
 
-链接：https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxORXRXNnFuQ0duRjA1X1E0VDJiOE5ITjlVX0hYa0NZbG5LS3NIcUxqLXNsZXFjOVBOVWcyV1RzOUZoZnZxVWRxMENqdTlrcmdXalBLdzJUYTQ4SFJLMmtQa0x1TkUyRkJ2RURjMUhGcWIwbGhDNHFuNE9kNExNVXZGVE1Cbmg?oc=5&hl=en-US&gl=US&ceid=US:en
 
-正文长度：3476
+正文长度：0
 
-摘要：Darden Restaurants reported same-store sales growth of 3% for its fiscal second quarter.
-
-<details>
-<summary><b>👉 点击展开 / 收起正文</b></summary>
-
-> Darden Restaurants on Friday announced an exclusive partnership with Uber and reported better-than-expected quarterly same-store sales growth for Olive Garden, its largest restaurant chain.
-The restaurant company's deal with Uber comes years after many of its industry rivals made the jump to third-party delivery. After first exploring delivery through a test with Uber Direct in late 2024, Olive Garden will be the first one of Darden's brands to roll out on Uber Eats, starting in early 2027.
-For the first time, customers will be able to order through the Uber Eats marketplace as well as Olive Garden's app and website. They will also receive "unique ride offers," CEO Rick Cardenas said on the company's earnings conference call.
-"We are first and foremost a full-service restaurant company, and we've been patient in finding a partner that shares that view," Cardenas said in a statement.
-Delivery customers tend to skew younger and wealthier, helping Darden expand its customer base and reach new diners who may have never eaten Olive Garden's fettuccine alfredo.
-Shares of the company rose about 5% in morning trading.
-The announcement came as Darden also posted fiscal second-quarter results on Friday.
-Here's what the company reported for the quarter ended Nov. 29 compared with what Wall Street was expecting, based on a survey of analysts by LSEG:
-- Earnings per share: $2.21 adjusted vs. $2.26 expected
-- Revenue: $3.29 billion vs. $3.27 billion expected
-Darden's net sales rose 6% to $3.29 billion. Its same-store sales increased 3% on a fiscal calendar basis, which includes a one week shift in timing compared with the year-ago quarter.
-Diners' behavior is largely unchanged from recent quarters, although the company has seen a slight uptick in sales from both younger consumers and those with incomes under $50,000, Cardenas said on the company's earnings conference call.
-Darden reported fiscal second-quarter net income of $250.5 million, or $2.21 per share, up from $237.2 million, or $2.03 per share, a year earlier.
-Olive Garden saw same-store sales growth of 3.7%, topping Wall Street estimates of 2.7%, according to a survey of analysts by StreetAccount. The chain's popular Never Ending Pasta Bowl promotion returned, driving traffic to its restaurants, executives said on the company's conference call.
-The company's fine-dining division, which includes Ruth's Chris and The Capital Grille, reported same-store sales growth of 2.2%. Wall Street was projecting same-store sales to increase just 1.6%. The Thanksgiving holiday fueled the business unit's growth and resulted in the highest-ever sales day for The Capital Grille.
-LongHorn Steakhouse was the only underperformer in the portfolio. The chain reported same-store sales growth of 1.9%, falling short of StreetAccount estimates of 4.1%. In recent quarters, the casual steakhouse had been growing faster than Olive Garden, although it still accounts for a smaller portion of Darden's overall revenue.
-Darden's "other business" division, which includes Cheddar's Scratch Kitchen and Yard House, saw same-store sales rise 3.1%, narrowly beating estimates of 2.9%.
-For fiscal 2027, Darden changed its outlook for net earnings per share from continuing operations to a range of $11.20 to $11.35, narrowing its prior estimated range of $11.10 to $11.35. It also updated its revenue forecast to $13.75 billion, which is on the high end of its previous projection of $13.6 billion to $13.75 billion.
-
-</details>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxORXRXNnFuQ0duRjA1X1E0VDJiOE5ITjlVX0hYa0NZbG5LS3NIcUxqLXNsZXFjOVBOVWcyV1RzOUZoZnZxVWRxMENqdTlrcmdXalBLdzJUYTQ4SFJLMmtQa0x1TkUyRkJ2RURjMUhGcWIwbGhDNHFuNE9kNExNVXZGVE1Cbmg?oc=5" target="_blank">Chip stocks fall on US export curbs</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## China summons chipmakers over threat from new US export controls - Financial Times
+## Gucci staff vent anger over Demna’s Los Angeles move - Financial Times
+
+来源：金融时报
+
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQMGFWSkZha0c4MnZlcEtFNDhMcjhBaTlLRVdJUF94amU4ZU94RHRiTzRCVlpid1htZ2hXSEVFeTN5MzR5ekxTeXFhcW9hejlxU1J6d3FPXzExeEdYamUwdmpGemF2enlEUFREaE5CN1Iycm1VTWtsMXhxdXYwZ0tacERxbjQ?oc=5&hl=en-US&gl=US&ceid=US:en
+
+正文长度：0
+
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQMGFWSkZha0c4MnZlcEtFNDhMcjhBaTlLRVdJUF94amU4ZU94RHRiTzRCVlpid1htZ2hXSEVFeTN5MzR5ekxTeXFhcW9hejlxU1J6d3FPXzExeEdYamUwdmpGemF2enlEUFREaE5CN1Iycm1VTWtsMXhxdXYwZ0tacERxbjQ?oc=5" target="_blank">Gucci staff vent anger over Demna’s Los Angeles move</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+
+
+---
+
+## China summons its chipmakers over threat from new US export controls - Financial Times
 
 来源：金融时报
 
@@ -289,38 +312,25 @@ For fiscal 2027, Darden changed its outlook for net earnings per share from cont
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNRVd6cWwwN3otdTJBdlh1dGFVckJ4R3BxYTI3QXFLanVJbXdnX05obUNwTF9OTGMyTWlOZnhVak5TRUMwREI2a2xtRFBGNUJBbEJaSVpCTUdZcDhmTnRjTnBhX0hYNjFHck9keWFtYmpyN3hLUGhNelRjS0NEMGhUbndnZ2I?oc=5" target="_blank">China summons chipmakers over threat from new US export controls</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNRVd6cWwwN3otdTJBdlh1dGFVckJ4R3BxYTI3QXFLanVJbXdnX05obUNwTF9OTGMyTWlOZnhVak5TRUMwREI2a2xtRFBGNUJBbEJaSVpCTUdZcDhmTnRjTnBhX0hYNjFHck9keWFtYmpyN3hLUGhNelRjS0NEMGhUbndnZ2I?oc=5" target="_blank">China summons its chipmakers over threat from new US export controls</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## What US controls on chip exports to China mean for Nvidia — and the world - Financial Times
+## Why we need more negative space in our lives - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPd19rQTk1TnVLQlVYX0dFREFZb2M0Q1RxcGloYWsxR3hoYThjazFtWXBldXlTcUJ4RlF6RmhBVXB6TDJVU1dWYkNFMzFwY2RhWThEZXdoMDBWY1dDbzZ3TXYxbjQxQTBjbVpoc0VYUlhrQWZJMVFvSlI0TjBfZHo2OHBicS0?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNT2Y4QmUzcWQwUVMxQ3ZKLURWWEF4X0dGSlNERHlMMEkzcG5JSmVKWEpLdWo4eXhFbUw1LUZuQTU4S3RXTE42dGUweDFVUXYxek9ucDEzUnJfcEtsdTNBcjZyT0ZlVEYyTHZKWjVPR250dVZSMkFyVjVPMjNkQ2p0SjJqSkY?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPd19rQTk1TnVLQlVYX0dFREFZb2M0Q1RxcGloYWsxR3hoYThjazFtWXBldXlTcUJ4RlF6RmhBVXB6TDJVU1dWYkNFMzFwY2RhWThEZXdoMDBWY1dDbzZ3TXYxbjQxQTBjbVpoc0VYUlhrQWZJMVFvSlI0TjBfZHo2OHBicS0?oc=5" target="_blank">What US controls on chip exports to China mean for Nvidia — and the world</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNT2Y4QmUzcWQwUVMxQ3ZKLURWWEF4X0dGSlNERHlMMEkzcG5JSmVKWEpLdWo4eXhFbUw1LUZuQTU4S3RXTE42dGUweDFVUXYxek9ucDEzUnJfcEtsdTNBcjZyT0ZlVEYyTHZKWjVPR250dVZSMkFyVjVPMjNkQ2p0SjJqSkY?oc=5" target="_blank">Why we need more negative space in our lives</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Carl Icahn’s empire brought low by billions in bad market bets - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPWjRpejVVeWtyYlNIYUpwTDlBeGRPY19hQ0lLMmk4V1ZJZ3hQb3UyQ1Bqc1JwNGhmeWtXSTR2TlRCZFh3OVhGeGVoZkd4NjBRVUxFY3BuWDVqd2k1UXZxS1pRc1dNLV9CSUF6NWFHRGVRTzNVY2dpOVVUSW1VQUVrTzZpTE8?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPWjRpejVVeWtyYlNIYUpwTDlBeGRPY19hQ0lLMmk4V1ZJZ3hQb3UyQ1Bqc1JwNGhmeWtXSTR2TlRCZFh3OVhGeGVoZkd4NjBRVUxFY3BuWDVqd2k1UXZxS1pRc1dNLV9CSUF6NWFHRGVRTzNVY2dpOVVUSW1VQUVrTzZpTE8?oc=5" target="_blank">Carl Icahn’s empire brought low by billions in bad market bets</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
-## The age of the luxury super-fake - Financial Times
+## The age of the luxury superfake - Financial Times
 
 来源：金融时报
 
@@ -328,85 +338,72 @@ For fiscal 2027, Darden changed its outlook for net earnings per share from cont
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPTl83SUJTZVVSM0JSX05ybUVqWnl6eEFNYTZzWnFfSXM3YXZPVzVfdDVlWVUzOU8zY2dRVV9VQU1mOG10bTdNSVpqSURyQ2JIVnhGUzlfdWRyejVDc1F0WXE4Tk52aVJmOHZLbWZqUl9Uby1IOENKUnRKaDYzSDlTY1c0U2k?oc=5" target="_blank">The age of the luxury super-fake</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPTl83SUJTZVVSM0JSX05ybUVqWnl6eEFNYTZzWnFfSXM3YXZPVzVfdDVlWVUzOU8zY2dRVV9VQU1mOG10bTdNSVpqSURyQ2JIVnhGUzlfdWRyejVDc1F0WXE4Tk52aVJmOHZLbWZqUl9Uby1IOENKUnRKaDYzSDlTY1c0U2k?oc=5" target="_blank">The age of the luxury superfake</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Euro set for biggest yearly drop in more than a decade - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQcm44RUVJaGJLbTUtOVpTaXJ3Y2Q2REdXdjdoRkNDajdJcUtLRnBYcXNxTEhwdmNxbHJ4OG5FcF8yYnFJcmhDTmdaQnlxYS1BaFJYRW4wOHNmOW1Jam50ZVRrZjVyTGRDZkF1UXQtWVBRUXZqOWhHT0JVd1FDOEg4MUpNOUM?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQcm44RUVJaGJLbTUtOVpTaXJ3Y2Q2REdXdjdoRkNDajdJcUtLRnBYcXNxTEhwdmNxbHJ4OG5FcF8yYnFJcmhDTmdaQnlxYS1BaFJYRW4wOHNmOW1Jam50ZVRrZjVyTGRDZkF1UXQtWVBRUXZqOWhHT0JVd1FDOEg4MUpNOUM?oc=5" target="_blank">Euro set for biggest yearly drop in more than a decade</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
-## Democrats rebuke government's reported Red Cross HQ sale to Trump library foundation - Reuters
+## Man convicted of threatening King Charles' younger brother Andrew - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkd5cU5felJqejViclphWlRCd3RjM3p4VG11TXZ6X2lMNU01bktQeWFKZ0paSDYwZHJGaWZvdnpJMG5hYWUxblpJQ19pekU5bTlPUHRUVkV0MHg1RjcwRTMybnZDRWJZMkhrbmdlN0plQ1NKRnJCSkNUdmhlWERXalZZMEx2WmZEWW1vM2p1bEIwdkgtMnJQelZ2dlJlek9vN2JZRy14bmx1aGQtTXZwWXUySHgxVUZaOFc4?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYWxGSXZyclpZY0lhODBBSllqek1KVE9nOU9xTUdvQktlMDVCLVFtajZ0U2FtejhqUzJSSHJDYm5UVFlRNUo4QWlvSG9SZDYzN0YxM2VhSEtMYmlKMXZEX3VaeFBEX2JGNjJacUtXTG1LWFROY2F0UXdQMi1NcnlhSU0yd3JMNzR5ZUFyd2NxUWtEbmVhUWFJNGNDOVFkUE1mSkk2eks1c0FzUQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkd5cU5felJqejViclphWlRCd3RjM3p4VG11TXZ6X2lMNU01bktQeWFKZ0paSDYwZHJGaWZvdnpJMG5hYWUxblpJQ19pekU5bTlPUHRUVkV0MHg1RjcwRTMybnZDRWJZMkhrbmdlN0plQ1NKRnJCSkNUdmhlWERXalZZMEx2WmZEWW1vM2p1bEIwdkgtMnJQelZ2dlJlek9vN2JZRy14bmx1aGQtTXZwWXUySHgxVUZaOFc4?oc=5" target="_blank">Democrats rebuke government's reported Red Cross HQ sale to Trump library foundation</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYWxGSXZyclpZY0lhODBBSllqek1KVE9nOU9xTUdvQktlMDVCLVFtajZ0U2FtejhqUzJSSHJDYm5UVFlRNUo4QWlvSG9SZDYzN0YxM2VhSEtMYmlKMXZEX3VaeFBEX2JGNjJacUtXTG1LWFROY2F0UXdQMi1NcnlhSU0yd3JMNzR5ZUFyd2NxUWtEbmVhUWFJNGNDOVFkUE1mSkk2eks1c0FzUQ?oc=5" target="_blank">Man convicted of threatening King Charles' younger brother Andrew</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Australia's Albanese vows to protect supply chains amid wave of cyberattacks - Reuters
+## EXCLUSIVE: States must act 'right now' to protect ICC from US sanctions, top court official says - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiwgFBVV95cUxOanVuQm5zRTh2QUZRelJnZU8tUmp4b3d2bHRkZkxOd0pQUDc5YTNhWkctU1U4Z2g1YVF1U1Z6T21FN0xqX2xiejBvUVdZMjFwUnIyQTR1QjlLSTRpTzR1RXdFMGFiYm1rZThQUUpLVkljVl9KRjZDOHJMekFyelI2SWF3VTFtSDZyb2FHcWdScDFUZXRCVlRsWm8zNVRqckZlTDByR01HN0dkeG5BY3RZbzUxZl9WMGdXbjczRmxhY0ZCUQ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMixgFBVV95cUxPOWZjTnMzZ1NwbTkteGFEc2RucFlBUE5EakJ1Rnc1X1ZBRFhib21qR3NIeGxJU3hGR3hfVjgxQ241eGxmOUJLRXpnNnlfS25ZUzJPTkF5SzJsczFKVlczYnRZLWlnTHNLNG5KMXBpN1IyM2NrOThSZURRSmpkYmVEU2pYaWs2ZUN5S0F3VWRrSUZ0NEd0VUNLS1NKOGJNWlpSZkxubmRBZ2ZZLTJPc3ozQ2loZUNaaUs2aUpCVkkwbzNmRUs1c1E?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxOanVuQm5zRTh2QUZRelJnZU8tUmp4b3d2bHRkZkxOd0pQUDc5YTNhWkctU1U4Z2g1YVF1U1Z6T21FN0xqX2xiejBvUVdZMjFwUnIyQTR1QjlLSTRpTzR1RXdFMGFiYm1rZThQUUpLVkljVl9KRjZDOHJMekFyelI2SWF3VTFtSDZyb2FHcWdScDFUZXRCVlRsWm8zNVRqckZlTDByR01HN0dkeG5BY3RZbzUxZl9WMGdXbjczRmxhY0ZCUQ?oc=5" target="_blank">Australia's Albanese vows to protect supply chains amid wave of cyberattacks</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxPOWZjTnMzZ1NwbTkteGFEc2RucFlBUE5EakJ1Rnc1X1ZBRFhib21qR3NIeGxJU3hGR3hfVjgxQ241eGxmOUJLRXpnNnlfS25ZUzJPTkF5SzJsczFKVlczYnRZLWlnTHNLNG5KMXBpN1IyM2NrOThSZURRSmpkYmVEU2pYaWs2ZUN5S0F3VWRrSUZ0NEd0VUNLS1NKOGJNWlpSZkxubmRBZ2ZZLTJPc3ozQ2loZUNaaUs2aUpCVkkwbzNmRUs1c1E?oc=5" target="_blank">EXCLUSIVE: States must act 'right now' to protect ICC from US sanctions, top court official says</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Oil prices inch down as rising supply in Middle East offsets shipping risks - Reuters
+## US consumer confidence falls in December as midterm elections euphoria fizzles - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMitAFBVV95cUxPd2FDNmw4X3o1dkozdkt3ZWczZDA0QzVUQ1FEX2dVLVVuaDVrZzdHSmZfQThkRFBFaGY3dXA3RUZwcFVzVnN0OFlxaWFJWlFPRjdKeXNSYU1zTENwTWtpRHdwN1FkbE1FMHloYVkxVFdCY3JJRmlSLWp3UF8yUjZ3aGdqZkV0V191c3IzbmpkaE9pUTNJQzV3NXpEczVsQzNOSG9ieUJTZ3RGXzR1QWw3c1FEODg?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5" target="_blank">Oil prices inch down as rising supply in Middle East offsets shipping risks</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPd2FDNmw4X3o1dkozdkt3ZWczZDA0QzVUQ1FEX2dVLVVuaDVrZzdHSmZfQThkRFBFaGY3dXA3RUZwcFVzVnN0OFlxaWFJWlFPRjdKeXNSYU1zTENwTWtpRHdwN1FkbE1FMHloYVkxVFdCY3JJRmlSLWp3UF8yUjZ3aGdqZkV0V191c3IzbmpkaE9pUTNJQzV3NXpEczVsQzNOSG9ieUJTZ3RGXzR1QWw3c1FEODg?oc=5" target="_blank">US consumer confidence falls in December as midterm elections euphoria fizzles</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Crypto exchange Binance reports $3 billion profit in 2025 - Reuters
+## Ukraine expecting new delivery of air defence munitions after Zelenskiy, Trump call - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiowFBVV95cUxQM1MxVkZ4al9qOG81cTY3OWdGNU95SHB2TzZiaDVRN3BLbDdETXlUeUotSGFodlMwbjdud2VldHdZS29NTWgzUzFLdEt3ZHRsb3o5Tk85eE5UZHBUOWp3T0N4WlI2WmhQbnlraTE0bjUzaF90NHVNQ1pILXRFYnhwVFhjTV9xU3ZzUFF6N0RaZjFQSlhDb2k4d1B1V2Q4dndpWVpr?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMi2gFBVV95cUxQR1NjaTFZUG9BRy1qUWpmaG5zdm5MZ0VfMlBRbVF2a3YySUdLckE0WTRTLWF2RHZvdWowMVNlX3pqSjJWWFVSS09lSFFSSGlJUXBMVU9IZ1ptbWxpVU1vdDJfZTdfLTdaRlRkLUpHbXE5Y09XcVMyNzJDVGMwT2ZUTmNCZUQ0VERnaDBROTR3XzZNUWRNM0ZDRVo3dy1GSWpYMVpkd2MwRm5hTE44elBGdnVvWnJIR0hBRW9HbFBXT240Qy1lOUVCb1JvWFVwMjdpMXF0THhPMFE0dw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxQM1MxVkZ4al9qOG81cTY3OWdGNU95SHB2TzZiaDVRN3BLbDdETXlUeUotSGFodlMwbjdud2VldHdZS29NTWgzUzFLdEt3ZHRsb3o5Tk85eE5UZHBUOWp3T0N4WlI2WmhQbnlraTE0bjUzaF90NHVNQ1pILXRFYnhwVFhjTV9xU3ZzUFF6N0RaZjFQSlhDb2k4d1B1V2Q4dndpWVpr?oc=5" target="_blank">Crypto exchange Binance reports $3 billion profit in 2025</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxQR1NjaTFZUG9BRy1qUWpmaG5zdm5MZ0VfMlBRbVF2a3YySUdLckE0WTRTLWF2RHZvdWowMVNlX3pqSjJWWFVSS09lSFFSSGlJUXBMVU9IZ1ptbWxpVU1vdDJfZTdfLTdaRlRkLUpHbXE5Y09XcVMyNzJDVGMwT2ZUTmNCZUQ0VERnaDBROTR3XzZNUWRNM0ZDRVo3dy1GSWpYMVpkd2MwRm5hTE44elBGdnVvWnJIR0hBRW9HbFBXT240Qy1lOUVCb1JvWFVwMjdpMXF0THhPMFE0dw?oc=5" target="_blank">Ukraine expecting new delivery of air defence munitions after Zelenskiy, Trump call</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## US approves possible sale to Saudi of ballistic missile warning, satellite communications system - Reuters
+## Argentine court convicts members of Maradona's medical team in homicide trial - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMivgFBVV95cUxPTkpSa3ZfSndLejktNDd0YVR6dE14SWFLdU9yN2pHdTVGSXRtY25TV0V3N3AzUGZMdXloTE94b1B1eXdpeDVFMEcyZDhmQUtjWkNrZnB4V0pLVk9MUndJQnBCa0lqVDVDWWNWQ25hNGlWbk13WEJSeDBNc3V1eVFoWm55YUNBb3Y1NlhacHJ5dV9URkhWUTlMclVZMTJ1UHd4RHN6cXZLcmd4dll0WGxKeVNuZDJ1c3pxZm5HRUZ3?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMisgFBVV95cUxONGF2X1E4RFF0NjZ4TWtmbU9OemduTHVjNm84M3hnYk9NTnMyODI0Y3FoT3g0NVoyNVRoQ09WMHJBUGxHMDR1LUdNWWlVU2x6OFgwQUNvdERKMnJ0MlJ0SlJ3MC13WFEybDVySkJBWGc1U2lRVmFWTlpodEZWSmlvbU5OMldmMGNRTGM1YlNxRkRIdjJiMEExV1hlMU1QaVBoQlNPdzlQZU9NWUI5aE5mcjNn?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxPTkpSa3ZfSndLejktNDd0YVR6dE14SWFLdU9yN2pHdTVGSXRtY25TV0V3N3AzUGZMdXloTE94b1B1eXdpeDVFMEcyZDhmQUtjWkNrZnB4V0pLVk9MUndJQnBCa0lqVDVDWWNWQ25hNGlWbk13WEJSeDBNc3V1eVFoWm55YUNBb3Y1NlhacHJ5dV9URkhWUTlMclVZMTJ1UHd4RHN6cXZLcmd4dll0WGxKeVNuZDJ1c3pxZm5HRUZ3?oc=5" target="_blank">US approves possible sale to Saudi of ballistic missile warning, satellite communications system</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxONGF2X1E4RFF0NjZ4TWtmbU9OemduTHVjNm84M3hnYk9NTnMyODI0Y3FoT3g0NVoyNVRoQ09WMHJBUGxHMDR1LUdNWWlVU2x6OFgwQUNvdERKMnJ0MlJ0SlJ3MC13WFEybDVySkJBWGc1U2lRVmFWTlpodEZWSmlvbU5OMldmMGNRTGM1YlNxRkRIdjJiMEExV1hlMU1QaVBoQlNPdzlQZU9NWUI5aE5mcjNn?oc=5" target="_blank">Argentine court convicts members of Maradona's medical team in homicide trial</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
