@@ -1,70 +1,68 @@
 # 每日财经新闻
 
-更新时间：2026-12-21 20:57:03
+更新时间：2026-12-22 06:11:41
 
-## RBNZ’s Breman Says Weak Kiwi Dollar Problematic in Inflation Fight
+## Top Polish Arms Producer PGZ Eyes Takeovers on NATO’s Eastern Flank
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-21/rbnz-s-breman-says-weak-kiwi-dollar-problematic-in-inflation-fight
+链接：https://www.bloomberg.com/news/articles/2026-12-22/poland-defense-producer-pgz-adam-leszkiewicz-takeovers-nato-eastern-flank
 
 正文长度：0
 
-摘要：New Zealand’s battered currency, which hit a 17-year low last week, is complicating the Reserve Bank’s fight against inflation, Governor Anna Breman said.
+摘要：PGZ SA is looking for acquisitions on NATO’s eastern flank as Poland’s largest arms producer sees revenue reaching record highs on rising military army orders.
 
 
 ---
 
-## Odd Lots: Why the T-34 Tank Is So Important in World History
+## Asian Chip Stocks Drop as Investors Rotate Away: Markets Wrap
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-21/odd-lots-why-t-34-tank-is-so-important-in-world-history-video
+链接：https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates
 
 正文长度：0
 
-摘要：Legendary historian and author Adam Tooze joins Joe Weisenthal and Tracy Alloway to discuss the Nazi wartime economy and his admiration for the T-34 tank. They spoke on the Odd Lots podcast, recorded live at New York’s City Winery. (Source: Bloomberg)
+摘要：Asian chip stocks dropped as investors rotated out of semiconductors and into other sectors, echoing a shift seen on Wall Street, where large technology companies were the main beneficiaries. The dollar edged higher.
 
 
 ---
 
-## TC Energy Plans C$5.8 Billion Spending for Canada Gas Lines
+## Copper Wavers Near $12,000 a Ton as Traders Weigh Supply Risks
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-21/tc-energy-plans-c-5-8-billion-spending-for-canada-gas-lines
+链接：https://www.bloomberg.com/news/articles/2026-12-22/copper-steadies-above-12-000-as-supply-concerns-offer-support
 
 正文长度：0
 
-摘要：TC Energy Corp. plans to invest C$5.83 billion ($4.1 billion) in Western Canadian natural gas pipelines over the next five years to cope with an expected surge in demand from oil sands producers and power generators, according to a regulatory filing.
+摘要：Copper wavered around $12,000 a ton, as traders weighed mounting concerns over supplies from Chile to Congo.
 
 
 ---
 
-## Historian Adam Tooze: Are We on the Brink of Another World War?
+## Hungary’s Sizzling Shares Head Into 2027 With Gains Seen Slowing
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-21/historian-adam-tooze-are-we-on-the-brink-of-another-world-war
+链接：https://www.bloomberg.com/news/articles/2026-12-22/hungary-peter-magyar-2027-valuations-corporate-profits-bux-index
 
 正文长度：0
 
-摘要：In the past years, we’ve seen the rise of authoritarianism, an unraveling of financial and social systems and consolidation of control over resources — are these events echoing those of pre-war 1930s?
-
-Legendary historian and author Adam Tooze joins Joe Weisenthal and Tracy Alloway to talk about whether he sees us entering another World War. They spoke on the Odd Lots podcast, recorded live at New York’s City Winery. (Source: Bloomberg)
+摘要：Hungary’s rocketing stock market is heading into 2027 with brokers and asset managers predicting further gains, albeit at a slower pace amid rising valuations and concerns about corporate profits.
 
 
 ---
 
-## SpaceX Starts Trump Account Gift That May Top $20 Billion
+## Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-21/musk-spacex-begin-trump-account-gift-that-could-top-20-billion
+链接：https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks
 
 正文长度：0
 
-摘要：Elon Musk and SpaceX have begun distributing shares to US children through Trump Accounts, fulfilling a pledge that could amount to more than $20 billion.
+摘要：Gold extended losses as a recent rise in energy prices stoked inflation concerns, lifting US Treasury yields and expectations for further Federal Reserve rate hikes.
 
 
 ---
@@ -75,7 +73,7 @@ Legendary historian and author Adam Tooze joins Joe Weisenthal and Tracy Alloway
 
 链接：https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html
 
-正文长度：1024
+正文长度：1014
 
 摘要：The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.
 
@@ -88,7 +86,7 @@ The acquisition will expand Capital One Auto's portfolio, which includes Auto Na
 Cars.com serves more than 24 million people each month looking to buy or sell cars with nearly 20,000 dealers.
 The deal is expected to close in the first quarter of 2027.
 Cars.com CEO Tobi Hartmann is expected to remain at the helm of the online automotive marketplace, according to the release.
-Shares of Cars.com gained about 33% in early trading Monday to roughly the $17 per share purchase price.
+Shares of Cars.com closed up nearly 32% on Monday to roughly the $17 per share purchase price.
 
 </details>
 
@@ -283,132 +281,132 @@ For fiscal 2027, Darden changed its outlook for net earnings per share from cont
 
 ---
 
-## Sports venture founded by Tiger Woods and Rory McIlroy hits $1.2bn valuation - Financial Times
+## China summons chipmakers over threat from new US export controls - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPSGdNVHFEd01fTHlSSXZOczMzcVVaNU44QVhZM2tCcG14REpYODZjb2xiUXRCdGk3eHl2VndReDZtcGJpS1gzNm13MEZmRUVfd2xKZk5ESWxjZ2tmc3pKeC16NGI5Q0trQkZmSHBQaC1IUWxndVJHWjIwSkZ3MFFhS2sxZTc?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNRVd6cWwwN3otdTJBdlh1dGFVckJ4R3BxYTI3QXFLanVJbXdnX05obUNwTF9OTGMyTWlOZnhVak5TRUMwREI2a2xtRFBGNUJBbEJaSVpCTUdZcDhmTnRjTnBhX0hYNjFHck9keWFtYmpyN3hLUGhNelRjS0NEMGhUbndnZ2I?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPSGdNVHFEd01fTHlSSXZOczMzcVVaNU44QVhZM2tCcG14REpYODZjb2xiUXRCdGk3eHl2VndReDZtcGJpS1gzNm13MEZmRUVfd2xKZk5ESWxjZ2tmc3pKeC16NGI5Q0trQkZmSHBQaC1IUWxndVJHWjIwSkZ3MFFhS2sxZTc?oc=5" target="_blank">Sports venture founded by Tiger Woods and Rory McIlroy hits $1.2bn valuation</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNRVd6cWwwN3otdTJBdlh1dGFVckJ4R3BxYTI3QXFLanVJbXdnX05obUNwTF9OTGMyTWlOZnhVak5TRUMwREI2a2xtRFBGNUJBbEJaSVpCTUdZcDhmTnRjTnBhX0hYNjFHck9keWFtYmpyN3hLUGhNelRjS0NEMGhUbndnZ2I?oc=5" target="_blank">China summons chipmakers over threat from new US export controls</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## EU sends officials to aid Serbia arms factory blast inquiry - Financial Times
+## What US controls on chip exports to China mean for Nvidia — and the world - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNbGNzYWo5WjFKUVpBeS00cHJXVXhqZjJFdGdHT1ZjU01XUklEWG54MDA0UGRkT1NiNGd6ZlZkd1l5SWoyYy1fQ0wtNjFoOTNoTUxON05CQ0V3T1lxVW5QMXRrMFQtVkFvTDRtaTB5eC1zeW9zOGxJWVFXVm5xNzE5VkYydk4?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPd19rQTk1TnVLQlVYX0dFREFZb2M0Q1RxcGloYWsxR3hoYThjazFtWXBldXlTcUJ4RlF6RmhBVXB6TDJVU1dWYkNFMzFwY2RhWThEZXdoMDBWY1dDbzZ3TXYxbjQxQTBjbVpoc0VYUlhrQWZJMVFvSlI0TjBfZHo2OHBicS0?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNbGNzYWo5WjFKUVpBeS00cHJXVXhqZjJFdGdHT1ZjU01XUklEWG54MDA0UGRkT1NiNGd6ZlZkd1l5SWoyYy1fQ0wtNjFoOTNoTUxON05CQ0V3T1lxVW5QMXRrMFQtVkFvTDRtaTB5eC1zeW9zOGxJWVFXVm5xNzE5VkYydk4?oc=5" target="_blank">EU sends officials to aid Serbia arms factory blast inquiry</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPd19rQTk1TnVLQlVYX0dFREFZb2M0Q1RxcGloYWsxR3hoYThjazFtWXBldXlTcUJ4RlF6RmhBVXB6TDJVU1dWYkNFMzFwY2RhWThEZXdoMDBWY1dDbzZ3TXYxbjQxQTBjbVpoc0VYUlhrQWZJMVFvSlI0TjBfZHo2OHBicS0?oc=5" target="_blank">What US controls on chip exports to China mean for Nvidia — and the world</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Nscale’s $45bn data centre suffered partial collapse days before work halt - Financial Times
+## Carl Icahn’s empire brought low by billions in bad market bets - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQbmlObVdiOFhQVVV6bUF1Sk11STg0cllzdDlzWmxrWVlqOXZCdGRpSWM0cmM4a2lnT0VXZnhXcWlHWUdsX3IyQno1d3V2UzJnMlRja1dRaFd6ZWVod1R4MGJxNXplWEhCNGw0eVh6THdNVmlYQkJzbnMwYThCWDN4MTdDTHQ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPWjRpejVVeWtyYlNIYUpwTDlBeGRPY19hQ0lLMmk4V1ZJZ3hQb3UyQ1Bqc1JwNGhmeWtXSTR2TlRCZFh3OVhGeGVoZkd4NjBRVUxFY3BuWDVqd2k1UXZxS1pRc1dNLV9CSUF6NWFHRGVRTzNVY2dpOVVUSW1VQUVrTzZpTE8?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQbmlObVdiOFhQVVV6bUF1Sk11STg0cllzdDlzWmxrWVlqOXZCdGRpSWM0cmM4a2lnT0VXZnhXcWlHWUdsX3IyQno1d3V2UzJnMlRja1dRaFd6ZWVod1R4MGJxNXplWEhCNGw0eVh6THdNVmlYQkJzbnMwYThCWDN4MTdDTHQ?oc=5" target="_blank">Nscale’s $45bn data centre suffered partial collapse days before work halt</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPWjRpejVVeWtyYlNIYUpwTDlBeGRPY19hQ0lLMmk4V1ZJZ3hQb3UyQ1Bqc1JwNGhmeWtXSTR2TlRCZFh3OVhGeGVoZkd4NjBRVUxFY3BuWDVqd2k1UXZxS1pRc1dNLV9CSUF6NWFHRGVRTzNVY2dpOVVUSW1VQUVrTzZpTE8?oc=5" target="_blank">Carl Icahn’s empire brought low by billions in bad market bets</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Lebanon arrests top former officials over Beirut port blast - Financial Times
+## The age of the luxury super-fake - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOb181SmV3UGdhLWk2NWpOZjJUU2JpaXViWG9lYVpuY19oeE5NMXlkOVJnVzV4UUpXdnRHNEwxWm1lNC03Z0FQMUQ0ZjJtUVBhSm12V1pYdzFSTFo2UGx5QlZjZ1p2M2xQTWxCamM1dHVnLUdKVVFpbmduaVJKYlBDVHh0SDQ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPTl83SUJTZVVSM0JSX05ybUVqWnl6eEFNYTZzWnFfSXM3YXZPVzVfdDVlWVUzOU8zY2dRVV9VQU1mOG10bTdNSVpqSURyQ2JIVnhGUzlfdWRyejVDc1F0WXE4Tk52aVJmOHZLbWZqUl9Uby1IOENKUnRKaDYzSDlTY1c0U2k?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOb181SmV3UGdhLWk2NWpOZjJUU2JpaXViWG9lYVpuY19oeE5NMXlkOVJnVzV4UUpXdnRHNEwxWm1lNC03Z0FQMUQ0ZjJtUVBhSm12V1pYdzFSTFo2UGx5QlZjZ1p2M2xQTWxCamM1dHVnLUdKVVFpbmduaVJKYlBDVHh0SDQ?oc=5" target="_blank">Lebanon arrests top former officials over Beirut port blast</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPTl83SUJTZVVSM0JSX05ybUVqWnl6eEFNYTZzWnFfSXM3YXZPVzVfdDVlWVUzOU8zY2dRVV9VQU1mOG10bTdNSVpqSURyQ2JIVnhGUzlfdWRyejVDc1F0WXE4Tk52aVJmOHZLbWZqUl9Uby1IOENKUnRKaDYzSDlTY1c0U2k?oc=5" target="_blank">The age of the luxury super-fake</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Kering chief backtracks on criticism of ‘depressed’ Gucci staff - Financial Times
+## Euro set for biggest yearly drop in more than a decade - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQQzJMa2VZSFlwdjhNM3hsaWZGeVk4UXVyRndCUUtnVkFKaVlNbnNIN0FicTViTHNUdFBrbGZXdW9EdXktbm9MdGlLMWtpSTFpQzRoV1FIVlo0X2Z2cEFGeW9xWS11TUJQNms3dDE3UXNwa1FzeXRCREVQWFhoQ21RQWFFbmQ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQcm44RUVJaGJLbTUtOVpTaXJ3Y2Q2REdXdjdoRkNDajdJcUtLRnBYcXNxTEhwdmNxbHJ4OG5FcF8yYnFJcmhDTmdaQnlxYS1BaFJYRW4wOHNmOW1Jam50ZVRrZjVyTGRDZkF1UXQtWVBRUXZqOWhHT0JVd1FDOEg4MUpNOUM?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQQzJMa2VZSFlwdjhNM3hsaWZGeVk4UXVyRndCUUtnVkFKaVlNbnNIN0FicTViTHNUdFBrbGZXdW9EdXktbm9MdGlLMWtpSTFpQzRoV1FIVlo0X2Z2cEFGeW9xWS11TUJQNms3dDE3UXNwa1FzeXRCREVQWFhoQ21RQWFFbmQ?oc=5" target="_blank">Kering chief backtracks on criticism of ‘depressed’ Gucci staff</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQcm44RUVJaGJLbTUtOVpTaXJ3Y2Q2REdXdjdoRkNDajdJcUtLRnBYcXNxTEhwdmNxbHJ4OG5FcF8yYnFJcmhDTmdaQnlxYS1BaFJYRW4wOHNmOW1Jam50ZVRrZjVyTGRDZkF1UXQtWVBRUXZqOWhHT0JVd1FDOEg4MUpNOUM?oc=5" target="_blank">Euro set for biggest yearly drop in more than a decade</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount - Reuters
+## Democrats rebuke government's reported Red Cross HQ sale to Trump library foundation - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG5UUUg3cHhsTi1OQW1URi1yODNZLTFrRUxNbGpDaEJlQmd1dVZkN0ZGOVF1T0Q0anVmRUw1ZzA0YVhpQnNKMVZVOTVZeFNjbVhjUW9iOUNuU0xmbDEycW8wTlNTNnI3Ymc4WVpYaE8wV2IyaTE5bTlHcVN3QW1WZUxUbjFHendJNmhaSzBwWVl3UW1aVHFLcDJiUlp2NTliaVdwQUNNSURfMnZHTHZj?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkd5cU5felJqejViclphWlRCd3RjM3p4VG11TXZ6X2lMNU01bktQeWFKZ0paSDYwZHJGaWZvdnpJMG5hYWUxblpJQ19pekU5bTlPUHRUVkV0MHg1RjcwRTMybnZDRWJZMkhrbmdlN0plQ1NKRnJCSkNUdmhlWERXalZZMEx2WmZEWW1vM2p1bEIwdkgtMnJQelZ2dlJlek9vN2JZRy14bmx1aGQtTXZwWXUySHgxVUZaOFc4?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG5UUUg3cHhsTi1OQW1URi1yODNZLTFrRUxNbGpDaEJlQmd1dVZkN0ZGOVF1T0Q0anVmRUw1ZzA0YVhpQnNKMVZVOTVZeFNjbVhjUW9iOUNuU0xmbDEycW8wTlNTNnI3Ymc4WVpYaE8wV2IyaTE5bTlHcVN3QW1WZUxUbjFHendJNmhaSzBwWVl3UW1aVHFLcDJiUlp2NTliaVdwQUNNSURfMnZHTHZj?oc=5" target="_blank">NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkd5cU5felJqejViclphWlRCd3RjM3p4VG11TXZ6X2lMNU01bktQeWFKZ0paSDYwZHJGaWZvdnpJMG5hYWUxblpJQ19pekU5bTlPUHRUVkV0MHg1RjcwRTMybnZDRWJZMkhrbmdlN0plQ1NKRnJCSkNUdmhlWERXalZZMEx2WmZEWW1vM2p1bEIwdkgtMnJQelZ2dlJlek9vN2JZRy14bmx1aGQtTXZwWXUySHgxVUZaOFc4?oc=5" target="_blank">Democrats rebuke government's reported Red Cross HQ sale to Trump library foundation</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Iraq opens probe after four charred bodies found in burned vehicle - Reuters
+## Australia's Albanese vows to protect supply chains amid wave of cyberattacks - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEh0Z3ZPaTFNSUtxVnBONmN5aGgtclRoQUhac0J6dGxGSlM5NmtXbHVIa3M0RzRNSFRReUd0eGpVWlVsempiTXl2NjgwQ1dvU1hXUnZEODNTWk9oQ2x2RDRxVW9vVUNqenBaZlN3TVhoT3dkNnRlZjVzZkVaTHBwaTJuVDRfX3h4ODN4Wm5ERXV4RC1xNENqMERvYzJDSkFmZVBxQlUtNjk?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiwgFBVV95cUxOanVuQm5zRTh2QUZRelJnZU8tUmp4b3d2bHRkZkxOd0pQUDc5YTNhWkctU1U4Z2g1YVF1U1Z6T21FN0xqX2xiejBvUVdZMjFwUnIyQTR1QjlLSTRpTzR1RXdFMGFiYm1rZThQUUpLVkljVl9KRjZDOHJMekFyelI2SWF3VTFtSDZyb2FHcWdScDFUZXRCVlRsWm8zNVRqckZlTDByR01HN0dkeG5BY3RZbzUxZl9WMGdXbjczRmxhY0ZCUQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEh0Z3ZPaTFNSUtxVnBONmN5aGgtclRoQUhac0J6dGxGSlM5NmtXbHVIa3M0RzRNSFRReUd0eGpVWlVsempiTXl2NjgwQ1dvU1hXUnZEODNTWk9oQ2x2RDRxVW9vVUNqenBaZlN3TVhoT3dkNnRlZjVzZkVaTHBwaTJuVDRfX3h4ODN4Wm5ERXV4RC1xNENqMERvYzJDSkFmZVBxQlUtNjk?oc=5" target="_blank">Iraq opens probe after four charred bodies found in burned vehicle</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxOanVuQm5zRTh2QUZRelJnZU8tUmp4b3d2bHRkZkxOd0pQUDc5YTNhWkctU1U4Z2g1YVF1U1Z6T21FN0xqX2xiejBvUVdZMjFwUnIyQTR1QjlLSTRpTzR1RXdFMGFiYm1rZThQUUpLVkljVl9KRjZDOHJMekFyelI2SWF3VTFtSDZyb2FHcWdScDFUZXRCVlRsWm8zNVRqckZlTDByR01HN0dkeG5BY3RZbzUxZl9WMGdXbjczRmxhY0ZCUQ?oc=5" target="_blank">Australia's Albanese vows to protect supply chains amid wave of cyberattacks</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Anthropic revises Claude Constitution to curb AI agent misuse - Reuters
+## Oil prices inch down as rising supply in Middle East offsets shipping risks - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5" target="_blank">Anthropic revises Claude Constitution to curb AI agent misuse</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5" target="_blank">Oil prices inch down as rising supply in Middle East offsets shipping risks</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Anthropic launches Claude 5.6 models with tighter safeguards - Reuters
+## Crypto exchange Binance reports $3 billion profit in 2025 - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa1JwZjcybVR4enMxUXpNS0xrbExRbTdkUmpfOUotVWc2aXVFUFQ1U1RYUTMyREVBOTZORTFZSUZjbFRxOEVaYjM5aEwyZTF1NENQdHZ6MEo5LVhfYWw4TERId2dZc2JFM1VobGVHc0R3SVRpY05UdEhMeWRWYm5XYmF4ZDFyR3NoMzhfR3J5RUsyRS16QnBoOUF0bF9RTEFkd29LUWhYZmhWZw?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiowFBVV95cUxQM1MxVkZ4al9qOG81cTY3OWdGNU95SHB2TzZiaDVRN3BLbDdETXlUeUotSGFodlMwbjdud2VldHdZS29NTWgzUzFLdEt3ZHRsb3o5Tk85eE5UZHBUOWp3T0N4WlI2WmhQbnlraTE0bjUzaF90NHVNQ1pILXRFYnhwVFhjTV9xU3ZzUFF6N0RaZjFQSlhDb2k4d1B1V2Q4dndpWVpr?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa1JwZjcybVR4enMxUXpNS0xrbExRbTdkUmpfOUotVWc2aXVFUFQ1U1RYUTMyREVBOTZORTFZSUZjbFRxOEVaYjM5aEwyZTF1NENQdHZ6MEo5LVhfYWw4TERId2dZc2JFM1VobGVHc0R3SVRpY05UdEhMeWRWYm5XYmF4ZDFyR3NoMzhfR3J5RUsyRS16QnBoOUF0bF9RTEFkd29LUWhYZmhWZw?oc=5" target="_blank">Anthropic launches Claude 5.6 models with tighter safeguards</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxQM1MxVkZ4al9qOG81cTY3OWdGNU95SHB2TzZiaDVRN3BLbDdETXlUeUotSGFodlMwbjdud2VldHdZS29NTWgzUzFLdEt3ZHRsb3o5Tk85eE5UZHBUOWp3T0N4WlI2WmhQbnlraTE0bjUzaF90NHVNQ1pILXRFYnhwVFhjTV9xU3ZzUFF6N0RaZjFQSlhDb2k4d1B1V2Q4dndpWVpr?oc=5" target="_blank">Crypto exchange Binance reports $3 billion profit in 2025</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Greek court sees evidence linking intelligence agency to Predator spyware since 2019 - Reuters
+## US approves possible sale to Saudi of ballistic missile warning, satellite communications system - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcEp4eXBXQ0dnYkdwdnhQdS1UcUpJOGszSDdjWXFFelBfUExLVk41MExvOWxrYktqTGJoTDdzdU5odTRNalJ1Vlk5VUVwOTNfZnJUcHdYdThTS1pHSG1uTG80TndZME1xQ1hQWUppWmVVWG9MV1BEZVdlLTBudVZtWGVxZzNzbThBLWFvT256d1ZjZzF4LWM1b0NuTGtPeFlSS1cxT1hHWjItMWR5V3RQRGRQejVpVXQ5czlPamhlajZDZFhRaTVNdg?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMivgFBVV95cUxPTkpSa3ZfSndLejktNDd0YVR6dE14SWFLdU9yN2pHdTVGSXRtY25TV0V3N3AzUGZMdXloTE94b1B1eXdpeDVFMEcyZDhmQUtjWkNrZnB4V0pLVk9MUndJQnBCa0lqVDVDWWNWQ25hNGlWbk13WEJSeDBNc3V1eVFoWm55YUNBb3Y1NlhacHJ5dV9URkhWUTlMclVZMTJ1UHd4RHN6cXZLcmd4dll0WGxKeVNuZDJ1c3pxZm5HRUZ3?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcEp4eXBXQ0dnYkdwdnhQdS1UcUpJOGszSDdjWXFFelBfUExLVk41MExvOWxrYktqTGJoTDdzdU5odTRNalJ1Vlk5VUVwOTNfZnJUcHdYdThTS1pHSG1uTG80TndZME1xQ1hQWUppWmVVWG9MV1BEZVdlLTBudVZtWGVxZzNzbThBLWFvT256d1ZjZzF4LWM1b0NuTGtPeFlSS1cxT1hHWjItMWR5V3RQRGRQejVpVXQ5czlPamhlajZDZFhRaTVNdg?oc=5" target="_blank">Greek court sees evidence linking intelligence agency to Predator spyware since 2019</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxPTkpSa3ZfSndLejktNDd0YVR6dE14SWFLdU9yN2pHdTVGSXRtY25TV0V3N3AzUGZMdXloTE94b1B1eXdpeDVFMEcyZDhmQUtjWkNrZnB4V0pLVk9MUndJQnBCa0lqVDVDWWNWQ25hNGlWbk13WEJSeDBNc3V1eVFoWm55YUNBb3Y1NlhacHJ5dV9URkhWUTlMclVZMTJ1UHd4RHN6cXZLcmd4dll0WGxKeVNuZDJ1c3pxZm5HRUZ3?oc=5" target="_blank">US approves possible sale to Saudi of ballistic missile warning, satellite communications system</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
