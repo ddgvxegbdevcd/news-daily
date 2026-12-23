@@ -1,47 +1,21 @@
 # 每日财经新闻
 
-更新时间：2026-12-23 05:33:40
+更新时间：2026-12-23 18:52:13
 
-## Louis Vuitton Faces Sales Drop in China
+## SpaceX Offers More Details on Ukraine Starlink Controversy
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-23/louis-vuitton-faces-sales-drop-in-china-video
+链接：https://www.bloomberg.com/news/articles/2026-12-23/spacex-offers-more-details-on-ukraine-starlink-controversy
 
 正文长度：0
 
-摘要：Louis Vuitton is losing its grip on one of its most important markets, with sales in China tumbling. The downturn is putting fresh pressure on parent company LVMH and billionaire Bernard Arnault, who's now overseeing a rethink of the luxury brand's China strategy. Bloomberg’s Shirley Zhao explains further. (Source: Bloomberg)
+摘要：SpaceX offered fresh details about its decision in October to throttle the speed of its Starlink communication service in Ukraine, an episode that sparked a backlash among Democratic lawmakers who will soon control powerful congressional committees on Capitol Hill.
 
 
 ---
 
-## How Younger Wealth Is Reshaping Private Jet Travel
-
-来源：彭博社
-
-链接：https://www.bloomberg.com/news/videos/2026-12-23/how-younger-wealth-is-reshaping-private-jet-travel-video
-
-正文长度：0
-
-摘要：A new generation of wealthy travelers is transforming private aviation, prioritizing flexibility, connectivity and family experiences over aircraft ownership. With 47 percent of VistaJet’s first-time private flyers now under 45 years of age, Vista’s investment in the Challenger 3500 reflects evolving demand for more personalized and efficient travel. VistaJet US President Leona Qi speaks with Yvonne Man on "Insight with Haslinda Amin." (Source: Bloomberg)
-
-
----
-
-## Latest Oil Market News and Analysis for Dec. 23
-
-来源：彭博社
-
-链接：https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23
-
-正文长度：0
-
-摘要：Oil fell as President Donald Trump signaled he had no near-term plan to resume strikes on Iran, reducing the odds of re-escalation.
-
-
----
-
-## Stocks Drop on Concern Over Chip Curbs, Oil Falls: Markets Wrap
+## US Stocks Climb With Tech Shares Leading Gains: Markets Wrap
 
 来源：彭博社
 
@@ -49,20 +23,108 @@
 
 正文长度：0
 
-摘要：Asia’s benchmark stock index fell with US equity futures as concern over tighter curbs on US chip exports outweighed a report that President Donald Trump expressed skepticism about the bill. Oil declined.
+摘要：Stocks extended gains on Wednesday in a tech-led rally as US economic data showed growth remain strong, even as it supported the case for the Federal Reserve to continue raising interest rates.
 
 
 ---
 
-## India’s Company Bond Rush Sets Stage for Record December Quarter
+## A Stunning Report About How Anthropic Really Works
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-23/india-s-company-bond-rush-sets-stage-for-record-december-quarter
+链接：https://www.bloomberg.com/news/newsletters/2026-12-23/a-stunning-report-about-how-anthropic-really-works
 
 正文长度：0
 
-摘要：India’s local-currency corporate bond market is heading for its record December-quarter sales as companies race to lock in borrowing costs in anticipation of further monetary tightening and higher yields.
+摘要：Is this what it takes to win?
+
+
+---
+
+## Devon Ordered to Pay $50 Million in Permian Wastewater Dispute
+
+来源：彭博社
+
+链接：https://www.bloomberg.com/news/articles/2026-12-23/devon-ordered-to-pay-50-million-in-permian-wastewater-dispute
+
+正文长度：0
+
+摘要：Devon Energy Corp. was ordered to pay $50 million by a jury in West Texas after a small shale producer claimed its crude reserves were watered out by the larger company’s disposal of oil-field wastewater.
+
+
+---
+
+## Yen Watchers Split on Prospect for Currency Rebound in 2027
+
+来源：彭博社
+
+链接：https://www.bloomberg.com/news/articles/2026-12-23/yen-watchers-divided-on-prospect-for-currency-to-rebound-in-2027
+
+正文长度：0
+
+摘要：Currency strategists are split on whether 2027 will bring relief for the yen or another year of pain.
+
+
+---
+
+## A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race
+
+来源：CNBC
+
+链接：https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html
+
+正文长度：9207
+
+摘要：J&amp;J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.
+
+<details>
+<summary><b>👉 点击展开 / 收起正文</b></summary>
+
+> For decades, multiple myeloma has been a blood cancer defined by relapse. Even as treatments for the disease have improved dramatically, most patients eventually see it return, forcing them to move through successive rounds of therapy.
+Now, drugmakers are racing to change that trajectory by developing more powerful immunotherapies and testing them earlier in the disease to achieve deeper, longer-lasting remissions for patients.
+Johnson & Johnson is leading the race in this "trispecific" drug class for multiple myeloma, with competitors such as AbbVie and Innovent Biologics following. Those experimental drugs bind to three targets at once.
+J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development for treating multiple myeloma. The medicine is designed to grab onto immune cells while attacking cancer cells through two different targets simultaneously.
+Researchers hope that the approach could help overcome one of the biggest challenges in treating multiple myeloma: the cancer's ability to evolve and evade treatment. The stakes are high, with an estimated 36,000 new cases of the disease projected to be diagnosed in the U.S. 2026.
+Early results from a small study of newly diagnosed patients, presented in December, offer a glimpse of that hope. After six cycles of treatment with a combination regimen centered on J&J's drug, all 21 patients tested negative for minimal residual disease, or MRD. That means researchers couldn't detect myeloma in the patients' bone marrow, even with a sensitive test that can find roughly one cancer cell among 100,000 cells. All enrolled patients in the study were eligible for a stem cell transplant.
+J&J's findings are preliminary, and it's still unclear how long those remissions will last in larger and longer trials.
+But J&J, which has built a major multiple myeloma franchise spanning its blockbuster antibody Darzalex, its CAR-T cell therapy Carvykti and two approved bispecific antibodies, hopes ramantamig can become the next backbone of treatment in the area. In other words, the company sees it becoming a foundational therapy that doctors could use across different stages of the disease and combine with other medicines.
+In early December, J&J said it estimated a potential peak-year sales opportunity of more than $15 billion for the drug.
+How J&J's trispecific was born
+Ramantamig's origins date back nearly a decade, when J&J scientist Kodandaram "Ram" Pillarisetti was searching for new ways to overcome multiple myeloma's ability to elude treatment.
+In May 2013, he identified a protein called GPRC5D that appeared elevated in certain early stages of the disease. Despite limited research on the protein and challenges with developing drugs to target it, J&J pursued a solution. That work led to Talvey, a bispecific antibody approved in 2023 that targets GPRC5D.
+But researchers later noticed that myeloma cells didn't always express the same levels of GPRC5D and another important target, BCMA. Pillarisetti said that prompted him to ask: "Why don't we target two antigens simultaneously and come up with a new antibody?"
+The idea for ramantamig, which was named after Pillarisetti, was born in November 2017.
+Unlike a bispecific antibody, which binds to two targets, ramantamig is designed to go after two distinct proteins, BCMA and GPRC5D, on multiple myeloma cells, while simultaneously binding to CD3 on T cells, bringing immune cells into close proximity with the cancer.
+Pillarisetti believes targeting two proteins on cancer cells could make it harder for myeloma to evade treatment. Even if a cell reduces or loses one target, the drug could still latch onto the second and help T cells destroy it. This potential advantage is still being evaluated in clinical trials.
+For Pillarisetti, the years of work are ultimately about helping patients.
+"I feel happy when a patient says I lived one day extra, or I was able to attend my grandkids' graduation or marriage," he said. "Helping patients is what makes me feel good every day."
+Promising early data
+The Phase 2 study results suggest J&J's drug, in combination with Darzalex and another myeloma drug, lenalidomide, could produce strong responses in patients with newly diagnosed multiple myeloma.
+Nineteen patients achieved a complete response or better after six treatment cycles, meaning they met standard criteria for having no detectable myeloma on routine tests. All 21 participants went a step further, testing negative for MRD.
+"That's something that we do not see, for example, with the other regimens," said Dr. Niels van de Donk, a hematology professor at Amsterdam University Medical Center and the primary investigator on another trial of J&J's drug.
+He said patients typically need more time and high-dose chemotherapy followed by a stem cell transplant to achieve those outcomes. The 100% MRD-negativity rate is "really unprecedented," he said.
+Leerink Partners analyst David Risinger said full results presented at the American Society of Hematology meeting this month were even stronger than J&J's initial announcement suggested.
+Risinger said that with a more sensitive threshold of looking for one cancer cell in a million cells, 18 of 19 evaluable patients tested negative for MRD. One result was indeterminate.
+Eliminating lingering cancer cells matters, because patients can relapse even after appearing to be in remission. More complete remissions are generally associated with longer periods before the cancer returns, though researchers need to follow patients longer to determine whether that translates into better long-term outcomes with J&J's drug.
+There are also questions about how patients tolerate the drug. Sixteen of the 21 patients experienced at least one Grade 3 or 4 adverse event, classified as severe or life-threatening. The most common was neutropenia, a drop in infection-fighting white blood cells. Three patients developed severe rashes, and two stopped ramantamig because of rash-related effects.
+J&J is removing lenalidomide from the regimen in its next testing phase. Van de Donk said the drug may not be necessary to achieve strong responses and could have contributed to skin toxicity.
+Larger trials will need to show whether ramantamig can deliver similarly strong results with fewer side effects, and whether patients can stay in remission over time.
+Racing toward a cure
+J&J hopes ramantamig can help more patients achieve long-lasting remissions and potentially move multiple myeloma treatment closer to a cure one day.
+"You know we never used to talk about cure. Now we are talking about the potential cure in multiple myeloma," Dr. Yusri Elsayed, J&J's global therapeutic area head of oncology, said in an interview.
+Elsayed said when he first began treating myeloma patients, many died within two years. Newer treatments, including CAR-T therapies such as Carvykti, have since helped some patients remain in remission for years after treatment.
+Elsayed said he believes ramantamig could push that progress further given the promise of the recent data. Ramantamig also offers convenience as a monthly or even once-every-two-months injection, avoiding the complex, personalized manufacturing process of CAR-T therapies and the frequent hospital visits required for current bispecific antibodies.
+Still, Elsayed cautioned that researchers will need years of follow-up data before they can determine whether patients on the drug have been cured.
+"You have to kind of assume that this will lead to a larger percentage of patients we hopefully call cured, but that is a retrospective look at it, and we have to wait until then to call them that," Elsayed said.
+For Yelak Biru, a patient who was diagnosed with multiple myeloma at age 25 in 1995, the progress in multiple myeloma treatment has transformed his life. Doctors initially told Biru he had just two or three years to live. After several rounds of treatment and relapses, he received Carvykti in 2022.
+Last month marked four years since his treatment. He remains without detectable disease and, for the first time since his diagnosis, has not needed ongoing treatment.
+Biru said he hopes newer drugs, particularly those targeting multiple proteins on cancer cells, will make it harder for myeloma to evade treatment and allow patients to spend longer off therapy.
+J&J is making a major bet on that possibility. The company said it has five Phase 2 and Phase 3 studies underway for ramantamig that can support regulatory applications, including in both newly diagnosed and relapsed multiple myeloma.
+The company isn't alone in pursuing trispecific antibodies for multiple myeloma. AbbVie and its partner Ichnos Glenmark Innovation reported updated Phase 1 results for a trispecific targeting a protein called CD38 and BCMA, and said they expect to move it into Phase 3 trials. Innovent Biologics also reported updated Phase 1 data for a drug targeting the same three proteins as ramantamig.
+Despite the progress in the area, Biru cautioned that the fight against myeloma is far from over. Some patients still exhaust available treatments and access to some newer therapies is uneven.
+"The war is not won against myeloma yet," he said.
+
+</details>
 
 
 ---
@@ -233,177 +295,132 @@ Others aren't so sure.
 
 ---
 
-## Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend
-
-来源：CNBC
-
-链接：https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html
-
-正文长度：5405
-
-摘要：Disney's and Marvel's "Avengers: Doomsday" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.
-
-<details>
-<summary><b>👉 点击展开 / 收起正文</b></summary>
-
-> Disney's star-studded tentpole "Avengers: Doomsday" is bringing more gloom than Doom ahead of its opening weekend.
-The 39th entrant in the Marvel Cinematic Universe has generated the lowest Rotten Tomatoes score in franchise history — a lackluster 42% from critics as of Friday morning. It's one of only four films under the Marvel banner to be considered "rotten" on the review aggregation site.
-However, the underwhelming industry response is buoyed by an 84% audience score and likely won't affect the film's projected record-breaking opening weekend, box office analysts say.
-"Avengers: Doomsday" collected an all-time-high $75 million in Thursday domestic preview sales and has already secured nearly $250 million from international markets, Disney reported Friday. The film is projected to exceed $300 million in domestic box office across the full weekend, with some experts anticipating closer to $375 million, which would be the highest opening weekend in domestic box office history.
-Fan excitement for "Doomsday" led many moviegoers to purchase tickets well in advance of the Dec. 18 release date — some for as much as $300 per ticket on third-party resale sites. And poor reviews likely won't deter those enthusiasts from seeing the film.
-"Pent-up fan demand likely overrides softer critic reviews [with] strong pre-sales," Sean Diffley, an analyst at Morgan Stanley, wrote in a research note published Wednesday.
-Diffley said critic reviews typically have a low correlation with box office success, noting that around 25% of billion-dollar franchises have Rotten Tomatoes scores of under 60%.
-Warner Bros.' and Legendary's "Dune: Part Three" also hits theaters this weekend and is similarly underwhelming critics, with a franchise-low Rotten Tomatoes rating of 78% as of Friday.
-Still, "Dune: Part Three" captured $20 million in Thursday preview ticket sales, according to Warner Bros., notching a new franchise high.
-The dual release of "Doomsday" and "Dune" — dubbed "Dunesday" in a "Barbenheimer"-esque double-feature event — could fuel a record $485 million weekend at the box office, according to Diffley.
-The previous all-time high was set in July when "Spider-Man: Brand New Day" opened to the tune of $360.1 million, leading the weekend to $437.4 million in total box office receipts.
-Where reviews might start to bite
-Where "Doomsday" and the Marvel Cinematic Universe, or MCU, as a whole could be impacted by weaker reviews is in the movie's longer run at the box office and overall fan perception, Doug Creutz of TD Cowen wrote in a note published Tuesday.
-The true test will come in the film's second-week sales.
-Major tentpole features traditionally see a 50% to 70% drop in ticket sales after their opening weekend. However, if audience sentiment and word of mouth are poor, that decline could be much sharper and, ultimately, lead to fewer people venturing out to see the movie.
-The most recent team-up film in the franchise, 2019's "Avengers: Endgame," benefited from repeat viewing, which helped prolong its success in theaters for weeks and even months. Even the most loyal fans are less likely to see an underwhelming film more than once.
-"Putting a disappointing film in front of those fans risks damage to one of Disney's most important brands," Creutz wrote. "We also worry that the quality misfire on Doomsday could inject an element of uncertainty into the future MCU slate."
-Marvel reignited fervor for the franchise back in 2024 when it announced the return of Joe and Anthony Russo — the directing duo behind "Captain America: The Winter Soldier," "Captain America: Civil War," "Avengers: Infinity War" and "Avengers: Endgame" — and tapped Iron Man himself, Robert Downey Jr., to take on the role of Doctor Doom.
-"Beyond negatively impacting what we still expect to be a profitable theatrical run, the poor reviews could also further diminish the Marvel brand and cause issues for the timing of the future Marvel slate, including [three] films currently slated for [full-year 2028]," Creutz wrote.
-Next on the docket is "Avengers: Secret Wars," due in theaters December 2027. Then comes an X-Men film in May 2028, a Ghost Rider flick in July 2028 and a third Black Panther feature in December 2028.
-"We believe Disney currently faces an unappealing choice: stick with the existing plan and risk further damage to the MCU brand, or go with a reset to the current slate timing in order to give Secret Wars a better (but not guaranteed) chance of living up to Marvel's fading track record of excellence," Creutz added.
-Also fueling Marvel's brand issues is a decision by the studio to restrict which audiences have access to end-credit scenes for "Doomsday." For Marvel fans, post-credit scenes have become essential viewing as they often showcase future stories in the cinematic universe.
-After shifting the release of "Doomsday" to the same date as "Dune: Part Three," Disney was unable to secure any Imax screens and, instead, created its own certification for premium large-format theaters that it calls "Infinity Vision."
-Only moviegoers who purchased tickets for these PLF screens will be able to see the MCU teaser at the end of the film.
-More than 4,000 domestic theaters will play "Doomsday" this weekend, including around 1,500 individual screens that are certified as "Infinity Vision."
-Disclosure: Versant is the parent company of CNBC and Rotten Tomatoes.
-
-</details>
-
-
----
-
-## Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds - Financial Times
+## Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNUXN3RnVwZ08tVC1nXzdFQ2phQ2IwYmloZlpiMkRWY0xkTk1PcHYxbWxoMnhrMHcwUEMtaVoyRzRVSnZkLW02OXdoMDB2bUVOTkR6YXI3aUJHWm5PakcxZmVHWjBNOXZSMW1la0xJbVZJRko2UkhGd0ZBQ1FjUWp0TWFXNC0?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOVVpBVXItdUZYNFA4X2dCVUZGM0ZIX1I1WndhLTdwWEgxTGpXU1FCSVlTRExLcF9ycndaOUxLTkdpUjJKRHNOSF9ZZGtaUUc0YURkYjA5Y3lyM2FiR0FZOUlSU2xnYUd4ektxLUxSZEhjeklZY2VTM2NZN2hVWnRuLU1vbDQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNUXN3RnVwZ08tVC1nXzdFQ2phQ2IwYmloZlpiMkRWY0xkTk1PcHYxbWxoMnhrMHcwUEMtaVoyRzRVSnZkLW02OXdoMDB2bUVOTkR6YXI3aUJHWm5PakcxZmVHWjBNOXZSMW1la0xJbVZJRko2UkhGd0ZBQ1FjUWp0TWFXNC0?oc=5" target="_blank">Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOVVpBVXItdUZYNFA4X2dCVUZGM0ZIX1I1WndhLTdwWEgxTGpXU1FCSVlTRExLcF9ycndaOUxLTkdpUjJKRHNOSF9ZZGtaUUc0YURkYjA5Y3lyM2FiR0FZOUlSU2xnYUd4ektxLUxSZEhjeklZY2VTM2NZN2hVWnRuLU1vbDQ?oc=5" target="_blank">Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## PwC international executives rush to limit damage from Japan accounting fraud - Financial Times
+## Toyota makes more hybrids than petrol cars for first time - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOcnhHbDhuWXB4dExjd1Z3d0twalBpOW80NjhLLXc0REpVdG1WZDdtRHlHd3pXcnU0aFBZNDVVQkRnSTQ2azNGdnd3SThFUFhteUVzYWxyczZnR3lNVVRfWDlTZkZqU3J1T0ZHc2tMa0JqWmlGWHdpZEVXVmxWd19EbWJnUFM?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPZnRpb1FQMlpyWXE2cGNqcGF6WE84bnFITmZZLTlmeHNWM3RJcTU2STZ0bEppTzVKNGx5R1pieEZWNFBvekY1TzlBRmdSZVBDbWRka2l4QjVucFpFWXZ4SFFCYWVaTXFlbkpkLVBjbE8tRFEyWjgxT0tmMmVRTXNlVFN2OV8?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOcnhHbDhuWXB4dExjd1Z3d0twalBpOW80NjhLLXc0REpVdG1WZDdtRHlHd3pXcnU0aFBZNDVVQkRnSTQ2azNGdnd3SThFUFhteUVzYWxyczZnR3lNVVRfWDlTZkZqU3J1T0ZHc2tMa0JqWmlGWHdpZEVXVmxWd19EbWJnUFM?oc=5" target="_blank">PwC international executives rush to limit damage from Japan accounting fraud</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPZnRpb1FQMlpyWXE2cGNqcGF6WE84bnFITmZZLTlmeHNWM3RJcTU2STZ0bEppTzVKNGx5R1pieEZWNFBvekY1TzlBRmdSZVBDbWRka2l4QjVucFpFWXZ4SFFCYWVaTXFlbkpkLVBjbE8tRFEyWjgxT0tmMmVRTXNlVFN2OV8?oc=5" target="_blank">Toyota makes more hybrids than petrol cars for first time</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Chip stocks fall on US export curbs - Financial Times
+## PwC boss sparked concern by downing whiskey on stage with Jensen Huang - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxORXRXNnFuQ0duRjA1X1E0VDJiOE5ITjlVX0hYa0NZbG5LS3NIcUxqLXNsZXFjOVBOVWcyV1RzOUZoZnZxVWRxMENqdTlrcmdXalBLdzJUYTQ4SFJLMmtQa0x1TkUyRkJ2RURjMUhGcWIwbGhDNHFuNE9kNExNVXZGVE1Cbmg?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQWTlfSkRIVWdwNWtPQWtqOHhKN21wbVRkWFNiZGo2cUsxRUwwaHI5c0hNZkJjRzRBUFV4V1JkNk82eXJhYzVMUGU2TDE2a2E1c3lwN1I5c0VGS0s3bExxWDAwcDNRbXZFLTMyZ3NfXzZLM0JtUENfZ3o3RkRacmVLWG11ZFI?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxORXRXNnFuQ0duRjA1X1E0VDJiOE5ITjlVX0hYa0NZbG5LS3NIcUxqLXNsZXFjOVBOVWcyV1RzOUZoZnZxVWRxMENqdTlrcmdXalBLdzJUYTQ4SFJLMmtQa0x1TkUyRkJ2RURjMUhGcWIwbGhDNHFuNE9kNExNVXZGVE1Cbmg?oc=5" target="_blank">Chip stocks fall on US export curbs</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQWTlfSkRIVWdwNWtPQWtqOHhKN21wbVRkWFNiZGo2cUsxRUwwaHI5c0hNZkJjRzRBUFV4V1JkNk82eXJhYzVMUGU2TDE2a2E1c3lwN1I5c0VGS0s3bExxWDAwcDNRbXZFLTMyZ3NfXzZLM0JtUENfZ3o3RkRacmVLWG11ZFI?oc=5" target="_blank">PwC boss sparked concern by downing whiskey on stage with Jensen Huang</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## China summons its chipmakers over threat from new US export controls - Financial Times
+## US new home sales fall to four-year low - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNRVd6cWwwN3otdTJBdlh1dGFVckJ4R3BxYTI3QXFLanVJbXdnX05obUNwTF9OTGMyTWlOZnhVak5TRUMwREI2a2xtRFBGNUJBbEJaSVpCTUdZcDhmTnRjTnBhX0hYNjFHck9keWFtYmpyN3hLUGhNelRjS0NEMGhUbndnZ2I?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQdFdCR0hTUU4taEw4ZVBlamhONXFJV3NZZDVPUlFld1VmLTZ3cHlRNGhEZHZNYVl2b1pyQVRRbXlQbUFjc0hVeGZkQUg4SUxWTHVIUXBWTWp3YXRGRFQ5MnlLVGtQM2hJQXBCcF9JR1BKYS02b0FZbUNzbEMwcTdRUkp6M0M?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNRVd6cWwwN3otdTJBdlh1dGFVckJ4R3BxYTI3QXFLanVJbXdnX05obUNwTF9OTGMyTWlOZnhVak5TRUMwREI2a2xtRFBGNUJBbEJaSVpCTUdZcDhmTnRjTnBhX0hYNjFHck9keWFtYmpyN3hLUGhNelRjS0NEMGhUbndnZ2I?oc=5" target="_blank">China summons its chipmakers over threat from new US export controls</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQdFdCR0hTUU4taEw4ZVBlamhONXFJV3NZZDVPUlFld1VmLTZ3cHlRNGhEZHZNYVl2b1pyQVRRbXlQbUFjc0hVeGZkQUg4SUxWTHVIUXBWTWp3YXRGRFQ5MnlLVGtQM2hJQXBCcF9JR1BKYS02b0FZbUNzbEMwcTdRUkp6M0M?oc=5" target="_blank">US new home sales fall to four-year low</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Gucci staff vent anger over Demna’s Los Angeles move - Financial Times
+## McKinsey curbs ‘mindless’ AI spending by consultants as costs soar - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQMGFWSkZha0c4MnZlcEtFNDhMcjhBaTlLRVdJUF94amU4ZU94RHRiTzRCVlpid1htZ2hXSEVFeTN5MzR5ekxTeXFhcW9hejlxU1J6d3FPXzExeEdYamUwdmpGemF2enlEUFREaE5CN1Iycm1VTWtsMXhxdXYwZ0tacERxbjQ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPNHAyUWx0S1B0OHVnbG9UUHdaQUpkVjJtY1luSmF1bWRvUExoWTRhV3Q1WWhLZjhXdDF3SzB1cFhPcEtWVWdYdGxRdHZueGY2M3NsdDEzbGU3OEVqQzd6WGVjQWxPclNyNW9Xd3NxX29tRm12UERYckRuaUVrd09TeW9EWXQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQMGFWSkZha0c4MnZlcEtFNDhMcjhBaTlLRVdJUF94amU4ZU94RHRiTzRCVlpid1htZ2hXSEVFeTN5MzR5ekxTeXFhcW9hejlxU1J6d3FPXzExeEdYamUwdmpGemF2enlEUFREaE5CN1Iycm1VTWtsMXhxdXYwZ0tacERxbjQ?oc=5" target="_blank">Gucci staff vent anger over Demna’s Los Angeles move</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPNHAyUWx0S1B0OHVnbG9UUHdaQUpkVjJtY1luSmF1bWRvUExoWTRhV3Q1WWhLZjhXdDF3SzB1cFhPcEtWVWdYdGxRdHZueGY2M3NsdDEzbGU3OEVqQzd6WGVjQWxPclNyNW9Xd3NxX29tRm12UERYckRuaUVrd09TeW9EWXQ?oc=5" target="_blank">McKinsey curbs ‘mindless’ AI spending by consultants as costs soar</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Pakistani airstrike in Afghanistan kills 12, Taliban government says - Reuters
+## SpaceX says Starlink was extensively used by unauthorized drones in Ukraine - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMEVVYkN2UHZCOTkzTVhHZDBUOElUTXlqaElKWTBxcnN2VVJ5X1VRNy1HQW5zcUxnYlZ4NGpsTDlQYjBmLXlJM1B2QzhiZnUwVVVaclBGcUM0bUlxNm9uOUhWMjhpckEtLVFxSURfMF9lUTBCNGxCakZzTnFjdzJxV1FpN1lWbFZtN3VzTmpEcWxCWXNaQ1d4aFBDN1FQVXJpRWIwdTl5WHlJTzFwTGpzSGN6eWt2OF9VeUg4?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMEVVYkN2UHZCOTkzTVhHZDBUOElUTXlqaElKWTBxcnN2VVJ5X1VRNy1HQW5zcUxnYlZ4NGpsTDlQYjBmLXlJM1B2QzhiZnUwVVVaclBGcUM0bUlxNm9uOUhWMjhpckEtLVFxSURfMF9lUTBCNGxCakZzTnFjdzJxV1FpN1lWbFZtN3VzTmpEcWxCWXNaQ1d4aFBDN1FQVXJpRWIwdTl5WHlJTzFwTGpzSGN6eWt2OF9VeUg4?oc=5" target="_blank">Pakistani airstrike in Afghanistan kills 12, Taliban government says</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5" target="_blank">SpaceX says Starlink was extensively used by unauthorized drones in Ukraine</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96 - Reuters
+## France advances 2027 presidential election by a week - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMixAFBVV95cUxOWVF0ajFORkFROHc5VUZCLUUtWWRHeUZNLXkteXpHNVNVYzE3eGhGbTYyeDVudHB6Q05yZjBFdV9CM0xJQVdHS1NndnpmeU1zcFVZTy0yOWhkYTZvaWJKV0dud1NoekVOcHluMHRuOTQ0ZExfaU43eUNaanhLaUtDaEpqZ09TclpsbllUeG9tQ0tZUER0Z3prNGlKUmpZeGItZ251cXQxVV9Fc0dwVXdUNEZuTVl5TkRTdS1WTkFpQTVBUEZp?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMilgFBVV95cUxOd3RydV9EckZIc2dOa0xuTnpNMWszbTRvSWJRdWx3WGZkd09mWnk0SkVqdW5aWVdMdWJ5YlIxMjNwbWg1bkc2dWU4MFdqem0wS09qdnBwZFVPUWM0TXpwVVc5X1gwYzFEak1tSjFZOW16WEl6Wm1lR3hpelBiRmIyc3ZJeTBNWDdVSXMzMGM3R1RtUWVnbEE?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxOWVF0ajFORkFROHc5VUZCLUUtWWRHeUZNLXkteXpHNVNVYzE3eGhGbTYyeDVudHB6Q05yZjBFdV9CM0xJQVdHS1NndnpmeU1zcFVZTy0yOWhkYTZvaWJKV0dud1NoekVOcHluMHRuOTQ0ZExfaU43eUNaanhLaUtDaEpqZ09TclpsbllUeG9tQ0tZUER0Z3prNGlKUmpZeGItZ251cXQxVV9Fc0dwVXdUNEZuTVl5TkRTdS1WTkFpQTVBUEZp?oc=5" target="_blank">Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxOd3RydV9EckZIc2dOa0xuTnpNMWszbTRvSWJRdWx3WGZkd09mWnk0SkVqdW5aWVdMdWJ5YlIxMjNwbWg1bkc2dWU4MFdqem0wS09qdnBwZFVPUWM0TXpwVVc5X1gwYzFEak1tSjFZOW16WEl6Wm1lR3hpelBiRmIyc3ZJeTBNWDdVSXMzMGM3R1RtUWVnbEE?oc=5" target="_blank">France advances 2027 presidential election by a week</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Clint Eastwood has died, aged 96, New York Times reports - Reuters
+## 2027: The year of unfinished wars? - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmhvUjJfVXFzRlVUam41U3RKX2dxbGUtcEpfcm5pWURBN25ULVNuQnJsb29kdjU5QU1iTlEwTWVRbHB1a1psTU9pczBkNFJWeUhJcnRvVVBFaWlmVW5nNUxDSkZhT3dRM2hMM1NOV3c4cm5FZ0RXR2ppUGVINXNFZ3pVX0ZEVFZSSGtvRndHRHN1SHFwVVF5OWZDNlBnMEN3S0pSeUtzUHhFNXdQLVJrX0hlWQ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMif0FVX3lxTE1YSGs1c1ZfS1h0RDFablRuVXlOUEtXNmpWYW9kWVRERFVFcndBV2VhRFBxVXdMT0MzUkdWZFhfSGMzdmN2eGlSME44RGRjQzNkYlN0UmdIRmJNRHAyTFdFNkxfcF9yY3hIUE5NRHZHZjIyanVxSGlqVUNYd09aak0?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmhvUjJfVXFzRlVUam41U3RKX2dxbGUtcEpfcm5pWURBN25ULVNuQnJsb29kdjU5QU1iTlEwTWVRbHB1a1psTU9pczBkNFJWeUhJcnRvVVBFaWlmVW5nNUxDSkZhT3dRM2hMM1NOV3c4cm5FZ0RXR2ppUGVINXNFZ3pVX0ZEVFZSSGtvRndHRHN1SHFwVVF5OWZDNlBnMEN3S0pSeUtzUHhFNXdQLVJrX0hlWQ?oc=5" target="_blank">Clint Eastwood has died, aged 96, New York Times reports</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE1YSGs1c1ZfS1h0RDFablRuVXlOUEtXNmpWYW9kWVRERFVFcndBV2VhRFBxVXdMT0MzUkdWZFhfSGMzdmN2eGlSME44RGRjQzNkYlN0UmdIRmJNRHAyTFdFNkxfcF9yY3hIUE5NRHZHZjIyanVxSGlqVUNYd09aak0?oc=5" target="_blank">2027: The year of unfinished wars?</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Stocks stumble as sweeping US chip curbs rattle sentiment - Reuters
+## Altria, Japan Tobacco lift Imperial bid to $38 billion with 'final' offer - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUszMHprQ0VsMVFpbzZiOGRTSFNoS1FocGlBV1FUOXVmSE1DS09VYk0yWjhxQ3pNelZTZ0ROaUdmbXdtR3ZvczJwRDZSMWg0bi1kamVQMkU2R0FSTUwtMGxfTzBlZ3M0NDRvYkZaVnNXc2FtdVRSQjZxUFpOSzBGaUhWV1M4eW5vdE9EcVFWQW9DaEJuNjd4c0dZZUNkRnZQSWNFTnpCYnNGenRaSmcyTVFVcUJGZlFhQjRoTXUtSQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5" target="_blank">Stocks stumble as sweeping US chip curbs rattle sentiment</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUszMHprQ0VsMVFpbzZiOGRTSFNoS1FocGlBV1FUOXVmSE1DS09VYk0yWjhxQ3pNelZTZ0ROaUdmbXdtR3ZvczJwRDZSMWg0bi1kamVQMkU2R0FSTUwtMGxfTzBlZ3M0NDRvYkZaVnNXc2FtdVRSQjZxUFpOSzBGaUhWV1M4eW5vdE9EcVFWQW9DaEJuNjd4c0dZZUNkRnZQSWNFTnpCYnNGenRaSmcyTVFVcUJGZlFhQjRoTXUtSQ?oc=5" target="_blank">Altria, Japan Tobacco lift Imperial bid to $38 billion with 'final' offer</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Oil prices fall slightly after Trump says no Iran attack plan - Reuters
+## Russia's oil and gas revenue seen at six-year low despite price surge - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiswFBVV95cUxQRkFiN0VIdlpNY2JUeXlIRFR2ekllUWhGUmotSzhaaC13QkJNMkpib0IwVkRHU19pSG9CcjFPenJFcGNkT3BMLVU2RVdwbFNBN0JlR2NGbDc2dU5WMkZNMjlOZVVLVWdyTWlXaWxKZ1pyT1BOUHhOeWRyUzE2VkRubWMyNE8xaDh2OUhuNTJIaG0zdHN3YXRla1h1d3BWWXJ5X3czOTZLNU9XcU5IZ1N6aUxJSQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5" target="_blank">Oil prices fall slightly after Trump says no Iran attack plan</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxQRkFiN0VIdlpNY2JUeXlIRFR2ekllUWhGUmotSzhaaC13QkJNMkpib0IwVkRHU19pSG9CcjFPenJFcGNkT3BMLVU2RVdwbFNBN0JlR2NGbDc2dU5WMkZNMjlOZVVLVWdyTWlXaWxKZ1pyT1BOUHhOeWRyUzE2VkRubWMyNE8xaDh2OUhuNTJIaG0zdHN3YXRla1h1d3BWWXJ5X3czOTZLNU9XcU5IZ1N6aUxJSQ?oc=5" target="_blank">Russia's oil and gas revenue seen at six-year low despite price surge</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
