@@ -1,68 +1,68 @@
 # 每日财经新闻
 
-更新时间：2026-12-22 18:59:39
+更新时间：2026-12-23 05:33:40
 
-## Stocks Fall on Chip Curbs as Nvidia Rating Is Cut: Markets Wrap
+## Louis Vuitton Faces Sales Drop in China
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates
+链接：https://www.bloomberg.com/news/videos/2026-12-23/louis-vuitton-faces-sales-drop-in-china-video
 
 正文长度：0
 
-摘要：US stocks fell as the prospect of tighter rules on chip exports to China spurred a selloff in the industry that has powered the bull market.
+摘要：Louis Vuitton is losing its grip on one of its most important markets, with sales in China tumbling. The downturn is putting fresh pressure on parent company LVMH and billionaire Bernard Arnault, who's now overseeing a rethink of the luxury brand's China strategy. Bloomberg’s Shirley Zhao explains further. (Source: Bloomberg)
 
 
 ---
 
-## Alexandra Grant & Blanca Molina Launch Second Edition of Love Wine
+## How Younger Wealth Is Reshaping Private Jet Travel
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-22/alexandra-grant-blanca-molina-launch-2nd-love-wine-video
+链接：https://www.bloomberg.com/news/videos/2026-12-23/how-younger-wealth-is-reshaping-private-jet-travel-video
 
 正文长度：0
 
-摘要：Alexandra Grant’s grantLOVE initiative partnered with J Vineyards and Winery on a second edition of Love Wine, featuring a label by graphic designer and illustrator Blanca Molina. Molina, who grew up in California wine country after being born in Guadalajara, described combining her Mexican heritage, art and design training, and family ties to vineyard work in her career creating wine labels and other community art. The two speak with Isabelle Lee & Tim Stenovec on "Bloomberg Markets." (Source: Bloomberg)
+摘要：A new generation of wealthy travelers is transforming private aviation, prioritizing flexibility, connectivity and family experiences over aircraft ownership. With 47 percent of VistaJet’s first-time private flyers now under 45 years of age, Vista’s investment in the Challenger 3500 reflects evolving demand for more personalized and efficient travel. VistaJet US President Leona Qi speaks with Yvonne Man on "Insight with Haslinda Amin." (Source: Bloomberg)
 
 
 ---
 
-## Rip Van CEO Todd Tillemans Bets on Low-Sugar, High-Fiber Sweets
+## Latest Oil Market News and Analysis for Dec. 23
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-22/rip-van-ceo-todd-tillemans-bets-on-low-sugar-sweets-video
+链接：https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23
 
 正文长度：0
 
-摘要：Todd Tillemans, CEO of Rip Van and Former President of Hershey US, discusses the brand’s strategy for offering indulgent snacks with nutritional benefits, including low-sugar, high-fiber waffles, wafers and cookies. He says consumers want to reduce or eliminate sugar without giving up treat rituals, especially during the holidays, and pointed to growing interest in fiber and digestive health. Tillemans speaks with Isabelle Lee & Tim Stenovec on "Bloomberg Markets." (Source: Bloomberg)
+摘要：Oil fell as President Donald Trump signaled he had no near-term plan to resume strikes on Iran, reducing the odds of re-escalation.
 
 
 ---
 
-## Nvidia’s Credit Rating Cut by S&P on Senior Management ‘Failure’
+## Stocks Drop on Concern Over Chip Curbs, Oil Falls: Markets Wrap
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure
+链接：https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates
 
 正文长度：0
 
-摘要：S&amp;P Global Ratings cut Nvidia Corp’s credit rating by one notch on Tuesday, the latest fallout from a series of scandals tied to Chief Executive Officer Jensen Huang’s infidelity and the company’s alleged failure to prevent chip smuggling.
+摘要：Asia’s benchmark stock index fell with US equity futures as concern over tighter curbs on US chip exports outweighed a report that President Donald Trump expressed skepticism about the bill. Oil declined.
 
 
 ---
 
-## Nasdaq 100 Set to Snap Four-Day Run as AI Chip Rules Jolt Stocks
+## India’s Company Bond Rush Sets Stage for Record December Quarter
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules
+链接：https://www.bloomberg.com/news/articles/2026-12-23/india-s-company-bond-rush-sets-stage-for-record-december-quarter
 
 正文长度：0
 
-摘要：The Nasdaq 100 Index dropped on Tuesday, led by steep declines in Nvidia Corp. and other big semiconductor companies as Congress moved to restrict China’s ability to access artificial-intelligence chips, risking reprisal by Beijing.
+摘要：India’s local-currency corporate bond market is heading for its record December-quarter sales as companies race to lock in borrowing costs in anticipation of further monetary tightening and higher yields.
 
 
 ---
@@ -73,24 +73,24 @@
 
 链接：https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html
 
-正文长度：2754
+正文长度：2760
 
 摘要：Len Blavatnik's AI Media Investments will own a 33.3% share of voting power in the media company.
 
 <details>
 <summary><b>👉 点击展开 / 收起正文</b></summary>
 
-> Comcast co-CEO Brian Roberts is selling his Versant stake to billionaire Len Blavatnik, according to a press release on Tuesday.
+> Comcast co-CEO Brian Roberts is selling his Versant stake to billionaire Len Blavatnik, according to a press release Tuesday.
 BRCC LLC, an investment entity controlled by Roberts, will sell all of its Class B common stock in the media company to Blavatnik's AI Media Investments, an affiliate of Access Industries, the release said. After the sale, AI Media Investments will own a 33.3% share of voting power in the company.
-Shares of Versant gained about 3% in early trading Tuesday.
+Shares of Versant closed up over 5% on Tuesday.
 The transaction is expected to close in the first quarter of 2027. Terms of the deal were not disclosed. The stake gives Access no role in Versant operations.
 Roberts said in a statement that Comcast's planned spinout of NBCUniversal made it the "right moment" to sell his Versant stake and to "focus on those two companies." Roberts will remain actively involved in both Comcast and NBCUniversal after the split, according to a press release. The spinoff is expected to be completed in mid-2027.
 "I have great confidence in Versant, its Board, and its management team," Roberts said in the statement. "I look forward to watching Versant grow, succeed, and deliver for its employees and shareholders."
 Roberts previously oversaw many of Versant's assets, including CNBC and MS NOW, when they were part of Comcast. Versant spun out from Comcast and began trading as its own publicly traded company in January.
 Blavatnik said in a statement Versant has a "respected brand portfolio, trusted independent journalism, and an extraordinary position in the market."
 Born in Ukraine, Blavatnik made his fortune in the 1990s by acquiring newly privatized oil and aluminum assets in Russia. He sold his stake in Russian oil firm TNK-BP in 2013 for a reported $7 billion.
-He's now worth $35.1 billion by Forbes' estimate and has diversified his wealth with big bets in chemicals, clean energy, media and technology. He acquired Warner Music Group in 2011 for $3.3 billion and took it public in 2020 through his holding firm, Access Industries.
-Access Industries also has investments in sports streaming service DAZN and independent film studio A24. More recently, Access Industries has invested in domestic battery technology firm Coreshell Technologies and SirenOpt, an AI-powered sensor technology startup.
+He's now worth $35.1 billion by Forbes' estimate and has diversified his wealth with big bets on chemicals, clean energy, media and technology. He acquired Warner Music Group in 2011 for $3.3 billion and took it public in 2020 through his holding firm, Access Industries.
+Access Industries also has investments in sports streaming service DAZN and independent film studio A24. More recently, Access Industries has invested in domestic battery technology firm Coreshell Technologies and SirenOpt, an artificial intelligence-powered sensor technology startup.
 Versant CEO Mark Lazarus said in a memo to employees on Tuesday, "This is a change in one of our shareholders, not a change in our direction."
 "We will continue to execute against our strategy, and our priorities remain the same," Lazarus said, adding, "Our new relationship with Len and Access Industries may even open new opportunities for growth."
 — CNBC's Hayley Cuccinello contributed to this report.
@@ -278,6 +278,32 @@ Disclosure: Versant is the parent company of CNBC and Rotten Tomatoes.
 
 ---
 
+## Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds - Financial Times
+
+来源：金融时报
+
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNUXN3RnVwZ08tVC1nXzdFQ2phQ2IwYmloZlpiMkRWY0xkTk1PcHYxbWxoMnhrMHcwUEMtaVoyRzRVSnZkLW02OXdoMDB2bUVOTkR6YXI3aUJHWm5PakcxZmVHWjBNOXZSMW1la0xJbVZJRko2UkhGd0ZBQ1FjUWp0TWFXNC0?oc=5&hl=en-US&gl=US&ceid=US:en
+
+正文长度：0
+
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNUXN3RnVwZ08tVC1nXzdFQ2phQ2IwYmloZlpiMkRWY0xkTk1PcHYxbWxoMnhrMHcwUEMtaVoyRzRVSnZkLW02OXdoMDB2bUVOTkR6YXI3aUJHWm5PakcxZmVHWjBNOXZSMW1la0xJbVZJRko2UkhGd0ZBQ1FjUWp0TWFXNC0?oc=5" target="_blank">Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+
+
+---
+
+## PwC international executives rush to limit damage from Japan accounting fraud - Financial Times
+
+来源：金融时报
+
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOcnhHbDhuWXB4dExjd1Z3d0twalBpOW80NjhLLXc0REpVdG1WZDdtRHlHd3pXcnU0aFBZNDVVQkRnSTQ2azNGdnd3SThFUFhteUVzYWxyczZnR3lNVVRfWDlTZkZqU3J1T0ZHc2tMa0JqWmlGWHdpZEVXVmxWd19EbWJnUFM?oc=5&hl=en-US&gl=US&ceid=US:en
+
+正文长度：0
+
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOcnhHbDhuWXB4dExjd1Z3d0twalBpOW80NjhLLXc0REpVdG1WZDdtRHlHd3pXcnU0aFBZNDVVQkRnSTQ2azNGdnd3SThFUFhteUVzYWxyczZnR3lNVVRfWDlTZkZqU3J1T0ZHc2tMa0JqWmlGWHdpZEVXVmxWd19EbWJnUFM?oc=5" target="_blank">PwC international executives rush to limit damage from Japan accounting fraud</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+
+
+---
+
 ## Chip stocks fall on US export curbs - Financial Times
 
 来源：金融时报
@@ -287,19 +313,6 @@ Disclosure: Versant is the parent company of CNBC and Rotten Tomatoes.
 正文长度：0
 
 摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxORXRXNnFuQ0duRjA1X1E0VDJiOE5ITjlVX0hYa0NZbG5LS3NIcUxqLXNsZXFjOVBOVWcyV1RzOUZoZnZxVWRxMENqdTlrcmdXalBLdzJUYTQ4SFJLMmtQa0x1TkUyRkJ2RURjMUhGcWIwbGhDNHFuNE9kNExNVXZGVE1Cbmg?oc=5" target="_blank">Chip stocks fall on US export curbs</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
-## Gucci staff vent anger over Demna’s Los Angeles move - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQMGFWSkZha0c4MnZlcEtFNDhMcjhBaTlLRVdJUF94amU4ZU94RHRiTzRCVlpid1htZ2hXSEVFeTN5MzR5ekxTeXFhcW9hejlxU1J6d3FPXzExeEdYamUwdmpGemF2enlEUFREaE5CN1Iycm1VTWtsMXhxdXYwZ0tacERxbjQ?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQMGFWSkZha0c4MnZlcEtFNDhMcjhBaTlLRVdJUF94amU4ZU94RHRiTzRCVlpid1htZ2hXSEVFeTN5MzR5ekxTeXFhcW9hejlxU1J6d3FPXzExeEdYamUwdmpGemF2enlEUFREaE5CN1Iycm1VTWtsMXhxdXYwZ0tacERxbjQ?oc=5" target="_blank">Gucci staff vent anger over Demna’s Los Angeles move</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
@@ -317,93 +330,80 @@ Disclosure: Versant is the parent company of CNBC and Rotten Tomatoes.
 
 ---
 
-## Why we need more negative space in our lives - Financial Times
+## Gucci staff vent anger over Demna’s Los Angeles move - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNT2Y4QmUzcWQwUVMxQ3ZKLURWWEF4X0dGSlNERHlMMEkzcG5JSmVKWEpLdWo4eXhFbUw1LUZuQTU4S3RXTE42dGUweDFVUXYxek9ucDEzUnJfcEtsdTNBcjZyT0ZlVEYyTHZKWjVPR250dVZSMkFyVjVPMjNkQ2p0SjJqSkY?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQMGFWSkZha0c4MnZlcEtFNDhMcjhBaTlLRVdJUF94amU4ZU94RHRiTzRCVlpid1htZ2hXSEVFeTN5MzR5ekxTeXFhcW9hejlxU1J6d3FPXzExeEdYamUwdmpGemF2enlEUFREaE5CN1Iycm1VTWtsMXhxdXYwZ0tacERxbjQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNT2Y4QmUzcWQwUVMxQ3ZKLURWWEF4X0dGSlNERHlMMEkzcG5JSmVKWEpLdWo4eXhFbUw1LUZuQTU4S3RXTE42dGUweDFVUXYxek9ucDEzUnJfcEtsdTNBcjZyT0ZlVEYyTHZKWjVPR250dVZSMkFyVjVPMjNkQ2p0SjJqSkY?oc=5" target="_blank">Why we need more negative space in our lives</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQMGFWSkZha0c4MnZlcEtFNDhMcjhBaTlLRVdJUF94amU4ZU94RHRiTzRCVlpid1htZ2hXSEVFeTN5MzR5ekxTeXFhcW9hejlxU1J6d3FPXzExeEdYamUwdmpGemF2enlEUFREaE5CN1Iycm1VTWtsMXhxdXYwZ0tacERxbjQ?oc=5" target="_blank">Gucci staff vent anger over Demna’s Los Angeles move</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## The age of the luxury superfake - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPTl83SUJTZVVSM0JSX05ybUVqWnl6eEFNYTZzWnFfSXM3YXZPVzVfdDVlWVUzOU8zY2dRVV9VQU1mOG10bTdNSVpqSURyQ2JIVnhGUzlfdWRyejVDc1F0WXE4Tk52aVJmOHZLbWZqUl9Uby1IOENKUnRKaDYzSDlTY1c0U2k?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPTl83SUJTZVVSM0JSX05ybUVqWnl6eEFNYTZzWnFfSXM3YXZPVzVfdDVlWVUzOU8zY2dRVV9VQU1mOG10bTdNSVpqSURyQ2JIVnhGUzlfdWRyejVDc1F0WXE4Tk52aVJmOHZLbWZqUl9Uby1IOENKUnRKaDYzSDlTY1c0U2k?oc=5" target="_blank">The age of the luxury superfake</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
-## Man convicted of threatening King Charles' younger brother Andrew - Reuters
+## Pakistani airstrike in Afghanistan kills 12, Taliban government says - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYWxGSXZyclpZY0lhODBBSllqek1KVE9nOU9xTUdvQktlMDVCLVFtajZ0U2FtejhqUzJSSHJDYm5UVFlRNUo4QWlvSG9SZDYzN0YxM2VhSEtMYmlKMXZEX3VaeFBEX2JGNjJacUtXTG1LWFROY2F0UXdQMi1NcnlhSU0yd3JMNzR5ZUFyd2NxUWtEbmVhUWFJNGNDOVFkUE1mSkk2eks1c0FzUQ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMEVVYkN2UHZCOTkzTVhHZDBUOElUTXlqaElKWTBxcnN2VVJ5X1VRNy1HQW5zcUxnYlZ4NGpsTDlQYjBmLXlJM1B2QzhiZnUwVVVaclBGcUM0bUlxNm9uOUhWMjhpckEtLVFxSURfMF9lUTBCNGxCakZzTnFjdzJxV1FpN1lWbFZtN3VzTmpEcWxCWXNaQ1d4aFBDN1FQVXJpRWIwdTl5WHlJTzFwTGpzSGN6eWt2OF9VeUg4?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYWxGSXZyclpZY0lhODBBSllqek1KVE9nOU9xTUdvQktlMDVCLVFtajZ0U2FtejhqUzJSSHJDYm5UVFlRNUo4QWlvSG9SZDYzN0YxM2VhSEtMYmlKMXZEX3VaeFBEX2JGNjJacUtXTG1LWFROY2F0UXdQMi1NcnlhSU0yd3JMNzR5ZUFyd2NxUWtEbmVhUWFJNGNDOVFkUE1mSkk2eks1c0FzUQ?oc=5" target="_blank">Man convicted of threatening King Charles' younger brother Andrew</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMEVVYkN2UHZCOTkzTVhHZDBUOElUTXlqaElKWTBxcnN2VVJ5X1VRNy1HQW5zcUxnYlZ4NGpsTDlQYjBmLXlJM1B2QzhiZnUwVVVaclBGcUM0bUlxNm9uOUhWMjhpckEtLVFxSURfMF9lUTBCNGxCakZzTnFjdzJxV1FpN1lWbFZtN3VzTmpEcWxCWXNaQ1d4aFBDN1FQVXJpRWIwdTl5WHlJTzFwTGpzSGN6eWt2OF9VeUg4?oc=5" target="_blank">Pakistani airstrike in Afghanistan kills 12, Taliban government says</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## EXCLUSIVE: States must act 'right now' to protect ICC from US sanctions, top court official says - Reuters
+## Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96 - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMixgFBVV95cUxPOWZjTnMzZ1NwbTkteGFEc2RucFlBUE5EakJ1Rnc1X1ZBRFhib21qR3NIeGxJU3hGR3hfVjgxQ241eGxmOUJLRXpnNnlfS25ZUzJPTkF5SzJsczFKVlczYnRZLWlnTHNLNG5KMXBpN1IyM2NrOThSZURRSmpkYmVEU2pYaWs2ZUN5S0F3VWRrSUZ0NEd0VUNLS1NKOGJNWlpSZkxubmRBZ2ZZLTJPc3ozQ2loZUNaaUs2aUpCVkkwbzNmRUs1c1E?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMixAFBVV95cUxOWVF0ajFORkFROHc5VUZCLUUtWWRHeUZNLXkteXpHNVNVYzE3eGhGbTYyeDVudHB6Q05yZjBFdV9CM0xJQVdHS1NndnpmeU1zcFVZTy0yOWhkYTZvaWJKV0dud1NoekVOcHluMHRuOTQ0ZExfaU43eUNaanhLaUtDaEpqZ09TclpsbllUeG9tQ0tZUER0Z3prNGlKUmpZeGItZ251cXQxVV9Fc0dwVXdUNEZuTVl5TkRTdS1WTkFpQTVBUEZp?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxPOWZjTnMzZ1NwbTkteGFEc2RucFlBUE5EakJ1Rnc1X1ZBRFhib21qR3NIeGxJU3hGR3hfVjgxQ241eGxmOUJLRXpnNnlfS25ZUzJPTkF5SzJsczFKVlczYnRZLWlnTHNLNG5KMXBpN1IyM2NrOThSZURRSmpkYmVEU2pYaWs2ZUN5S0F3VWRrSUZ0NEd0VUNLS1NKOGJNWlpSZkxubmRBZ2ZZLTJPc3ozQ2loZUNaaUs2aUpCVkkwbzNmRUs1c1E?oc=5" target="_blank">EXCLUSIVE: States must act 'right now' to protect ICC from US sanctions, top court official says</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxOWVF0ajFORkFROHc5VUZCLUUtWWRHeUZNLXkteXpHNVNVYzE3eGhGbTYyeDVudHB6Q05yZjBFdV9CM0xJQVdHS1NndnpmeU1zcFVZTy0yOWhkYTZvaWJKV0dud1NoekVOcHluMHRuOTQ0ZExfaU43eUNaanhLaUtDaEpqZ09TclpsbllUeG9tQ0tZUER0Z3prNGlKUmpZeGItZ251cXQxVV9Fc0dwVXdUNEZuTVl5TkRTdS1WTkFpQTVBUEZp?oc=5" target="_blank">Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## US consumer confidence falls in December as midterm elections euphoria fizzles - Reuters
+## Clint Eastwood has died, aged 96, New York Times reports - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMitAFBVV95cUxPd2FDNmw4X3o1dkozdkt3ZWczZDA0QzVUQ1FEX2dVLVVuaDVrZzdHSmZfQThkRFBFaGY3dXA3RUZwcFVzVnN0OFlxaWFJWlFPRjdKeXNSYU1zTENwTWtpRHdwN1FkbE1FMHloYVkxVFdCY3JJRmlSLWp3UF8yUjZ3aGdqZkV0V191c3IzbmpkaE9pUTNJQzV3NXpEczVsQzNOSG9ieUJTZ3RGXzR1QWw3c1FEODg?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmhvUjJfVXFzRlVUam41U3RKX2dxbGUtcEpfcm5pWURBN25ULVNuQnJsb29kdjU5QU1iTlEwTWVRbHB1a1psTU9pczBkNFJWeUhJcnRvVVBFaWlmVW5nNUxDSkZhT3dRM2hMM1NOV3c4cm5FZ0RXR2ppUGVINXNFZ3pVX0ZEVFZSSGtvRndHRHN1SHFwVVF5OWZDNlBnMEN3S0pSeUtzUHhFNXdQLVJrX0hlWQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPd2FDNmw4X3o1dkozdkt3ZWczZDA0QzVUQ1FEX2dVLVVuaDVrZzdHSmZfQThkRFBFaGY3dXA3RUZwcFVzVnN0OFlxaWFJWlFPRjdKeXNSYU1zTENwTWtpRHdwN1FkbE1FMHloYVkxVFdCY3JJRmlSLWp3UF8yUjZ3aGdqZkV0V191c3IzbmpkaE9pUTNJQzV3NXpEczVsQzNOSG9ieUJTZ3RGXzR1QWw3c1FEODg?oc=5" target="_blank">US consumer confidence falls in December as midterm elections euphoria fizzles</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmhvUjJfVXFzRlVUam41U3RKX2dxbGUtcEpfcm5pWURBN25ULVNuQnJsb29kdjU5QU1iTlEwTWVRbHB1a1psTU9pczBkNFJWeUhJcnRvVVBFaWlmVW5nNUxDSkZhT3dRM2hMM1NOV3c4cm5FZ0RXR2ppUGVINXNFZ3pVX0ZEVFZSSGtvRndHRHN1SHFwVVF5OWZDNlBnMEN3S0pSeUtzUHhFNXdQLVJrX0hlWQ?oc=5" target="_blank">Clint Eastwood has died, aged 96, New York Times reports</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Ukraine expecting new delivery of air defence munitions after Zelenskiy, Trump call - Reuters
+## Stocks stumble as sweeping US chip curbs rattle sentiment - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMi2gFBVV95cUxQR1NjaTFZUG9BRy1qUWpmaG5zdm5MZ0VfMlBRbVF2a3YySUdLckE0WTRTLWF2RHZvdWowMVNlX3pqSjJWWFVSS09lSFFSSGlJUXBMVU9IZ1ptbWxpVU1vdDJfZTdfLTdaRlRkLUpHbXE5Y09XcVMyNzJDVGMwT2ZUTmNCZUQ0VERnaDBROTR3XzZNUWRNM0ZDRVo3dy1GSWpYMVpkd2MwRm5hTE44elBGdnVvWnJIR0hBRW9HbFBXT240Qy1lOUVCb1JvWFVwMjdpMXF0THhPMFE0dw?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxQR1NjaTFZUG9BRy1qUWpmaG5zdm5MZ0VfMlBRbVF2a3YySUdLckE0WTRTLWF2RHZvdWowMVNlX3pqSjJWWFVSS09lSFFSSGlJUXBMVU9IZ1ptbWxpVU1vdDJfZTdfLTdaRlRkLUpHbXE5Y09XcVMyNzJDVGMwT2ZUTmNCZUQ0VERnaDBROTR3XzZNUWRNM0ZDRVo3dy1GSWpYMVpkd2MwRm5hTE44elBGdnVvWnJIR0hBRW9HbFBXT240Qy1lOUVCb1JvWFVwMjdpMXF0THhPMFE0dw?oc=5" target="_blank">Ukraine expecting new delivery of air defence munitions after Zelenskiy, Trump call</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5" target="_blank">Stocks stumble as sweeping US chip curbs rattle sentiment</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Argentine court convicts members of Maradona's medical team in homicide trial - Reuters
+## Oil prices fall slightly after Trump says no Iran attack plan - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMisgFBVV95cUxONGF2X1E4RFF0NjZ4TWtmbU9OemduTHVjNm84M3hnYk9NTnMyODI0Y3FoT3g0NVoyNVRoQ09WMHJBUGxHMDR1LUdNWWlVU2x6OFgwQUNvdERKMnJ0MlJ0SlJ3MC13WFEybDVySkJBWGc1U2lRVmFWTlpodEZWSmlvbU5OMldmMGNRTGM1YlNxRkRIdjJiMEExV1hlMU1QaVBoQlNPdzlQZU9NWUI5aE5mcjNn?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxONGF2X1E4RFF0NjZ4TWtmbU9OemduTHVjNm84M3hnYk9NTnMyODI0Y3FoT3g0NVoyNVRoQ09WMHJBUGxHMDR1LUdNWWlVU2x6OFgwQUNvdERKMnJ0MlJ0SlJ3MC13WFEybDVySkJBWGc1U2lRVmFWTlpodEZWSmlvbU5OMldmMGNRTGM1YlNxRkRIdjJiMEExV1hlMU1QaVBoQlNPdzlQZU9NWUI5aE5mcjNn?oc=5" target="_blank">Argentine court convicts members of Maradona's medical team in homicide trial</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5" target="_blank">Oil prices fall slightly after Trump says no Iran attack plan</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
