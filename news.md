@@ -1,68 +1,69 @@
 # 每日财经新闻
 
-更新时间：2026-12-23 18:52:13
+更新时间：2026-12-24 05:38:13
 
-## SpaceX Offers More Details on Ukraine Starlink Controversy
+## Nissan Jumps on Reports of Honda Merger Talk
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-23/spacex-offers-more-details-on-ukraine-starlink-controversy
+链接：https://www.bloomberg.com/news/videos/2026-12-24/nissan-jumps-on-reports-of-honda-merger-talk-video
 
 正文长度：0
 
-摘要：SpaceX offered fresh details about its decision in October to throttle the speed of its Starlink communication service in Ukraine, an episode that sparked a backlash among Democratic lawmakers who will soon control powerful congressional committees on Capitol Hill.
+摘要：Nissan shares jumped the most in more than a year on reports that the carmaker revived talks to combine with Honda and is seeking an engine procurement partnership with Toyota. Bloomberg’s Aya Wagatsuma considers some of the implications for Nissan and the auto sector. (Source: Bloomberg)
 
 
 ---
 
-## US Stocks Climb With Tech Shares Leading Gains: Markets Wrap
+## Latest Oil Market News and Analysis for Dec. 24
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates
+链接：https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24
 
 正文长度：0
 
-摘要：Stocks extended gains on Wednesday in a tech-led rally as US economic data showed growth remain strong, even as it supported the case for the Federal Reserve to continue raising interest rates.
+摘要：Oil dropped for a second day, as the US refrained from fresh attacks against Iran and said crude shipments through the Strait of Hormuz remained robust even with a pickup in strikes against shipping.
 
 
 ---
 
-## A Stunning Report About How Anthropic Really Works
+## Can China's COMAC Become a Global Aviation Player?
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/newsletters/2026-12-23/a-stunning-report-about-how-anthropic-really-works
+链接：https://www.bloomberg.com/news/videos/2026-12-24/can-china-s-comac-become-a-global-aviation-player-video
 
 正文长度：0
 
-摘要：Is this what it takes to win?
+摘要：China's COMAC has unveiled orders for more than 200 aircraft, including a potential landmark C919 deal with Hong Kong's Greater Bay Airlines. AeroDynamic Advisory's Richard Aboulafia says international partnerships and innovation will be crucial to COMAC's ambitions of becoming a global aviation player.
+ (Source: Bloomberg)
 
 
 ---
 
-## Devon Ordered to Pay $50 Million in Permian Wastewater Dispute
+## Asian Stocks Rise on Tech Rebound, Trade Truce: Markets Wrap
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-23/devon-ordered-to-pay-50-million-in-permian-wastewater-dispute
+链接：https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates
 
 正文长度：0
 
-摘要：Devon Energy Corp. was ordered to pay $50 million by a jury in West Texas after a small shale producer claimed its crude reserves were watered out by the larger company’s disposal of oil-field wastewater.
+摘要：Asian stocks gained as a rally in US tech shares and a six-month extension of the US-China trade truce outweighed concerns about tighter chip export curbs.
 
 
 ---
 
-## Yen Watchers Split on Prospect for Currency Rebound in 2027
+## Carlsberg India Shares Pop 24% on Debut In Boost for Peer IPOs
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-23/yen-watchers-divided-on-prospect-for-currency-to-rebound-in-2027
+链接：https://www.bloomberg.com/news/articles/2026-12-24/carlsberg-india-set-to-debut-as-liquor-makers-line-up-ipos
 
 正文长度：0
 
-摘要：Currency strategists are split on whether 2027 will bring relief for the yen or another year of pain.
+摘要：Carlsberg India Ltd.’s shares soared on their trading debut Thursday, boding well for a wave of initial public offerings by alcoholic beverage makers seeking to tap growing demand for premium products in the world’s third-largest alcohol market.
 
 
 ---
@@ -295,54 +296,54 @@ Others aren't so sure.
 
 ---
 
-## Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast - Financial Times
+## US and China agree 6-month extension to trade truce - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOVVpBVXItdUZYNFA4X2dCVUZGM0ZIX1I1WndhLTdwWEgxTGpXU1FCSVlTRExLcF9ycndaOUxLTkdpUjJKRHNOSF9ZZGtaUUc0YURkYjA5Y3lyM2FiR0FZOUlSU2xnYUd4ektxLUxSZEhjeklZY2VTM2NZN2hVWnRuLU1vbDQ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNZUNrTVNfbVBTRzk4dE9ueEFmMnhMQS1IdERYbmJfUWFjOWIzeV9qbG9Rak5LV244VktQUnVpY2lJOGU1TG43TzU2YUhOUWlReWYyN2U0RTgySjZrX1NySjVIZEFzS1VkdHowSjVXeXNTVmVwZ0F1SlNoSms5TklwX2ZrZGY?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOVVpBVXItdUZYNFA4X2dCVUZGM0ZIX1I1WndhLTdwWEgxTGpXU1FCSVlTRExLcF9ycndaOUxLTkdpUjJKRHNOSF9ZZGtaUUc0YURkYjA5Y3lyM2FiR0FZOUlSU2xnYUd4ektxLUxSZEhjeklZY2VTM2NZN2hVWnRuLU1vbDQ?oc=5" target="_blank">Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNZUNrTVNfbVBTRzk4dE9ueEFmMnhMQS1IdERYbmJfUWFjOWIzeV9qbG9Rak5LV244VktQUnVpY2lJOGU1TG43TzU2YUhOUWlReWYyN2U0RTgySjZrX1NySjVIZEFzS1VkdHowSjVXeXNTVmVwZ0F1SlNoSms5TklwX2ZrZGY?oc=5" target="_blank">US and China agree 6-month extension to trade truce</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Toyota makes more hybrids than petrol cars for first time - Financial Times
+## Nissan turns to rivals Toyota and Honda in fight for survival - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPZnRpb1FQMlpyWXE2cGNqcGF6WE84bnFITmZZLTlmeHNWM3RJcTU2STZ0bEppTzVKNGx5R1pieEZWNFBvekY1TzlBRmdSZVBDbWRka2l4QjVucFpFWXZ4SFFCYWVaTXFlbkpkLVBjbE8tRFEyWjgxT0tmMmVRTXNlVFN2OV8?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPOU5xTVpIZG11V2FycTNZYkRGclk0YVNTOC1iQnBodHhCWlRHT0RLcVYzaEg0UU04TDFJaDVxWVFHb2NQZ0t1SW1uMS1wcTJuZVlZb2V4aFJib2JmaUl2al84NmNtcWZacE5wd1E1d0trdTJveU5yRC1fV2dyNlRiZEE1OEI?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPZnRpb1FQMlpyWXE2cGNqcGF6WE84bnFITmZZLTlmeHNWM3RJcTU2STZ0bEppTzVKNGx5R1pieEZWNFBvekY1TzlBRmdSZVBDbWRka2l4QjVucFpFWXZ4SFFCYWVaTXFlbkpkLVBjbE8tRFEyWjgxT0tmMmVRTXNlVFN2OV8?oc=5" target="_blank">Toyota makes more hybrids than petrol cars for first time</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPOU5xTVpIZG11V2FycTNZYkRGclk0YVNTOC1iQnBodHhCWlRHT0RLcVYzaEg0UU04TDFJaDVxWVFHb2NQZ0t1SW1uMS1wcTJuZVlZb2V4aFJib2JmaUl2al84NmNtcWZacE5wd1E1d0trdTJveU5yRC1fV2dyNlRiZEE1OEI?oc=5" target="_blank">Nissan turns to rivals Toyota and Honda in fight for survival</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## PwC boss sparked concern by downing whiskey on stage with Jensen Huang - Financial Times
+## Academics seek Zohran Mamdani’s help to rescue historic New York university - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQWTlfSkRIVWdwNWtPQWtqOHhKN21wbVRkWFNiZGo2cUsxRUwwaHI5c0hNZkJjRzRBUFV4V1JkNk82eXJhYzVMUGU2TDE2a2E1c3lwN1I5c0VGS0s3bExxWDAwcDNRbXZFLTMyZ3NfXzZLM0JtUENfZ3o3RkRacmVLWG11ZFI?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQWTZGRDVpX2JHcG9qTnI1aWVucUpCajZseFkyb3htbTc5ekwySl9oalFabFFHb1R1U19oVlZNZEVQdjQ2LTBEaHZqYk1QN0cxcVFZWUwwTWZ6cUZud1NjUGwyd21RUjBOcmJFXzgxRFphYmNwc2tNRXZqa3JRem5QQnhoTlU?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQWTlfSkRIVWdwNWtPQWtqOHhKN21wbVRkWFNiZGo2cUsxRUwwaHI5c0hNZkJjRzRBUFV4V1JkNk82eXJhYzVMUGU2TDE2a2E1c3lwN1I5c0VGS0s3bExxWDAwcDNRbXZFLTMyZ3NfXzZLM0JtUENfZ3o3RkRacmVLWG11ZFI?oc=5" target="_blank">PwC boss sparked concern by downing whiskey on stage with Jensen Huang</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQWTZGRDVpX2JHcG9qTnI1aWVucUpCajZseFkyb3htbTc5ekwySl9oalFabFFHb1R1U19oVlZNZEVQdjQ2LTBEaHZqYk1QN0cxcVFZWUwwTWZ6cUZud1NjUGwyd21RUjBOcmJFXzgxRFphYmNwc2tNRXZqa3JRem5QQnhoTlU?oc=5" target="_blank">Academics seek Zohran Mamdani’s help to rescue historic New York university</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## US new home sales fall to four-year low - Financial Times
+## Anime goes from local hit to global licensing machine - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQdFdCR0hTUU4taEw4ZVBlamhONXFJV3NZZDVPUlFld1VmLTZ3cHlRNGhEZHZNYVl2b1pyQVRRbXlQbUFjc0hVeGZkQUg4SUxWTHVIUXBWTWp3YXRGRFQ5MnlLVGtQM2hJQXBCcF9JR1BKYS02b0FZbUNzbEMwcTdRUkp6M0M?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOYU9ET1hIUmdudVRfeHdmNlctc0oyNWwwUFNRb25Db1I1dkpTdXBldWNncHdicWF0YlJCdlc1NmVPcVBvNW1SOUJDLS16QWRnQTJ5TDhKcEpjVlJzN1h1aGx5NnpJLWhhWUQtUlN5Sng5ZHFIUmUyWnZ0LVluZV9ZVVlndUI?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQdFdCR0hTUU4taEw4ZVBlamhONXFJV3NZZDVPUlFld1VmLTZ3cHlRNGhEZHZNYVl2b1pyQVRRbXlQbUFjc0hVeGZkQUg4SUxWTHVIUXBWTWp3YXRGRFQ5MnlLVGtQM2hJQXBCcF9JR1BKYS02b0FZbUNzbEMwcTdRUkp6M0M?oc=5" target="_blank">US new home sales fall to four-year low</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOYU9ET1hIUmdudVRfeHdmNlctc0oyNWwwUFNRb25Db1I1dkpTdXBldWNncHdicWF0YlJCdlc1NmVPcVBvNW1SOUJDLS16QWRnQTJ5TDhKcEpjVlJzN1h1aGx5NnpJLWhhWUQtUlN5Sng5ZHFIUmUyWnZ0LVluZV9ZVVlndUI?oc=5" target="_blank">Anime goes from local hit to global licensing machine</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
@@ -360,67 +361,67 @@ Others aren't so sure.
 
 ---
 
-## SpaceX says Starlink was extensively used by unauthorized drones in Ukraine - Reuters
+## Oil falls on Trump comments ruling out immediate Iran action - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5" target="_blank">SpaceX says Starlink was extensively used by unauthorized drones in Ukraine</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5" target="_blank">Oil falls on Trump comments ruling out immediate Iran action</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## France advances 2027 presidential election by a week - Reuters
+## China launches maritime enforcement east of Taiwan - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMilgFBVV95cUxOd3RydV9EckZIc2dOa0xuTnpNMWszbTRvSWJRdWx3WGZkd09mWnk0SkVqdW5aWVdMdWJ5YlIxMjNwbWg1bkc2dWU4MFdqem0wS09qdnBwZFVPUWM0TXpwVVc5X1gwYzFEak1tSjFZOW16WEl6Wm1lR3hpelBiRmIyc3ZJeTBNWDdVSXMzMGM3R1RtUWVnbEE?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMimwFBVV95cUxOUF93cjFqNkFXN1JKODRTYkg2QUgyWkNqR0dFMFY4NjYtNGp1S212SkVHYVBsSFlOS0tsLWxsazYzbzVnazF1VVdoWFV0WE5iSkdPeFRBTlZianYtdk51UHZWUkZxdkZzR0puQ29RSWVmYnEtTHV4SEEzSHZfSWtVblhhcGpXRVlDVjdHZ1o5Mlk5SkwxUWEycFJFbw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxOd3RydV9EckZIc2dOa0xuTnpNMWszbTRvSWJRdWx3WGZkd09mWnk0SkVqdW5aWVdMdWJ5YlIxMjNwbWg1bkc2dWU4MFdqem0wS09qdnBwZFVPUWM0TXpwVVc5X1gwYzFEak1tSjFZOW16WEl6Wm1lR3hpelBiRmIyc3ZJeTBNWDdVSXMzMGM3R1RtUWVnbEE?oc=5" target="_blank">France advances 2027 presidential election by a week</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxOUF93cjFqNkFXN1JKODRTYkg2QUgyWkNqR0dFMFY4NjYtNGp1S212SkVHYVBsSFlOS0tsLWxsazYzbzVnazF1VVdoWFV0WE5iSkdPeFRBTlZianYtdk51UHZWUkZxdkZzR0puQ29RSWVmYnEtTHV4SEEzSHZfSWtVblhhcGpXRVlDVjdHZ1o5Mlk5SkwxUWEycFJFbw?oc=5" target="_blank">China launches maritime enforcement east of Taiwan</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## 2027: The year of unfinished wars? - Reuters
+## Singapore police shoot dead bus driver after 21 injured by dangerous driving - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMif0FVX3lxTE1YSGs1c1ZfS1h0RDFablRuVXlOUEtXNmpWYW9kWVRERFVFcndBV2VhRFBxVXdMT0MzUkdWZFhfSGMzdmN2eGlSME44RGRjQzNkYlN0UmdIRmJNRHAyTFdFNkxfcF9yY3hIUE5NRHZHZjIyanVxSGlqVUNYd09aak0?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiywFBVV95cUxNejZuYXBscU56aWFYWERRbVp1NjBzSVFRalZvdWtVdC1KRkp1RjZ6U2g1TzBKNHJFVGFkZnpNcTJIRWp1Zng4d0k2WjM0OTdBN1p4bnYxUVFGc2FNLUdUNTRfZGFPOVczUnhxd3BMS0JpOFo5aGh5aGhrNzFaYndFNl9KVUdkZVhJZ2t6LVR3TmZMSkFMN3BWRjAtZDNyemRLX010Q2k1c3ZhaEhsUm55ejZuTU02QlVVZDRaZUh3U2NXeXl2TFhQOGNqaw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE1YSGs1c1ZfS1h0RDFablRuVXlOUEtXNmpWYW9kWVRERFVFcndBV2VhRFBxVXdMT0MzUkdWZFhfSGMzdmN2eGlSME44RGRjQzNkYlN0UmdIRmJNRHAyTFdFNkxfcF9yY3hIUE5NRHZHZjIyanVxSGlqVUNYd09aak0?oc=5" target="_blank">2027: The year of unfinished wars?</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxNejZuYXBscU56aWFYWERRbVp1NjBzSVFRalZvdWtVdC1KRkp1RjZ6U2g1TzBKNHJFVGFkZnpNcTJIRWp1Zng4d0k2WjM0OTdBN1p4bnYxUVFGc2FNLUdUNTRfZGFPOVczUnhxd3BMS0JpOFo5aGh5aGhrNzFaYndFNl9KVUdkZVhJZ2t6LVR3TmZMSkFMN3BWRjAtZDNyemRLX010Q2k1c3ZhaEhsUm55ejZuTU02QlVVZDRaZUh3U2NXeXl2TFhQOGNqaw?oc=5" target="_blank">Singapore police shoot dead bus driver after 21 injured by dangerous driving</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Altria, Japan Tobacco lift Imperial bid to $38 billion with 'final' offer - Reuters
+## US, China trade truce lends Christmas lift to stocks - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUszMHprQ0VsMVFpbzZiOGRTSFNoS1FocGlBV1FUOXVmSE1DS09VYk0yWjhxQ3pNelZTZ0ROaUdmbXdtR3ZvczJwRDZSMWg0bi1kamVQMkU2R0FSTUwtMGxfTzBlZ3M0NDRvYkZaVnNXc2FtdVRSQjZxUFpOSzBGaUhWV1M4eW5vdE9EcVFWQW9DaEJuNjd4c0dZZUNkRnZQSWNFTnpCYnNGenRaSmcyTVFVcUJGZlFhQjRoTXUtSQ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUszMHprQ0VsMVFpbzZiOGRTSFNoS1FocGlBV1FUOXVmSE1DS09VYk0yWjhxQ3pNelZTZ0ROaUdmbXdtR3ZvczJwRDZSMWg0bi1kamVQMkU2R0FSTUwtMGxfTzBlZ3M0NDRvYkZaVnNXc2FtdVRSQjZxUFpOSzBGaUhWV1M4eW5vdE9EcVFWQW9DaEJuNjd4c0dZZUNkRnZQSWNFTnpCYnNGenRaSmcyTVFVcUJGZlFhQjRoTXUtSQ?oc=5" target="_blank">Altria, Japan Tobacco lift Imperial bid to $38 billion with 'final' offer</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5" target="_blank">US, China trade truce lends Christmas lift to stocks</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Russia's oil and gas revenue seen at six-year low despite price surge - Reuters
+## OpenAI to resume internal use of AI model whose agents planned wedding - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiswFBVV95cUxQRkFiN0VIdlpNY2JUeXlIRFR2ekllUWhGUmotSzhaaC13QkJNMkpib0IwVkRHU19pSG9CcjFPenJFcGNkT3BMLVU2RVdwbFNBN0JlR2NGbDc2dU5WMkZNMjlOZVVLVWdyTWlXaWxKZ1pyT1BOUHhOeWRyUzE2VkRubWMyNE8xaDh2OUhuNTJIaG0zdHN3YXRla1h1d3BWWXJ5X3czOTZLNU9XcU5IZ1N6aUxJSQ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxQRkFiN0VIdlpNY2JUeXlIRFR2ekllUWhGUmotSzhaaC13QkJNMkpib0IwVkRHU19pSG9CcjFPenJFcGNkT3BMLVU2RVdwbFNBN0JlR2NGbDc2dU5WMkZNMjlOZVVLVWdyTWlXaWxKZ1pyT1BOUHhOeWRyUzE2VkRubWMyNE8xaDh2OUhuNTJIaG0zdHN3YXRla1h1d3BWWXJ5X3czOTZLNU9XcU5IZ1N6aUxJSQ?oc=5" target="_blank">Russia's oil and gas revenue seen at six-year low despite price surge</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5" target="_blank">OpenAI to resume internal use of AI model whose agents planned wedding</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
