@@ -1,68 +1,72 @@
 # 每日财经新闻
 
-更新时间：2026-12-25 05:26:15
+更新时间：2026-12-25 18:33:57
 
-## China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow
+## Russia Reopens Crimea Bridge to Cars Under Temporary Plan
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow
+链接：https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan
 
 正文长度：0
 
-摘要：Chinese shares have surrendered all their gains since authorities’ surprise gesture of support late last month, signaling investors’ disappointment with the strength of subsequent policy execution.
+摘要：Russia has resumed road traffic across the Crimea Bridge under temporary traffic arrangements following damage sustained in Ukrainian attacks.
 
 
 ---
 
-## China Pledges Faster Fiscal Spending in 2027 to Bolster Economy
+## Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-25/china-pledges-faster-fiscal-spending-in-2027-to-bolster-economy
+链接：https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video
 
 正文长度：0
 
-摘要：China will speed up government spending in 2027 as it seeks to make fiscal policy more effective, the Ministry of Finance said, after sluggish outlays turned government finances into a major drag on economic growth this year.
+摘要：A prolonged war in Iran was expected to send oil prices soaring past $150 a barrel, with potentially devastating consequences for the global economy. So why hasn’t that happened?
+
+Javier Blas joins Stacey Vanek Smith and Max Chafkin on the Everybody’s Business podcast to discuss the critical role strategic oil reserves have played in keeping prices in check. (Source: Bloomberg)
 
 
 ---
 
-## Japan to Cut 2-Year Sales, Boost Retail Bonds For FY 2027
+## China’s Central Bank Flags Bond-Market Risks After Yields Slide
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027
+链接：https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide
 
 正文长度：0
 
-摘要：Japan aims to reduce issuance of two-year bonds, ramp up retail bond sales and boost sales of discount bills under a finance ministry plan for the next fiscal year starting April.
+摘要：China’s central bank highlighted risks in the bond market, saying it would closely monitor irrational trading by major investors — a sign of growing unease after a rally pushed yields to a record low.
 
 
 ---
 
-## Japan Stock Foreign Inflows Set for 13-Year High in 2026
+## Shake Shack Founder Danny Meyer: How Beef Is Sourced Around the World
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026
+链接：https://www.bloomberg.com/news/videos/2026-12-25/shake-shack-founder-danny-meyer-how-beef-is-sourced-around-the-world
 
 正文长度：0
 
-摘要：Foreign investors this year are on track to buy the most Japanese stocks since 2013, and some strategists are expecting the trend to continue next year as the global AI rally loses momentum.
+摘要：Restaurateur and founder of Shake Shack Danny Meyer tells Tracy Alloway and Joe Weisenthal on the Odd Lots podcast about how he sources beef for his restaurants around the world. (Source: Bloomberg)
 
 
 ---
 
-## Mexico’s Utility Grants Approval To 46 Renewable Energy Projects
+## Danny Meyer on How Shake Shack Saved Eleven Madison Park
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects
+链接：https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park-my2uizv1
 
 正文长度：0
 
-摘要：Mexico’s state power utility Comision Federal de Electricidad granted approval to 46 renewable energy projects under its public-private partnership plan, paving the way for more clean energy generation to be added to the country’s strained grid.
+摘要：How is McDonald’s restaurant decor “brilliantly designed for fast food”?
+
+On this episode of the Odd Lots podcast, restaurateur and founder of Shake Shack Danny Meyer tells Tracy Alloway and Joe Weisenthal about the science behind everything from color choices to furniture arrangements in the fast food giant. (Source: Bloomberg)
 
 
 ---
@@ -295,41 +299,54 @@ Others aren't so sure.
 
 ---
 
-## The SpaceX moonshot | FT Film - Financial Times
+## Amazon opens door to AI shopping assistants despite ad revenue threat - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPbjNDZUZzTHhWN29Pd3loRXhTUG50eFRNeG9iWFZmQzBnZktjY1pQX0tQWmdBWXBFNnV5R1RuWE1kaEl4T3F0M3BYQXZqblRJR1hBVElzZ3J5bi1lTERIejEzaWV0SzRJM2RoVFFHN1dLU3hFRXpEb1BxRFVQMDQ1X2dfTUo?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQY2V3dFVxalBoRlRNM3Faa1MtZ0NlRUNZMW1QaS10MGd2SDAxR3dHYTM5VGlPcFpyVEc0RkdVZFpGLVJ5dUN1dTR3MG9STkJmX25ndW56TkxYTDdzaWtFYUJILWRQcml2bDJKZldpaTh1T1dnQTB4VjNSM3RjWFc2enZ2MXc?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPbjNDZUZzTHhWN29Pd3loRXhTUG50eFRNeG9iWFZmQzBnZktjY1pQX0tQWmdBWXBFNnV5R1RuWE1kaEl4T3F0M3BYQXZqblRJR1hBVElzZ3J5bi1lTERIejEzaWV0SzRJM2RoVFFHN1dLU3hFRXpEb1BxRFVQMDQ1X2dfTUo?oc=5" target="_blank">The SpaceX moonshot | FT Film</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQY2V3dFVxalBoRlRNM3Faa1MtZ0NlRUNZMW1QaS10MGd2SDAxR3dHYTM5VGlPcFpyVEc0RkdVZFpGLVJ5dUN1dTR3MG9STkJmX25ndW56TkxYTDdzaWtFYUJILWRQcml2bDJKZldpaTh1T1dnQTB4VjNSM3RjWFc2enZ2MXc?oc=5" target="_blank">Amazon opens door to AI shopping assistants despite ad revenue threat</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Wall Street buybacks hit record $1.2tn despite AI spending boom - Financial Times
+## Wine investors toast gains after three years in the red - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMicEFVX3lxTE0yekVuaDdiQWYtWTFsYlZBMjRCS1c3bzBxQnBqcUhjSGhqNV8yMXBfQTY0akNJdm5xM2YzN2JtbHVDS3A3Z0NvRHV1WWdUTDNFZ3ZHelhISnpiWjFVVHhIZFc0YnJBZTNRV1paNk94bi0?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNRDlWaEIxQXBYOGUtc3JXY2dZRXlWZmgxS3U0N0ZVUmZmOGU5Z3h4NlFLUGdaSnZwSDZmS2QtNXRXNzNCNElqV2E5MXA3Y3JYbVV5RXBZWnZweGpwWWZrY1AtTnBUVmk4Um8yb29YV0hqbmkwVEFhYjZWX0VLWkpWa2Myc1Q?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE0yekVuaDdiQWYtWTFsYlZBMjRCS1c3bzBxQnBqcUhjSGhqNV8yMXBfQTY0akNJdm5xM2YzN2JtbHVDS3A3Z0NvRHV1WWdUTDNFZ3ZHelhISnpiWjFVVHhIZFc0YnJBZTNRV1paNk94bi0?oc=5" target="_blank">Wall Street buybacks hit record $1.2tn despite AI spending boom</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNRDlWaEIxQXBYOGUtc3JXY2dZRXlWZmgxS3U0N0ZVUmZmOGU5Z3h4NlFLUGdaSnZwSDZmS2QtNXRXNzNCNElqV2E5MXA3Y3JYbVV5RXBZWnZweGpwWWZrY1AtTnBUVmk4Um8yb29YV0hqbmkwVEFhYjZWX0VLWkpWa2Myc1Q?oc=5" target="_blank">Wine investors toast gains after three years in the red</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## China’s export curbs on mini jet engines punish Ukraine’s war effort - Financial Times
+## Spectacular Northern Lights draw tourists during dark Nordic winter - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOaVBQTUlVR2xnRURtV09Idm5DYXc1a0RNWXFaeHZSLXN4ZW9MdDI2cHVVaFF3MWdJVk9qRWNBdE92a1AxRmNuckVqalJWOWthWHVvazQ4RHN5NVBWeVktanpiVW8xY2JQZDRMdVNGeURVQTZJWnFjZnJMczd5RVNoajBFVk0?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQUllVcXlNdml5aXZhQ3VnVmU2QnFydDRvVl9BYzBUWWc1NDdlMzRVdVNJaDBHZ2t0YlhmMFlqcG1YTTFzaThjR0tNNjA4amRuSWJXSzFyU0ZkdjFfVUxYLWFoc1FiTjZyS0gzWm9lanNtWURmalRyVFFFWDVUeEdFN3ZYbG0?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOaVBQTUlVR2xnRURtV09Idm5DYXc1a0RNWXFaeHZSLXN4ZW9MdDI2cHVVaFF3MWdJVk9qRWNBdE92a1AxRmNuckVqalJWOWthWHVvazQ4RHN5NVBWeVktanpiVW8xY2JQZDRMdVNGeURVQTZJWnFjZnJMczd5RVNoajBFVk0?oc=5" target="_blank">China’s export curbs on mini jet engines punish Ukraine’s war effort</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQUllVcXlNdml5aXZhQ3VnVmU2QnFydDRvVl9BYzBUWWc1NDdlMzRVdVNJaDBHZ2t0YlhmMFlqcG1YTTFzaThjR0tNNjA4amRuSWJXSzFyU0ZkdjFfVUxYLWFoc1FiTjZyS0gzWm9lanNtWURmalRyVFFFWDVUeEdFN3ZYbG0?oc=5" target="_blank">Spectacular Northern Lights draw tourists during dark Nordic winter</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+
+
+---
+
+## In Turkey, insults are no laughing matter - Financial Times
+
+来源：金融时报
+
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQcFVjVjh4M2VOMGEwMmF1RGVtejN2QUxlMV9wbnZtN1RLOXFYNVo3MDYyWUxlZTFZVFc0WWE4MEdXbmtwWTQ5NGpRdXpURmx3SGJTRFVLRzNodkp4cXB4djhMX1EyOEJTbVdXMjlxMXlDWWpKTl9XREV4bUZCQlRlZEw0d3I?oc=5&hl=en-US&gl=US&ceid=US:en
+
+正文长度：0
+
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQcFVjVjh4M2VOMGEwMmF1RGVtejN2QUxlMV9wbnZtN1RLOXFYNVo3MDYyWUxlZTFZVFc0WWE4MEdXbmtwWTQ5NGpRdXpURmx3SGJTRFVLRzNodkp4cXB4djhMX1EyOEJTbVdXMjlxMXlDWWpKTl9XREV4bUZCQlRlZEw0d3I?oc=5" target="_blank">In Turkey, insults are no laughing matter</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
@@ -347,80 +364,67 @@ Others aren't so sure.
 
 ---
 
-## Democrats acquire the ‘Jesus-speak secret sauce’ - Financial Times
+## Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters
 
-来源：金融时报
+来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNODJkR0JvVHJpUW5HcnB6ZEVKcjZ4LTlBcGRiZ29RQXVldkJ2S0Vsc2xaTExpVG9VTE4xTHNXeVh0VHZ1RFNVdkJSOGpaM2gyTnktS1dldGhQS2JrNUxhUUo3eGhkc1VzU284Vm5RSEg0NU11WkVqaDNvb1FXWEh5UzlIRG8?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNODJkR0JvVHJpUW5HcnB6ZEVKcjZ4LTlBcGRiZ29RQXVldkJ2S0Vsc2xaTExpVG9VTE4xTHNXeVh0VHZ1RFNVdkJSOGpaM2gyTnktS1dldGhQS2JrNUxhUUo3eGhkc1VzU284Vm5RSEg0NU11WkVqaDNvb1FXWEh5UzlIRG8?oc=5" target="_blank">Democrats acquire the ‘Jesus-speak secret sauce’</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5" target="_blank">Crowd crush kills 19 in Nigeria after false report of Christmas food handout</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Japan agrees record $10 bln in US troop hosting payment - Reuters
+## Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFFvcXM4Y1ZrZC1Cc3hENkF2bktLNjl6amN3bTBZNktZODRUS2tkZjN1UVdGM3BCVDBRNGVkZDctcFNCUTZHX2o0Z0l1dENXTkZGa3M4bEhTMmttMUF6LTJtT1NadVhCMzE1RTBNS2g3WDJDOUNGSUxJN2pnRXZudFlpSW5ZbjNjQTUzQWNfcF9yWXdabzJ3dA?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGJqcFpuQnhPa2dTS0VlZ0ZrZDNYU21RZTZaaXRKQVNIN0h5Ulpnbmw0MEtuWEdoZnpSd3NJczI5dnRmU2VsN0xzVTk0WV8xRDVpS09GWXhjTnZ4elZoclJpYmJiS2RIVnZsbFl2WWdXVE5QVkRzejZfSWotWkV0R0J3dms1Z1ZCQUYyQWRKQ2MzbXJCankxc0dOY0RzSjdMZXJqNkg4VQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFFvcXM4Y1ZrZC1Cc3hENkF2bktLNjl6amN3bTBZNktZODRUS2tkZjN1UVdGM3BCVDBRNGVkZDctcFNCUTZHX2o0Z0l1dENXTkZGa3M4bEhTMmttMUF6LTJtT1NadVhCMzE1RTBNS2g3WDJDOUNGSUxJN2pnRXZudFlpSW5ZbjNjQTUzQWNfcF9yWXdabzJ3dA?oc=5" target="_blank">Japan agrees record $10 bln in US troop hosting payment</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGJqcFpuQnhPa2dTS0VlZ0ZrZDNYU21RZTZaaXRKQVNIN0h5Ulpnbmw0MEtuWEdoZnpSd3NJczI5dnRmU2VsN0xzVTk0WV8xRDVpS09GWXhjTnZ4elZoclJpYmJiS2RIVnZsbFl2WWdXVE5QVkRzejZfSWotWkV0R0J3dms1Z1ZCQUYyQWRKQ2MzbXJCankxc0dOY0RzSjdMZXJqNkg4VQ?oc=5" target="_blank">Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Japan plans $2.3 billion rare earth push at remote Pacific island - Reuters
+## Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMitwFBVV95cUxPQXpPOHU2elpYampkZ1VjekNKMmk2QXpXU2tiaGhZZVN6SUZTOWpsTTVwQUh0dGFwU194WG9QTGN0bXdJMHRieldEYmZ1SkFZQnNhSHZ2Z1haS25jN2JlS0ltWU5WRVFuMHFHb05KWW1kT1E2MmxPUFNmdk9XN1hFYlhQUlY1cFFhemU1eVdzRjVMUTZtLXNDNGJTakd2M2JSeHpYblRIM05DZUhaNXZUTWJfeEE3Mlk?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxPQXpPOHU2elpYampkZ1VjekNKMmk2QXpXU2tiaGhZZVN6SUZTOWpsTTVwQUh0dGFwU194WG9QTGN0bXdJMHRieldEYmZ1SkFZQnNhSHZ2Z1haS25jN2JlS0ltWU5WRVFuMHFHb05KWW1kT1E2MmxPUFNmdk9XN1hFYlhQUlY1cFFhemU1eVdzRjVMUTZtLXNDNGJTakd2M2JSeHpYblRIM05DZUhaNXZUTWJfeEE3Mlk?oc=5" target="_blank">Japan plans $2.3 billion rare earth push at remote Pacific island</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5" target="_blank">Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state' - Reuters
+## South African sprinter Munyai dies aged 28 - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMivgFBVV95cUxQWm9falNjamF0OGFPdTBoeHFxVUN3SzA4b1Z1d2VoTWY1VDl5MWdzcEZJSXZBeGwwU1o2cV96Q2xYdFBMRXp6dVBWYjFvbDRpUEYwZTNsWWVZT09vTXgzaGY1ZVBtMXNLMzhFdm9IcThnc1FacWhER0ZDRGpIVmVmVzZVS1N6SUtEczI3aGVRSkZ0Yzg0U01BU0JsZVF6d1FQbmNwVDVpSDlJcDdxOUZST1NMbnFuaDI0MGZKbXpn?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMijgFBVV95cUxNbVkxUXhQZl9xSlFhRHRuZk14TVo4MHRhTTdKVktENGxHOHpWV3BzTWVUa2RYdm1JSU1laUoyZ2JzOXA5d1l3Y0ZrRUxpbGduZ0ZUUFBwdFA3OC1xRzA5VThLaG1rZ3h6cG1ic2YxbHZDMHhrUnhHcldST1hvWE15bVJxQi1hQkJkMENWZ0l3?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxQWm9falNjamF0OGFPdTBoeHFxVUN3SzA4b1Z1d2VoTWY1VDl5MWdzcEZJSXZBeGwwU1o2cV96Q2xYdFBMRXp6dVBWYjFvbDRpUEYwZTNsWWVZT09vTXgzaGY1ZVBtMXNLMzhFdm9IcThnc1FacWhER0ZDRGpIVmVmVzZVS1N6SUtEczI3aGVRSkZ0Yzg0U01BU0JsZVF6d1FQbmNwVDVpSDlJcDdxOUZST1NMbnFuaDI0MGZKbXpn?oc=5" target="_blank">Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state'</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxNbVkxUXhQZl9xSlFhRHRuZk14TVo4MHRhTTdKVktENGxHOHpWV3BzTWVUa2RYdm1JSU1laUoyZ2JzOXA5d1l3Y0ZrRUxpbGduZ0ZUUFBwdFA3OC1xRzA5VThLaG1rZ3h6cG1ic2YxbHZDMHhrUnhHcldST1hvWE15bVJxQi1hQkJkMENWZ0l3?oc=5" target="_blank">South African sprinter Munyai dies aged 28</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Japan's record budget rides tax windfall, but long-term fiscal risks loom - Reuters
+## Vessel struck at Yemen's Ras Isa port, military sources say - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMisgFBVV95cUxQYzZPR0lKVVRkeU9jUUQ5dUFWVjlUWlZVU1hnUnRZRlRfM0tRUHpVUVc3cVFWZHJHS05MQTN5QlhENXpBRW5Ka1VyMlNoY2NSeXBiV25XWDUxdkFVSXVsZkhZQTdwUEdMak5ObENYS1drQkhiYndfTDc0X1FxSkFjdExDVjc3SXE0TkxSdmNPMDkyQ3VVeFc2OFZDSmVxckZvN2NpNnZBQWZFVVpXU25HVnpR?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxQYzZPR0lKVVRkeU9jUUQ5dUFWVjlUWlZVU1hnUnRZRlRfM0tRUHpVUVc3cVFWZHJHS05MQTN5QlhENXpBRW5Ka1VyMlNoY2NSeXBiV25XWDUxdkFVSXVsZkhZQTdwUEdMak5ObENYS1drQkhiYndfTDc0X1FxSkFjdExDVjc3SXE0TkxSdmNPMDkyQ3VVeFc2OFZDSmVxckZvN2NpNnZBQWZFVVpXU25HVnpR?oc=5" target="_blank">Japan's record budget rides tax windfall, but long-term fiscal risks loom</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
-
-
----
-
-## Australia's east coast battered by rare Christmas Day storms - Reuters
-
-来源：路透社
-
-链接：https://news.google.com/rss/articles/CBMitwFBVV95cUxPRzdWclU2UFVaTkNYUHBBMDZTZ3k5N2hISlpTa19ib0tDMDFpVUxIUE95eFNONWJuZnk2NEFuZDdrZFpmdWFMek9xUGxucnUxckJ0R2swMnFyY0tSVjRWdUJvcERjelczMWt6NU5VbXNKUFJOYWFCaHg5VllRR3VYdVhLUFdIVlc0NnBaRFhseGdUWkp6NVdpcGNaSzQ2Q0tzbWVHOGtLQndVVm42bm03c3EwTkFQZ00?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxPRzdWclU2UFVaTkNYUHBBMDZTZ3k5N2hISlpTa19ib0tDMDFpVUxIUE95eFNONWJuZnk2NEFuZDdrZFpmdWFMek9xUGxucnUxckJ0R2swMnFyY0tSVjRWdUJvcERjelczMWt6NU5VbXNKUFJOYWFCaHg5VllRR3VYdVhLUFdIVlc0NnBaRFhseGdUWkp6NVdpcGNaSzQ2Q0tzbWVHOGtLQndVVm42bm03c3EwTkFQZ00?oc=5" target="_blank">Australia's east coast battered by rare Christmas Day storms</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5" target="_blank">Vessel struck at Yemen's Ras Isa port, military sources say</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
