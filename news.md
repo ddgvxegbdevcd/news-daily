@@ -1,68 +1,68 @@
 # 每日财经新闻
 
-更新时间：2026-12-24 18:32:27
+更新时间：2026-12-25 05:26:15
 
-## US Stocks Close Higher as Tech Recovery Rolls On: Markets Wrap
+## China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates
+链接：https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow
 
 正文长度：0
 
-摘要：The S&amp;P 500 rose on Thursday to notch its first back-to-back weekly gains since early September, fueled in part by a continuing rebound in artificial intelligence stocks.
+摘要：Chinese shares have surrendered all their gains since authorities’ surprise gesture of support late last month, signaling investors’ disappointment with the strength of subsequent policy execution.
 
 
 ---
 
-## A Year of Market Shocks Leaves Wall Street Split on 2027 Trades
+## China Pledges Faster Fiscal Spending in 2027 to Bolster Economy
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades
+链接：https://www.bloomberg.com/news/articles/2026-12-25/china-pledges-faster-fiscal-spending-in-2027-to-bolster-economy
 
 正文长度：0
 
-摘要：Wall Street got a dose of holiday cheer this week after a harrowing few months in financial markets. Anyone counting on a more predictable 2027 might want to temper their expectations.
+摘要：China will speed up government spending in 2027 as it seeks to make fiscal policy more effective, the Ministry of Finance said, after sluggish outlays turned government finances into a major drag on economic growth this year.
 
 
 ---
 
-## EM Stocks, Currencies Gain as US-China Trade Truce Extended
+## Japan to Cut 2-Year Sales, Boost Retail Bonds For FY 2027
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended
+链接：https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027
 
 正文长度：0
 
-摘要：Emerging-market stocks and currencies advanced as the US and China agreed to extend their trade truce by six months, easing concerns over global commerce and lifting investor appetite for riskier assets.
+摘要：Japan aims to reduce issuance of two-year bonds, ramp up retail bond sales and boost sales of discount bills under a finance ministry plan for the next fiscal year starting April.
 
 
 ---
 
-## ‘Dunesday’ Boosts Holiday Box Office
+## Japan Stock Foreign Inflows Set for 13-Year High in 2026
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-24/-dunesday-boosts-holiday-box-office-video
+链接：https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026
 
 正文长度：0
 
-摘要：Hollywood’s box office has topped $10 billion for the first time since 2019, marking a major milestone in the industry’s comeback. "Avengers: Doomsday" and "Dune: Part Three" fueled the highest-grossing domestic weekend in Hollywood history. Daniel Loria, senior vice president at The Boxoffice Company, joins Bloomberg TV and Radio to discuss the industry’s recovery and outlook for 2027. (Source: Bloomberg)
+摘要：Foreign investors this year are on track to buy the most Japanese stocks since 2013, and some strategists are expecting the trend to continue next year as the global AI rally loses momentum.
 
 
 ---
 
-## Ares Fund to Acquire Clean Energy Backer XPLR for $1 Billion
+## Mexico’s Utility Grants Approval To 46 Renewable Energy Projects
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-24/ares-fund-to-acquire-green-energy-investor-xplr-for-1-billion
+链接：https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects
 
 正文长度：0
 
-摘要：Affiliates of an Ares Infrastructure Equity fund agreed to buy XPLR Infrastructure LP, an owner of renewable energy assets across the US, for about $1 billion.
+摘要：Mexico’s state power utility Comision Federal de Electricidad granted approval to 46 renewable energy projects under its public-private partnership plan, paving the way for more clean energy generation to be added to the country’s strained grid.
 
 
 ---
@@ -295,19 +295,6 @@ Others aren't so sure.
 
 ---
 
-## Democrats say they will oppose any US military action in Cuba - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOazd4eEU4SG9NcTRBOHFKNExWSVoyUkNRZ3ZXekRLdDdreTdlMFlCNTVfeXJLekw3aWlQYklwRVNvQzNqOVFVV18wSjQ4Y2V3Qm5EQ3AtTnp1bHVCcExqc29zdnlOWklweHd6cm9YTkE2MnloMzZ6UGdvbGRvcm9TSFhZRXI?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOazd4eEU4SG9NcTRBOHFKNExWSVoyUkNRZ3ZXekRLdDdreTdlMFlCNTVfeXJLekw3aWlQYklwRVNvQzNqOVFVV18wSjQ4Y2V3Qm5EQ3AtTnp1bHVCcExqc29zdnlOWklweHd6cm9YTkE2MnloMzZ6UGdvbGRvcm9TSFhZRXI?oc=5" target="_blank">Democrats say they will oppose any US military action in Cuba</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
 ## The SpaceX moonshot | FT Film - Financial Times
 
 来源：金融时报
@@ -360,67 +347,80 @@ Others aren't so sure.
 
 ---
 
-## Cuba on edge as rumors of potential US military action rattle island - Reuters
+## Democrats acquire the ‘Jesus-speak secret sauce’ - Financial Times
 
-来源：路透社
+来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNODJkR0JvVHJpUW5HcnB6ZEVKcjZ4LTlBcGRiZ29RQXVldkJ2S0Vsc2xaTExpVG9VTE4xTHNXeVh0VHZ1RFNVdkJSOGpaM2gyTnktS1dldGhQS2JrNUxhUUo3eGhkc1VzU284Vm5RSEg0NU11WkVqaDNvb1FXWEh5UzlIRG8?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5" target="_blank">Cuba on edge as rumors of potential US military action rattle island</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNODJkR0JvVHJpUW5HcnB6ZEVKcjZ4LTlBcGRiZ29RQXVldkJ2S0Vsc2xaTExpVG9VTE4xTHNXeVh0VHZ1RFNVdkJSOGpaM2gyTnktS1dldGhQS2JrNUxhUUo3eGhkc1VzU284Vm5RSEg0NU11WkVqaDNvb1FXWEh5UzlIRG8?oc=5" target="_blank">Democrats acquire the ‘Jesus-speak secret sauce’</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## WHO says Chinese authorities reported no epidemiological links between MERS cases - Reuters
+## Japan agrees record $10 bln in US troop hosting payment - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOHF0RXJ3ZDdtQTg3ZXVPMVFaczF5ZXJIMDNoMnR5cUg1Y1FiWC1vTExhS0xldzFWZHBlNm8tbWlEazRydHM0Tkw0aTI2aWdiMlBKeDd4Uy1yY0lYalVhZG1GSmhrLTI2Z1Nia2RVaVp1NFhsSEg1LXNYSTljRGRoVGh4U0xOS3lGMFItMXBmV2J5Q2JPeWpuSS1CaGpFSEk2bXZNQWtzZ25ld2ZqclNRWTdnX292dmFGX0dnN1BUU2NlaVVJV2xNTHB5YTNRaUxiWUFfdUh4cXZubHdIZ2pESA?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFFvcXM4Y1ZrZC1Cc3hENkF2bktLNjl6amN3bTBZNktZODRUS2tkZjN1UVdGM3BCVDBRNGVkZDctcFNCUTZHX2o0Z0l1dENXTkZGa3M4bEhTMmttMUF6LTJtT1NadVhCMzE1RTBNS2g3WDJDOUNGSUxJN2pnRXZudFlpSW5ZbjNjQTUzQWNfcF9yWXdabzJ3dA?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOHF0RXJ3ZDdtQTg3ZXVPMVFaczF5ZXJIMDNoMnR5cUg1Y1FiWC1vTExhS0xldzFWZHBlNm8tbWlEazRydHM0Tkw0aTI2aWdiMlBKeDd4Uy1yY0lYalVhZG1GSmhrLTI2Z1Nia2RVaVp1NFhsSEg1LXNYSTljRGRoVGh4U0xOS3lGMFItMXBmV2J5Q2JPeWpuSS1CaGpFSEk2bXZNQWtzZ25ld2ZqclNRWTdnX292dmFGX0dnN1BUU2NlaVVJV2xNTHB5YTNRaUxiWUFfdUh4cXZubHdIZ2pESA?oc=5" target="_blank">WHO says Chinese authorities reported no epidemiological links between MERS cases</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFFvcXM4Y1ZrZC1Cc3hENkF2bktLNjl6amN3bTBZNktZODRUS2tkZjN1UVdGM3BCVDBRNGVkZDctcFNCUTZHX2o0Z0l1dENXTkZGa3M4bEhTMmttMUF6LTJtT1NadVhCMzE1RTBNS2g3WDJDOUNGSUxJN2pnRXZudFlpSW5ZbjNjQTUzQWNfcF9yWXdabzJ3dA?oc=5" target="_blank">Japan agrees record $10 bln in US troop hosting payment</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Meta ordered to halt sales of smart glasses in the Netherlands - Reuters
+## Japan plans $2.3 billion rare earth push at remote Pacific island - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMitwFBVV95cUxPQXpPOHU2elpYampkZ1VjekNKMmk2QXpXU2tiaGhZZVN6SUZTOWpsTTVwQUh0dGFwU194WG9QTGN0bXdJMHRieldEYmZ1SkFZQnNhSHZ2Z1haS25jN2JlS0ltWU5WRVFuMHFHb05KWW1kT1E2MmxPUFNmdk9XN1hFYlhQUlY1cFFhemU1eVdzRjVMUTZtLXNDNGJTakd2M2JSeHpYblRIM05DZUhaNXZUTWJfeEE3Mlk?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5" target="_blank">Meta ordered to halt sales of smart glasses in the Netherlands</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxPQXpPOHU2elpYampkZ1VjekNKMmk2QXpXU2tiaGhZZVN6SUZTOWpsTTVwQUh0dGFwU194WG9QTGN0bXdJMHRieldEYmZ1SkFZQnNhSHZ2Z1haS25jN2JlS0ltWU5WRVFuMHFHb05KWW1kT1E2MmxPUFNmdk9XN1hFYlhQUlY1cFFhemU1eVdzRjVMUTZtLXNDNGJTakd2M2JSeHpYblRIM05DZUhaNXZUTWJfeEE3Mlk?oc=5" target="_blank">Japan plans $2.3 billion rare earth push at remote Pacific island</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## EXCLUSIVE: White House hopeful Khanna to propose Medicare for All, tax hikes on wealthy, sources say - Reuters
+## Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state' - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMivwFBVV95cUxNckpVYjJLWnAxZWdDQktXcTNjMlZqc3c3eGVNamphaEtYOFRxODk4MmRRbS0wckFxNXQ1bDdlLTlucW1zNEdwM0dueHlfZjBfZFEyak9lSnlrZDJmOGV5R25zM28tQS1sYVFCM1BFRDFzLXpzVTFGQVpmeVRNN0lldHJkOXotS2xNR2IwWE5FTDlRTUFiLXpCYkRaMVhxZjNSZklDeW91UkhHUFlCVXVTSkFVd0VEWThPRDhLbnNHOA?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMivgFBVV95cUxQWm9falNjamF0OGFPdTBoeHFxVUN3SzA4b1Z1d2VoTWY1VDl5MWdzcEZJSXZBeGwwU1o2cV96Q2xYdFBMRXp6dVBWYjFvbDRpUEYwZTNsWWVZT09vTXgzaGY1ZVBtMXNLMzhFdm9IcThnc1FacWhER0ZDRGpIVmVmVzZVS1N6SUtEczI3aGVRSkZ0Yzg0U01BU0JsZVF6d1FQbmNwVDVpSDlJcDdxOUZST1NMbnFuaDI0MGZKbXpn?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxNckpVYjJLWnAxZWdDQktXcTNjMlZqc3c3eGVNamphaEtYOFRxODk4MmRRbS0wckFxNXQ1bDdlLTlucW1zNEdwM0dueHlfZjBfZFEyak9lSnlrZDJmOGV5R25zM28tQS1sYVFCM1BFRDFzLXpzVTFGQVpmeVRNN0lldHJkOXotS2xNR2IwWE5FTDlRTUFiLXpCYkRaMVhxZjNSZklDeW91UkhHUFlCVXVTSkFVd0VEWThPRDhLbnNHOA?oc=5" target="_blank">EXCLUSIVE: White House hopeful Khanna to propose Medicare for All, tax hikes on wealthy, sources say</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxQWm9falNjamF0OGFPdTBoeHFxVUN3SzA4b1Z1d2VoTWY1VDl5MWdzcEZJSXZBeGwwU1o2cV96Q2xYdFBMRXp6dVBWYjFvbDRpUEYwZTNsWWVZT09vTXgzaGY1ZVBtMXNLMzhFdm9IcThnc1FacWhER0ZDRGpIVmVmVzZVS1N6SUtEczI3aGVRSkZ0Yzg0U01BU0JsZVF6d1FQbmNwVDVpSDlJcDdxOUZST1NMbnFuaDI0MGZKbXpn?oc=5" target="_blank">Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state'</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters
+## Japan's record budget rides tax windfall, but long-term fiscal risks loom - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMisgFBVV95cUxQYzZPR0lKVVRkeU9jUUQ5dUFWVjlUWlZVU1hnUnRZRlRfM0tRUHpVUVc3cVFWZHJHS05MQTN5QlhENXpBRW5Ka1VyMlNoY2NSeXBiV25XWDUxdkFVSXVsZkhZQTdwUEdMak5ObENYS1drQkhiYndfTDc0X1FxSkFjdExDVjc3SXE0TkxSdmNPMDkyQ3VVeFc2OFZDSmVxckZvN2NpNnZBQWZFVVpXU25HVnpR?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5" target="_blank">Wall Street ends higher on Christmas Eve on trade optimism, megacap gains</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxQYzZPR0lKVVRkeU9jUUQ5dUFWVjlUWlZVU1hnUnRZRlRfM0tRUHpVUVc3cVFWZHJHS05MQTN5QlhENXpBRW5Ka1VyMlNoY2NSeXBiV25XWDUxdkFVSXVsZkhZQTdwUEdMak5ObENYS1drQkhiYndfTDc0X1FxSkFjdExDVjc3SXE0TkxSdmNPMDkyQ3VVeFc2OFZDSmVxckZvN2NpNnZBQWZFVVpXU25HVnpR?oc=5" target="_blank">Japan's record budget rides tax windfall, but long-term fiscal risks loom</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+
+
+---
+
+## Australia's east coast battered by rare Christmas Day storms - Reuters
+
+来源：路透社
+
+链接：https://news.google.com/rss/articles/CBMitwFBVV95cUxPRzdWclU2UFVaTkNYUHBBMDZTZ3k5N2hISlpTa19ib0tDMDFpVUxIUE95eFNONWJuZnk2NEFuZDdrZFpmdWFMek9xUGxucnUxckJ0R2swMnFyY0tSVjRWdUJvcERjelczMWt6NU5VbXNKUFJOYWFCaHg5VllRR3VYdVhLUFdIVlc0NnBaRFhseGdUWkp6NVdpcGNaSzQ2Q0tzbWVHOGtLQndVVm42bm03c3EwTkFQZ00?oc=5&hl=en-US&gl=US&ceid=US:en
+
+正文长度：0
+
+摘要：<a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxPRzdWclU2UFVaTkNYUHBBMDZTZ3k5N2hISlpTa19ib0tDMDFpVUxIUE95eFNONWJuZnk2NEFuZDdrZFpmdWFMek9xUGxucnUxckJ0R2swMnFyY0tSVjRWdUJvcERjelczMWt6NU5VbXNKUFJOYWFCaHg5VllRR3VYdVhLUFdIVlc0NnBaRFhseGdUWkp6NVdpcGNaSzQ2Q0tzbWVHOGtLQndVVm42bm03c3EwTkFQZ00?oc=5" target="_blank">Australia's east coast battered by rare Christmas Day storms</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
