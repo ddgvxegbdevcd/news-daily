@@ -1,6 +1,59 @@
 # 每日财经新闻
 
-更新时间：2026-12-27 05:09:02
+更新时间：2026-12-27 17:55:20
+
+## Christmas Sunday Special
+
+来源：彭博社
+
+链接：https://www.bloomberg.com/news/videos/2026-12-27/bloomberg-this-weekend-12-27-2026-video
+
+正文长度：0
+
+摘要：The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by “Embargo” Author & Journalist Philip Delves Broughton and Banana Ball Championship League Owner Jesse Cole. (Source: Bloomberg)
+
+
+---
+
+## ChatGPT’s Memory Feature Raises Privacy Concerns
+
+来源：彭博社
+
+链接：https://www.bloomberg.com/news/videos/2026-12-27/chatgpt-s-memory-feature-raises-privacy-concerns-video
+
+正文长度：0
+
+摘要：Bloomberg’s Davey Alba joins Bloomberg This Weekend to discuss her reporting on how ChatGPT’s memory feature retains sensitive personal information, including details about users’ health and relationships, raising questions about privacy and data security. Speaking with hosts David Gura and Christina Ruffini, Alba examines users’ awareness of data collection and the potential implications for advertising, legal proceedings and unauthorized disclosure.
+Original filename: 20261227_142608_Bitcoin_Rallies_Near_50_000_as_ChatGPT_Memory_Raises_Privac.mp4 (Source: Bloomberg)
+
+
+---
+
+## Food and Dining Trends to Watch in 2027
+
+来源：彭博社
+
+链接：https://www.bloomberg.com/news/videos/2026-12-27/food-and-dining-trends-to-watch-in-2027-video
+
+正文长度：0
+
+摘要：Bloomberg Pursuits Food Editor Kate Krader joins Bloomberg This Weekend to discuss the food and dining trends expected to shape 2027, including growing demand for protein, fiber and wellness-focused products. Speaking with David Gura, Christina Ruffini and Lisa Mateo, Krader also explores the resurgence of upscale buffets in the GLP-1 era, how rising beef prices could boost chicken’s popularity and the growing appeal of experiential dining. (Source: Bloomberg)
+
+
+---
+
+## Russia Struggles to Restore Heating and Water in Key Arctic Port
+
+来源：彭博社
+
+链接：https://www.bloomberg.com/news/articles/2026-12-27/russia-struggles-to-restore-heating-and-water-in-key-arctic-port
+
+正文长度：0
+
+摘要：Russia is struggling to fully restore heating and water supplies to the Arctic port city of Dudinka nearly a week after a major power failure disrupted essential services in freezing temperatures.
+
+
+---
 
 ## Botswana Minister on De Beers and Diamond Outlook
 
@@ -11,58 +64,6 @@
 正文长度：0
 
 摘要：Botswana is seeking to increase its stake in De Beers as the natural diamond industry faces structural changes and growing competition from cheaper lab-grown alternatives. Minerals and Energy Minister Bogolo Joy Kenewendo says the government recognizes that the diamond market will never be the same, but believes the industry still has a vital role to play in the country's economic future. Speaking with Jennifer Zabasajja on Bloomberg's Next Africa, Kenewendo explains how Botswana hopes to leverage De Beers' research and technology to expand into manufacturing, information technology and data centers. She also discusses efforts to revive demand for natural diamonds and plans to diversify the country's mining sector through copper, uranium, manganese and other minerals. (Source: Bloomberg)
-
-
----
-
-## Colombia’s De la Espriella Targets 40% Government Spending Cut
-
-来源：彭博社
-
-链接：https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut
-
-正文长度：0
-
-摘要：Colombian President Abelardo de la Espriella notified ministers of his intention to start cutting bureaucratic costs by 40%, following the approval of his economic rescue package earlier this month.
-
-
----
-
-## Christmas Saturday Special
-
-来源：彭博社
-
-链接：https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video
-
-正文长度：0
-
-摘要：The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by “American Pope” Author & NPR Host Scott Detrow, Nobel Prize-winning Economist Paul Krugman, Swarovski CEO Alexis Nasard, People Inc. Chief Business Editor and Investopedia Editor-in-Chief Caleb Silver, The New Yorker Staff Writer Gideon Lewis-Kraus, “The Italian Job”  Author & Fmr. The New York Times Rome Bureau Chief Jason Horowitz and Composer & Pianist Missy Mazzoli. (Source: Bloomberg)
-
-
----
-
-## More Than Dozen Air Force Tankers Land in Florida: Miami Herald
-
-来源：彭博社
-
-链接：https://www.bloomberg.com/news/articles/2026-12-26/more-than-dozen-air-force-tankers-land-in-florida-miami-herald
-
-正文长度：0
-
-摘要：More than a dozen US Air Force aerial-refueling tankers flew to Florida on Friday and Saturday, Miami Herald reports, citing open-source flight-tracking data.
-
-
----
-
-## MLB Labor Dispute Threatens 2027 Baseball Season
-
-来源：彭博社
-
-链接：https://www.bloomberg.com/news/videos/2026-12-26/mlb-labor-dispute-threatens-2027-baseball-season-video
-
-正文长度：0
-
-摘要：Bloomberg Sports Reporters Randall Williams and Vanessa Perdomo join Bloomberg This Weekend to discuss how Major League Baseball’s lockout and dispute over a proposed salary cap could jeopardize the 2027 season while creating opportunities for women’s sports to attract new fans. Speaking with hosts David Gura and Christina Ruffini, they also examine the WNBA’s growth, the New York Knicks’ title defense, rising ticket prices, the World Cup’s legacy and preparations for the Super Bowl and Olympics in Los Angeles. (Source: Bloomberg)
 
 
 ---
@@ -295,132 +296,132 @@ Others aren't so sure.
 
 ---
 
-## Forget humanoids for routine factory work, says Japanese robotics boss - Financial Times
+## Inside Ukraine’s $12bn scam call centre industry - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOOG5EaEYyQjVDYW5QNGVGQXByQnVfOXlMZUIwbkFDMV9LNk9NcnJOLUt3R3J4SXRDQ1FvTkFsWFVDbGNRanVDWjlVbXpGR2NxdXZZbTBlZU5pVFd0cFd6RWxLU3BzS25lMklvSGpKV1hDQjR2Q1FLQXRvN0p2ZU12ZnRXSHU?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPOWxmaExVcEFzNHZsT1czVW5EMHNLWl93WTRvWGJtMU16dGs0Tk9hRmcxY2M4dVJFcmFWSWJhcWZyd1EwVUpVNTAyZGRzVm00Mms2N3lyNl9vNFlRanFKb2NISUpaRkRPX05DcFVhSmh2MHk4UHZnbXRmMFEzSURsLWl2NFk?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOOG5EaEYyQjVDYW5QNGVGQXByQnVfOXlMZUIwbkFDMV9LNk9NcnJOLUt3R3J4SXRDQ1FvTkFsWFVDbGNRanVDWjlVbXpGR2NxdXZZbTBlZU5pVFd0cFd6RWxLU3BzS25lMklvSGpKV1hDQjR2Q1FLQXRvN0p2ZU12ZnRXSHU?oc=5" target="_blank">Forget humanoids for routine factory work, says Japanese robotics boss</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPOWxmaExVcEFzNHZsT1czVW5EMHNLWl93WTRvWGJtMU16dGs0Tk9hRmcxY2M4dVJFcmFWSWJhcWZyd1EwVUpVNTAyZGRzVm00Mms2N3lyNl9vNFlRanFKb2NISUpaRkRPX05DcFVhSmh2MHk4UHZnbXRmMFEzSURsLWl2NFk?oc=5" target="_blank">Inside Ukraine’s $12bn scam call centre industry</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Harry Potter and the Philosopher’s Stone TV review — diminishing returns - Financial Times
+## What if we all lived to 120? - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPVmlRRllKMEdpSU5heG9IUjdCVDJUa3FJNENZV3BwNC0zTmYwOU43NExjUmtFQnZiX1dfMVhhSVVTRTJsYWJYZ082VTBfbmNkdWlNVFRYUGRmaWRLbXRvSTBhLTZNV2RhLVdCS3lDUDhvbWlvc1U2TUFKSGZXNm53Y1RIUGo?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQMHRqMDdZdFhJeVkwU2h3Z3o3ZDdNdmE4Z3pFUnhLUEFiVzVEbHFHdFFGSjVSZzVoRVl1b1BfaWE0dElNM2czcDRiWUdpeUU3YUNBOW44bnFXOWNpOGEySEpMbEpaa1JFbWkzbFV6eENXcnJqRFFXZUgya3ozZTA0eTJHbmg?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPVmlRRllKMEdpSU5heG9IUjdCVDJUa3FJNENZV3BwNC0zTmYwOU43NExjUmtFQnZiX1dfMVhhSVVTRTJsYWJYZ082VTBfbmNkdWlNVFRYUGRmaWRLbXRvSTBhLTZNV2RhLVdCS3lDUDhvbWlvc1U2TUFKSGZXNm53Y1RIUGo?oc=5" target="_blank">Harry Potter and the Philosopher’s Stone TV review — diminishing returns</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQMHRqMDdZdFhJeVkwU2h3Z3o3ZDdNdmE4Z3pFUnhLUEFiVzVEbHFHdFFGSjVSZzVoRVl1b1BfaWE0dElNM2czcDRiWUdpeUU3YUNBOW44bnFXOWNpOGEySEpMbEpaa1JFbWkzbFV6eENXcnJqRFFXZUgya3ozZTA0eTJHbmg?oc=5" target="_blank">What if we all lived to 120?</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Shia militia threatens US embassy in Baghdad and Iraqi PM’s businesses - Financial Times
+## The Pakistani dramas India can’t stop watching - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOTHdVbk9nV1hsMlNkbVhySFYwUTk1aUowOV9PelVIWnJraWNsdVZBVVc5bmpoeHNuYy1zeWZSSU8tT0oweS1EcUFYTXEwNko4Si1HQTJHcHJCeWpIcnlfelg3Ujl6eDA5djFDb0hjT2V3c0ZHQzBNTGJmaGtydS1tbHAydWI?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMicEFVX3lxTE0zb2JaNWpKRkFpTkFfdWNaQ2taeHFFWXFWSUs2OHN0dDkxWXBzYXZwakFGT3djTERpckstME51eEs0YnNKTVp0Ynd3YXNkSm54WVlXdUdRWXRUaE9XbWNSVUQyOXhNUU1MQXoxU2lEUzc?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOTHdVbk9nV1hsMlNkbVhySFYwUTk1aUowOV9PelVIWnJraWNsdVZBVVc5bmpoeHNuYy1zeWZSSU8tT0oweS1EcUFYTXEwNko4Si1HQTJHcHJCeWpIcnlfelg3Ujl6eDA5djFDb0hjT2V3c0ZHQzBNTGJmaGtydS1tbHAydWI?oc=5" target="_blank">Shia militia threatens US embassy in Baghdad and Iraqi PM’s businesses</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE0zb2JaNWpKRkFpTkFfdWNaQ2taeHFFWXFWSUs2OHN0dDkxWXBzYXZwakFGT3djTERpckstME51eEs0YnNKTVp0Ynd3YXNkSm54WVlXdUdRWXRUaE9XbWNSVUQyOXhNUU1MQXoxU2lEUzc?oc=5" target="_blank">The Pakistani dramas India can’t stop watching</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Dune — how Frank Herbert built a whole new world - Financial Times
+## Hydropower crunch opens new faultline in US-Canada relations - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMicEFVX3lxTE1Qc21BLWFYZ2c1d0tZM0EwVXh4SmR0bDE5TzBoMUM5Z0tEbWppWHc3Vmw0b194cnotSmN3U1VZT0w0UXhBci1UUlVEV1g0UHJGcHpMa0J1cU1ZeVNUTk9VTU9tZkt5andPM0pkaVdwbVg?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQLTFLRC11bUg3TF9ub0tmM2NZM21pNFFDcWhLOElhbXZYXzJsYkNzZ1o3TnA4X3dXQzZjMjlFUnlFYTh1ODFGdEVWeUV1SE11cEY4UXdJSmE1ZktpZ25tbG5SUzJpNDgyNEJMUHpfb0pESHBMbjloSWgtZFVpMWZOTTZVaGU?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE1Qc21BLWFYZ2c1d0tZM0EwVXh4SmR0bDE5TzBoMUM5Z0tEbWppWHc3Vmw0b194cnotSmN3U1VZT0w0UXhBci1UUlVEV1g0UHJGcHpMa0J1cU1ZeVNUTk9VTU9tZkt5andPM0pkaVdwbVg?oc=5" target="_blank">Dune — how Frank Herbert built a whole new world</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQLTFLRC11bUg3TF9ub0tmM2NZM21pNFFDcWhLOElhbXZYXzJsYkNzZ1o3TnA4X3dXQzZjMjlFUnlFYTh1ODFGdEVWeUV1SE11cEY4UXdJSmE1ZktpZ25tbG5SUzJpNDgyNEJMUHpfb0pESHBMbjloSWgtZFVpMWZOTTZVaGU?oc=5" target="_blank">Hydropower crunch opens new faultline in US-Canada relations</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Anti-fox hunting MP attacked by fox - Financial Times
+## As Donald Trump’s watchdogs step back, ambitious AGs step up - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxON0FFQ2pFNEotdFdZRlJjWVprYlJ3Q1c4dHBiNXc2bnZ4VUN4ODlZX1BGTHlLNm1oalhDUUc2d1Y0OVFlVXBTU05paWY2MDI3TXhPM215bkZhWVJGbDVzMlI2LUNpTjl4TnZGdVlGMUw0RWVJaWlQWHdLUllzQUJNUE9qVUQ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQS000WnotcVhmTGRBRFMtMWJnR3RDbmd6S3dsc2g3UVBBSjVmQUZEM0dyVzhKZ0lWMFRPSjVUa2NLQnlZUm5UcFFvLVhrTVkxSnV2UXZLTkpSNUozeGJvZFRXQm5EWTBVOHlzX1ZVanRTWWlHWXJqQW0yX0tMaTQzbWV6VjY?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxON0FFQ2pFNEotdFdZRlJjWVprYlJ3Q1c4dHBiNXc2bnZ4VUN4ODlZX1BGTHlLNm1oalhDUUc2d1Y0OVFlVXBTU05paWY2MDI3TXhPM215bkZhWVJGbDVzMlI2LUNpTjl4TnZGdVlGMUw0RWVJaWlQWHdLUllzQUJNUE9qVUQ?oc=5" target="_blank">Anti-fox hunting MP attacked by fox</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQS000WnotcVhmTGRBRFMtMWJnR3RDbmd6S3dsc2g3UVBBSjVmQUZEM0dyVzhKZ0lWMFRPSjVUa2NLQnlZUm5UcFFvLVhrTVkxSnV2UXZLTkpSNUozeGJvZFRXQm5EWTBVOHlzX1ZVanRTWWlHWXJqQW0yX0tMaTQzbWV6VjY?oc=5" target="_blank">As Donald Trump’s watchdogs step back, ambitious AGs step up</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Musk says SpaceX will transfer two shares to claimed US child accounts - Reuters
+## Slovak PM Fico heads to Moscow for talks with Putin, opposition leader says - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGZjZzRNbkh2QlVtQTVEX0NlNHBRUGk0VENmRlFnNGxkX3ZHMndVSnNudnFPME9hRzBrNF9vUnBKOXFleGVtMm1jSEJZUWJydHFTX3lfdDRKa2VaM0paY2Nhc01EQUNQTDVIUEl0cWlxUDJlM0wzRjhiR0lXeFYydDQ2bmFHUE5uZHNlRGNBMHJQb1FtR0xYT0ZLY3lIQ2w5STVSbDFZTkd3SUtKd3VQTlRSQklkTjlhb1FqTWNQLXV3cUxz?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmxyLUZUOVV6MGxsYjFYUHhuR0Z0OUtLSGRCT0g3QUI1QXotaDF0cUJ0RmJiTXFLSFNrSmlSa0psaU1VdWJOZDhNQ3ZyZzBWUzUzaDZ3b1ZBZUdGOC1Bc0VJZTFxZ1Bvb2JiZmZfVjBjOXdaVjBIcm5LSFoxR3FKSTdOUWpPTldqS1dzWDF4QzBjVm1jcFcwZFl4WjZlQjZpV0hHLVJTRFZrS2Nfb1E?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGZjZzRNbkh2QlVtQTVEX0NlNHBRUGk0VENmRlFnNGxkX3ZHMndVSnNudnFPME9hRzBrNF9vUnBKOXFleGVtMm1jSEJZUWJydHFTX3lfdDRKa2VaM0paY2Nhc01EQUNQTDVIUEl0cWlxUDJlM0wzRjhiR0lXeFYydDQ2bmFHUE5uZHNlRGNBMHJQb1FtR0xYT0ZLY3lIQ2w5STVSbDFZTkd3SUtKd3VQTlRSQklkTjlhb1FqTWNQLXV3cUxz?oc=5" target="_blank">Musk says SpaceX will transfer two shares to claimed US child accounts</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmxyLUZUOVV6MGxsYjFYUHhuR0Z0OUtLSGRCT0g3QUI1QXotaDF0cUJ0RmJiTXFLSFNrSmlSa0psaU1VdWJOZDhNQ3ZyZzBWUzUzaDZ3b1ZBZUdGOC1Bc0VJZTFxZ1Bvb2JiZmZfVjBjOXdaVjBIcm5LSFoxR3FKSTdOUWpPTldqS1dzWDF4QzBjVm1jcFcwZFl4WjZlQjZpV0hHLVJTRFZrS2Nfb1E?oc=5" target="_blank">Slovak PM Fico heads to Moscow for talks with Putin, opposition leader says</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## SK Hynix starts HBM4E chip production as Samsung rivalry intensifies - Reuters
+## Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVVYX0FNTTlGM3JBTGxqYk04c0xVVHFISG13N3NOa0MyVXNCOXBQV2FmMXpRNU8tOTBZRExVRTRFM21wUW9sRGFsVzBHd2ZibEgyXzVXSGJfRVNVUmViZDV1QlozMWZXNEpHNGlCYmVuNHpBZ3lXRDNsMVdwcEJoSU1GTC1iVzhsTkk0dGpLVFFvMUFtNUEzOGtRYWZMZzAwcnJFTEh1cmRmRUNDZTUybDk5N2tHc05ZVmVzSjRBSEd1UzhFR3dZZlk1b2hnbmFEQVFtZXV5VQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5" target="_blank">SK Hynix starts HBM4E chip production as Samsung rivalry intensifies</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVVYX0FNTTlGM3JBTGxqYk04c0xVVHFISG13N3NOa0MyVXNCOXBQV2FmMXpRNU8tOTBZRExVRTRFM21wUW9sRGFsVzBHd2ZibEgyXzVXSGJfRVNVUmViZDV1QlozMWZXNEpHNGlCYmVuNHpBZ3lXRDNsMVdwcEJoSU1GTC1iVzhsTkk0dGpLVFFvMUFtNUEzOGtRYWZMZzAwcnJFTEh1cmRmRUNDZTUybDk5N2tHc05ZVmVzSjRBSEd1UzhFR3dZZlk1b2hnbmFEQVFtZXV5VQ?oc=5" target="_blank">Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Poland says Russian drone crashed on its territory - Reuters
+## Iran says it will continue nuclear activities 'stronger than before' - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5" target="_blank">Poland says Russian drone crashed on its territory</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5" target="_blank">Iran says it will continue nuclear activities 'stronger than before'</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Coinbase says hackers exploited bug to steal corporate cash - Reuters
+## At least 21 killed in Cameroon stadium crush ahead of concert - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMirgFBVV95cUxNZG5RcHp2MGN4WWRwUFVHenktWHhSUndiNVlOX3ptZzBHSnhsRENqcEJ3czY5Y0V6MnhrX0dFdEd0dldna0JneDNMdkZLb0JXM08xaWpYZVdBaEpiS1dmSWk1dnctVU5tcU9iRS1WNlB6czV5ZThSLWpPNmVHeldNS1JRVnB5WG9YbGw4Z2djeWhYQjEycUlXdUtHZDl2cHpXUE9CbkxyUUpKdVo2Q2c?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiowFBVV95cUxPWHpuVnAtZ2lxcDFvZjI1amFyMHhpUWc2ejQ0TEJiQmRXRWZqVURaS0hJMnlmNk1udDJ4ZUx2LUd6cDItZF81OGF4MmpyNy0tT3gtcEhOYllNTGFXaWVOU3l5OTBWQWpNWXVndDgtOXBFLTM5cl8xVW5yck5CbGl2TXpUZDgwdnM1ek5vaXBjdmdHVmE2Y1ZfOC00ZXdVeG9GZGk4?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxNZG5RcHp2MGN4WWRwUFVHenktWHhSUndiNVlOX3ptZzBHSnhsRENqcEJ3czY5Y0V6MnhrX0dFdEd0dldna0JneDNMdkZLb0JXM08xaWpYZVdBaEpiS1dmSWk1dnctVU5tcU9iRS1WNlB6czV5ZThSLWpPNmVHeldNS1JRVnB5WG9YbGw4Z2djeWhYQjEycUlXdUtHZDl2cHpXUE9CbkxyUUpKdVo2Q2c?oc=5" target="_blank">Coinbase says hackers exploited bug to steal corporate cash</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxPWHpuVnAtZ2lxcDFvZjI1amFyMHhpUWc2ejQ0TEJiQmRXRWZqVURaS0hJMnlmNk1udDJ4ZUx2LUd6cDItZF81OGF4MmpyNy0tT3gtcEhOYllNTGFXaWVOU3l5OTBWQWpNWXVndDgtOXBFLTM5cl8xVW5yck5CbGl2TXpUZDgwdnM1ek5vaXBjdmdHVmE2Y1ZfOC00ZXdVeG9GZGk4?oc=5" target="_blank">At least 21 killed in Cameroon stadium crush ahead of concert</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Pro-Netanyahu protesters clash with Israeli police, set fires - Reuters
+## Indian state promises security for Sheikh Hasina's planned Bangladesh return - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5" target="_blank">Pro-Netanyahu protesters clash with Israeli police, set fires</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5" target="_blank">Indian state promises security for Sheikh Hasina's planned Bangladesh return</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
