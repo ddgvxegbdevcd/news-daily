@@ -1,6 +1,45 @@
 # 每日财经新闻
 
-更新时间：2026-12-26 17:32:16
+更新时间：2026-12-27 05:09:02
+
+## Botswana Minister on De Beers and Diamond Outlook
+
+来源：彭博社
+
+链接：https://www.bloomberg.com/news/videos/2026-12-27/botswana-minister-on-de-beers-and-diamond-outlook
+
+正文长度：0
+
+摘要：Botswana is seeking to increase its stake in De Beers as the natural diamond industry faces structural changes and growing competition from cheaper lab-grown alternatives. Minerals and Energy Minister Bogolo Joy Kenewendo says the government recognizes that the diamond market will never be the same, but believes the industry still has a vital role to play in the country's economic future. Speaking with Jennifer Zabasajja on Bloomberg's Next Africa, Kenewendo explains how Botswana hopes to leverage De Beers' research and technology to expand into manufacturing, information technology and data centers. She also discusses efforts to revive demand for natural diamonds and plans to diversify the country's mining sector through copper, uranium, manganese and other minerals. (Source: Bloomberg)
+
+
+---
+
+## Colombia’s De la Espriella Targets 40% Government Spending Cut
+
+来源：彭博社
+
+链接：https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut
+
+正文长度：0
+
+摘要：Colombian President Abelardo de la Espriella notified ministers of his intention to start cutting bureaucratic costs by 40%, following the approval of his economic rescue package earlier this month.
+
+
+---
+
+## Christmas Saturday Special
+
+来源：彭博社
+
+链接：https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video
+
+正文长度：0
+
+摘要：The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by “American Pope” Author & NPR Host Scott Detrow, Nobel Prize-winning Economist Paul Krugman, Swarovski CEO Alexis Nasard, People Inc. Chief Business Editor and Investopedia Editor-in-Chief Caleb Silver, The New Yorker Staff Writer Gideon Lewis-Kraus, “The Italian Job”  Author & Fmr. The New York Times Rome Bureau Chief Jason Horowitz and Composer & Pianist Missy Mazzoli. (Source: Bloomberg)
+
+
+---
 
 ## More Than Dozen Air Force Tankers Land in Florida: Miami Herald
 
@@ -24,45 +63,6 @@
 正文长度：0
 
 摘要：Bloomberg Sports Reporters Randall Williams and Vanessa Perdomo join Bloomberg This Weekend to discuss how Major League Baseball’s lockout and dispute over a proposed salary cap could jeopardize the 2027 season while creating opportunities for women’s sports to attract new fans. Speaking with hosts David Gura and Christina Ruffini, they also examine the WNBA’s growth, the New York Knicks’ title defense, rising ticket prices, the World Cup’s legacy and preparations for the Super Bowl and Olympics in Los Angeles. (Source: Bloomberg)
-
-
----
-
-## Russian LNG Rushes to Make It to EU Before Looming Import Ban
-
-来源：彭博社
-
-链接：https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban
-
-正文长度：0
-
-摘要：Tankers carrying Russian liquefied natural gas are rushing to make it to the European Union by New Year’s Eve, as the region’s ban on seaborne supplies from the country looms.
-
-
----
-
-## Petroecuador Halts Output at Key Refinery After El Niño Floods
-
-来源：彭博社
-
-链接：https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods
-
-正文长度：0
-
-摘要：Petroecuador suspended operations at Ecuador’s largest oil refinery on Friday and activated emergency protocol as a result of flooding from El Niño, the company said in a statement on X.
-
-
----
-
-## EU’s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels
-
-来源：彭博社
-
-链接：https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels
-
-正文长度：0
-
-摘要：Depletion of Europe’s natural gas buffers slowed this month, with inventories — which started winter at a historic low — inching back to 2021 levels.
 
 
 ---
@@ -295,15 +295,15 @@ Others aren't so sure.
 
 ---
 
-## Amazon falls further behind Starlink in satellite internet race - Financial Times
+## Forget humanoids for routine factory work, says Japanese robotics boss - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWRROThHaTJSRWhLTjQxcklIWWxjdzJFVEtITmpHUDh4YXF6RjdpWHpEb1F4QzBoODgwVGZPVy1YVmk1N1FsSXBfM0NGOG9YVkY3X0ZoSVU3cW9rWktVOWJ0Ukx1UVFHYnFYTXBYdFVIZFgtZ0dwSUlySUFkWGlfVGg3c1g?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOOG5EaEYyQjVDYW5QNGVGQXByQnVfOXlMZUIwbkFDMV9LNk9NcnJOLUt3R3J4SXRDQ1FvTkFsWFVDbGNRanVDWjlVbXpGR2NxdXZZbTBlZU5pVFd0cFd6RWxLU3BzS25lMklvSGpKV1hDQjR2Q1FLQXRvN0p2ZU12ZnRXSHU?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWRROThHaTJSRWhLTjQxcklIWWxjdzJFVEtITmpHUDh4YXF6RjdpWHpEb1F4QzBoODgwVGZPVy1YVmk1N1FsSXBfM0NGOG9YVkY3X0ZoSVU3cW9rWktVOWJ0Ukx1UVFHYnFYTXBYdFVIZFgtZ0dwSUlySUFkWGlfVGg3c1g?oc=5" target="_blank">Amazon falls further behind Starlink in satellite internet race</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOOG5EaEYyQjVDYW5QNGVGQXByQnVfOXlMZUIwbkFDMV9LNk9NcnJOLUt3R3J4SXRDQ1FvTkFsWFVDbGNRanVDWjlVbXpGR2NxdXZZbTBlZU5pVFd0cFd6RWxLU3BzS25lMklvSGpKV1hDQjR2Q1FLQXRvN0p2ZU12ZnRXSHU?oc=5" target="_blank">Forget humanoids for routine factory work, says Japanese robotics boss</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
@@ -317,6 +317,19 @@ Others aren't so sure.
 正文长度：0
 
 摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPVmlRRllKMEdpSU5heG9IUjdCVDJUa3FJNENZV3BwNC0zTmYwOU43NExjUmtFQnZiX1dfMVhhSVVTRTJsYWJYZ082VTBfbmNkdWlNVFRYUGRmaWRLbXRvSTBhLTZNV2RhLVdCS3lDUDhvbWlvc1U2TUFKSGZXNm53Y1RIUGo?oc=5" target="_blank">Harry Potter and the Philosopher’s Stone TV review — diminishing returns</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+
+
+---
+
+## Shia militia threatens US embassy in Baghdad and Iraqi PM’s businesses - Financial Times
+
+来源：金融时报
+
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOTHdVbk9nV1hsMlNkbVhySFYwUTk1aUowOV9PelVIWnJraWNsdVZBVVc5bmpoeHNuYy1zeWZSSU8tT0oweS1EcUFYTXEwNko4Si1HQTJHcHJCeWpIcnlfelg3Ujl6eDA5djFDb0hjT2V3c0ZHQzBNTGJmaGtydS1tbHAydWI?oc=5&hl=en-US&gl=US&ceid=US:en
+
+正文长度：0
+
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOTHdVbk9nV1hsMlNkbVhySFYwUTk1aUowOV9PelVIWnJraWNsdVZBVVc5bmpoeHNuYy1zeWZSSU8tT0oweS1EcUFYTXEwNko4Si1HQTJHcHJCeWpIcnlfelg3Ujl6eDA5djFDb0hjT2V3c0ZHQzBNTGJmaGtydS1tbHAydWI?oc=5" target="_blank">Shia militia threatens US embassy in Baghdad and Iraqi PM’s businesses</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
@@ -347,80 +360,67 @@ Others aren't so sure.
 
 ---
 
-## Why Pope Francis’s crusade against the Devil is a bestseller - Financial Times
+## Musk says SpaceX will transfer two shares to claimed US child accounts - Reuters
 
-来源：金融时报
+来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMicEFVX3lxTE5QajZtOVBiLWJXMnpSWmxoZ0hjUzI0VUI3aWt1ZGRXSmdBM2dOTHBUUkVvY3lodXhaMXYtR1BXNnExRjlXQnpVM0F2ZEpibkdkeWd5azVyUHlGMW5JemVSck1vMDVfSFBnV24wRnB5ekE?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGZjZzRNbkh2QlVtQTVEX0NlNHBRUGk0VENmRlFnNGxkX3ZHMndVSnNudnFPME9hRzBrNF9vUnBKOXFleGVtMm1jSEJZUWJydHFTX3lfdDRKa2VaM0paY2Nhc01EQUNQTDVIUEl0cWlxUDJlM0wzRjhiR0lXeFYydDQ2bmFHUE5uZHNlRGNBMHJQb1FtR0xYT0ZLY3lIQ2w5STVSbDFZTkd3SUtKd3VQTlRSQklkTjlhb1FqTWNQLXV3cUxz?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE5QajZtOVBiLWJXMnpSWmxoZ0hjUzI0VUI3aWt1ZGRXSmdBM2dOTHBUUkVvY3lodXhaMXYtR1BXNnExRjlXQnpVM0F2ZEpibkdkeWd5azVyUHlGMW5JemVSck1vMDVfSFBnV24wRnB5ekE?oc=5" target="_blank">Why Pope Francis’s crusade against the Devil is a bestseller</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGZjZzRNbkh2QlVtQTVEX0NlNHBRUGk0VENmRlFnNGxkX3ZHMndVSnNudnFPME9hRzBrNF9vUnBKOXFleGVtMm1jSEJZUWJydHFTX3lfdDRKa2VaM0paY2Nhc01EQUNQTDVIUEl0cWlxUDJlM0wzRjhiR0lXeFYydDQ2bmFHUE5uZHNlRGNBMHJQb1FtR0xYT0ZLY3lIQ2w5STVSbDFZTkd3SUtKd3VQTlRSQklkTjlhb1FqTWNQLXV3cUxz?oc=5" target="_blank">Musk says SpaceX will transfer two shares to claimed US child accounts</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Two women killed in Riyadh by shrapnel from intercepted Houthi missile - Reuters
+## SK Hynix starts HBM4E chip production as Samsung rivalry intensifies - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5" target="_blank">Two women killed in Riyadh by shrapnel from intercepted Houthi missile</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5" target="_blank">SK Hynix starts HBM4E chip production as Samsung rivalry intensifies</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Maldives reassures tourists over Christmas celebrations after ban drew criticism - Reuters
+## Poland says Russian drone crashed on its territory - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaDJpR2ltS1NTLWM0djk2WDFibTVIWlVzX1BLNFRrcnF4OWVxU0lOTUxXQ3pnWFNHX0J2RmlHdUdRX0NyRGRqczFTaFhhWDU0ZFJVdVdxdjBUYzQzNmdLS2x5MnVWLTZWMnVsdy1YSVcxVFB6RVdEVmE0N1BJTzZWZnVXZFpxYjRCeWQ5bkRJV0lJVF90aEJrTmJfajA1Y0JYZXBuVF9jZ1Y0R2QxTmNTRy1JcTEtQ1l4UGZmeFNKejhIQlh1SlE0SXZnZkNSamUy?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaDJpR2ltS1NTLWM0djk2WDFibTVIWlVzX1BLNFRrcnF4OWVxU0lOTUxXQ3pnWFNHX0J2RmlHdUdRX0NyRGRqczFTaFhhWDU0ZFJVdVdxdjBUYzQzNmdLS2x5MnVWLTZWMnVsdy1YSVcxVFB6RVdEVmE0N1BJTzZWZnVXZFpxYjRCeWQ5bkRJV0lJVF90aEJrTmJfajA1Y0JYZXBuVF9jZ1Y0R2QxTmNTRy1JcTEtQ1l4UGZmeFNKejhIQlh1SlE0SXZnZkNSamUy?oc=5" target="_blank">Maldives reassures tourists over Christmas celebrations after ban drew criticism</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5" target="_blank">Poland says Russian drone crashed on its territory</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Israeli strikes in Gaza kill eight people, Palestinian officials say - Reuters
+## Coinbase says hackers exploited bug to steal corporate cash - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiugFBVV95cUxOU0JSb3VRSUp2cnRTSmhYWHZHOVFRLWV3MmgzdkFtdmcxNXJtRkY1N0JnVzYzVWt6RmZCUkd5Ukt2dzllQXNkZHk3WlI5bmtPN09PSUo0UGJIS1BJUGFtM2YydjBwNlFETWJ6UlV6THp0Ylp3UlVSYmpPZE1WY2NiV0dqTE5LSmxPSm12cVA5X1hrWjlFMEs4NWVxYlBIQ1RXcVlpYThMc2I0RUhkQ3BBdTlydkFIQmh6eEE?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMirgFBVV95cUxNZG5RcHp2MGN4WWRwUFVHenktWHhSUndiNVlOX3ptZzBHSnhsRENqcEJ3czY5Y0V6MnhrX0dFdEd0dldna0JneDNMdkZLb0JXM08xaWpYZVdBaEpiS1dmSWk1dnctVU5tcU9iRS1WNlB6czV5ZThSLWpPNmVHeldNS1JRVnB5WG9YbGw4Z2djeWhYQjEycUlXdUtHZDl2cHpXUE9CbkxyUUpKdVo2Q2c?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxOU0JSb3VRSUp2cnRTSmhYWHZHOVFRLWV3MmgzdkFtdmcxNXJtRkY1N0JnVzYzVWt6RmZCUkd5Ukt2dzllQXNkZHk3WlI5bmtPN09PSUo0UGJIS1BJUGFtM2YydjBwNlFETWJ6UlV6THp0Ylp3UlVSYmpPZE1WY2NiV0dqTE5LSmxPSm12cVA5X1hrWjlFMEs4NWVxYlBIQ1RXcVlpYThMc2I0RUhkQ3BBdTlydkFIQmh6eEE?oc=5" target="_blank">Israeli strikes in Gaza kill eight people, Palestinian officials say</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxNZG5RcHp2MGN4WWRwUFVHenktWHhSUndiNVlOX3ptZzBHSnhsRENqcEJ3czY5Y0V6MnhrX0dFdEd0dldna0JneDNMdkZLb0JXM08xaWpYZVdBaEpiS1dmSWk1dnctVU5tcU9iRS1WNlB6czV5ZThSLWpPNmVHeldNS1JRVnB5WG9YbGw4Z2djeWhYQjEycUlXdUtHZDl2cHpXUE9CbkxyUUpKdVo2Q2c?oc=5" target="_blank">Coinbase says hackers exploited bug to steal corporate cash</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Christmas crowd crush kills at least 20 in northern Nigeria, governor says - Reuters
+## Pro-Netanyahu protesters clash with Israeli police, set fires - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5" target="_blank">Christmas crowd crush kills at least 20 in northern Nigeria, governor says</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
-
-
----
-
-## Iraq puts nationwide security forces on highest alert after militia threat - Reuters
-
-来源：路透社
-
-链接：https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5" target="_blank">Iraq puts nationwide security forces on highest alert after militia threat</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5" target="_blank">Pro-Netanyahu protesters clash with Israeli police, set fires</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---

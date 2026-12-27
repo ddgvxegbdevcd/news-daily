@@ -1,7 +1,37 @@
 {
-  "update_time": "2026-12-26 17:32:16",
+  "update_time": "2026-12-27 05:09:02",
   "news_count": 20,
   "news": [
+    {
+      "source": "Bloomberg",
+      "source_cn": "彭博社",
+      "title": "Botswana Minister on De Beers and Diamond Outlook",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-27/botswana-minister-on-de-beers-and-diamond-outlook",
+      "publish_time": "Sun, 27 Dec 2026 05:00:32 GMT",
+      "summary": "Botswana is seeking to increase its stake in De Beers as the natural diamond industry faces structural changes and growing competition from cheaper lab-grown alternatives. Minerals and Energy Minister Bogolo Joy Kenewendo says the government recognizes that the diamond market will never be the same, but believes the industry still has a vital role to play in the country's economic future. Speaking with Jennifer Zabasajja on Bloomberg's Next Africa, Kenewendo explains how Botswana hopes to leverage De Beers' research and technology to expand into manufacturing, information technology and data centers. She also discusses efforts to revive demand for natural diamonds and plans to diversify the country's mining sector through copper, uranium, manganese and other minerals. (Source: Bloomberg)",
+      "content": "",
+      "content_length": 0
+    },
+    {
+      "source": "Bloomberg",
+      "source_cn": "彭博社",
+      "title": "Colombia’s De la Espriella Targets 40% Government Spending Cut",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut",
+      "publish_time": "Sat, 26 Dec 2026 23:56:56 GMT",
+      "summary": "Colombian President Abelardo de la Espriella notified ministers of his intention to start cutting bureaucratic costs by 40%, following the approval of his economic rescue package earlier this month.",
+      "content": "",
+      "content_length": 0
+    },
+    {
+      "source": "Bloomberg",
+      "source_cn": "彭博社",
+      "title": "Christmas Saturday Special",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video",
+      "publish_time": "Sat, 26 Dec 2026 17:51:31 GMT",
+      "summary": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by “American Pope” Author & NPR Host Scott Detrow, Nobel Prize-winning Economist Paul Krugman, Swarovski CEO Alexis Nasard, People Inc. Chief Business Editor and Investopedia Editor-in-Chief Caleb Silver, The New Yorker Staff Writer Gideon Lewis-Kraus, “The Italian Job”  Author & Fmr. The New York Times Rome Bureau Chief Jason Horowitz and Composer & Pianist Missy Mazzoli. (Source: Bloomberg)",
+      "content": "",
+      "content_length": 0
+    },
     {
       "source": "Bloomberg",
       "source_cn": "彭博社",
@@ -19,36 +49,6 @@
       "url": "https://www.bloomberg.com/news/videos/2026-12-26/mlb-labor-dispute-threatens-2027-baseball-season-video",
       "publish_time": "Sat, 26 Dec 2026 14:43:11 GMT",
       "summary": "Bloomberg Sports Reporters Randall Williams and Vanessa Perdomo join Bloomberg This Weekend to discuss how Major League Baseball’s lockout and dispute over a proposed salary cap could jeopardize the 2027 season while creating opportunities for women’s sports to attract new fans. Speaking with hosts David Gura and Christina Ruffini, they also examine the WNBA’s growth, the New York Knicks’ title defense, rising ticket prices, the World Cup’s legacy and preparations for the Super Bowl and Olympics in Los Angeles. (Source: Bloomberg)",
-      "content": "",
-      "content_length": 0
-    },
-    {
-      "source": "Bloomberg",
-      "source_cn": "彭博社",
-      "title": "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
-      "publish_time": "Sat, 26 Dec 2026 13:49:43 GMT",
-      "summary": "Tankers carrying Russian liquefied natural gas are rushing to make it to the European Union by New Year’s Eve, as the region’s ban on seaborne supplies from the country looms.",
-      "content": "",
-      "content_length": 0
-    },
-    {
-      "source": "Bloomberg",
-      "source_cn": "彭博社",
-      "title": "Petroecuador Halts Output at Key Refinery After El Niño Floods",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods",
-      "publish_time": "Sat, 26 Dec 2026 12:50:24 GMT",
-      "summary": "Petroecuador suspended operations at Ecuador’s largest oil refinery on Friday and activated emergency protocol as a result of flooding from El Niño, the company said in a statement on X.",
-      "content": "",
-      "content_length": 0
-    },
-    {
-      "source": "Bloomberg",
-      "source_cn": "彭博社",
-      "title": "EU’s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels",
-      "publish_time": "Sat, 26 Dec 2026 08:46:02 GMT",
-      "summary": "Depletion of Europe’s natural gas buffers slowed this month, with inventories — which started winter at a historic low — inching back to 2021 levels.",
       "content": "",
       "content_length": 0
     },
@@ -105,10 +105,10 @@
     {
       "source": "Financial Times",
       "source_cn": "金融时报",
-      "title": "Amazon falls further behind Starlink in satellite internet race - Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWRROThHaTJSRWhLTjQxcklIWWxjdzJFVEtITmpHUDh4YXF6RjdpWHpEb1F4QzBoODgwVGZPVy1YVmk1N1FsSXBfM0NGOG9YVkY3X0ZoSVU3cW9rWktVOWJ0Ukx1UVFHYnFYTXBYdFVIZFgtZ0dwSUlySUFkWGlfVGg3c1g?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "publish_time": "Sat, 26 Dec 2026 05:00:10 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWRROThHaTJSRWhLTjQxcklIWWxjdzJFVEtITmpHUDh4YXF6RjdpWHpEb1F4QzBoODgwVGZPVy1YVmk1N1FsSXBfM0NGOG9YVkY3X0ZoSVU3cW9rWktVOWJ0Ukx1UVFHYnFYTXBYdFVIZFgtZ0dwSUlySUFkWGlfVGg3c1g?oc=5\" target=\"_blank\">Amazon falls further behind Starlink in satellite internet race</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
+      "title": "Forget humanoids for routine factory work, says Japanese robotics boss - Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOG5EaEYyQjVDYW5QNGVGQXByQnVfOXlMZUIwbkFDMV9LNk9NcnJOLUt3R3J4SXRDQ1FvTkFsWFVDbGNRanVDWjlVbXpGR2NxdXZZbTBlZU5pVFd0cFd6RWxLU3BzS25lMklvSGpKV1hDQjR2Q1FLQXRvN0p2ZU12ZnRXSHU?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "publish_time": "Sun, 27 Dec 2026 02:00:10 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOOG5EaEYyQjVDYW5QNGVGQXByQnVfOXlMZUIwbkFDMV9LNk9NcnJOLUt3R3J4SXRDQ1FvTkFsWFVDbGNRanVDWjlVbXpGR2NxdXZZbTBlZU5pVFd0cFd6RWxLU3BzS25lMklvSGpKV1hDQjR2Q1FLQXRvN0p2ZU12ZnRXSHU?oc=5\" target=\"_blank\">Forget humanoids for routine factory work, says Japanese robotics boss</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
       "content": "",
       "content_length": 0
     },
@@ -125,9 +125,19 @@
     {
       "source": "Financial Times",
       "source_cn": "金融时报",
+      "title": "Shia militia threatens US embassy in Baghdad and Iraqi PM’s businesses - Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTHdVbk9nV1hsMlNkbVhySFYwUTk1aUowOV9PelVIWnJraWNsdVZBVVc5bmpoeHNuYy1zeWZSSU8tT0oweS1EcUFYTXEwNko4Si1HQTJHcHJCeWpIcnlfelg3Ujl6eDA5djFDb0hjT2V3c0ZHQzBNTGJmaGtydS1tbHAydWI?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "publish_time": "Sat, 26 Dec 2026 19:48:09 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOTHdVbk9nV1hsMlNkbVhySFYwUTk1aUowOV9PelVIWnJraWNsdVZBVVc5bmpoeHNuYy1zeWZSSU8tT0oweS1EcUFYTXEwNko4Si1HQTJHcHJCeWpIcnlfelg3Ujl6eDA5djFDb0hjT2V3c0ZHQzBNTGJmaGtydS1tbHAydWI?oc=5\" target=\"_blank\">Shia militia threatens US embassy in Baghdad and Iraqi PM’s businesses</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
+      "content": "",
+      "content_length": 0
+    },
+    {
+      "source": "Financial Times",
+      "source_cn": "金融时报",
       "title": "Dune — how Frank Herbert built a whole new world - Financial Times",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Qc21BLWFYZ2c1d0tZM0EwVXh4SmR0bDE5TzBoMUM5Z0tEbWppWHc3Vmw0b194cnotSmN3U1VZT0w0UXhBci1UUlVEV1g0UHJGcHpMa0J1cU1ZeVNUTk9VTU9tZkt5andPM0pkaVdwbVg?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "publish_time": "Sat, 26 Dec 2026 05:00:10 GMT",
+      "publish_time": "Sat, 26 Dec 2026 05:02:06 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1Qc21BLWFYZ2c1d0tZM0EwVXh4SmR0bDE5TzBoMUM5Z0tEbWppWHc3Vmw0b194cnotSmN3U1VZT0w0UXhBci1UUlVEV1g0UHJGcHpMa0J1cU1ZeVNUTk9VTU9tZkt5andPM0pkaVdwbVg?oc=5\" target=\"_blank\">Dune — how Frank Herbert built a whole new world</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
       "content": "",
       "content_length": 0
@@ -137,68 +147,58 @@
       "source_cn": "金融时报",
       "title": "Anti-fox hunting MP attacked by fox - Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON0FFQ2pFNEotdFdZRlJjWVprYlJ3Q1c4dHBiNXc2bnZ4VUN4ODlZX1BGTHlLNm1oalhDUUc2d1Y0OVFlVXBTU05paWY2MDI3TXhPM215bkZhWVJGbDVzMlI2LUNpTjl4TnZGdVlGMUw0RWVJaWlQWHdLUllzQUJNUE9qVUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "publish_time": "Sat, 26 Dec 2026 05:01:10 GMT",
+      "publish_time": "Sat, 26 Dec 2026 05:00:29 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxON0FFQ2pFNEotdFdZRlJjWVprYlJ3Q1c4dHBiNXc2bnZ4VUN4ODlZX1BGTHlLNm1oalhDUUc2d1Y0OVFlVXBTU05paWY2MDI3TXhPM215bkZhWVJGbDVzMlI2LUNpTjl4TnZGdVlGMUw0RWVJaWlQWHdLUllzQUJNUE9qVUQ?oc=5\" target=\"_blank\">Anti-fox hunting MP attacked by fox</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
       "content": "",
       "content_length": 0
     },
     {
-      "source": "Financial Times",
-      "source_cn": "金融时报",
-      "title": "Why Pope Francis’s crusade against the Devil is a bestseller - Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QajZtOVBiLWJXMnpSWmxoZ0hjUzI0VUI3aWt1ZGRXSmdBM2dOTHBUUkVvY3lodXhaMXYtR1BXNnExRjlXQnpVM0F2ZEpibkdkeWd5azVyUHlGMW5JemVSck1vMDVfSFBnV24wRnB5ekE?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "publish_time": "Sat, 26 Dec 2026 05:00:20 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5QajZtOVBiLWJXMnpSWmxoZ0hjUzI0VUI3aWt1ZGRXSmdBM2dOTHBUUkVvY3lodXhaMXYtR1BXNnExRjlXQnpVM0F2ZEpibkdkeWd5azVyUHlGMW5JemVSck1vMDVfSFBnV24wRnB5ekE?oc=5\" target=\"_blank\">Why Pope Francis’s crusade against the Devil is a bestseller</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
+      "source": "Reuters",
+      "source_cn": "路透社",
+      "title": "Musk says SpaceX will transfer two shares to claimed US child accounts - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGZjZzRNbkh2QlVtQTVEX0NlNHBRUGk0VENmRlFnNGxkX3ZHMndVSnNudnFPME9hRzBrNF9vUnBKOXFleGVtMm1jSEJZUWJydHFTX3lfdDRKa2VaM0paY2Nhc01EQUNQTDVIUEl0cWlxUDJlM0wzRjhiR0lXeFYydDQ2bmFHUE5uZHNlRGNBMHJQb1FtR0xYT0ZLY3lIQ2w5STVSbDFZTkd3SUtKd3VQTlRSQklkTjlhb1FqTWNQLXV3cUxz?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "publish_time": "Sun, 27 Dec 2026 02:29:10 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGZjZzRNbkh2QlVtQTVEX0NlNHBRUGk0VENmRlFnNGxkX3ZHMndVSnNudnFPME9hRzBrNF9vUnBKOXFleGVtMm1jSEJZUWJydHFTX3lfdDRKa2VaM0paY2Nhc01EQUNQTDVIUEl0cWlxUDJlM0wzRjhiR0lXeFYydDQ2bmFHUE5uZHNlRGNBMHJQb1FtR0xYT0ZLY3lIQ2w5STVSbDFZTkd3SUtKd3VQTlRSQklkTjlhb1FqTWNQLXV3cUxz?oc=5\" target=\"_blank\">Musk says SpaceX will transfer two shares to claimed US child accounts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
       "content": "",
       "content_length": 0
     },
     {
       "source": "Reuters",
       "source_cn": "路透社",
-      "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "publish_time": "Sat, 26 Dec 2026 15:40:59 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5\" target=\"_blank\">Two women killed in Riyadh by shrapnel from intercepted Houthi missile</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "publish_time": "Sun, 27 Dec 2026 00:42:33 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5\" target=\"_blank\">SK Hynix starts HBM4E chip production as Samsung rivalry intensifies</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
       "content": "",
       "content_length": 0
     },
     {
       "source": "Reuters",
       "source_cn": "路透社",
-      "title": "Maldives reassures tourists over Christmas celebrations after ban drew criticism - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaDJpR2ltS1NTLWM0djk2WDFibTVIWlVzX1BLNFRrcnF4OWVxU0lOTUxXQ3pnWFNHX0J2RmlHdUdRX0NyRGRqczFTaFhhWDU0ZFJVdVdxdjBUYzQzNmdLS2x5MnVWLTZWMnVsdy1YSVcxVFB6RVdEVmE0N1BJTzZWZnVXZFpxYjRCeWQ5bkRJV0lJVF90aEJrTmJfajA1Y0JYZXBuVF9jZ1Y0R2QxTmNTRy1JcTEtQ1l4UGZmeFNKejhIQlh1SlE0SXZnZkNSamUy?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "publish_time": "Sat, 26 Dec 2026 13:41:43 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaDJpR2ltS1NTLWM0djk2WDFibTVIWlVzX1BLNFRrcnF4OWVxU0lOTUxXQ3pnWFNHX0J2RmlHdUdRX0NyRGRqczFTaFhhWDU0ZFJVdVdxdjBUYzQzNmdLS2x5MnVWLTZWMnVsdy1YSVcxVFB6RVdEVmE0N1BJTzZWZnVXZFpxYjRCeWQ5bkRJV0lJVF90aEJrTmJfajA1Y0JYZXBuVF9jZ1Y0R2QxTmNTRy1JcTEtQ1l4UGZmeFNKejhIQlh1SlE0SXZnZkNSamUy?oc=5\" target=\"_blank\">Maldives reassures tourists over Christmas celebrations after ban drew criticism</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "title": "Poland says Russian drone crashed on its territory - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "publish_time": "Sat, 26 Dec 2026 21:40:08 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5\" target=\"_blank\">Poland says Russian drone crashed on its territory</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
       "content": "",
       "content_length": 0
     },
     {
       "source": "Reuters",
       "source_cn": "路透社",
-      "title": "Israeli strikes in Gaza kill eight people, Palestinian officials say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU0JSb3VRSUp2cnRTSmhYWHZHOVFRLWV3MmgzdkFtdmcxNXJtRkY1N0JnVzYzVWt6RmZCUkd5Ukt2dzllQXNkZHk3WlI5bmtPN09PSUo0UGJIS1BJUGFtM2YydjBwNlFETWJ6UlV6THp0Ylp3UlVSYmpPZE1WY2NiV0dqTE5LSmxPSm12cVA5X1hrWjlFMEs4NWVxYlBIQ1RXcVlpYThMc2I0RUhkQ3BBdTlydkFIQmh6eEE?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "publish_time": "Sat, 26 Dec 2026 14:26:09 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOU0JSb3VRSUp2cnRTSmhYWHZHOVFRLWV3MmgzdkFtdmcxNXJtRkY1N0JnVzYzVWt6RmZCUkd5Ukt2dzllQXNkZHk3WlI5bmtPN09PSUo0UGJIS1BJUGFtM2YydjBwNlFETWJ6UlV6THp0Ylp3UlVSYmpPZE1WY2NiV0dqTE5LSmxPSm12cVA5X1hrWjlFMEs4NWVxYlBIQ1RXcVlpYThMc2I0RUhkQ3BBdTlydkFIQmh6eEE?oc=5\" target=\"_blank\">Israeli strikes in Gaza kill eight people, Palestinian officials say</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "title": "Coinbase says hackers exploited bug to steal corporate cash - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZG5RcHp2MGN4WWRwUFVHenktWHhSUndiNVlOX3ptZzBHSnhsRENqcEJ3czY5Y0V6MnhrX0dFdEd0dldna0JneDNMdkZLb0JXM08xaWpYZVdBaEpiS1dmSWk1dnctVU5tcU9iRS1WNlB6czV5ZThSLWpPNmVHeldNS1JRVnB5WG9YbGw4Z2djeWhYQjEycUlXdUtHZDl2cHpXUE9CbkxyUUpKdVo2Q2c?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "publish_time": "Sat, 26 Dec 2026 23:24:42 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNZG5RcHp2MGN4WWRwUFVHenktWHhSUndiNVlOX3ptZzBHSnhsRENqcEJ3czY5Y0V6MnhrX0dFdEd0dldna0JneDNMdkZLb0JXM08xaWpYZVdBaEpiS1dmSWk1dnctVU5tcU9iRS1WNlB6czV5ZThSLWpPNmVHeldNS1JRVnB5WG9YbGw4Z2djeWhYQjEycUlXdUtHZDl2cHpXUE9CbkxyUUpKdVo2Q2c?oc=5\" target=\"_blank\">Coinbase says hackers exploited bug to steal corporate cash</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
       "content": "",
       "content_length": 0
     },
     {
       "source": "Reuters",
       "source_cn": "路透社",
-      "title": "Christmas crowd crush kills at least 20 in northern Nigeria, governor says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "publish_time": "Sat, 26 Dec 2026 13:23:28 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5\" target=\"_blank\">Christmas crowd crush kills at least 20 in northern Nigeria, governor says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "content": "",
-      "content_length": 0
-    },
-    {
-      "source": "Reuters",
-      "source_cn": "路透社",
-      "title": "Iraq puts nationwide security forces on highest alert after militia threat - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "publish_time": "Sat, 26 Dec 2026 15:21:16 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5\" target=\"_blank\">Iraq puts nationwide security forces on highest alert after militia threat</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "title": "Pro-Netanyahu protesters clash with Israeli police, set fires - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "publish_time": "Sat, 26 Dec 2026 22:04:44 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5\" target=\"_blank\">Pro-Netanyahu protesters clash with Israeli police, set fires</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
       "content": "",
       "content_length": 0
     }
