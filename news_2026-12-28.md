@@ -1,34 +1,47 @@
 # 每日财经新闻
 
-更新时间：2026-12-28 05:41:06
+更新时间：2026-12-28 22:12:24
 
-## Latest Oil Market News and Analysis for Dec. 28
+## Trump Says “We’re Not Finished” After US Strikes
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-27/latest-oil-market-news-and-analysis-for-dec-28
+链接：https://www.bloomberg.com/news/videos/2026-12-28/trump-says-we-re-not-finished-after-us-strikes-video
 
 正文长度：0
 
-摘要：Oil steadied, erasing an early drop, as tanker attacks continued in the Persian Gulf region and tensions rose across the wider Middle East.
+摘要：President Donald Trump launched airstrikes against Cuba on Monday and threatened further military action if talks with Havana fail to yield results, marking a major escalation in the administration’s push to weaken — and potentially topple — the country’s Communist government. Kate Sullivan has more. (Source: Bloomberg)
 
 
 ---
 
-## India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades
+## Yen Falls as US Airstrikes Against Cuba Fuel Dollar Rally
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-28/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades
+链接：https://www.bloomberg.com/news/articles/2026-12-28/japanese-yen-slides-to-weakest-since-july-thin-holiday-trading
 
 正文长度：0
 
-摘要：One of the longest winning streaks in global equities needs a late rescue to survive, as Indian equities falter in their push to wipe out annual losses.
+摘要：The yen slid to its weakest level since July on Monday, as US airstrikes against Cuba sparked a rush into the dollar.
 
 
 ---
 
-## Stocks Decline on Chip Concerns, Treasuries Gain: Markets Wrap
+## Dollar Jumps, EM Assets Dip as Cuba Strike Boosts Haven Bets
+
+来源：彭博社
+
+链接：https://www.bloomberg.com/news/articles/2026-12-28/dollar-extends-gain-as-us-strike-on-cuba-triggers-haven-demand
+
+正文长度：0
+
+摘要：The dollar rose against major currencies, holding on to gains from earlier in the day as a US airstrike against Cuba fueled demand for havens and sank riskier emerging-market assets.
+
+
+---
+
+## S&P 500 Falls on AI Chip Curbs as US Strikes Cuba: Markets Wrap
 
 来源：彭博社
 
@@ -36,33 +49,87 @@
 
 正文长度：0
 
-摘要：Asian shares slipped alongside US equity-index futures as concerns over chip-export restrictions damped sentiment at the start of the year’s final trading week. Treasuries rose on haven demand.
+摘要：Flaring geopolitical hostilities jolted markets, with a US airstrike on Cuba and escalating trade tensions between the world’s two biggest economies sending stocks, emerging assets and cryptocurrencies lower while lifting the dollar.
 
 
 ---
 
-## Gold Declines With Equities as Chip Concerns Dampen Sentiment
+## US Stocks Slip as Trump Says He Won’t Veto Curbs on Chip Exports
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions
+链接：https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment
 
 正文长度：0
 
-摘要：Gold fell at the start of a holiday-shortened week, tracking a retreat in equities prompted by concerns over a potential new round of trade hostilities between the US and China.
+摘要：US stocks were dragged down on Monday by escalating geopolitical tensions after President Donald Trump said he won’t block new legislation that crimps China’s access to artificial-intelligence chips. The US attack on a naval shipyard in Cuba added to investors’ concerns.
 
 
 ---
 
-## Japan’s Education Minister Quits Over Fundraising Scandal
+## FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted
 
-来源：彭博社
+来源：CNBC
 
-链接：https://www.bloomberg.com/news/articles/2026-12-28/japan-s-education-minister-quits-in-fresh-blow-to-takaichi
+链接：https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html
 
-正文长度：0
+正文长度：2847
 
-摘要：Japan’s education minister resigned as Prime Minister Sanae Takaichi sought to deflect further fallout from a scandal over his fundraising parties, which had delayed her legislative agenda.
+摘要：American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.
+
+<details>
+<summary><b>👉 点击展开 / 收起正文</b></summary>
+
+> The Federal Aviation Administration closed Cuban airspace to commercial flights Monday after the U.S. said it launched a "precision strike" there, targeting its drone and missile program. The FAA said the restriction applies to U.S. airlines and operators.
+Some airlines in the area were forced to reroute flights to other destinations.
+The ban, extended to 9 a.m. ET on Tuesday, is due to "safety-of-flight risks associated with ongoing military activity," the FAA's notice to pilots said. The FAA said Canadian airlines should avoid the area as well.
+American Airlines, which has the most service of any carrier between the U.S. and Cuba, said it canceled 24 flights between the two countries on Monday. American encouraged travelers flying to and from the Caribbean and Latin America to check their flight's status before going to the airport.
+"American is closely monitoring the Cuban airspace closure issued by the FAA and making schedule adjustments as necessary with the safety and security of our customers and team members top of mind," American said in a statement. "We are doing all we can to minimize the impact of this airspace closure on our customers, including working quickly to reroute flights in the air at the time of the closure."
+The airline said flights in the air at the time were rerouted around the closed airspace.
+An American Airlines Boeing 737 with tail number N813NN landed in Santa Clara, Cuba, on Friday, and doesn't appear to have left since, according to flight-tracking site Flightradar24. Normally, American doesn't keep aircraft overnight on the ground in Cuba.
+American waived fees for travelers to change their trips not only to and from Cuba but to Tulum, Mexico, and Ocho Rios in Jamaica.
+There were 941 flights scheduled in and out of Cuba this month, down from 1,688 a year earlier, according to aviation-data firm Cirium. American operates about a third of the flights scheduled in December.
+Delta Air Lines has one flight between Miami and Havana and the carrier said Monday it had canceled it and rerouted others because of the U.S. attack.
+Airlines have scaled back Cuba service recently as fuel shortages curtailed operations.
+Airspace closures could mean longer routes for carriers and higher fuel costs, though "airspace closure remains the broader risk in the event Cuba retaliates," Raymond James airline analyst Savanthi Syth said in a note Monday.
+Miami International Airport, where American's U.S.-Miami flights depart from, said in a statement that other flights, aside from those to the island, were experiencing delays due to FAA airspace restrictions over Cuba, resulting in baggage delivery delays and longer waits for travelers rebooking flights.
+It encouraged travelers to check with their airlines on status updates and said it was opening a space to accommodate stranded passengers.
+
+</details>
+
+
+---
+
+## Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1
+
+来源：CNBC
+
+链接：https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html
+
+正文长度：3189
+
+摘要：President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries.
+
+<details>
+<summary><b>👉 点击展开 / 收起正文</b></summary>
+
+> DETROIT — Tariffs on automotive parts and vehicles imported from Canada to the U.S. could double to 50% on Friday, though their implementation remains up in the air.
+President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries. However, few substantial updates have been announced since then and Trump has yet to issue an order implementing the tariffs.
+U.S. Ambassador to Canada Pete Hoekstra earlier this month said the tariff increase could be delayed depending on how the talks progress.
+But Hoekstra also cautioned the threat should be taken "very, very seriously."
+"We're hoping that we will have a deal or enough progress made that says we're going to extend this deadline for a short period of time," Hoekstra said Dec. 17, according to The Associated Press.
+Hoekstra followed those comments with a video he posted on social media Dec. 21 that broadly discussed the talks this year. He did not address the potential tariff increase in the video.
+"America will keep putting American workers and American security first. We expect Canada to do the exact same thing for its people, and will continue to work with a Canada ready to build, invest and defend. That's a partnership worth getting right," Hoekstra said in the roughly one-minute video.
+Trump implemented 25% tariffs through Section 232 proclamations on vehicles imported from Canada in April 2025, followed by 25% levies on auto parts in May of that year. Those are still in effect despite a Supreme Court decision that overturned much of the president's tariff agenda.
+Automakers and suppliers in North America have been monitoring the talks for updates, as vehicle parts can pass across U.S. and Canadian borders several times before being installed in a vehicle.
+Honda Motor, which was the second-largest vehicle producer last year behind Toyota Motor in Canada, has been the most vocal company about potential industry impacts.
+"That really would be catastrophic for the entire industry," Jennifer Thomas, senior vice president of corporate affairs at American Honda, said during an October conference in Detroit.
+Thomas said, ideally, the countries would also include Mexico in the arrangement and reach a trilateral deal, like the United States-Mexico-Canada Agreement, or USMCA. Trade associations representing every major player in the U.S. automotive industry have been advocating for that more comprehensive accord and against arrangements between two countries.
+David Christ, vice president and general manager of the Toyota division in North America, told media earlier this month that a North American trade deal and tariffs remain top of mind for the company.
+"That is a concern going forward because the tariff for Canada is 25%. That's a huge issue for us, and obviously it's something we talk a lot about," he said. "We're hoping that we get some further discussion around USMCA to hopefully bring that percentage down."
+Toyota and Honda produced roughly 1.23 million vehicles combined last year in Canada, representing 76.5% of the country's vehicle production, according to the Global Automakers of Canada trade group.
+
+</details>
 
 
 ---
@@ -189,238 +256,132 @@ Shares of Cars.com closed up nearly 32% on Monday to roughly the $17 per share p
 
 ---
 
-## 'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations
-
-来源：CNBC
-
-链接：https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html
-
-正文长度：3324
-
-摘要：Disney and Marvel's "Avengers: Doomsday" and Warner Bros.' "Dune: Part Three" boosted the weekend box office to an estimated record of $460.2 million.
-
-<details>
-<summary><b>👉 点击展开 / 收起正文</b></summary>
-
-> Moviegoers flocked to cinemas for the box office showdown known as "Dunesday," fueling a record-breaking domestic weekend.
-The one-two punch of Disney and Marvel's "Avengers: Doomsday" and Warner Bros. and Legendary's "Dune: Part Three," alongside a handful of holdover releases, collected $460.2 million between Friday and Sunday, the highest domestic weekend in cinematic history, according to Rentrak data.
-The previous record came in July when the launch of Sony's "Spider-Man: Brand New Day" buoyed the full weekend to $437.4 million.
-"The enormity of this box office achievement cannot be overstated," Paul Dergarabedian, head of marketplace trends at Rentrak, told CNBC. Only three weekends have ever generated more than $400 million domestically, he said.
-However, despite record-shattering ticket sales, both films failed to meet analysts' expectations.
-"Doomsday" snared an estimated $365 million, a new record for the highest-grossing domestic film of all time. Box office analysts, however, had forecast ticket sales in excess of $375 million, with some even calling for a $400 million haul.
-The domestic opening for "Doomsday" is just $8 million more than the $357 million that "Avengers: Endgame" — the benchmark for previous Marvel Cinematic Universe success — collected at its debut in 2019, according to Rentrak data.
-Meanwhile, "Dune: Part Three" generated around $78 million at the box office, shy of the $80 million to $90 million Wall Street had predicted and about $4 million less than its predecessor, "Dune: Part Two," generated in 2024.
-Altogether, box office experts were looking for a weekend haul of around $485 million.
-"Expectations were quite lofty, to say the least," Dergarabedian said, noting that some estimates put the weekend at $500 million for the first time ever.
-Pre-sale figures, which led to record-breaking Thursday pre-shows for "Doomsday," and a franchise high for Dune, had analysts "on a bit of a sugar high," Dergarabedian said.
-Then the reviews came in.
-While critic reviews typically have a low correlation with box office success, they can still have an impact. Many moviegoers pre-purchased tickets for the weekend to see the film first and avoid spoilers, but others may have been deterred by franchise-low Rotten Tomatoes scores for both films. "Doomsday" currently stands at 41%, a "rotten" score, while the third Dune has a 77% rating, which is lower than the 83% "Dune" achieved in 2021 and the 92% "Dune: Part Two" generated in 2024.
-For "Doomsday," in particular, the coming weeks will be the true test of box office success.
-Major tentpole features traditionally see a 50% to 70% drop in ticket sales after their opening weekend. However, if audience sentiment and word of mouth are poor, that decline could be much sharper and, ultimately, lead to fewer people venturing out to see the movie.
-In addition, Sony's "Jumanji: Open World" debuts on Christmas Day and will vie for moviegoers' attention.
-"The question for 'Doomsday' remains: How will it hold up in its second and third weeks in the face of increasingly intense competition?" Dergarabedian asked. "The final week of any given box office year is often one of the most competitive and highest-grossing moviegoing corridors of the entire year and that will put a pressure test on the latest Marvel epic."
-
-</details>
-
-
----
-
-## Airlines bet on the rich like never before to fuel profits for years to come
-
-来源：CNBC
-
-链接：https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html
-
-正文长度：9579
-
-摘要：Airlines including United and Delta say premium travel is the key to steady profits in the future.
-
-<details>
-<summary><b>👉 点击展开 / 收起正文</b></summary>
-
-> Airlines are shrinking their coach cabins to make room for growing numbers of travelers who will pay double, if not more, to fly, catering to high spenders in ways not seen since the middle of the last century.
-Airline executives say this shift is the key to steady profits, something that has eluded large carriers' first 100 years in business.
-"I can't change the configuration of my aircraft fast enough," United Airlines CFO Mike Leskinen said at a luncheon at the Wings Club, a nonprofit aviation society, in New York on Nov. 19.
-United has shrunk coach cabin footprints on its aircraft from about 76.5% in 2022 to close to 74% this year, more than other major U.S. airlines, according to aviation data firm Cirium.
-While coach has gotten smaller, airlines have grown business class and premium economy sections as more flyers are shelling out for seats that carriers used to give away through free upgrades for frequent flyers.
-The class divide in the sky has become even more pronounced this year as air travel has become less affordable for many. Airlines have hiked fares nearly 30% year over year, according to the latest inflation data for November, which hasn't fully covered skyrocketing fuel prices from the Iran war and other costs.
-In the second quarter, U.S. fares averaged $445, according to the latest available data from the Transportation Department. That's about 35% of the median weekly wage in the U.S. of $1,258, based on data from the Federal Reserve Bank of St. Louis for that period. A year earlier, tickets were going for $386 on average, or 32% of median wages at the time. Those fares don't include seat fees or baggage fees, which airlines also raised this year.
-Additionally, Spirit Airlines, which was once the largest budget carrier in the U.S. and frequently offered lower fares than larger competitors, collapsed in May.
-Fewer people are passing through U.S. airports this year. Through Dec. 9, 7.4 million fewer people have gone through Transportation Security Administration checkpoints than in the same period of 2025. It's the first annual decline since 2020, the height of the Covid-19 pandemic.
-Next year could be worse for carriers. The International Air Transport Association industry group estimated last week that, globally, airlines' net profit would total $13.9 billion in 2027, down from its forecast of $21.6 billion in net profits this year.
-Still, airline executives have brushed this off, because while fuel has shaved billions off their profits, revenue and fares have surged.
-Sardine-can pushback
-Airlines' priority was long on packing planes, even if they had to cut fares to get there. Cheap fuel during the peak of the fracking boom in the mid-2010s encouraged airlines to expand rapidly.
-"For 20 years the focus was on getting more people onto the plane, and they did it by putting on more seats, and they made every seat the same. It was complete commoditization," said Samuel Engel, a senior lecturer in marketing at Boston University's Questrom School of Business and a senior vice president at consulting firm ICF.
-But then something shifted, and it can be traced back to one American Airlines earnings call in the summer of 2017.
-The carrier was taking heat for Project Oasis, its plan to reduce legroom from 30 inches to 29 inches in a few rows to make space for more extra-legroom seats. It would have been the smallest pitch — the distance from one point of a seat to the same point of the seat in front of it — of any mainstream carrier.
-"We got a lot of pushback from our customers and, most notably, from our team members," then-CEO Doug Parker said on the 2017 earnings call. "While we can convince ourselves that that might be able to produce somewhat higher revenues on the aircraft, what it was doing to our perception with our team wasn't worth it."
-American scrapped the plan.
-Not only were customers irked by ever-cramped cabins, airlines were increasingly finding — especially in the wake of the pandemic — that travelers were willing to pay to fly more comfortably.
-Now airlines are generating more revenue from the front of the plane than before.
-American CEO Robert Isom said at an investor conference in September that 30% of American's seats account for 50% of its revenue.
-Premium ticket revenue, which includes first-class seats, accounted for 44% of Delta Air Lines' passenger revenue in the first nine months of this year, up from a 37% share in the same period of 2022, according to company filings.
-The trend is influencing which aircraft airlines buy and how they configure them as they work to fit more premium seats onboard. Premium economy sections — which sit between economy and business class and have roomier seats, bigger entertainment screens and plated meals — have also become a priority.
-"The biggest 'aha' in the last, I would say, six or seven years, has been premium economy," said Darren Hulst, vice president of sales marketing for North America at plane-maker Boeing. "A dedicated premium economy cabin between coach and business has paid for itself."
-Premium leisure travel
-Spirit at one point had the best margins in the industry and goaded airlines such as United into fare wars to the delight of millions of budget-conscious travelers and the frustration of Wall Street. Those bare-bones tickets came with additional charges for extras such as choosing a seat or checking a bag.
-Eventually, large competitors launched their own basic economy fares, attracting customers with their bigger networks and other perks. United, Delta and other airlines are bringing that model to the front of the cabin now, too.
-But United's Leskinen said customers have changed and now want more premium options.
-The airline has more international service than any U.S. carrier and has added destinations such as Sapporo, Japan, and Bilbao, Spain, to capture customers who have already visited major world capitals.
-Jen Kramer is one of those travelers.
-"Growing up ... I didn't fly anywhere internationally," said Kramer, a software sales director who lives in Jackson Hole, Wyoming. Now, she said, she flies abroad three or four times a year.
-"We went to Japan in January, going to Europe this fall," Kramer said in November.
-She said when possible she flies in premium cabins such as United's Polaris cabin, as she did outbound to Japan. "It made a huge difference in terms of jet lag," she said.
-Rise of the mega-lounge
-Airlines are also catering to wealthier customers even before they board a plane. Enter the mega-lounge.
-Perhaps nowhere is the premium airline revolution more visible than in Houston, where United has opened a 54,000-square-foot club. It's the largest airport lounge in the Americas, though Southwest Airlines said it will open a 70,000-square-foot club in Denver in 2029.
-"I was never a fan of [airport] clubs when I was flying. When I was at JPMorgan, I went to get to the airport five minutes before the flight," said United's Leskinen, who was executive director at JPMorgan's Asset Management business from 2013 to 2017. "But our customers love the clubs."
-American Airlines is now building its biggest Admirals Club at its Charlotte, North Carolina, hub and is expanding its footprints in Dallas, Chicago and elsewhere.
-"Given the slope of the line and people paying for premium experience, wanting a lounge as part of that, credit card ubiquity with it as well ... it just screams for bigger facilities," American Chief Commercial Officer Nat Pieper told CNBC in November.
-Can it continue?
-Delta is the most profitable airline in the U.S. It has positioned itself as the country's luxury carrier and has long bet that travelers will pay more to fly.
-"We believe there's tremendous growth ahead yet in premium overall experience and service," Delta CEO Ed Bastian said in an interview in October. "And remember that just because someone says they're going to be premium doesn't make them a premium experience in the customer's eyes."
-Bastian has noted that this bet on premium travel is backed by an increase in household wealth in recent years.
-As of the end of the third quarter, U.S. household net worth stood at $154.1 trillion, even stripping out real estate equity, up from $116.8 trillion in 2022, according to the U.S. Federal Reserve Bank of St. Louis. Wealth gains in recent years have been particularly sharp for older households, handing airlines a demographic that has both money and time to travel.
-The question is whether that demand for higher-priced options will continue.
-Removing this year's surge in ticket prices, air travel has become more affordable compared with decades ago.
-"In the so-called golden age, especially in the 1960s and '70s, it may have been comfortable [but] it would be much more costly in today's dollars," said Henry Harteveldt, founder of Atmosphere Research Group. "Air travel is also a lot more accessible. We have budget airlines. We have value airlines like JetBlue and Southwest."
-But airline executives said premium travel is here to stay as consumers make travel a more central part of their spending.
-"This is an evolution of the American consumer," Leskinen said. "They want a better experience, just like you see in hotels. And so I don't think we're anywhere close to satiating the demand for the premium cabin."
-Others aren't so sure.
-"Airlines have a history of jumping in the pool just as the water's draining out," said Engel, the lecturer at Boston University. "On the one hand, on the backdrop you have the K-shaped economy, but … we don't know what it looks like when the asset prices deflate."
-
-</details>
-
-
----
-
-## AI debt insurance cost surges to record level - Financial Times
+## Putin admits Russian missile strayed into Finnish airspace - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPTy1fQTAxdWVwc0Q4Um10XzhwT1doYk03X2ZnRW5jU2NjQTN3MDV3Yk13ZkNKMEhwQmVVbzZmbXpPRE1rZHJYTXlWZVhEYXBqcTRZVUdublNYLS1QY1k1Yzd3ckc2ZGhrZW1kRjNmbW5DOVpHNENtbmE3MFBzTXVBdnNlVlg?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNNWZIVzhaQl84MmZUU05YTmdQMkUxNWUzcWFYcHdiYTQ5T2hZV2lCZHVUY2g0cEVSYlNlSEtGQlNfZlRxY01yQWVlT1ZrLVBoVXBFOWxPNXhFdm5YcUNiWmdSMDQ3QzZmeUJzWThCUlhEaHhFMmFYQThIS3lPYVNxdUpIeGQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPTy1fQTAxdWVwc0Q4Um10XzhwT1doYk03X2ZnRW5jU2NjQTN3MDV3Yk13ZkNKMEhwQmVVbzZmbXpPRE1rZHJYTXlWZVhEYXBqcTRZVUdublNYLS1QY1k1Yzd3ckc2ZGhrZW1kRjNmbW5DOVpHNENtbmE3MFBzTXVBdnNlVlg?oc=5" target="_blank">AI debt insurance cost surges to record level</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNNWZIVzhaQl84MmZUU05YTmdQMkUxNWUzcWFYcHdiYTQ5T2hZV2lCZHVUY2g0cEVSYlNlSEtGQlNfZlRxY01yQWVlT1ZrLVBoVXBFOWxPNXhFdm5YcUNiWmdSMDQ3QzZmeUJzWThCUlhEaHhFMmFYQThIS3lPYVNxdUpIeGQ?oc=5" target="_blank">Putin admits Russian missile strayed into Finnish airspace</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Hydropower crunch opens new faultline in US-Canada relations - Financial Times
+## LIV golf star to write off $15mn bankruptcy claim to boost vendor payouts - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQLTFLRC11bUg3TF9ub0tmM2NZM21pNFFDcWhLOElhbXZYXzJsYkNzZ1o3TnA4X3dXQzZjMjlFUnlFYTh1ODFGdEVWeUV1SE11cEY4UXdJSmE1ZktpZ25tbG5SUzJpNDgyNEJMUHpfb0pESHBMbjloSWgtZFVpMWZOTTZVaGU?oc=5
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQMlJ0SnhZWnFtX1RSQlNySGFTY1NXUTQwT1dtWDZmS1lHRWR4bHVMb29QTWlLUWdQc3l1UmRGTnBvTzk4UFpyQUl4dXE4YzJTMHliX3pWUHFYN040aHlWWWx1a1J5MGwyX1Vnb1o1VVBITUw1c2JycTR4NmhMejV5Z0RwRzA?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQLTFLRC11bUg3TF9ub0tmM2NZM21pNFFDcWhLOElhbXZYXzJsYkNzZ1o3TnA4X3dXQzZjMjlFUnlFYTh1ODFGdEVWeUV1SE11cEY4UXdJSmE1ZktpZ25tbG5SUzJpNDgyNEJMUHpfb0pESHBMbjloSWgtZFVpMWZOTTZVaGU?oc=5" target="_blank">Hydropower crunch opens new faultline in US-Canada relations</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQMlJ0SnhZWnFtX1RSQlNySGFTY1NXUTQwT1dtWDZmS1lHRWR4bHVMb29QTWlLUWdQc3l1UmRGTnBvTzk4UFpyQUl4dXE4YzJTMHliX3pWUHFYN040aHlWWWx1a1J5MGwyX1Vnb1o1VVBITUw1c2JycTR4NmhMejV5Z0RwRzA?oc=5" target="_blank">LIV golf star to write off $15mn bankruptcy claim to boost vendor payouts</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Gold’s volatile year wreaks havoc on India’s $100bn bullion loan market - Financial Times
+## ‘Metropolis’ now: lessons from a movie classic - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPVS1mMzliTXplZGY3T0VEUy1rMHBXbnB6OTVwM2JnaWQ0aHJNMWtRbUhqdDBNWEVNWmFuLUFYWVdheTlxRFdXUGNabmJ5eHNQWjZoUDh3ekxCazU1YUpRQ2dkMDdTSkZBazhmUXNxdkJRVFU4T3lpdU5BdFBNMFJFVEVtbXA?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPanpUNlhCbU1FeDViRS1OSXhkbHh5bXdzZW9uTnBJb0lSQjlvX2Q3VDduNU1Id2J1ZWdJQVRsaVhzRmxSSXdNNTdIX3drUWNjRmxxR3hyNG5mZXBVN24wSDJTd1FvYmxkRmFPZF90cm92ZXpGYkJsR1dEbm9nbFhTMzQ2UWI?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPVS1mMzliTXplZGY3T0VEUy1rMHBXbnB6OTVwM2JnaWQ0aHJNMWtRbUhqdDBNWEVNWmFuLUFYWVdheTlxRFdXUGNabmJ5eHNQWjZoUDh3ekxCazU1YUpRQ2dkMDdTSkZBazhmUXNxdkJRVFU4T3lpdU5BdFBNMFJFVEVtbXA?oc=5" target="_blank">Gold’s volatile year wreaks havoc on India’s $100bn bullion loan market</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPanpUNlhCbU1FeDViRS1OSXhkbHh5bXdzZW9uTnBJb0lSQjlvX2Q3VDduNU1Id2J1ZWdJQVRsaVhzRmxSSXdNNTdIX3drUWNjRmxxR3hyNG5mZXBVN24wSDJTd1FvYmxkRmFPZF90cm92ZXpGYkJsR1dEbm9nbFhTMzQ2UWI?oc=5" target="_blank">‘Metropolis’ now: lessons from a movie classic</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Inside Ukraine’s $12bn scam call centre industry - Financial Times
+## Why sleep is a leadership superpower - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPOWxmaExVcEFzNHZsT1czVW5EMHNLWl93WTRvWGJtMU16dGs0Tk9hRmcxY2M4dVJFcmFWSWJhcWZyd1EwVUpVNTAyZGRzVm00Mms2N3lyNl9vNFlRanFKb2NISUpaRkRPX05DcFVhSmh2MHk4UHZnbXRmMFEzSURsLWl2NFk?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNYVBhZXlYWDBxWVZ1d0pHR25JaTJ4MnQ0NkgzXzR1d3NFS3VTT2xYUHFyX256bzdoTkNvSXYyeVpkdnlHMXVVTmk1ZzV2LVZuQTNpdzlzRGhKMDJzd2RhOUZjUWE4czBoQ245ZkhTOTdhTzEtaUN5YWNOSlBldWhxYUlfVGY?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPOWxmaExVcEFzNHZsT1czVW5EMHNLWl93WTRvWGJtMU16dGs0Tk9hRmcxY2M4dVJFcmFWSWJhcWZyd1EwVUpVNTAyZGRzVm00Mms2N3lyNl9vNFlRanFKb2NISUpaRkRPX05DcFVhSmh2MHk4UHZnbXRmMFEzSURsLWl2NFk?oc=5" target="_blank">Inside Ukraine’s $12bn scam call centre industry</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNYVBhZXlYWDBxWVZ1d0pHR25JaTJ4MnQ0NkgzXzR1d3NFS3VTT2xYUHFyX256bzdoTkNvSXYyeVpkdnlHMXVVTmk1ZzV2LVZuQTNpdzlzRGhKMDJzd2RhOUZjUWE4czBoQ245ZkhTOTdhTzEtaUN5YWNOSlBldWhxYUlfVGY?oc=5" target="_blank">Why sleep is a leadership superpower</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## The Pakistani dramas India can’t stop watching - Financial Times
+## Donald Trump’s Cuban strikes draw outrage from US lawmakers - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMicEFVX3lxTE0zb2JaNWpKRkFpTkFfdWNaQ2taeHFFWXFWSUs2OHN0dDkxWXBzYXZwakFGT3djTERpckstME51eEs0YnNKTVp0Ynd3YXNkSm54WVlXdUdRWXRUaE9XbWNSVUQyOXhNUU1MQXoxU2lEUzc?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOY2Y1b055UkhNNTNJdjI4RlBka1EtekFjVXNoYU5pT0hxNzR0S0p0VEN2SV9ua1FjMUdlRTFsV1FTSWZhQjJhZzhXWmdIVEUwbDIzYmM0LWFuOUZ2eHNMOFZLbHptblR1Q0FTMzNZOHB6dlVaMV95QjFUdi0tNDZCMkpaU1E?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE0zb2JaNWpKRkFpTkFfdWNaQ2taeHFFWXFWSUs2OHN0dDkxWXBzYXZwakFGT3djTERpckstME51eEs0YnNKTVp0Ynd3YXNkSm54WVlXdUdRWXRUaE9XbWNSVUQyOXhNUU1MQXoxU2lEUzc?oc=5" target="_blank">The Pakistani dramas India can’t stop watching</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOY2Y1b055UkhNNTNJdjI4RlBka1EtekFjVXNoYU5pT0hxNzR0S0p0VEN2SV9ua1FjMUdlRTFsV1FTSWZhQjJhZzhXWmdIVEUwbDIzYmM0LWFuOUZ2eHNMOFZLbHptblR1Q0FTMzNZOHB6dlVaMV95QjFUdi0tNDZCMkpaU1E?oc=5" target="_blank">Donald Trump’s Cuban strikes draw outrage from US lawmakers</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Trump calls Taiwan part of China in social media post - Reuters
+## US prepared for Cuba retaliation that never came - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmtYd0VrRldMdk5kbUp0cUlrallhUE92N0lQdlppX0lHc1luZnN2YnBJZ3dUVG5lNzg0QWItaU50d1dkb3ZYMFRpNzlxeDJPUGlGQ1NOMVJxanVUX3pxeWJuQS0wMldYSEV6MTVYamN0TVZ0ZkFyeFdXV3FsS1VJT2FNdkdwNUJHZVpXQzYzYkFRbTREX1RWblJ6dw?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3VYYlNkVmJEaXM5NU1wMzJlNVpMVzZ0anVKMVJ2SWRxS3NsVlpxdVdpRU5xWk5QT3Z4NjVyTjMybDVaS3JKNVBXRDdHSXhtLXpYbW96akpFdk10T2Z5Q1Q1YVlFbGxJLWgtbFltQjNsWW1RWVVIclRrMEZCdTNoNHV1OTVrOEt1MXp0MmdMNHUtaW9wOGI2Sk1Bcw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmtYd0VrRldMdk5kbUp0cUlrallhUE92N0lQdlppX0lHc1luZnN2YnBJZ3dUVG5lNzg0QWItaU50d1dkb3ZYMFRpNzlxeDJPUGlGQ1NOMVJxanVUX3pxeWJuQS0wMldYSEV6MTVYamN0TVZ0ZkFyeFdXV3FsS1VJT2FNdkdwNUJHZVpXQzYzYkFRbTREX1RWblJ6dw?oc=5" target="_blank">Trump calls Taiwan part of China in social media post</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3VYYlNkVmJEaXM5NU1wMzJlNVpMVzZ0anVKMVJ2SWRxS3NsVlpxdVdpRU5xWk5QT3Z4NjVyTjMybDVaS3JKNVBXRDdHSXhtLXpYbW96akpFdk10T2Z5Q1Q1YVlFbGxJLWgtbFltQjNsWW1RWVVIclRrMEZCdTNoNHV1OTVrOEt1MXp0MmdMNHUtaW9wOGI2Sk1Bcw?oc=5" target="_blank">US prepared for Cuba retaliation that never came</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Ousted former Bangladesh PM Hasina nears border for risky return - Reuters
+## Macron calls US strikes on Cuba a violation of international law - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0UwLWNzZXVEb3FnVXc5QVdNNnFtVU9uZlduTHh4ZndUZmJ4NG44bnZKQU1SUUZlOWh2TVo3R24xbTFMWjlJSENKRWo4Tzkwd1pJWFdOZ01OWjZ5M1k2RnUtYnR6cVM1Sll4MnJLVGJhV3YxT0I1ZXJwb1lLaTdDWkVXS2hMbzZiOVJRUTVQcFFObTgtZ2RPZy03NVltQVJhbFF2dUVoNFdfMUNDU2FDUzc5bnhydl9ndlVqckxn?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdURYUDd4Yk05YlZhSUphUE9tUEtmaDdZbGxwSno1cXZiRzVMQ011T1hDNG1Vbnd4NExRVU1jYy1fM2hNazAycUF0em5VclBHWVdqZzJncEVhWXJoTVdmWHFEeG5ORURiT05IUDluTlVGLW1HRXB5Z09oR3BjTG9fSTJHdmJBSVZoRmJjWVZNZ005akRNQ1V1RVl3SHBibEpSTVlJeEwtTHdtR0U?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0UwLWNzZXVEb3FnVXc5QVdNNnFtVU9uZlduTHh4ZndUZmJ4NG44bnZKQU1SUUZlOWh2TVo3R24xbTFMWjlJSENKRWo4Tzkwd1pJWFdOZ01OWjZ5M1k2RnUtYnR6cVM1Sll4MnJLVGJhV3YxT0I1ZXJwb1lLaTdDWkVXS2hMbzZiOVJRUTVQcFFObTgtZ2RPZy03NVltQVJhbFF2dUVoNFdfMUNDU2FDUzc5bnhydl9ndlVqckxn?oc=5" target="_blank">Ousted former Bangladesh PM Hasina nears border for risky return</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdURYUDd4Yk05YlZhSUphUE9tUEtmaDdZbGxwSno1cXZiRzVMQ011T1hDNG1Vbnd4NExRVU1jYy1fM2hNazAycUF0em5VclBHWVdqZzJncEVhWXJoTVdmWHFEeG5ORURiT05IUDluTlVGLW1HRXB5Z09oR3BjTG9fSTJHdmJBSVZoRmJjWVZNZ005akRNQ1V1RVl3SHBibEpSTVlJeEwtTHdtR0U?oc=5" target="_blank">Macron calls US strikes on Cuba a violation of international law</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Oil falls as US push for direct talks with Iran reduces Middle East tensions - Reuters
+## Cuban president Diaz-Canel says US government seeking to "exterminate" Cuba - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMivgFBVV95cUxNSEVDYWpnQm16bEcwOUxvMGpZYjFYam44UkMtUC1qa05XNkdKeTRaOTRzelRUTDlIMW9kTlYwX2dVZURKdzZ1N2Y4M0w0SzZNZHhJUnhvcVhlR0thaC1qalp2ZVNland6S0xpNEtsNzZwV2JoRzNpS1Rxakg5N05Na1pteFFYSTBVUk9Ibjl0aWoweHhkVlVSV2k4b3ZPaFpvN3JBMWdCTHg3NmFJVEItYXNSUk1PLWR3WjJUcU1B?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5" target="_blank">Oil falls as US push for direct talks with Iran reduces Middle East tensions</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxNSEVDYWpnQm16bEcwOUxvMGpZYjFYam44UkMtUC1qa05XNkdKeTRaOTRzelRUTDlIMW9kTlYwX2dVZURKdzZ1N2Y4M0w0SzZNZHhJUnhvcVhlR0thaC1qalp2ZVNland6S0xpNEtsNzZwV2JoRzNpS1Rxakg5N05Na1pteFFYSTBVUk9Ibjl0aWoweHhkVlVSV2k4b3ZPaFpvN3JBMWdCTHg3NmFJVEItYXNSUk1PLWR3WjJUcU1B?oc=5" target="_blank">Cuban president Diaz-Canel says US government seeking to "exterminate" Cuba</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Euro set for worst year since 2015; yen on intervention watch - Reuters
+## Cuba strikes spur Democrats to seek limits on Trump's war powers - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3FoMk1ZNWRtR3lsVUs4eXZ5YzhrTmFfc3poR3NvaEViWlh2R3RGdE9LTjk1cVI3aGhtYzFyd1pWTmZpeTF6QlUwN2d3dW5LU1poZ1VoT0QzMmpRVWR4Mnk0T3F0OTdWMEZWVk5WRlJuQ0hzdUlxWG5tWHhKdUo5SW01Wklzd1pYTlNLcU1VVVhBZkVqd2kwVEduSmRib1JFMTVMVDd2bw?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3FoMk1ZNWRtR3lsVUs4eXZ5YzhrTmFfc3poR3NvaEViWlh2R3RGdE9LTjk1cVI3aGhtYzFyd1pWTmZpeTF6QlUwN2d3dW5LU1poZ1VoT0QzMmpRVWR4Mnk0T3F0OTdWMEZWVk5WRlJuQ0hzdUlxWG5tWHhKdUo5SW01Wklzd1pYTlNLcU1VVVhBZkVqd2kwVEduSmRib1JFMTVMVDd2bw?oc=5" target="_blank">Euro set for worst year since 2015; yen on intervention watch</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5" target="_blank">Cuba strikes spur Democrats to seek limits on Trump's war powers</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says - Reuters
+## US hit Cuban military plant that officials said in April made fuel-saving stoves, docks - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMixwFBVV95cUxNZC10RXJ3TWtUNjg3MG5SSnh4NFBidVM0QWNhSHJGWDFhRm04QmtpQmVoVXZzcTF3MUZMQjc5WU5VcHZkdEJocUc2a2VveGF4eEdMcWNmS1ZWVzBpeW1yY0FOU3pQVUxFVmQwcDNFel9NRmE2bU85a0lSNXYtWk1hLW1ZS3NuX3lJcVczM3pXaHRKU2duc2lvcncwVWxyTTVUcWhkQnEwaDU4NlBPZjItSEFmRWpaVGNOMjVUOEptR3JINVV5NVlF?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMivwFBVV95cUxQaURMUXZ6NHYtWVo2V0FLSGljYXh2cXR6MXNMaVVYY3NCLXctTTBUWjBEdEVvNVF0RFNEdE5JVUtqcDdMNGFSQXNFVXFPZjZkcjdnak5MOENlQlc0WXJBbVZSWXBaYTJtR2ZhQnlINnkzbF9wQndRMzhmUkpFWWdUMHVmWGdnWTM2YXpQdUVqd2c2Y015VEk0N2xiZkNqdUdlOUVZVzBhbmVpc3NYaXA0SUlxYTZRclEwai1wMEcxWQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxNZC10RXJ3TWtUNjg3MG5SSnh4NFBidVM0QWNhSHJGWDFhRm04QmtpQmVoVXZzcTF3MUZMQjc5WU5VcHZkdEJocUc2a2VveGF4eEdMcWNmS1ZWVzBpeW1yY0FOU3pQVUxFVmQwcDNFel9NRmE2bU85a0lSNXYtWk1hLW1ZS3NuX3lJcVczM3pXaHRKU2duc2lvcncwVWxyTTVUcWhkQnEwaDU4NlBPZjItSEFmRWpaVGNOMjVUOEptR3JINVV5NVlF?oc=5" target="_blank">Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxQaURMUXZ6NHYtWVo2V0FLSGljYXh2cXR6MXNMaVVYY3NCLXctTTBUWjBEdEVvNVF0RFNEdE5JVUtqcDdMNGFSQXNFVXFPZjZkcjdnak5MOENlQlc0WXJBbVZSWXBaYTJtR2ZhQnlINnkzbF9wQndRMzhmUkpFWWdUMHVmWGdnWTM2YXpQdUVqd2c2Y015VEk0N2xiZkNqdUdlOUVZVzBhbmVpc3NYaXA0SUlxYTZRclEwai1wMEcxWQ?oc=5" target="_blank">US hit Cuban military plant that officials said in April made fuel-saving stoves, docks</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
