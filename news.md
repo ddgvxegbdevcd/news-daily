@@ -1,90 +1,93 @@
 # 每日财经新闻
 
-更新时间：2026-12-28 22:12:24
+更新时间：2026-12-29 06:40:44
 
-## Trump Says “We’re Not Finished” After US Strikes
+## Tata Trusts Face Jan. 15 Deadline to Sort Internal Disputes
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-28/trump-says-we-re-not-finished-after-us-strikes-video
+链接：https://www.bloomberg.com/news/articles/2026-12-28/tata-trusts-face-jan-15-deadline-to-resolve-internal-disputes
 
 正文长度：0
 
-摘要：President Donald Trump launched airstrikes against Cuba on Monday and threatened further military action if talks with Havana fail to yield results, marking a major escalation in the administration’s push to weaken — and potentially topple — the country’s Communist government. Kate Sullivan has more. (Source: Bloomberg)
+摘要：Tata Trusts face a Jan. 15 deadline from a state regulator to resolve a bitter internal power struggle, people familiar with the matter said, escalating pressure on the philanthropic institutions at the top of the $185 billion conglomerate.
 
 
 ---
 
-## Yen Falls as US Airstrikes Against Cuba Fuel Dollar Rally
+## Stocks Advance on Tech; Treasuries and Dollar Slip: Markets Wrap
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-28/japanese-yen-slides-to-weakest-since-july-thin-holiday-trading
+链接：https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates
 
 正文长度：0
 
-摘要：The yen slid to its weakest level since July on Monday, as US airstrikes against Cuba sparked a rush into the dollar.
+摘要：Asian equities rose along with Nasdaq futures as investors looked past concerns over US chip-export restrictions and geopolitical tensions surrounding the airstrikes on Cuba. Treasuries and the dollar declined.
 
 
 ---
 
-## Dollar Jumps, EM Assets Dip as Cuba Strike Boosts Haven Bets
+## Saudi Prince Alwaleed’s Firm Sells $2 Billion of Global Stocks
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-28/dollar-extends-gain-as-us-strike-on-cuba-triggers-haven-demand
+链接：https://www.bloomberg.com/news/articles/2026-12-29/saudi-prince-alwaleed-s-firm-sells-2-billion-of-global-stocks
 
 正文长度：0
 
-摘要：The dollar rose against major currencies, holding on to gains from earlier in the day as a US airstrike against Cuba fueled demand for havens and sank riskier emerging-market assets.
+摘要：Saudi Prince Alwaleed bin Talal’s Kingdom Holding Co. sold part of its stakes in more than ten of its international investments for about $2 billion as it continues to reshape its portfolio.
 
 
 ---
 
-## S&P 500 Falls on AI Chip Curbs as US Strikes Cuba: Markets Wrap
+## Latest Oil Market News and Analysis for Dec. 29
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap
+链接：https://www.bloomberg.com/news/articles/2026-12-28/latest-oil-market-news-and-analysis-for-dec-29
 
 正文长度：0
 
-摘要：Flaring geopolitical hostilities jolted markets, with a US airstrike on Cuba and escalating trade tensions between the world’s two biggest economies sending stocks, emerging assets and cryptocurrencies lower while lifting the dollar.
+摘要：Oil gained as attacks against shipping in the Middle East highlighted risks to supplies, with diplomacy between the US and Iran at an impasse following 10 months of war that’s rocked the global market.
 
 
 ---
 
-## US Stocks Slip as Trump Says He Won’t Veto Curbs on Chip Exports
+## China Property Tycoon’s Tax Bill Is Worth More Than Her Company
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment
+链接：https://www.bloomberg.com/news/articles/2026-12-29/china-property-tycoon-s-tax-bill-is-worth-more-than-her-company
 
 正文长度：0
 
-摘要：US stocks were dragged down on Monday by escalating geopolitical tensions after President Donald Trump said he won’t block new legislation that crimps China’s access to artificial-intelligence chips. The US attack on a naval shipyard in Cuba added to investors’ concerns.
+摘要：Zhang Xin rose to prominence as the co-founder of Soho China Ltd. before setting her sights on Manhattan real estate. Now she’s confronting a tax bill that eclipses what she still owns in the Chinese developer.
 
 
 ---
 
-## FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted
+## American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA
 
 来源：CNBC
 
 链接：https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html
 
-正文长度：2847
+正文长度：3060
 
 摘要：American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.
 
 <details>
 <summary><b>👉 点击展开 / 收起正文</b></summary>
 
-> The Federal Aviation Administration closed Cuban airspace to commercial flights Monday after the U.S. said it launched a "precision strike" there, targeting its drone and missile program. The FAA said the restriction applies to U.S. airlines and operators.
-Some airlines in the area were forced to reroute flights to other destinations.
-The ban, extended to 9 a.m. ET on Tuesday, is due to "safety-of-flight risks associated with ongoing military activity," the FAA's notice to pilots said. The FAA said Canadian airlines should avoid the area as well.
-American Airlines, which has the most service of any carrier between the U.S. and Cuba, said it canceled 24 flights between the two countries on Monday. American encouraged travelers flying to and from the Caribbean and Latin America to check their flight's status before going to the airport.
-"American is closely monitoring the Cuban airspace closure issued by the FAA and making schedule adjustments as necessary with the safety and security of our customers and team members top of mind," American said in a statement. "We are doing all we can to minimize the impact of this airspace closure on our customers, including working quickly to reroute flights in the air at the time of the closure."
+> The Federal Aviation Administration closed Cuban airspace to commercial flights Monday after the U.S. said it launched a "precision strike" there, targeting its drone and missile program, prompting American Airlines to pause flights to the island through New Year's Day.
+The FAA said the restriction applies to U.S. airlines and operators.
+Some airlines in the area were forced to reroute flights to avoid Cuban airspace on Monday, adding to a year of military conflicts ranging from Iran to Venezuela and Saudi Arabia that have disrupted air travel this year.
+The FAA's ban, extended to 9 a.m. ET on Tuesday, is due to "safety-of-flight risks associated with ongoing military activity," the FAA's notice to pilots said. The FAA said Canadian airlines should avoid the area as well.
+Southwest Airlines said that it had extended a pause in its sole Cuba flight — between Tampa, Florida and Havana — on Tuesday.
+American Airlines, which has the most service of any carrier between the U.S. and Cuba, said it canceled 24 flights between the two countries on Monday.
+American said it expects to resume "full operations" Jan. 2. "Subject to the FAA reopening Cuban airspace, American will continue evaluating opportunities to safely operate in the affected airspace while routing certain flights around it," it said late Monday.
+American encouraged travelers flying to and from the Caribbean and Latin America to check their flight's status before going to the airport.
 The airline said flights in the air at the time were rerouted around the closed airspace.
 An American Airlines Boeing 737 with tail number N813NN landed in Santa Clara, Cuba, on Friday, and doesn't appear to have left since, according to flight-tracking site Flightradar24. Normally, American doesn't keep aircraft overnight on the ground in Cuba.
 American waived fees for travelers to change their trips not only to and from Cuba but to Tulum, Mexico, and Ocho Rios in Jamaica.
@@ -256,6 +259,58 @@ Shares of Cars.com closed up nearly 32% on Monday to roughly the $17 per share p
 
 ---
 
+## Donald Trump set for showdown with Congress over Cuba strikes - Financial Times
+
+来源：金融时报
+
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOY2Y1b055UkhNNTNJdjI4RlBka1EtekFjVXNoYU5pT0hxNzR0S0p0VEN2SV9ua1FjMUdlRTFsV1FTSWZhQjJhZzhXWmdIVEUwbDIzYmM0LWFuOUZ2eHNMOFZLbHptblR1Q0FTMzNZOHB6dlVaMV95QjFUdi0tNDZCMkpaU1E?oc=5&hl=en-US&gl=US&ceid=US:en
+
+正文长度：0
+
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOY2Y1b055UkhNNTNJdjI4RlBka1EtekFjVXNoYU5pT0hxNzR0S0p0VEN2SV9ua1FjMUdlRTFsV1FTSWZhQjJhZzhXWmdIVEUwbDIzYmM0LWFuOUZ2eHNMOFZLbHptblR1Q0FTMzNZOHB6dlVaMV95QjFUdi0tNDZCMkpaU1E?oc=5" target="_blank">Donald Trump set for showdown with Congress over Cuba strikes</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+
+
+---
+
+## Donald Trump gives Cuba a ‘short’ window to negotiate after US strikes - Financial Times
+
+来源：金融时报
+
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOUDVBNzZzUThKcElrY080cHFDcDFwYnNnMUNCNkd6VUZOLWRyMTNvYWk4RnJkbEI3bWdGdm01ZkVVXzRZTnlBR3R2anNTSFJxcU9BYnctMW40QmFIbTdvZnNsTjU2TWxZUnJ4LWdMMTVUZmNFRW5wWGNqbW9DWThsOGRMRng?oc=5&hl=en-US&gl=US&ceid=US:en
+
+正文长度：0
+
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOUDVBNzZzUThKcElrY080cHFDcDFwYnNnMUNCNkd6VUZOLWRyMTNvYWk4RnJkbEI3bWdGdm01ZkVVXzRZTnlBR3R2anNTSFJxcU9BYnctMW40QmFIbTdvZnNsTjU2TWxZUnJ4LWdMMTVUZmNFRW5wWGNqbW9DWThsOGRMRng?oc=5" target="_blank">Donald Trump gives Cuba a ‘short’ window to negotiate after US strikes</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+
+
+---
+
+## Tanker profits soar as freight rates hit records amid conflicts and droughts - Financial Times
+
+来源：金融时报
+
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPX3BSMjRQOU5FQ1RaeVNqU2Z5bk5zVU1jVS1hY2pOckZ0LW1xRkV3QkFrRFJ2dUF0NTJWN0M3NndydERwc0JOMXhaZGdrUWlNd3M4MUI2MzJ2MG9DYVhnX2lURjlXNVViYXYwQlExMEx4bVNuQVhNWlFkbWxyLXh0N25PbGc?oc=5&hl=en-US&gl=US&ceid=US:en
+
+正文长度：0
+
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPX3BSMjRQOU5FQ1RaeVNqU2Z5bk5zVU1jVS1hY2pOckZ0LW1xRkV3QkFrRFJ2dUF0NTJWN0M3NndydERwc0JOMXhaZGdrUWlNd3M4MUI2MzJ2MG9DYVhnX2lURjlXNVViYXYwQlExMEx4bVNuQVhNWlFkbWxyLXh0N25PbGc?oc=5" target="_blank">Tanker profits soar as freight rates hit records amid conflicts and droughts</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+
+
+---
+
+## Cutting the digital cord in 2027 - Financial Times
+
+来源：金融时报
+
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOZG9RazZ2QVNFb2N6R3c0NG1PQVoxbU1yMmkwVzBfYnM1Zm9KVTFjS2pkVTBkbmJQeVJmN2F2ZzVKSmZrdk16UlpKQjJmazY3Mk5yQTlJajR1RzhRN0ZZamV0dlRDanVmUGR6WU1SYkxOa05DaHpZSTJLYWxNd21IQ2MyUDY?oc=5&hl=en-US&gl=US&ceid=US:en
+
+正文长度：0
+
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOZG9RazZ2QVNFb2N6R3c0NG1PQVoxbU1yMmkwVzBfYnM1Zm9KVTFjS2pkVTBkbmJQeVJmN2F2ZzVKSmZrdk16UlpKQjJmazY3Mk5yQTlJajR1RzhRN0ZZamV0dlRDanVmUGR6WU1SYkxOa05DaHpZSTJLYWxNd21IQ2MyUDY?oc=5" target="_blank">Cutting the digital cord in 2027</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+
+
+---
+
 ## Putin admits Russian missile strayed into Finnish airspace - Financial Times
 
 来源：金融时报
@@ -269,119 +324,67 @@ Shares of Cars.com closed up nearly 32% on Monday to roughly the $17 per share p
 
 ---
 
-## LIV golf star to write off $15mn bankruptcy claim to boost vendor payouts - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQMlJ0SnhZWnFtX1RSQlNySGFTY1NXUTQwT1dtWDZmS1lHRWR4bHVMb29QTWlLUWdQc3l1UmRGTnBvTzk4UFpyQUl4dXE4YzJTMHliX3pWUHFYN040aHlWWWx1a1J5MGwyX1Vnb1o1VVBITUw1c2JycTR4NmhMejV5Z0RwRzA?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQMlJ0SnhZWnFtX1RSQlNySGFTY1NXUTQwT1dtWDZmS1lHRWR4bHVMb29QTWlLUWdQc3l1UmRGTnBvTzk4UFpyQUl4dXE4YzJTMHliX3pWUHFYN040aHlWWWx1a1J5MGwyX1Vnb1o1VVBITUw1c2JycTR4NmhMejV5Z0RwRzA?oc=5" target="_blank">LIV golf star to write off $15mn bankruptcy claim to boost vendor payouts</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
-## ‘Metropolis’ now: lessons from a movie classic - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPanpUNlhCbU1FeDViRS1OSXhkbHh5bXdzZW9uTnBJb0lSQjlvX2Q3VDduNU1Id2J1ZWdJQVRsaVhzRmxSSXdNNTdIX3drUWNjRmxxR3hyNG5mZXBVN24wSDJTd1FvYmxkRmFPZF90cm92ZXpGYkJsR1dEbm9nbFhTMzQ2UWI?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPanpUNlhCbU1FeDViRS1OSXhkbHh5bXdzZW9uTnBJb0lSQjlvX2Q3VDduNU1Id2J1ZWdJQVRsaVhzRmxSSXdNNTdIX3drUWNjRmxxR3hyNG5mZXBVN24wSDJTd1FvYmxkRmFPZF90cm92ZXpGYkJsR1dEbm9nbFhTMzQ2UWI?oc=5" target="_blank">‘Metropolis’ now: lessons from a movie classic</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
-## Why sleep is a leadership superpower - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNYVBhZXlYWDBxWVZ1d0pHR25JaTJ4MnQ0NkgzXzR1d3NFS3VTT2xYUHFyX256bzdoTkNvSXYyeVpkdnlHMXVVTmk1ZzV2LVZuQTNpdzlzRGhKMDJzd2RhOUZjUWE4czBoQ245ZkhTOTdhTzEtaUN5YWNOSlBldWhxYUlfVGY?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNYVBhZXlYWDBxWVZ1d0pHR25JaTJ4MnQ0NkgzXzR1d3NFS3VTT2xYUHFyX256bzdoTkNvSXYyeVpkdnlHMXVVTmk1ZzV2LVZuQTNpdzlzRGhKMDJzd2RhOUZjUWE4czBoQ245ZkhTOTdhTzEtaUN5YWNOSlBldWhxYUlfVGY?oc=5" target="_blank">Why sleep is a leadership superpower</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
-## Donald Trump’s Cuban strikes draw outrage from US lawmakers - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOY2Y1b055UkhNNTNJdjI4RlBka1EtekFjVXNoYU5pT0hxNzR0S0p0VEN2SV9ua1FjMUdlRTFsV1FTSWZhQjJhZzhXWmdIVEUwbDIzYmM0LWFuOUZ2eHNMOFZLbHptblR1Q0FTMzNZOHB6dlVaMV95QjFUdi0tNDZCMkpaU1E?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOY2Y1b055UkhNNTNJdjI4RlBka1EtekFjVXNoYU5pT0hxNzR0S0p0VEN2SV9ua1FjMUdlRTFsV1FTSWZhQjJhZzhXWmdIVEUwbDIzYmM0LWFuOUZ2eHNMOFZLbHptblR1Q0FTMzNZOHB6dlVaMV95QjFUdi0tNDZCMkpaU1E?oc=5" target="_blank">Donald Trump’s Cuban strikes draw outrage from US lawmakers</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
-## US prepared for Cuba retaliation that never came - Reuters
+## China says it opposes US action against Cuba - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3VYYlNkVmJEaXM5NU1wMzJlNVpMVzZ0anVKMVJ2SWRxS3NsVlpxdVdpRU5xWk5QT3Z4NjVyTjMybDVaS3JKNVBXRDdHSXhtLXpYbW96akpFdk10T2Z5Q1Q1YVlFbGxJLWgtbFltQjNsWW1RWVVIclRrMEZCdTNoNHV1OTVrOEt1MXp0MmdMNHUtaW9wOGI2Sk1Bcw?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3VYYlNkVmJEaXM5NU1wMzJlNVpMVzZ0anVKMVJ2SWRxS3NsVlpxdVdpRU5xWk5QT3Z4NjVyTjMybDVaS3JKNVBXRDdHSXhtLXpYbW96akpFdk10T2Z5Q1Q1YVlFbGxJLWgtbFltQjNsWW1RWVVIclRrMEZCdTNoNHV1OTVrOEt1MXp0MmdMNHUtaW9wOGI2Sk1Bcw?oc=5" target="_blank">US prepared for Cuba retaliation that never came</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5" target="_blank">China says it opposes US action against Cuba</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Macron calls US strikes on Cuba a violation of international law - Reuters
+## Trump's Taiwan remarks raise concerns over US policy shift - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdURYUDd4Yk05YlZhSUphUE9tUEtmaDdZbGxwSno1cXZiRzVMQ011T1hDNG1Vbnd4NExRVU1jYy1fM2hNazAycUF0em5VclBHWVdqZzJncEVhWXJoTVdmWHFEeG5ORURiT05IUDluTlVGLW1HRXB5Z09oR3BjTG9fSTJHdmJBSVZoRmJjWVZNZ005akRNQ1V1RVl3SHBibEpSTVlJeEwtTHdtR0U?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMUxEVF90S245NHNYeU15YXNiR1pNMXJRcWZGbVR0aDJ5OFRFQ2dLeFBYVWt4QXBrUEYxOEJsYW1DRF9VYVB1dXo4aDZxRlJiUnhWVWx2bGxiYXZiM3VKTWFVRFk4alZhQnFKMDNVem1pVDhIeFdTZlM5cVotWktCRXhnTVlabmUxdkQ1VDFYMGxWSDNMLWltOTZwRWFncWMweDlnZllpSk8?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdURYUDd4Yk05YlZhSUphUE9tUEtmaDdZbGxwSno1cXZiRzVMQ011T1hDNG1Vbnd4NExRVU1jYy1fM2hNazAycUF0em5VclBHWVdqZzJncEVhWXJoTVdmWHFEeG5ORURiT05IUDluTlVGLW1HRXB5Z09oR3BjTG9fSTJHdmJBSVZoRmJjWVZNZ005akRNQ1V1RVl3SHBibEpSTVlJeEwtTHdtR0U?oc=5" target="_blank">Macron calls US strikes on Cuba a violation of international law</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMUxEVF90S245NHNYeU15YXNiR1pNMXJRcWZGbVR0aDJ5OFRFQ2dLeFBYVWt4QXBrUEYxOEJsYW1DRF9VYVB1dXo4aDZxRlJiUnhWVWx2bGxiYXZiM3VKTWFVRFk4alZhQnFKMDNVem1pVDhIeFdTZlM5cVotWktCRXhnTVlabmUxdkQ1VDFYMGxWSDNMLWltOTZwRWFncWMweDlnZllpSk8?oc=5" target="_blank">Trump's Taiwan remarks raise concerns over US policy shift</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Cuban president Diaz-Canel says US government seeking to "exterminate" Cuba - Reuters
+## Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMivgFBVV95cUxNSEVDYWpnQm16bEcwOUxvMGpZYjFYam44UkMtUC1qa05XNkdKeTRaOTRzelRUTDlIMW9kTlYwX2dVZURKdzZ1N2Y4M0w0SzZNZHhJUnhvcVhlR0thaC1qalp2ZVNland6S0xpNEtsNzZwV2JoRzNpS1Rxakg5N05Na1pteFFYSTBVUk9Ibjl0aWoweHhkVlVSV2k4b3ZPaFpvN3JBMWdCTHg3NmFJVEItYXNSUk1PLWR3WjJUcU1B?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiugFBVV95cUxQMDlNckRiNEdEWlNON0pfeEl4aWpTYWpkV1NHZ0hTV0Z3QmZvSGFCWHlYMGZDUnZ5cTNsQ0x0QlNFVGVnYWdRQkwyOHJjUTZqXy02TldCU1dCSV9lQzlFTE16U0J1SXp6N3pfU3ZhVWwxaDd2aTZPdHdsWUswbnBzUDZsUE4tc0RzcmxtR3luWmh1cFBXQjRxUFA5aU53b3o1XzZyZ1JwMGlPekI3UzJCem1pYUl1eGZtNGc?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxNSEVDYWpnQm16bEcwOUxvMGpZYjFYam44UkMtUC1qa05XNkdKeTRaOTRzelRUTDlIMW9kTlYwX2dVZURKdzZ1N2Y4M0w0SzZNZHhJUnhvcVhlR0thaC1qalp2ZVNland6S0xpNEtsNzZwV2JoRzNpS1Rxakg5N05Na1pteFFYSTBVUk9Ibjl0aWoweHhkVlVSV2k4b3ZPaFpvN3JBMWdCTHg3NmFJVEItYXNSUk1PLWR3WjJUcU1B?oc=5" target="_blank">Cuban president Diaz-Canel says US government seeking to "exterminate" Cuba</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxQMDlNckRiNEdEWlNON0pfeEl4aWpTYWpkV1NHZ0hTV0Z3QmZvSGFCWHlYMGZDUnZ5cTNsQ0x0QlNFVGVnYWdRQkwyOHJjUTZqXy02TldCU1dCSV9lQzlFTE16U0J1SXp6N3pfU3ZhVWwxaDd2aTZPdHdsWUswbnBzUDZsUE4tc0RzcmxtR3luWmh1cFBXQjRxUFA5aU53b3o1XzZyZ1JwMGlPekI3UzJCem1pYUl1eGZtNGc?oc=5" target="_blank">Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Cuba strikes spur Democrats to seek limits on Trump's war powers - Reuters
+## Oil prices rise as Hormuz tanker attacks revive supply concern - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5" target="_blank">Cuba strikes spur Democrats to seek limits on Trump's war powers</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5" target="_blank">Oil prices rise as Hormuz tanker attacks revive supply concern</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## US hit Cuban military plant that officials said in April made fuel-saving stoves, docks - Reuters
+## Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMivwFBVV95cUxQaURMUXZ6NHYtWVo2V0FLSGljYXh2cXR6MXNMaVVYY3NCLXctTTBUWjBEdEVvNVF0RFNEdE5JVUtqcDdMNGFSQXNFVXFPZjZkcjdnak5MOENlQlc0WXJBbVZSWXBaYTJtR2ZhQnlINnkzbF9wQndRMzhmUkpFWWdUMHVmWGdnWTM2YXpQdUVqd2c2Y015VEk0N2xiZkNqdUdlOUVZVzBhbmVpc3NYaXA0SUlxYTZRclEwai1wMEcxWQ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeDBIR3BzcDJpdlFiMHN0dHdPUlRXU2VhTE5fWjEtQUtlUjBycjNIRnVGdTBIMUxCQU9KLVU5ZmdmaXJnVDh4TmIzU2pWVENLN3l1Nm8wTjM3RHN5U0V1bExKc2E3dUc3TWFackZRQ0JUMzdOX1c3SGNfMlpSUk1pb3JldUpuUkxvZnE0VGdnNzJYX3J0QXdtX0NJOWF1clNoMmtDa1prZmVnMDJaUWF5LWhQTWRPS2I3WmVnV3I2aDVudjVxbVNtdQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxQaURMUXZ6NHYtWVo2V0FLSGljYXh2cXR6MXNMaVVYY3NCLXctTTBUWjBEdEVvNVF0RFNEdE5JVUtqcDdMNGFSQXNFVXFPZjZkcjdnak5MOENlQlc0WXJBbVZSWXBaYTJtR2ZhQnlINnkzbF9wQndRMzhmUkpFWWdUMHVmWGdnWTM2YXpQdUVqd2c2Y015VEk0N2xiZkNqdUdlOUVZVzBhbmVpc3NYaXA0SUlxYTZRclEwai1wMEcxWQ?oc=5" target="_blank">US hit Cuban military plant that officials said in April made fuel-saving stoves, docks</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeDBIR3BzcDJpdlFiMHN0dHdPUlRXU2VhTE5fWjEtQUtlUjBycjNIRnVGdTBIMUxCQU9KLVU5ZmdmaXJnVDh4TmIzU2pWVENLN3l1Nm8wTjM3RHN5U0V1bExKc2E3dUc3TWFackZRQ0JUMzdOX1c3SGNfMlpSUk1pb3JldUpuUkxvZnE0VGdnNzJYX3J0QXdtX0NJOWF1clNoMmtDa1prZmVnMDJaUWF5LWhQTWRPS2I3WmVnV3I2aDVudjVxbVNtdQ?oc=5" target="_blank">Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
