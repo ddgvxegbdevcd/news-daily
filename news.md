@@ -1,21 +1,8 @@
 # 每日财经新闻
 
-更新时间：2026-12-29 06:40:44
+更新时间：2026-12-29 19:47:29
 
-## Tata Trusts Face Jan. 15 Deadline to Sort Internal Disputes
-
-来源：彭博社
-
-链接：https://www.bloomberg.com/news/articles/2026-12-28/tata-trusts-face-jan-15-deadline-to-resolve-internal-disputes
-
-正文长度：0
-
-摘要：Tata Trusts face a Jan. 15 deadline from a state regulator to resolve a bitter internal power struggle, people familiar with the matter said, escalating pressure on the philanthropic institutions at the top of the $185 billion conglomerate.
-
-
----
-
-## Stocks Advance on Tech; Treasuries and Dollar Slip: Markets Wrap
+## US Stocks Dip on Google Breach as Bond Yields Rise: Markets Wrap
 
 来源：彭博社
 
@@ -23,46 +10,95 @@
 
 正文长度：0
 
-摘要：Asian equities rose along with Nasdaq futures as investors looked past concerns over US chip-export restrictions and geopolitical tensions surrounding the airstrikes on Cuba. Treasuries and the dollar declined.
+摘要：Stocks dropped on concern about a more aggressive US approach to reining in artificial intelligence model developers amid cybersecurity risks. Bond yields rose.
 
 
 ---
 
-## Saudi Prince Alwaleed’s Firm Sells $2 Billion of Global Stocks
+## Court Halts Single-Stock Perp Trading on Kalshi, Coinbase
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-29/saudi-prince-alwaleed-s-firm-sells-2-billion-of-global-stocks
+链接：https://www.bloomberg.com/news/articles/2026-12-29/court-halts-single-stock-perp-trading-on-kalshi-coinbase
 
 正文长度：0
 
-摘要：Saudi Prince Alwaleed bin Talal’s Kingdom Holding Co. sold part of its stakes in more than ten of its international investments for about $2 billion as it continues to reshape its portfolio.
+摘要：A New York federal judge temporarily blocked trading of single-stock “perpetual” futures on Kalshi Inc., Coinbase Global Inc. and Kraken-owned Bitnomial.
 
 
 ---
 
-## Latest Oil Market News and Analysis for Dec. 29
+## Gold Declines as Treasury Yields Climb Over Cuba Attack
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-28/latest-oil-market-news-and-analysis-for-dec-29
+链接：https://www.bloomberg.com/news/articles/2026-12-29/gold-edges-higher-as-traders-look-beyond-us-airstrikes-on-cuba
 
 正文长度：0
 
-摘要：Oil gained as attacks against shipping in the Middle East highlighted risks to supplies, with diplomacy between the US and Iran at an impasse following 10 months of war that’s rocked the global market.
+摘要：Gold fell as Treasury yields rose on concerns that American airstrikes against Cuba will impact the US fiscal outlook and stoke inflation.
 
 
 ---
 
-## China Property Tycoon’s Tax Bill Is Worth More Than Her Company
+## Treasuries Fall as Cuba Attack Stirs Fiscal, Inflation Angst
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-29/china-property-tycoon-s-tax-bill-is-worth-more-than-her-company
+链接：https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears
 
 正文长度：0
 
-摘要：Zhang Xin rose to prominence as the co-founder of Soho China Ltd. before setting her sights on Manhattan real estate. Now she’s confronting a tax bill that eclipses what she still owns in the Chinese developer.
+摘要：US Treasuries and other major bond markets fell as investors grew anxious over the risk that President Donald Trump’s attack on Cuba could lead to a protracted conflict that fans inflation and government spending.
+
+
+---
+
+## Aluminum Falls as Historic Squeeze Eases After LME Interventions
+
+来源：彭博社
+
+链接：https://www.bloomberg.com/news/articles/2026-12-29/aluminum-falls-in-metals-selloff-as-us-strikes-on-cuba-weigh
+
+正文长度：0
+
+摘要：Aluminum declined as trading resumed in London after the Christmas break, with the biggest squeeze the market has seen in decades continuing to show signs of cooling.
+
+
+---
+
+## Starbucks to test new food items in 2027 as turnaround gains steam
+
+来源：CNBC
+
+链接：https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html
+
+正文长度：4096
+
+摘要：Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.
+
+<details>
+<summary><b>👉 点击展开 / 收起正文</b></summary>
+
+> Starbucks has big plans for its food menu.
+The coffee giant said Tuesday that in fiscal 2027 it will test a range of new offerings, from pizza-inspired bites to updated breakfast sandwiches, as part of the latest stage in Starbucks' growth plan.
+While Starbucks' drinks represent most of its sales, the company's food business also plays an important role. Food accounts for about $6 billion in annual revenue for Starbucks' North American business, according to the company. Thanks to items like cake pops and egg bites, food represents about a quarter of sales for its U.S. company-operated cafes.
+Under CEO Brian Niccol, the coffee giant has embarked on a turnaround for its U.S. business. When he took the reins of the company more than two years ago, the chain's U.S. cafes were dealing with a sales slump as customers ditched Starbucks for inexpensive at-home coffee or trendy upstarts, including Dutch Bros.
+The company's "Back to Starbucks" strategy initially focused on making its cafes more welcoming, sharpening its marketing and improving the customer experience. The turnaround has taken hold, and its U.S. same-store sales have shown improvement. In its most recent fiscal quarter, the company reported domestic same-store sales growth of 7.7%.
+Looking to fiscal 2027, Starbucks is projecting North American same-store sales growth of 4%, fueled in part by food innovation, as well as its drinks, delivery and improved hospitality.
+New grilled cheese, muffins and more
+Recently, Starbucks has taken aim at its food, which is sometimes viewed as underwhelming by its customers. The company is trying to convince customers to add snacks and sandwiches to their orders, boosting the average check and same-store sales growth.
+"We're getting to the place where we really want the menu to feel curated, and we really want to make sure that we're innovating in what I would call depth, not necessarily breadth," Dana Pellicano, Starbucks' senior vice president of global menu experience, told CNBC.
+In fiscal 2026, the company introduced new snacks like protein balls, more premium options and a refreshed bakery lineup, including a Dubai Chocolate Bite. The recent changes to its food and pastry case have driven increased food purchases, particularly in the afternoon, Niccol said on the company's earnings conference call in late October.
+Starbucks' Braised Short Rib Grilled Cheese is an easy example of the company's food strategy. The limited-time menu item, which made its debut during the holiday season, is an elevated version of the chain's Sourdough Grilled Cheese. Customer reactions and sales of the seasonal sandwich have bolstered the company's confidence in the strategy, and more grilled cheese sandwich options will follow in early 2027.
+Likewise, Starbucks plans to build off of existing successful food items, like its popular egg bites and pockets. The company will test a range of savory new bites and flavors for its existing lines. In 2026, Starbucks tested Mini Everything Bagels, filled with cream cheese, in Texas.
+"We're not trying to be the lunch space," Pellicano said. "We know that for lunch, people will want a more significant and substantive meal."
+Its bakery case will also test new varieties of existing cookies and muffins, including the Chocolate Chunk Cookie, Double Chocolate Brownie Cookie and the Cinnamon Coffee Cake Muffin.
+Later in 2027, the company will try out new twists on its breakfast sandwiches. Those upgrades will include new types of bread, crispier bacon and new protein and vegetarian options, Starbucks said.
+Additionally, Starbucks plans to expand its seasonal food innovation, with new limited-time flavors. Its afternoon offerings will change. Beyond new savory bites, the chain will offer dips and new packaged snacks from emerging brands.
+Starbucks is the latest company to explore upgrading the quality of its food to entice customers. Other restaurant companies, including Chili's and Wendy's, have recently shared plans to improve their food as diners have become more choosy about where they eat and how much they spend.
+
+</details>
 
 
 ---
@@ -233,158 +269,132 @@ Disclosure: Versant Media Group is the parent company of CNBC.
 
 ---
 
-## Capital One to buy Cars.com for about $993 million
-
-来源：CNBC
-
-链接：https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html
-
-正文长度：1014
-
-摘要：The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.
-
-<details>
-<summary><b>👉 点击展开 / 收起正文</b></summary>
-
-> Capital One announced Monday that it agreed to buy Cars.com in an all-cash deal for $17 per share, or about $993 million.
-The acquisition will expand Capital One Auto's portfolio, which includes Auto Navigator, a platform that serves customers looking to buy cars and helps with loan estimates, and Dealer Navigator, a financing tool for car dealerships.
-"Bringing our two businesses together will generate new growth opportunities, expand our customer and dealer franchises, deepen our dealer relationships, and create meaningful long-term value for shareholders," Capital One CEO Richard Fairbank said in a press release.
-Cars.com serves more than 24 million people each month looking to buy or sell cars with nearly 20,000 dealers.
-The deal is expected to close in the first quarter of 2027.
-Cars.com CEO Tobi Hartmann is expected to remain at the helm of the online automotive marketplace, according to the release.
-Shares of Cars.com closed up nearly 32% on Monday to roughly the $17 per share purchase price.
-
-</details>
-
-
----
-
-## Donald Trump set for showdown with Congress over Cuba strikes - Financial Times
+## Ethiopia has a new emperor - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOY2Y1b055UkhNNTNJdjI4RlBka1EtekFjVXNoYU5pT0hxNzR0S0p0VEN2SV9ua1FjMUdlRTFsV1FTSWZhQjJhZzhXWmdIVEUwbDIzYmM0LWFuOUZ2eHNMOFZLbHptblR1Q0FTMzNZOHB6dlVaMV95QjFUdi0tNDZCMkpaU1E?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQeEhCb3NUYzFqMXFTM05mYW1xeDI0a1Z6U3NHN2tnbDY2RFBwS2tvQm1FYkVFZ0VYRW9PTWN6QktzV3loR2VCTEk3MkpOY3JBNmI3NzV5NWcyMUREX3c1TjdobGhsd01XOE0tRkc3WW5TNlI4WEVYUFR3OUphTWtRYUFycEM?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOY2Y1b055UkhNNTNJdjI4RlBka1EtekFjVXNoYU5pT0hxNzR0S0p0VEN2SV9ua1FjMUdlRTFsV1FTSWZhQjJhZzhXWmdIVEUwbDIzYmM0LWFuOUZ2eHNMOFZLbHptblR1Q0FTMzNZOHB6dlVaMV95QjFUdi0tNDZCMkpaU1E?oc=5" target="_blank">Donald Trump set for showdown with Congress over Cuba strikes</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQeEhCb3NUYzFqMXFTM05mYW1xeDI0a1Z6U3NHN2tnbDY2RFBwS2tvQm1FYkVFZ0VYRW9PTWN6QktzV3loR2VCTEk3MkpOY3JBNmI3NzV5NWcyMUREX3c1TjdobGhsd01XOE0tRkc3WW5TNlI4WEVYUFR3OUphTWtRYUFycEM?oc=5" target="_blank">Ethiopia has a new emperor</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Donald Trump gives Cuba a ‘short’ window to negotiate after US strikes - Financial Times
+## Tech CEOs to testify in Democrats’ first big hearing on AI safety - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOUDVBNzZzUThKcElrY080cHFDcDFwYnNnMUNCNkd6VUZOLWRyMTNvYWk4RnJkbEI3bWdGdm01ZkVVXzRZTnlBR3R2anNTSFJxcU9BYnctMW40QmFIbTdvZnNsTjU2TWxZUnJ4LWdMMTVUZmNFRW5wWGNqbW9DWThsOGRMRng?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNa21lc3NqQ1VmWjdqUThSbnp1eXZXM3Y2ajJpTklvbnZYY0NaTXVpMkF0VUpaeGNaRzJHSE85WDZRWlo5Qmt3UnFxSDVEQ1ZLVTBCQlJRaDRqNmRNVHp4Z2RCWEJWcTc5RzRlME5iWGJaQ1R0eGRldXByNE5zamZGNGhzMWc?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOUDVBNzZzUThKcElrY080cHFDcDFwYnNnMUNCNkd6VUZOLWRyMTNvYWk4RnJkbEI3bWdGdm01ZkVVXzRZTnlBR3R2anNTSFJxcU9BYnctMW40QmFIbTdvZnNsTjU2TWxZUnJ4LWdMMTVUZmNFRW5wWGNqbW9DWThsOGRMRng?oc=5" target="_blank">Donald Trump gives Cuba a ‘short’ window to negotiate after US strikes</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNa21lc3NqQ1VmWjdqUThSbnp1eXZXM3Y2ajJpTklvbnZYY0NaTXVpMkF0VUpaeGNaRzJHSE85WDZRWlo5Qmt3UnFxSDVEQ1ZLVTBCQlJRaDRqNmRNVHp4Z2RCWEJWcTc5RzRlME5iWGJaQ1R0eGRldXByNE5zamZGNGhzMWc?oc=5" target="_blank">Tech CEOs to testify in Democrats’ first big hearing on AI safety</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Tanker profits soar as freight rates hit records amid conflicts and droughts - Financial Times
+## Trump’s reckless trifecta of wars of choice - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPX3BSMjRQOU5FQ1RaeVNqU2Z5bk5zVU1jVS1hY2pOckZ0LW1xRkV3QkFrRFJ2dUF0NTJWN0M3NndydERwc0JOMXhaZGdrUWlNd3M4MUI2MzJ2MG9DYVhnX2lURjlXNVViYXYwQlExMEx4bVNuQVhNWlFkbWxyLXh0N25PbGc?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNM256WFFhdmdUMHNLNkZZSFFDLTFWcDhFYWhYQ2JnYlNrX1dXdlM4NmpjZmhDdGNDOTVLbHFIZ0pVTzUtQkNZVEVweFJZdUpDQU9nbkFHRTFncE9jRWZyemVWYmlrSjV6LWczVU1lXzMxazNGMEFlM19yY0thbWM3UjhBSUM?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPX3BSMjRQOU5FQ1RaeVNqU2Z5bk5zVU1jVS1hY2pOckZ0LW1xRkV3QkFrRFJ2dUF0NTJWN0M3NndydERwc0JOMXhaZGdrUWlNd3M4MUI2MzJ2MG9DYVhnX2lURjlXNVViYXYwQlExMEx4bVNuQVhNWlFkbWxyLXh0N25PbGc?oc=5" target="_blank">Tanker profits soar as freight rates hit records amid conflicts and droughts</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNM256WFFhdmdUMHNLNkZZSFFDLTFWcDhFYWhYQ2JnYlNrX1dXdlM4NmpjZmhDdGNDOTVLbHFIZ0pVTzUtQkNZVEVweFJZdUpDQU9nbkFHRTFncE9jRWZyemVWYmlrSjV6LWczVU1lXzMxazNGMEFlM19yY0thbWM3UjhBSUM?oc=5" target="_blank">Trump’s reckless trifecta of wars of choice</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Cutting the digital cord in 2027 - Financial Times
+## Democrats have limited options to quickly halt Donald Trump’s Cuba campaign - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOZG9RazZ2QVNFb2N6R3c0NG1PQVoxbU1yMmkwVzBfYnM1Zm9KVTFjS2pkVTBkbmJQeVJmN2F2ZzVKSmZrdk16UlpKQjJmazY3Mk5yQTlJajR1RzhRN0ZZamV0dlRDanVmUGR6WU1SYkxOa05DaHpZSTJLYWxNd21IQ2MyUDY?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQZWd3eW9td0tsOHpxWnd5dVg5cDNmNXJCWUllQjFpYnhSU3FLaWU0VEJfOTRjak55aEJHQnFPbjY5WWt5S1YzN1BnT2Z1ak9qby1lV0stcEF2M1dmaTdLOV9jUjNDMHU1RWJqVl9ScDRFbnFrbGdEa2dWUDZPVjNtSnNxYmM?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOZG9RazZ2QVNFb2N6R3c0NG1PQVoxbU1yMmkwVzBfYnM1Zm9KVTFjS2pkVTBkbmJQeVJmN2F2ZzVKSmZrdk16UlpKQjJmazY3Mk5yQTlJajR1RzhRN0ZZamV0dlRDanVmUGR6WU1SYkxOa05DaHpZSTJLYWxNd21IQ2MyUDY?oc=5" target="_blank">Cutting the digital cord in 2027</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQZWd3eW9td0tsOHpxWnd5dVg5cDNmNXJCWUllQjFpYnhSU3FLaWU0VEJfOTRjak55aEJHQnFPbjY5WWt5S1YzN1BnT2Z1ak9qby1lV0stcEF2M1dmaTdLOV9jUjNDMHU1RWJqVl9ScDRFbnFrbGdEa2dWUDZPVjNtSnNxYmM?oc=5" target="_blank">Democrats have limited options to quickly halt Donald Trump’s Cuba campaign</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Putin admits Russian missile strayed into Finnish airspace - Financial Times
+## Drugmakers snap up Chinese medicines in record licensing spree - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNNWZIVzhaQl84MmZUU05YTmdQMkUxNWUzcWFYcHdiYTQ5T2hZV2lCZHVUY2g0cEVSYlNlSEtGQlNfZlRxY01yQWVlT1ZrLVBoVXBFOWxPNXhFdm5YcUNiWmdSMDQ3QzZmeUJzWThCUlhEaHhFMmFYQThIS3lPYVNxdUpIeGQ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPMTUwNDlVTVdqdnFJWWRRX0hmLVg3RmoycFNVUUI5SFpTbUQtVXVvTTVBT3J2RFZSODRUcE94Q0ZkZ3RKOG9LQlJOb1pGejFuNmRtdHQ0dVNDVzdYX2ZldVI4alZxQmR4SVlDWGJXRmczZGRTaEF3b1RwUGR6eDU0VjNXSzk?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNNWZIVzhaQl84MmZUU05YTmdQMkUxNWUzcWFYcHdiYTQ5T2hZV2lCZHVUY2g0cEVSYlNlSEtGQlNfZlRxY01yQWVlT1ZrLVBoVXBFOWxPNXhFdm5YcUNiWmdSMDQ3QzZmeUJzWThCUlhEaHhFMmFYQThIS3lPYVNxdUpIeGQ?oc=5" target="_blank">Putin admits Russian missile strayed into Finnish airspace</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPMTUwNDlVTVdqdnFJWWRRX0hmLVg3RmoycFNVUUI5SFpTbUQtVXVvTTVBT3J2RFZSODRUcE94Q0ZkZ3RKOG9LQlJOb1pGejFuNmRtdHQ0dVNDVzdYX2ZldVI4alZxQmR4SVlDWGJXRmczZGRTaEF3b1RwUGR6eDU0VjNXSzk?oc=5" target="_blank">Drugmakers snap up Chinese medicines in record licensing spree</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## China says it opposes US action against Cuba - Reuters
+## Nvidia's grip on AI market loosens as Huang's troubles persist - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5" target="_blank">China says it opposes US action against Cuba</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5" target="_blank">Nvidia's grip on AI market loosens as Huang's troubles persist</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Trump's Taiwan remarks raise concerns over US policy shift - Reuters
+## SpaceX seeks US approval for Lunarlink satellite network around moon - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMUxEVF90S245NHNYeU15YXNiR1pNMXJRcWZGbVR0aDJ5OFRFQ2dLeFBYVWt4QXBrUEYxOEJsYW1DRF9VYVB1dXo4aDZxRlJiUnhWVWx2bGxiYXZiM3VKTWFVRFk4alZhQnFKMDNVem1pVDhIeFdTZlM5cVotWktCRXhnTVlabmUxdkQ1VDFYMGxWSDNMLWltOTZwRWFncWMweDlnZllpSk8?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNTRSMnZlZkt2WGdEMkVpQ25yWkVxUUQ4emtZRE9IUF8xTmllR1BHOGZjVUdXcVVNZGFOby1qWEp3RHhWWFVTV1hmUVVtWm1OLTZfTFBuMmRLZVExQ25TU2NDeHh5cndkWFVjNjBkUlh5MFFmN0ZlWUtOZFh2a2sxRzI5aW9KbE1PWHhEWk5fZmMxM25HOFpSdW5CZ2lhSVpnZzJBVjY3emZaQQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMUxEVF90S245NHNYeU15YXNiR1pNMXJRcWZGbVR0aDJ5OFRFQ2dLeFBYVWt4QXBrUEYxOEJsYW1DRF9VYVB1dXo4aDZxRlJiUnhWVWx2bGxiYXZiM3VKTWFVRFk4alZhQnFKMDNVem1pVDhIeFdTZlM5cVotWktCRXhnTVlabmUxdkQ1VDFYMGxWSDNMLWltOTZwRWFncWMweDlnZllpSk8?oc=5" target="_blank">Trump's Taiwan remarks raise concerns over US policy shift</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNTRSMnZlZkt2WGdEMkVpQ25yWkVxUUQ4emtZRE9IUF8xTmllR1BHOGZjVUdXcVVNZGFOby1qWEp3RHhWWFVTV1hmUVVtWm1OLTZfTFBuMmRLZVExQ25TU2NDeHh5cndkWFVjNjBkUlh5MFFmN0ZlWUtOZFh2a2sxRzI5aW9KbE1PWHhEWk5fZmMxM25HOFpSdW5CZ2lhSVpnZzJBVjY3emZaQQ?oc=5" target="_blank">SpaceX seeks US approval for Lunarlink satellite network around moon</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role - Reuters
+## Putin phones Cuban president to express solidarity over 'illegal' US strike - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiugFBVV95cUxQMDlNckRiNEdEWlNON0pfeEl4aWpTYWpkV1NHZ0hTV0Z3QmZvSGFCWHlYMGZDUnZ5cTNsQ0x0QlNFVGVnYWdRQkwyOHJjUTZqXy02TldCU1dCSV9lQzlFTE16U0J1SXp6N3pfU3ZhVWwxaDd2aTZPdHdsWUswbnBzUDZsUE4tc0RzcmxtR3luWmh1cFBXQjRxUFA5aU53b3o1XzZyZ1JwMGlPekI3UzJCem1pYUl1eGZtNGc?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMivgFBVV95cUxOei1VT1dENm93MkJfZUdqN3dQeGdMQ09sSW4wMzBpNmo1VWNuSGFhRWtycVFXTnpqYVhQNXhZSTh6TDF2aVpKVUtNaF8xYzZfWmZDM2xzNmwwMUNEZC14TmQ5aW1SalRhYk9YbDBuSDludWJXb18zRWxacHZWbVNfRmw2TEtiR1ktREFWd0JBWU1HM0JVRUFWb0VPR1N3UUJDbnFBa0xwaFdUeVgwT1RzUG9CYXE1QzMyUTd1d2xn?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxQMDlNckRiNEdEWlNON0pfeEl4aWpTYWpkV1NHZ0hTV0Z3QmZvSGFCWHlYMGZDUnZ5cTNsQ0x0QlNFVGVnYWdRQkwyOHJjUTZqXy02TldCU1dCSV9lQzlFTE16U0J1SXp6N3pfU3ZhVWwxaDd2aTZPdHdsWUswbnBzUDZsUE4tc0RzcmxtR3luWmh1cFBXQjRxUFA5aU53b3o1XzZyZ1JwMGlPekI3UzJCem1pYUl1eGZtNGc?oc=5" target="_blank">Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxOei1VT1dENm93MkJfZUdqN3dQeGdMQ09sSW4wMzBpNmo1VWNuSGFhRWtycVFXTnpqYVhQNXhZSTh6TDF2aVpKVUtNaF8xYzZfWmZDM2xzNmwwMUNEZC14TmQ5aW1SalRhYk9YbDBuSDludWJXb18zRWxacHZWbVNfRmw2TEtiR1ktREFWd0JBWU1HM0JVRUFWb0VPR1N3UUJDbnFBa0xwaFdUeVgwT1RzUG9CYXE1QzMyUTd1d2xn?oc=5" target="_blank">Putin phones Cuban president to express solidarity over 'illegal' US strike</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Oil prices rise as Hormuz tanker attacks revive supply concern - Reuters
+## Argentina raises 'golden passport' price to $500,000, adds residency rule - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMitwFBVV95cUxQU0wxWlFFdlRJMHRpUWhiOG1tcGUtcklZYXJCXy0xVlF0NU5LZnhNdlVHeDRSS3hWU3NWakpOTE5WTmhCWkZueHBOd2VhNzRvdzIzaUhEeWt2QXpRQUdPajQ5Y1BSX3RSZUdqaGtZRXhnSEg1ejVJNTdvMlFMQ056RWNQU2p6dmdvaWpQQ3ZSWlZrSUVYdnFBNnNvV2xYLUJsUlluSm5qb2tJMXNJUVlaYXh2Z2ZidUk?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5" target="_blank">Oil prices rise as Hormuz tanker attacks revive supply concern</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxQU0wxWlFFdlRJMHRpUWhiOG1tcGUtcklZYXJCXy0xVlF0NU5LZnhNdlVHeDRSS3hWU3NWakpOTE5WTmhCWkZueHBOd2VhNzRvdzIzaUhEeWt2QXpRQUdPajQ5Y1BSX3RSZUdqaGtZRXhnSEg1ejVJNTdvMlFMQ056RWNQU2p6dmdvaWpQQ3ZSWlZrSUVYdnFBNnNvV2xYLUJsUlluSm5qb2tJMXNJUVlaYXh2Z2ZidUk?oc=5" target="_blank">Argentina raises 'golden passport' price to $500,000, adds residency rule</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters
+## EXCLUSIVE: Iran boosts arms and cash to Iraqi militia ally facing government pressure - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeDBIR3BzcDJpdlFiMHN0dHdPUlRXU2VhTE5fWjEtQUtlUjBycjNIRnVGdTBIMUxCQU9KLVU5ZmdmaXJnVDh4TmIzU2pWVENLN3l1Nm8wTjM3RHN5U0V1bExKc2E3dUc3TWFackZRQ0JUMzdOX1c3SGNfMlpSUk1pb3JldUpuUkxvZnE0VGdnNzJYX3J0QXdtX0NJOWF1clNoMmtDa1prZmVnMDJaUWF5LWhQTWRPS2I3WmVnV3I2aDVudjVxbVNtdQ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMivgFBVV95cUxOUnNtbmRHalZ5RlpoUmNjNlp0VHBBTWVwelJmT2hQcklNTjBvSlhkMF9qdnhKQkRjTkhEVGVhZ2RCY0Y3SkN0VXNfUDNkU1habjZuZ2U3X1dWMngzTHoyVm9ZMzFENjlYdDVfMnlOMWNEQWxUR0xobVZRaXc1d0QzTXpvQUowUjNyMkN5RFpQLUZ1VlNONVFOTTRqVi1oUEhKdWNNd0l0SWZQMDBLeTRQdDhQUnktclBHWFU4dXlR?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeDBIR3BzcDJpdlFiMHN0dHdPUlRXU2VhTE5fWjEtQUtlUjBycjNIRnVGdTBIMUxCQU9KLVU5ZmdmaXJnVDh4TmIzU2pWVENLN3l1Nm8wTjM3RHN5U0V1bExKc2E3dUc3TWFackZRQ0JUMzdOX1c3SGNfMlpSUk1pb3JldUpuUkxvZnE0VGdnNzJYX3J0QXdtX0NJOWF1clNoMmtDa1prZmVnMDJaUWF5LWhQTWRPS2I3WmVnV3I2aDVudjVxbVNtdQ?oc=5" target="_blank">Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxOUnNtbmRHalZ5RlpoUmNjNlp0VHBBTWVwelJmT2hQcklNTjBvSlhkMF9qdnhKQkRjTkhEVGVhZ2RCY0Y3SkN0VXNfUDNkU1habjZuZ2U3X1dWMngzTHoyVm9ZMzFENjlYdDVfMnlOMWNEQWxUR0xobVZRaXc1d0QzTXpvQUowUjNyMkN5RFpQLUZ1VlNONVFOTTRqVi1oUEhKdWNNd0l0SWZQMDBLeTRQdDhQUnktclBHWFU4dXlR?oc=5" target="_blank">EXCLUSIVE: Iran boosts arms and cash to Iraqi militia ally facing government pressure</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
