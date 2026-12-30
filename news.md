@@ -1,70 +1,115 @@
 # 每日财经新闻
 
-更新时间：2026-12-30 05:45:26
+更新时间：2026-12-30 19:16:15
 
-## Yen’s Sudden Spike Puts Traders on Alert for Intervention
+## US Stocks Touch Session Low as Tech Drops on Mounting AI Worry
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-30/yen-s-sudden-spike-puts-traders-on-alert-for-intervention
+链接：https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross
 
 正文长度：0
 
-摘要：The yen spiked, strengthening briefly as much as 0.4% against the dollar in thin year-end trading on Wednesday, briefly fueling speculation that Japanese authorities had intervened to support the currency.
+摘要：US stocks fell on Wednesday, pulled lower by declining tech heavy-weights like Nvidia Corp. and Meta Platforms Inc. Volume was light in a holiday-shortened week. Oil prices slid with rising supplies, signaling potential inflation relief ahead.
 
 
 ---
 
-## Chinese Chip Suppliers Pop More Than 100% in Hong Kong Debuts
+## Stocks Fall as Fed Minutes Show Support For Hikes: Markets Wrap
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts
+链接：https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates
 
 正文长度：0
 
-摘要：Two Chinese chip suppliers capped Hong Kong’s biggest year for initial public offerings since 2010 with blockbuster trading debuts.
+摘要：Stocks fell on Wednesday, as technology shares slid and minutes from the Federal Reserve’s most recent monetary policy showed broad support for future interest rate increases.
 
 
 ---
 
-## Latest Oil Market News and Analysis for Dec. 30
+## Aluminum Slumps With Market Moving From Shortage to Surplus
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-29/latest-oil-market-news-and-analysis-for-dec-30
+链接：https://www.bloomberg.com/news/articles/2026-12-30/aluminum-slumps-to-18-month-low-on-glut-forecast-and-ai-jitters
 
 正文长度：0
 
-摘要：Oil fell as traders looked past a spate of ship attacks in the Middle East and a report showed a substantial rise in US stockpiles.
+摘要：Aluminum fell to an 18-month low, with investors and analysts betting that rising supply will help bring an end to a historic squeeze that’s rocked the London Metal Exchange over recent weeks.
 
 
 ---
 
-## China Curbs ‘Cash-for-Clunkers’ Subsidy, Showing Stimulus Limits
+## Rare Annual Loss Caps Volatile Year for Typically Staid Munis
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-30/china-curbs-cash-for-clunkers-subsidy-showing-stimulus-limits
+链接：https://www.bloomberg.com/news/articles/2026-12-30/rare-annual-loss-caps-volatile-year-for-typically-staid-munis
 
 正文长度：0
 
-摘要：China plans to scale back the range of goods covered by its flagship consumer subsidy program, underscoring the limits of the stimulus effort as its impact on economic growth wanes.
+摘要：The $4.6 trillion municipal bond market is set to close the year with a rare loss, as record issuance clashes with wide swings in interest rates.
 
 
 ---
 
-## Panama President Pushes Back on Trump's Canal Remark
+## Aclara Delays Rare Earth Production in Chile, US Pending Funding
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-30/panama-president-pushes-back-on-trump-s-canal-remark-video
+链接：https://www.bloomberg.com/news/articles/2026-12-30/aclara-delays-rare-earth-production-in-chile-us-pending-funding
 
 正文长度：0
 
-摘要：“The canal is Panamanian and will continue to be Panamanian.”
+摘要：Aclara Resources Inc. is pushing back the targeted start of rare earth operations in Chile and the US as it works to secure financing and binding supply agreements as an alternative to Chinese production.
 
-Panama’s President José Raúl Mulino pushed back after Trump mused that the Latin American country had bought the Panama Canal for $1 and “made perhaps the greatest real estate deal in history.” (Source: Bloomberg)
+
+---
+
+## Restaurant bankruptcies hit record high in 2026
+
+来源：CNBC
+
+链接：https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html
+
+正文长度：6130
+
+摘要：Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.
+
+<details>
+<summary><b>👉 点击展开 / 收起正文</b></summary>
+
+> Restaurant bankruptcies hit a record high in 2026, as consumers dine out less frequently and borrowing costs rise.
+At least 790 restaurants filed for bankruptcy protection in 2026 as of Dec. 16, according to BankruptcyData. The tally surpasses any annual high for the industry dating back to 2018, when the platform began tracking filings. It also marks a 20% increase from the 656 restaurant bankruptcy filings in all of 2025.
+Filing for bankruptcy protection does not guarantee that all of an operator's restaurants will shutter permanently, but it can lead to closures. In the first half of 2026, nearly 7,600 restaurant locations permanently closed across the U.S., according to RestaurantData Research Center.
+This year's running total of bankruptcy filings includes Tasty Chick'n LLC, a KFC franchisee with 84 locations at the time of its filing; Meritage Hospitality, a Wendy's operator with more than 300 restaurants; and Sailormen Inc., a Popeyes franchisee with roughly 130 locations.
+"The story this year isn't just more restaurant bankruptcies, it's bigger ones," Ben Schlafman, COO of BankruptcyData, told CNBC. "Large franchise operators running dozens or hundreds of fast-food and casual-dining units are filing at a pace we didn't see before 2024."
+It wasn't just franchisees that struggled with their debt load. Johnny Rockets owner Fat Brands, upstart chain Salad and Go and Oprah-backed True Food Kitchen also filed for bankruptcy protection this year.
+The trend extends beyond restaurants. Across industries, 372 companies classified as "large" by S&P Global Market Intelligence filed for bankruptcy protection in the first half of 2026, just above the total in the year-ago period and the highest level since 2010, according to the firm.
+Slow spending, higher rates
+From the triumphant return of frozen yogurt to the rise of artificial intelligence agents for dining reservations, a number of trends emerged in the restaurant industry in 2026. But the typical consumer hasn't changed much over the last year.
+Just like in 2025, budget-conscious diners focused on value, leading to softer traffic. Meanwhile, costs like labor kept rising.
+Those factors contributed to the wave of bankruptcy filings from restaurants.
+"These operators are getting squeezed from both sides," BankruptcyData's Schlafman said. "Wages, food, rent and borrowing costs are up, and traffic is down. Royalties, ad fees, leases and debt payments don't shrink when sales do, and when a brand pushes value deals, the operator absorbs the margin hit."
+Refinancing debt, in particular, has been a challenge for operators, as deals struck during the Covid-19 pandemic mature.
+"Most of these deals are five years," Mark Wasilefsky, head of restaurant and franchise finance at TD Bank, told CNBC. "A lot of these deals happened in '21, '22, when everyone closed their dining rooms, super high margins, great cash flow ... Uh oh! Right now, those deals are maturing."
+Plus, interest rates have climbed since 2021, when the Federal Reserve's target range was 0% to 0.25%. Today, the Fed rate range is 4% to 4.25%, and more rate hikes could be coming in 2027.
+In other words, borrowing money is no longer as cheap as it once was. Some restaurant operators have sought to bridge the financing gap with merchant cash advances, a kind of short-term financing that business owners repay with a portion of future sales. But those deals can have high rates and expensive fees and can accelerate the collapse of a business, Schlafman said.
+Struggling chains
+Most of the year's restaurant bankruptcies came from small, single-location eateries. But often, the big-name franchises garner headlines.
+Overall, franchised eateries are more likely to be profitable. A survey of restaurant operators by the National Restaurant Association found that 42% of respondents were not profitable in 2025. In restaurant franchising, only about 16% of businesses were unprofitable in 2026, according to Matt Haller, CEO of the International Franchise Association.
+Being a part of a franchise has its advantages. The scale of a national franchised chain can mean lower costs along the supply chain and more favorable deals with third-party delivery platforms, Haller said. In challenging times, like the pandemic, franchisors can offer operators temporary reductions in royalties or rent.
+But often franchisees struggle because their parent brand is performing poorly on a national level. Tasty Chick'n LLC and Meritage Hospitality did not file for bankruptcy solely because KFC and Wendy's were losing U.S. market share, but those chains' challenges did not help matters.
+And for some franchisors, offering their operators a break on their royalty fees could come at a higher cost — their debt rating. In recent years, Domino's Pizza, Taco Bell, Wendy's, Jersey Mike's and Dunkin' have used whole-business securitization.
+In a whole-business securitization, a company raises money by issuing secured debt backed by cash-generating assets, like a franchisor's income from royalty fees from its franchisees. The financing structure allows the companies to borrow at a cheaper rate, which is particularly attractive while interest rates are high.
+But the securitized debt also disincentivizes franchisors from offering struggling operators a break on their royalty fees.
+"You can't cut royalties if there's a rating on your public debt," TD Bank's Wasilefsky said. "It does restrict the ability of some brands to support their franchisees with discounting and stuff."
+And in some cases, whole-business securitization can mean that the franchisor itself becomes insolvent after its cash flows shrink and its debt load becomes untenable. That's what happened with Fat Brands earlier this year.
+For restaurant operators, the wave of bankruptcies and store closures is unlikely to slow down in the new year. Wasilefsky cited industry challenges, high interest rates and stricter lending standards as the basis for his prediction that the trend will continue.
+"You're going to continue to see bankruptcies, unfortunately, at least in the first half of the year [2027]," he said.
+
+</details>
 
 
 ---
@@ -237,166 +282,67 @@ Despite the progress in the area, Biru cautioned that the fight against myeloma 
 
 ---
 
-## Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik
-
-来源：CNBC
-
-链接：https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html
-
-正文长度：2760
-
-摘要：Len Blavatnik's AI Media Investments will own a 33.3% share of voting power in the media company.
-
-<details>
-<summary><b>👉 点击展开 / 收起正文</b></summary>
-
-> Comcast co-CEO Brian Roberts is selling his Versant stake to billionaire Len Blavatnik, according to a press release Tuesday.
-BRCC LLC, an investment entity controlled by Roberts, will sell all of its Class B common stock in the media company to Blavatnik's AI Media Investments, an affiliate of Access Industries, the release said. After the sale, AI Media Investments will own a 33.3% share of voting power in the company.
-Shares of Versant closed up over 5% on Tuesday.
-The transaction is expected to close in the first quarter of 2027. Terms of the deal were not disclosed. The stake gives Access no role in Versant operations.
-Roberts said in a statement that Comcast's planned spinout of NBCUniversal made it the "right moment" to sell his Versant stake and to "focus on those two companies." Roberts will remain actively involved in both Comcast and NBCUniversal after the split, according to a press release. The spinoff is expected to be completed in mid-2027.
-"I have great confidence in Versant, its Board, and its management team," Roberts said in the statement. "I look forward to watching Versant grow, succeed, and deliver for its employees and shareholders."
-Roberts previously oversaw many of Versant's assets, including CNBC and MS NOW, when they were part of Comcast. Versant spun out from Comcast and began trading as its own publicly traded company in January.
-Blavatnik said in a statement Versant has a "respected brand portfolio, trusted independent journalism, and an extraordinary position in the market."
-Born in Ukraine, Blavatnik made his fortune in the 1990s by acquiring newly privatized oil and aluminum assets in Russia. He sold his stake in Russian oil firm TNK-BP in 2013 for a reported $7 billion.
-He's now worth $35.1 billion by Forbes' estimate and has diversified his wealth with big bets on chemicals, clean energy, media and technology. He acquired Warner Music Group in 2011 for $3.3 billion and took it public in 2020 through his holding firm, Access Industries.
-Access Industries also has investments in sports streaming service DAZN and independent film studio A24. More recently, Access Industries has invested in domestic battery technology firm Coreshell Technologies and SirenOpt, an artificial intelligence-powered sensor technology startup.
-Versant CEO Mark Lazarus said in a memo to employees on Tuesday, "This is a change in one of our shareholders, not a change in our direction."
-"We will continue to execute against our strategy, and our priorities remain the same," Lazarus said, adding, "Our new relationship with Len and Access Industries may even open new opportunities for growth."
-— CNBC's Hayley Cuccinello contributed to this report.
-Disclosure: Versant Media Group is the parent company of CNBC.
-
-</details>
-
-
----
-
-## Trump’s reckless trifecta of wars of choice - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNM256WFFhdmdUMHNLNkZZSFFDLTFWcDhFYWhYQ2JnYlNrX1dXdlM4NmpjZmhDdGNDOTVLbHFIZ0pVTzUtQkNZVEVweFJZdUpDQU9nbkFHRTFncE9jRWZyemVWYmlrSjV6LWczVU1lXzMxazNGMEFlM19yY0thbWM3UjhBSUM?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNM256WFFhdmdUMHNLNkZZSFFDLTFWcDhFYWhYQ2JnYlNrX1dXdlM4NmpjZmhDdGNDOTVLbHFIZ0pVTzUtQkNZVEVweFJZdUpDQU9nbkFHRTFncE9jRWZyemVWYmlrSjV6LWczVU1lXzMxazNGMEFlM19yY0thbWM3UjhBSUM?oc=5" target="_blank">Trump’s reckless trifecta of wars of choice</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
-## FBI investigates theft of Google’s state of the art AI model - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQSFB5MzhiRUtDOEFlOGhmR25teGdZR3U1dVljZjNzRmVFWHppcFlZMWxMdm5fNnFiRjdGQUU3Q041NXJjZkktaUtXNEJpd3ViVmR5WmkweDJaUWV3UHE3X0g1Z2x5QTlSQU1TbmhIVzZNTmg0QUFsYk10cldvTjZrTkNhVFM?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQSFB5MzhiRUtDOEFlOGhmR25teGdZR3U1dVljZjNzRmVFWHppcFlZMWxMdm5fNnFiRjdGQUU3Q041NXJjZkktaUtXNEJpd3ViVmR5WmkweDJaUWV3UHE3X0g1Z2x5QTlSQU1TbmhIVzZNTmg0QUFsYk10cldvTjZrTkNhVFM?oc=5" target="_blank">FBI investigates theft of Google’s state of the art AI model</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
-## Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNMHh5VnllZ0hCaThZVDdzczloN0hhVVZncTgySmxDbThSRFlla3BQZ21pNEFSUkZIMUZIZnFBSlVnX1p2eWFTRXpqeHo5RzNvNk9BVzFOS2tiaEItbmVDSVFCSG9DYTVDNVRyZDBKMlZqQmJLX0JFdk1HdTRzUURVU2lkM0U?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNMHh5VnllZ0hCaThZVDdzczloN0hhVVZncTgySmxDbThSRFlla3BQZ21pNEFSUkZIMUZIZnFBSlVnX1p2eWFTRXpqeHo5RzNvNk9BVzFOS2tiaEItbmVDSVFCSG9DYTVDNVRyZDBKMlZqQmJLX0JFdk1HdTRzUURVU2lkM0U?oc=5" target="_blank">Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
-## Ethiopia has a new emperor - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQeEhCb3NUYzFqMXFTM05mYW1xeDI0a1Z6U3NHN2tnbDY2RFBwS2tvQm1FYkVFZ0VYRW9PTWN6QktzV3loR2VCTEk3MkpOY3JBNmI3NzV5NWcyMUREX3c1TjdobGhsd01XOE0tRkc3WW5TNlI4WEVYUFR3OUphTWtRYUFycEM?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQeEhCb3NUYzFqMXFTM05mYW1xeDI0a1Z6U3NHN2tnbDY2RFBwS2tvQm1FYkVFZ0VYRW9PTWN6QktzV3loR2VCTEk3MkpOY3JBNmI3NzV5NWcyMUREX3c1TjdobGhsd01XOE0tRkc3WW5TNlI4WEVYUFR3OUphTWtRYUFycEM?oc=5" target="_blank">Ethiopia has a new emperor</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
-## Anthropic disables hidden Claude fraud test after spyware accusations - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPWDB1bVRLQ0cwRnF4dENnZWlPVFZ3UGFHVmtscWlNSUFhVEwwcFVSWFNMQmNlN1dFcVVyai1qM1FubmJDVUhhUlMwbW82dFZVaExhWFJCR1NLeEZKWlIxU2VPemVDeVdaTTZ5RUl5d0NXZWViY0FMak9MN05peS1WVnJRRG0?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPWDB1bVRLQ0cwRnF4dENnZWlPVFZ3UGFHVmtscWlNSUFhVEwwcFVSWFNMQmNlN1dFcVVyai1qM1FubmJDVUhhUlMwbW82dFZVaExhWFJCR1NLeEZKWlIxU2VPemVDeVdaTTZ5RUl5d0NXZWViY0FMak9MN05peS1WVnJRRG0?oc=5" target="_blank">Anthropic disables hidden Claude fraud test after spyware accusations</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
-## Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports - Reuters
+## Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5" target="_blank">Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5" target="_blank">Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## South Korea blocks Naver's $11 billion takeover of crypto exchange operator - Reuters
+## SpaceX covertly used Anthropic AI to train Grok, New York Times reports - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNVV0Y3EzWGhkMVZIRGxIVnNVTU5OU1BDTFFvUy1WRlZXTzB4MVYzUHgxWEhLMXI2ZGtIWkpSb1NQb3k1RllKTVotNGI1UmVfbGRWRGtIT3JzSm54MnhON2tkLUNpV1VLVkNhazhaYmctRHI4ay1xTEQteVJtYXFjRzFXWjR2dV9jM3lFMEplNGRPbTcybVpOZ1RCZV9UWHptWDBrT3FCTGdfUkJaS2VVRFZwV01yTnkzb2N4UGNZTko?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNVV0Y3EzWGhkMVZIRGxIVnNVTU5OU1BDTFFvUy1WRlZXTzB4MVYzUHgxWEhLMXI2ZGtIWkpSb1NQb3k1RllKTVotNGI1UmVfbGRWRGtIT3JzSm54MnhON2tkLUNpV1VLVkNhazhaYmctRHI4ay1xTEQteVJtYXFjRzFXWjR2dV9jM3lFMEplNGRPbTcybVpOZ1RCZV9UWHptWDBrT3FCTGdfUkJaS2VVRFZwV01yTnkzb2N4UGNZTko?oc=5" target="_blank">South Korea blocks Naver's $11 billion takeover of crypto exchange operator</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5" target="_blank">SpaceX covertly used Anthropic AI to train Grok, New York Times reports</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Asia shares stumble, dollar steady ahead of Fed minutes - Reuters
+## US working on new round of Russia-Ukraine peace talks in January, Kremlin says - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5
+链接：https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRnhzWF9PNVRHTnlQeDhIYTU2Q2JKMHVuZDk5WlJmODdJeDBvYWFYeEg4QjF6UjdnamhQNDZXSUlodFk1NFl0WnlTWU1nOThqRTNDYXlhMkVVOEZkSTh4UTJReTZDZEtEUS11QlZNcEJtUHB4ckthOXVZTXhVT3Zzc2xYWDVRYTRRTUZYa0tKN3NXTzRtX3FnU3hJMFpxSUFaY2xDS3lYS1NyNUpqbWNlZE5kNEdLYmhp?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5" target="_blank">Asia shares stumble, dollar steady ahead of Fed minutes</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRnhzWF9PNVRHTnlQeDhIYTU2Q2JKMHVuZDk5WlJmODdJeDBvYWFYeEg4QjF6UjdnamhQNDZXSUlodFk1NFl0WnlTWU1nOThqRTNDYXlhMkVVOEZkSTh4UTJReTZDZEtEUS11QlZNcEJtUHB4ckthOXVZTXhVT3Zzc2xYWDVRYTRRTUZYa0tKN3NXTzRtX3FnU3hJMFpxSUFaY2xDS3lYS1NyNUpqbWNlZE5kNEdLYmhp?oc=5" target="_blank">US working on new round of Russia-Ukraine peace talks in January, Kremlin says</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Oil falls more than 1% as US stockpiles rise - Reuters
+## The US says Cuba's weapons are a ‘deadly’ threat. Here is what Cuba has. - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWVYdEthQ2VLSmltTnZKdWpyTDRqUVlqTkt0V0tGU25EZ2tWdHI2NHJCQUs4Z2JuQUg0Q3IzTjdSdmJMRURESTZ5c1VyMjFzMFMxSnctZGtLa3hhczdnV0VrWERJdi0xSnFJZ0liRzVZcHpUb2N4cEw2NDhPdTA5dUtJVVZPNTBEVUViRndaSXd6akZxTEp4M3FGWXA2aEFjb0tnUVNhM0d3NnhDU2lZTGpyYTM5eWVDVWNN?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMidEFVX3lxTE13d1U0M0R3REFLSnpaMU5tT1M3ZE04WTdnWHNETThWWGh6WGVMcFlXTjVrTGYyNEs1OGNTVllrNGdnM2dGNXl6MHlsWGFmdloySDFqMy1HaEZidDhvLWtXMkVJcWhYcmlNM1MxTzVKYi1ob3Ji?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWVYdEthQ2VLSmltTnZKdWpyTDRqUVlqTkt0V0tGU25EZ2tWdHI2NHJCQUs4Z2JuQUg0Q3IzTjdSdmJMRURESTZ5c1VyMjFzMFMxSnctZGtLa3hhczdnV0VrWERJdi0xSnFJZ0liRzVZcHpUb2N4cEw2NDhPdTA5dUtJVVZPNTBEVUViRndaSXd6akZxTEp4M3FGWXA2aEFjb0tnUVNhM0d3NnhDU2lZTGpyYTM5eWVDVWNN?oc=5" target="_blank">Oil falls more than 1% as US stockpiles rise</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE13d1U0M0R3REFLSnpaMU5tT1M3ZE04WTdnWHNETThWWGh6WGVMcFlXTjVrTGYyNEs1OGNTVllrNGdnM2dGNXl6MHlsWGFmdloySDFqMy1HaEZidDhvLWtXMkVJcWhYcmlNM1MxTzVKYi1ob3Ji?oc=5" target="_blank">The US says Cuba's weapons are a ‘deadly’ threat. Here is what Cuba has.</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Key points from North Korean leader Kim Jong Un's year-end policy speech - Reuters
+## What we know about the hack that hit Google's AI models - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMitAFBVV95cUxQamFQQXh5dlRTNUtwR0F5ZUEwaGpWSU02VnpseGpvSzJyWUVNUmNFb3B3ci1iWmdENWRhU3dXc1pjQlZJVVVJSEg5dVdsQzM4bFczUlBaYnhjUWd4WmgzeVFXS0F0emRqbi1GcUdjbXRTdkxCTzQwZk56Z0ZOeXNGcFd4SlJyM3ZWMV9sR0lZY3MxcnNQREtmalg4WkVWNHk1YVJ6czNCNEVUbXZhaXlXMUNjeWk?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTdaVmd4RzI4R0ZPQkZrenJlenlXRllCVndsVmE3ZEVGMEU4MERQTzBJRkZLM280SENmbUctS2FBT1dlRDdqY0JpbmtmLWhDaFZjYjFlcWt3QU8wa2hYVktfdlAzcC1Cb3FpcE5YaHJXRUtLNzVLUUpJQ3FtbDJ0WGtMckJkejUwQVNUXzFkOXdtSlN1QndGV09pdw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxQamFQQXh5dlRTNUtwR0F5ZUEwaGpWSU02VnpseGpvSzJyWUVNUmNFb3B3ci1iWmdENWRhU3dXc1pjQlZJVVVJSEg5dVdsQzM4bFczUlBaYnhjUWd4WmgzeVFXS0F0emRqbi1GcUdjbXRTdkxCTzQwZk56Z0ZOeXNGcFd4SlJyM3ZWMV9sR0lZY3MxcnNQREtmalg4WkVWNHk1YVJ6czNCNEVUbXZhaXlXMUNjeWk?oc=5" target="_blank">Key points from North Korean leader Kim Jong Un's year-end policy speech</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTdaVmd4RzI4R0ZPQkZrenJlenlXRllCVndsVmE3ZEVGMEU4MERQTzBJRkZLM280SENmbUctS2FBT1dlRDdqY0JpbmtmLWhDaFZjYjFlcWt3QU8wa2hYVktfdlAzcC1Cb3FpcE5YaHJXRUtLNzVLUUpJQ3FtbDJ0WGtMckJkejUwQVNUXzFkOXdtSlN1QndGV09pdw?oc=5" target="_blank">What we know about the hack that hit Google's AI models</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
