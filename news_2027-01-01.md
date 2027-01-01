@@ -1,68 +1,68 @@
 # 每日财经新闻
 
-更新时间：2027-01-01 06:08:38
+更新时间：2027-01-01 19:39:16
 
-## Chinese Court Declares Evergrande’s Main Onshore Unit Bankrupt
+## D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt
+链接：https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026
 
 正文长度：0
 
-摘要：A Chinese court declared China Evergrande Group’s main onshore property unit bankrupt, marking another step in the dismantling of what was once one of the country’s largest real estate developers.
+摘要：Multistrategy hedge fund giant D.E. Shaw &amp; Co. notched one of its best annual gains last year while many of its peers were whipsawed by volatile bond markets and growing doubts over the boom in artificial intelligence stocks.
 
 
 ---
 
-## RBI Chief Sees Limited Hit to India’s Growth From Rate Hike
+## Odd Lots: What's One Topic That Needs A Deep Dive?
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2027-01-01/rbi-chief-sees-limited-hit-to-india-s-growth-from-rate-hike
+链接：https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-what-s-one-topic-that-needs-a-deep-dive
 
 正文长度：0
 
-摘要：India’s economy is strong enough to withstand December’s jumbo interest-rate hike, Reserve Bank of India Governor Sanjay Malhotra said, downplaying concerns about a slowdown.
+摘要：On this episode of Odd Lots, fans got to submit questions to Tracy Alloway and Joe Weisenthal. First up: What’s one topic Joe and Tracy would love to cover but don’t have the time during the ongoing news cycle? Listen wherever you get your podcasts (Source: Bloomberg)
 
 
 ---
 
-## Ricardo Martinelli, Ex-President of Panama, Convicted in Odebrecht Graft Case
+## Ghana Picks Chinese Firm to Build $3 Billion Expressway
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2027-01-01/ricardo-martinelli-ex-president-of-panama-convicted-odebrecht-graft-case
+链接：https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway
 
 正文长度：0
 
-摘要：A criminal court in Panama convicted former President Ricardo Martinelli of money laundering in a corruption case centered on a decade-old bribery scandal involving Brazilian construction company Odebrecht.
+摘要：Ghana awarded contracts to China Railway No. 5 Engineering Group Co. to build a $3 billion expressway linking its two largest cities, as the West African nation steps up investment in infrastructure to spur economic growth.
 
 
 ---
 
-## How the Stock Market Crash in ’87 Led to a Marriage Proposal
+## Indian Companies Raise $33.9 Billion Under RBI’s Swap Window
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2026-12-31/how-the-stock-market-crash-in-87-led-to-a-marriage-proposal
+链接：https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window
 
 正文长度：0
 
-摘要：Chief economist Lou Crandall recalls the day he saw the stock market crash in 1987 and how that led him to propose to his wife. Listen to his full conversation on this episode of Odd Lots with Tracy Alloway and Joe Wiesenthal.  (Source: Bloomberg)
+摘要：Indian state-run companies and banks have raised $33.9 billion over seven months through a special central bank facility that reduced hedging costs on their overseas borrowings, helping fuel a record surge in offshore debt sales.
 
 
 ---
 
-## Spread-Your-Bets Investing Again Trails Stocks in Volatile Year
+## India Deploys Rescue Helicopters in Kashmir Avalanche
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year
+链接：https://www.bloomberg.com/news/videos/2027-01-01/india-deploys-rescue-helicopters-in-kashmir-avalanche-video
 
 正文长度：0
 
-摘要：The “bear market in diversification” continues to live up to its name.
+摘要：The Indian Air Force assists with rescue efforts, as the death toll rises from the Kashmir avalanche. (Source: Bloomberg)
 
 
 ---
@@ -248,132 +248,132 @@ Toyota and Honda produced roughly 1.23 million vehicles combined last year in Ca
 
 ---
 
-## Trump says ‘nothing imminent’ on Iran - Financial Times
+## UK withdraws diplomats from Iran as fears rise of new US military strikes - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMicEFVX3lxTE1PY2NfQjlFX0xzZUMtUS1tal96U05MUDRjN2pub2xFMTF3SXJZcnRpZ2JZZ0w5QWc5el9jeDRNVWcwQXpGUm0zdUhnemNSOW9TdmtmbUF6cGJtYXJ6aWloeUttdF9kMFVubHVVeG9lem0?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPWUxhWDN1Sm5DWkZrZ3c1YTdfR2otM0NkTlNybmV4a2dCT0tNVDNmMlJDOHRqTkhyLXdJWndpZmZVakpyOGl5dXJXcGE4RlpTOTZTUGJfSmt1QURzUDRHUmJQN2NLdHpodTNiYzZkN0hmY3Q0dXhROVlWSkp1ampHb0FKQzE?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE1PY2NfQjlFX0xzZUMtUS1tal96U05MUDRjN2pub2xFMTF3SXJZcnRpZ2JZZ0w5QWc5el9jeDRNVWcwQXpGUm0zdUhnemNSOW9TdmtmbUF6cGJtYXJ6aWloeUttdF9kMFVubHVVeG9lem0?oc=5" target="_blank">Trump says ‘nothing imminent’ on Iran</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPWUxhWDN1Sm5DWkZrZ3c1YTdfR2otM0NkTlNybmV4a2dCT0tNVDNmMlJDOHRqTkhyLXdJWndpZmZVakpyOGl5dXJXcGE4RlpTOTZTUGJfSmt1QURzUDRHUmJQN2NLdHpodTNiYzZkN0hmY3Q0dXhROVlWSkp1ampHb0FKQzE?oc=5" target="_blank">UK withdraws diplomats from Iran as fears rise of new US military strikes</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Predictions for the world in 2027 - Financial Times
+## Big economies set to withstand AI jobs disruption in 2027, FT poll finds - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMicEFVX3lxTFBmNnlJQmVyQlFLZHVaTjNtUk41dVZ4UVIzNHFsd0VoSEh3R21obkpaNGdOM0lhaEN4NXRnZTZZa05UeW9zd0dIREMybTFYVFhnVmdiUURXLThKSkFxOE5hRDJZYTUtdnExRS1EXzN1dFo?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNVjV5U1NMME9NZmZUd0UtLWRLV3JCVHB0WFVhRGtpZWY4THhTSHJVaUd3QWZBMGhZU1NsdGVVZ29kSTczck5KczJWRklMMEdWMmhFdDhQUEV6LUZlNy01TEpZODRrVkg3MGhQY1p4bV9mZXlxVExqbjhGZXlIVEpJMEpYRnY?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMicEFVX3lxTFBmNnlJQmVyQlFLZHVaTjNtUk41dVZ4UVIzNHFsd0VoSEh3R21obkpaNGdOM0lhaEN4NXRnZTZZa05UeW9zd0dIREMybTFYVFhnVmdiUURXLThKSkFxOE5hRDJZYTUtdnExRS1EXzN1dFo?oc=5" target="_blank">Predictions for the world in 2027</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNVjV5U1NMME9NZmZUd0UtLWRLV3JCVHB0WFVhRGtpZWY4THhTSHJVaUd3QWZBMGhZU1NsdGVVZ29kSTczck5KczJWRklMMEdWMmhFdDhQUEV6LUZlNy01TEpZODRrVkg3MGhQY1p4bV9mZXlxVExqbjhGZXlIVEpJMEpYRnY?oc=5" target="_blank">Big economies set to withstand AI jobs disruption in 2027, FT poll finds</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## US urges companies to accelerate efforts to upgrade encryption - Financial Times
+## Switzerland’s surplus bankers: unemployment in sector hits record high - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQX0o5WFoxSXQ1YkYtRzdWcGJvUHRuRnYwYnh5dS1WWHVlLVFVVzVtQm02NURfYVdTYjBpRGlvNi1KcXdrZGlWdHEzNV82N3Fod2ZHYXdYdmd5djFZMS1lakhPR0FlbFY0bG5GS1Z0U0F0aHNxMFoxaTJlQ19ubWpzWXhOeHU?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQRXJiakxhUXVVamlyT3o1dk5ET0hqRFBVTlZNMVFnS2N6ZXB6cjJKcWdxQmo1cHdMd2hSMXhGTkhfRlBOeFFNOTF5Xzdjc3lfT2s0OXRJaHcwMmx5MS1xYWNOb29LRjBxajNBalZ2ZUVTOHROaU9ibTZYYWVGeVFybmJrSTQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQX0o5WFoxSXQ1YkYtRzdWcGJvUHRuRnYwYnh5dS1WWHVlLVFVVzVtQm02NURfYVdTYjBpRGlvNi1KcXdrZGlWdHEzNV82N3Fod2ZHYXdYdmd5djFZMS1lakhPR0FlbFY0bG5GS1Z0U0F0aHNxMFoxaTJlQ19ubWpzWXhOeHU?oc=5" target="_blank">US urges companies to accelerate efforts to upgrade encryption</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQRXJiakxhUXVVamlyT3o1dk5ET0hqRFBVTlZNMVFnS2N6ZXB6cjJKcWdxQmo1cHdMd2hSMXhGTkhfRlBOeFFNOTF5Xzdjc3lfT2s0OXRJaHcwMmx5MS1xYWNOb29LRjBxajNBalZ2ZUVTOHROaU9ibTZYYWVGeVFybmJrSTQ?oc=5" target="_blank">Switzerland’s surplus bankers: unemployment in sector hits record high</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Kering chief’s comments could breach code of ethics, experts say - Financial Times
+## Hakeem Jeffries calls for pause of advanced AI models - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPaTMtQktpaXVuM1FzLVRGWmZleTFpcU5Xb1kwcG9zWHVaWFVRcktSOGt6ZVVfeVlsb2F2NUY4SW5kbVd5QWxWTm9yaHFTR0pySEVaWmg3QkY0M2lEWnlTRDlFSlVCZHJzTmFiVkdMUl9hVnRzNS1YYXYzS0tZUE96QlNKb3U?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPcVdOUThKTmJPZDMxMlQwNVpkSFNKNTlRemZYd0Z3N0RmYjdvLVUwU3dSZ3NxZUN5TWR2QWN6Wkd1T2toVFNBLUZBNFFJYS1rMUpLeEhxVmZ0RTdhTWMxbWJmMWdBUDRKRFZNTU54ZHBhbEJWU2JNVHlGVFZfLVAxN2xFN0s?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPaTMtQktpaXVuM1FzLVRGWmZleTFpcU5Xb1kwcG9zWHVaWFVRcktSOGt6ZVVfeVlsb2F2NUY4SW5kbVd5QWxWTm9yaHFTR0pySEVaWmg3QkY0M2lEWnlTRDlFSlVCZHJzTmFiVkdMUl9hVnRzNS1YYXYzS0tZUE96QlNKb3U?oc=5" target="_blank">Kering chief’s comments could breach code of ethics, experts say</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPcVdOUThKTmJPZDMxMlQwNVpkSFNKNTlRemZYd0Z3N0RmYjdvLVUwU3dSZ3NxZUN5TWR2QWN6Wkd1T2toVFNBLUZBNFFJYS1rMUpLeEhxVmZ0RTdhTWMxbWJmMWdBUDRKRFZNTU54ZHBhbEJWU2JNVHlGVFZfLVAxN2xFN0s?oc=5" target="_blank">Hakeem Jeffries calls for pause of advanced AI models</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Copper surges after Trump imposes new tariff - Financial Times
+## The promise of AI in 2027 - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1M1OUVWb2VEVXRRVGJzUnVsaWpaeUV5eVVwVFNKaWZPZ0JIenVLeHg4ZUdQOFUxOUU1LW11R3QtZTBpNm5IX2UtRldOZ3RIY2I0YXNGUDBTZmQ0M2x0LVBXcHFQa3FOaUpMV3B4X1BJMjI0al8wWEtwc3Q5REttbXZfb2k?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQTzBrRlljMWFTcEhxVXV0eHJWRjJNNWFISEpoVXFlQjItc1M4T2MtdjRhZFFuTk1EcFRSblh4eVo4SlJ3MkkyaHZrMkk0Z2F1SXBMdEdQSnhwRno4QXR2SDJYQ1JEM19CTjRkbUctTGt2MU5PZDhlNzFvSy0yb0kzaWx0U18?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1M1OUVWb2VEVXRRVGJzUnVsaWpaeUV5eVVwVFNKaWZPZ0JIenVLeHg4ZUdQOFUxOUU1LW11R3QtZTBpNm5IX2UtRldOZ3RIY2I0YXNGUDBTZmQ0M2x0LVBXcHFQa3FOaUpMV3B4X1BJMjI0al8wWEtwc3Q5REttbXZfb2k?oc=5" target="_blank">Copper surges after Trump imposes new tariff</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQTzBrRlljMWFTcEhxVXV0eHJWRjJNNWFISEpoVXFlQjItc1M4T2MtdjRhZFFuTk1EcFRSblh4eVo4SlJ3MkkyaHZrMkk0Z2F1SXBMdEdQSnhwRno4QXR2SDJYQ1JEM19CTjRkbUctTGt2MU5PZDhlNzFvSy0yb0kzaWx0U18?oc=5" target="_blank">The promise of AI in 2027</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Anthropic to audit data practices, vendor ties after privacy incidents - Reuters
+## Cuba says drones built at bombed military site were strictly for defense - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUg0MmlMWjBLY0MtRDhvOG0zd3pCMy1kN2Ita0dEQjRsZ3k2M3VEd2VSTkFGeXhQZE1mcjZVX1J5aXlzbkw4UGw0ekJNOS1NQW0tUXZ6eUFwRU1XeWNMLWVWODRYOVBZbzJ4cFIxUndlRGtKaFQ2eFhBNmdjNE1lMlhURHk4UGRRYmlFWWprY2dLTTBXd052R093OWxBM2l0RWg3cFZZWEtGS0hpdVZ3Vk9pZzQyX3QzNWgzVkVGNWZ0UlRBSG5v?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5" target="_blank">Anthropic to audit data practices, vendor ties after privacy incidents</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUg0MmlMWjBLY0MtRDhvOG0zd3pCMy1kN2Ita0dEQjRsZ3k2M3VEd2VSTkFGeXhQZE1mcjZVX1J5aXlzbkw4UGw0ekJNOS1NQW0tUXZ6eUFwRU1XeWNMLWVWODRYOVBZbzJ4cFIxUndlRGtKaFQ2eFhBNmdjNE1lMlhURHk4UGRRYmlFWWprY2dLTTBXd052R093OWxBM2l0RWg3cFZZWEtGS0hpdVZ3Vk9pZzQyX3QzNWgzVkVGNWZ0UlRBSG5v?oc=5" target="_blank">Cuba says drones built at bombed military site were strictly for defense</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## China court declares Evergrande's main property unit bankrupt - Reuters
+## Sundowns’ Brazilian forward Sales dies after training-ground injury - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiswFBVV95cUxQaUxoZHVSUE9yb1g1M0F6dm5vdmZ1RW55cXRWZ0xMenBCUm53cTFNZE9ONDN3SFg5bDdJbVY1YTVPLUkwWmxnT3BPWGg4XzY0OHp6amxlSEZXamZGbXI2Z1lVYjdZUlhoOWgyWkxYMVRVVjBqdnZleG53S1lMYXAzTHRCUVB0TDlIeUxxczNjcUJOSDExa2hYNDdKNWVhZTBKb3k0MXMtcU5pcVJCR1RramJHMA?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMitwFBVV95cUxPRlZ0ckxlN2dweHRMV0cyZE9iTmI5Y2pkQTF4MXMzcmN4cmhqNFNrMUlkaEVucFZxMFhOcnlZOXVQbjU3WHhjaHNSdUJVTk9NSlJKWnpQaGhoWDM4c1E3WFFHbTh2VDBkeW5JWm9MMGljMWdWSDBjOGhDaEJxcjJxak5MNXRfRmJhM0RPbGhQVk9ObjZyMzBMMnlTd19nRmRORDBoWDFCQ2QzR01yU2twbFdhc1dOdVU?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxQaUxoZHVSUE9yb1g1M0F6dm5vdmZ1RW55cXRWZ0xMenBCUm53cTFNZE9ONDN3SFg5bDdJbVY1YTVPLUkwWmxnT3BPWGg4XzY0OHp6amxlSEZXamZGbXI2Z1lVYjdZUlhoOWgyWkxYMVRVVjBqdnZleG53S1lMYXAzTHRCUVB0TDlIeUxxczNjcUJOSDExa2hYNDdKNWVhZTBKb3k0MXMtcU5pcVJCR1RramJHMA?oc=5" target="_blank">China court declares Evergrande's main property unit bankrupt</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxPRlZ0ckxlN2dweHRMV0cyZE9iTmI5Y2pkQTF4MXMzcmN4cmhqNFNrMUlkaEVucFZxMFhOcnlZOXVQbjU3WHhjaHNSdUJVTk9NSlJKWnpQaGhoWDM4c1E3WFFHbTh2VDBkeW5JWm9MMGljMWdWSDBjOGhDaEJxcjJxak5MNXRfRmJhM0RPbGhQVk9ObjZyMzBMMnlTd19nRmRORDBoWDFCQ2QzR01yU2twbFdhc1dOdVU?oc=5" target="_blank">Sundowns’ Brazilian forward Sales dies after training-ground injury</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark - Reuters
+## Storm Eric cuts power to hundreds of thousands in France, disrupts transport - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDZCcE5xVUNPV21kOU5SQTRNYi1iejhrTGhXbm9uVEt5VWEtV0ktVTNvV1hzbGg4d0pxR0hSTFNTbVZJOGgtWHpuLTJHU2pWUHNUR3RCYkt5eEVEekY4N0lLTlBHNjlRWTd4WmRyZkhTQWRzMHVjTV9nMk9tRTVDcUpTRk5qMFNsTGpXNHRXQUJRaHFjVkk1cUtucTFJV1gzZ2dmd01BaEk4cVFzSEFWRkw2RE5BaTk5YU5uRQ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTjBxLWpZQlNiU0tSRHJFWDZuNnMyamdaWDBVWDNIejBtVERWMHNqNGZhakMyZDFpX092UG1na3hjVnpyS3BtMlhzMDBicEdZOEUwdU5JXzdueDItdFhjc0hPWEFaTVVRdC1KZk9zendYaVdsQmV1RTVjQ0FrcThLaE9sYnAwb202Y3Q0aHZMZ0Q3b052UEV0dy1fMWpaSE83d2x0cGFrSkJIVWRnZ1UzbURLWDZXSG1CUFY5bDFKYXc?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDZCcE5xVUNPV21kOU5SQTRNYi1iejhrTGhXbm9uVEt5VWEtV0ktVTNvV1hzbGg4d0pxR0hSTFNTbVZJOGgtWHpuLTJHU2pWUHNUR3RCYkt5eEVEekY4N0lLTlBHNjlRWTd4WmRyZkhTQWRzMHVjTV9nMk9tRTVDcUpTRk5qMFNsTGpXNHRXQUJRaHFjVkk1cUtucTFJV1gzZ2dmd01BaEk4cVFzSEFWRkw2RE5BaTk5YU5uRQ?oc=5" target="_blank">Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTjBxLWpZQlNiU0tSRHJFWDZuNnMyamdaWDBVWDNIejBtVERWMHNqNGZhakMyZDFpX092UG1na3hjVnpyS3BtMlhzMDBicEdZOEUwdU5JXzdueDItdFhjc0hPWEFaTVVRdC1KZk9zendYaVdsQmV1RTVjQ0FrcThLaE9sYnAwb202Y3Q0aHZMZ0Q3b052UEV0dy1fMWpaSE83d2x0cGFrSkJIVWRnZ1UzbURLWDZXSG1CUFY5bDFKYXc?oc=5" target="_blank">Storm Eric cuts power to hundreds of thousands in France, disrupts transport</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## South Korea exports post best year in more than half a century on AI boom - Reuters
+## Cuba, Nicaragua depending on China for drone systems, US intelligence says - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMivAFBVV95cUxOSVlPWTNKT055VEF0NklOUC1XU2k1NWw5SXBpaExmazZMM3FfazJOWUZHYVpaVzNpOFlmLWpGc2VvMVJnNDhLY29fa29EWF9IYVhIbE1hWWVGeW00RVJYQVBsMjdtZ2pZdF9vRzh5UVNhWWNRVXRMSHVHczR1Rk50cG5ZazZ1VlloamEtMDRicnR2RVpOQXVkem1tSWd5QlNYQWNicmZUYzRldzhIWnlxWEdpUTRNaXozekE0TA?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxOSVlPWTNKT055VEF0NklOUC1XU2k1NWw5SXBpaExmazZMM3FfazJOWUZHYVpaVzNpOFlmLWpGc2VvMVJnNDhLY29fa29EWF9IYVhIbE1hWWVGeW00RVJYQVBsMjdtZ2pZdF9vRzh5UVNhWWNRVXRMSHVHczR1Rk50cG5ZazZ1VlloamEtMDRicnR2RVpOQXVkem1tSWd5QlNYQWNicmZUYzRldzhIWnlxWEdpUTRNaXozekE0TA?oc=5" target="_blank">South Korea exports post best year in more than half a century on AI boom</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5" target="_blank">Cuba, Nicaragua depending on China for drone systems, US intelligence says</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Trump urges federal probes using Cold War-era law that outlawed Communist Party - Reuters
+## Historic election gains put new faces in power as Congress convenes - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXVydEphNWRhVVlsVnFuM2dOb1dhYVRPTVFUbFhLanBuN1VrSTU3cDVuRXcxTklxdlJOZ1VLakFsb2lKWXFWWWdGcU9HSmphS1NCREQ4T2pXTkVkTHNUM1ZDcDJzVTA2YXNhZEtlZWlvQWpsRjNOeGdza0xUMzZqNlo1Sm03bnI1aVFMNFNIREhRQVNtVVpJVlp2a01QMkttSjZJdTl5d2FsUQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5" target="_blank">Trump urges federal probes using Cold War-era law that outlawed Communist Party</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXVydEphNWRhVVlsVnFuM2dOb1dhYVRPTVFUbFhLanBuN1VrSTU3cDVuRXcxTklxdlJOZ1VLakFsb2lKWXFWWWdGcU9HSmphS1NCREQ4T2pXTkVkTHNUM1ZDcDJzVTA2YXNhZEtlZWlvQWpsRjNOeGdza0xUMzZqNlo1Sm03bnI1aVFMNFNIREhRQVNtVVpJVlp2a01QMkttSjZJdTl5d2FsUQ?oc=5" target="_blank">Historic election gains put new faces in power as Congress convenes</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
