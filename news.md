@@ -1,68 +1,68 @@
 # 每日财经新闻
 
-更新时间：2027-01-02 05:37:57
+更新时间：2027-01-02 18:04:20
 
-## Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts
+## Hormuz Shipping Halts Again as Iran Threatens Key Energy Sites
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2027-01-02/asian-stocks-to-face-pressure-dollar-may-gain-on-iran-analysts
+链接：https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites
 
 正文长度：0
 
-摘要：Asian stocks are expected to face a selloff when they open on Monday after the latest US-Israel attack on Iran, and the impact of the strike on the oil market is likely to determine the duration and intensity of the retreat, according to analysts.
+摘要：Shipping through the Strait of Hormuz appeared to be freezing up and several key ports halted loadings of oil and gas as a fresh wave of US and Israeli attacks on Iran brought new danger to energy flows from the Middle East.
 
 
 ---
 
-## Indian Airlines Face Disruptions as Iran Conflict Flares Up
+## Here’s a List of Energy Disruptions as Iran Responds to Attacks
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2027-01-02/indian-airlines-face-disruptions-as-iran-conflict-flares-up
+链接：https://www.bloomberg.com/news/articles/2027-01-02/here-s-a-list-of-energy-disruptions-as-iran-responds-to-attacks
 
 正文长度：0
 
-摘要：India’s two largest carriers, IndiGo and Air India Ltd., said Saturday that airspace restrictions amid renewed conflict in the Middle East were disrupting some of their international flight operations.
+摘要：Iran is lashing out against shipping and energy assets across the Persian Gulf in response to a fresh wave of US and Israeli attacks against the Islamic Republic.
 
 
 ---
 
-## US and Israel Reignite Iran Conflict
+## Iran Attacks Saudi’s Biggest Oil Refinery at Ras Tanura
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2027-01-02/us-and-israel-reignite-iran-conflict-video
+链接：https://www.bloomberg.com/news/articles/2027-01-02/saudi-arabia-s-ras-tanura-refinery-targeted-in-iran-attack
 
 正文长度：0
 
-摘要：The US and Israel launched fresh airstrikes across Iran, reigniting a conflict that had thrust the region into turmoil but failed to force the government in Tehran to capitulate after nearly a year. (Source: Bloomberg)
+摘要：Saudi Arabia’s Ras Tanura oil refinery came under attack by Iran, the country’s defense ministry said on Saturday, as the latest escalation in the Middle East war expands to key energy infrastructure sites.
 
 
 ---
 
-## Odd Lots: The Story of the Year That Was Overblown
+## Trump Vows to Continue Iran War Until Goals Are Met
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-the-story-of-the-year-that-was-overblown
+链接：https://www.bloomberg.com/news/videos/2027-01-02/trump-vows-to-continue-iran-war-until-goals-are-met-video
 
 正文长度：0
 
-摘要：What’s the one story that was predicted to be the biggest headline of the year but fizzled out? Tracy Alloway and Joe Weisenthal weigh in on the annual Odd Lots AMA episode. Tune in wherever you get your podcasts  (Source: Bloomberg)
+摘要：Speaking at Mar-a-Lago, President Donald Trump defends renewed US and Israeli strikes on Iran in remarks aired on Bloomberg This Weekend, vowing to continue military operations until the administration’s objectives are met. Trump reiterates his commitment to preventing Iran from acquiring a nuclear weapon, cites alleged threats against US officials and criticizes Democrats for opposing the war. (Source: Bloomberg)
 
 
 ---
 
-## D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026
+## Rubio Says Now Is the Time for US to ‘Finish the Job’ in Iran
 
 来源：彭博社
 
-链接：https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026
+链接：https://www.bloomberg.com/news/videos/2027-01-02/rubio-now-is-the-time-to-finish-the-job-in-iran-video
 
 正文长度：0
 
-摘要：Multistrategy hedge fund giant D.E. Shaw &amp; Co. notched one of its best annual gains last year while many of its peers were whipsawed by volatile bond markets and growing doubts over the boom in artificial intelligence stocks.
+摘要：US Secretary of State Marco Rubio says President Donald Trump “has done what should have been done a long time ago” as he sought to justify fresh airstrikes on Iran following months of stalled negotiations. Rubio spoke Saturday during a press briefing at Trump’s Mar-a-Lago resort in Florida. (Source: Bloomberg)
 
 
 ---
@@ -248,7 +248,33 @@ Toyota and Honda produced roughly 1.23 million vehicles combined last year in Ca
 
 ---
 
-## Donald Trump doubles down on the war that cost him Congress - Financial Times
+## Donald Trump gambles with new offensive against a hardened Iran - Financial Times
+
+来源：金融时报
+
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNNWhtWDlDUGpfQTI2SjFiNURxbFpVeWVoMXRxT2EyNlNRRV9CMjNYSGl4M3IxZ0t3YzRXTVFscG9VTjB0aWU3cHUzcFU3aDlLY2R1by1BLW9URHFLLWllc1Z1azNOVTZxeWhBUVFNbGUtYnhGZ2VOMUswdG5TOHUybFFKQ2Y?oc=5&hl=en-US&gl=US&ceid=US:en
+
+正文长度：0
+
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNNWhtWDlDUGpfQTI2SjFiNURxbFpVeWVoMXRxT2EyNlNRRV9CMjNYSGl4M3IxZ0t3YzRXTVFscG9VTjB0aWU3cHUzcFU3aDlLY2R1by1BLW9URHFLLWllc1Z1azNOVTZxeWhBUVFNbGUtYnhGZ2VOMUswdG5TOHUybFFKQ2Y?oc=5" target="_blank">Donald Trump gambles with new offensive against a hardened Iran</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+
+
+---
+
+## What happened to our memory? - Financial Times
+
+来源：金融时报
+
+链接：https://news.google.com/rss/articles/CBMicEFVX3lxTE1Gb3ZicWV6U1M1aS1iVm1LcDFnWHdyd1Ezd2VIeExZSXhMQ1o0b1F0c3NxV2lSQ3VpdjVjU2ZlMTViNWp3Rkwyd2lSNmRqME8yd19zSmgzM2VxQkl4U0N2MHY0NVpZYVFETkdtWVU5RlE?oc=5&hl=en-US&gl=US&ceid=US:en
+
+正文长度：0
+
+摘要：<a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE1Gb3ZicWV6U1M1aS1iVm1LcDFnWHdyd1Ezd2VIeExZSXhMQ1o0b1F0c3NxV2lSQ3VpdjVjU2ZlMTViNWp3Rkwyd2lSNmRqME8yd19zSmgzM2VxQkl4U0N2MHY0NVpZYVFETkdtWVU5RlE?oc=5" target="_blank">What happened to our memory?</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+
+
+---
+
+## Donald Trump reignites the war that cost him Congress - Financial Times
 
 来源：金融时报
 
@@ -256,124 +282,98 @@ Toyota and Honda produced roughly 1.23 million vehicles combined last year in Ca
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQV0dCeWNsM1VpcW9hOHhieTNxVDU2el9wSVlzcVBDSkhFOFdxZGRkak1DNVFZTlBJWUg4bUJJYUFUTk55WTF1SFZMZ1NGNkltVTNxeEJCakVRNjVIdXNfWVN1bHFBN25GYkVGOHlnZWQ5MDBuN0NXTlpkLUZmQnZ3SjkyUEk?oc=5" target="_blank">Donald Trump doubles down on the war that cost him Congress</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQV0dCeWNsM1VpcW9hOHhieTNxVDU2el9wSVlzcVBDSkhFOFdxZGRkak1DNVFZTlBJWUg4bUJJYUFUTk55WTF1SFZMZ1NGNkltVTNxeEJCakVRNjVIdXNfWVN1bHFBN25GYkVGOHlnZWQ5MDBuN0NXTlpkLUZmQnZ3SjkyUEk?oc=5" target="_blank">Donald Trump reignites the war that cost him Congress</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Hakeem Jeffries calls for pause of advanced AI models - Financial Times
+## Swiss boarding schools court the global elite - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPcVdOUThKTmJPZDMxMlQwNVpkSFNKNTlRemZYd0Z3N0RmYjdvLVUwU3dSZ3NxZUN5TWR2QWN6Wkd1T2toVFNBLUZBNFFJYS1rMUpLeEhxVmZ0RTdhTWMxbWJmMWdBUDRKRFZNTU54ZHBhbEJWU2JNVHlGVFZfLVAxN2xFN0s?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxOUWRYYmRMZUZuQm45eXkyTWo2UlZRY3VreFZFcnppdm9jT2hnMHpYdkduMHQzM3ozbVpuSVI5bHVrQTRBSmU5bzl6SmQzWHdlSFdQRHVyZ3VSREFVdVlOZ1pqd1Y3MDF1bTlEUFNuWF81YkgxU0dMR2NGd3Y3Mkp2cDNGX1o?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPcVdOUThKTmJPZDMxMlQwNVpkSFNKNTlRemZYd0Z3N0RmYjdvLVUwU3dSZ3NxZUN5TWR2QWN6Wkd1T2toVFNBLUZBNFFJYS1rMUpLeEhxVmZ0RTdhTWMxbWJmMWdBUDRKRFZNTU54ZHBhbEJWU2JNVHlGVFZfLVAxN2xFN0s?oc=5" target="_blank">Hakeem Jeffries calls for pause of advanced AI models</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOUWRYYmRMZUZuQm45eXkyTWo2UlZRY3VreFZFcnppdm9jT2hnMHpYdkduMHQzM3ozbVpuSVI5bHVrQTRBSmU5bzl6SmQzWHdlSFdQRHVyZ3VSREFVdVlOZ1pqd1Y3MDF1bTlEUFNuWF81YkgxU0dMR2NGd3Y3Mkp2cDNGX1o?oc=5" target="_blank">Swiss boarding schools court the global elite</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Congress vs Trump - Financial Times
+## Gen Z at 30: the new economics of growing up - Financial Times
 
 来源：金融时报
 
-链接：https://news.google.com/rss/articles/CBMicEFVX3lxTE5fS19tQVpNUFpvYW9oU2txRmxiYTNQeHh0MzBfNkxFbGQxQ0s2OWIyYV9FT3VCeS1WMzBIUWRMY1BGdVpBM3JQUTMtUUtiX0JKaW1TRURvTV9IS1ZwYWJjcHR5akhDbGRZSk0xWnh3WFQ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxQdmlmVk10NzJYcW1xQ0gzaUV3VjhpOE9jZmRVNU9pYXozMk1HRFhLVWpjQ2NKRk9ObUNIN2VXM0lzVGhKZk9wYldIbjVMSEt4RTU2QXQxNmRIa25BeEE1eHBLbGtpRlZGY0RNWWNVT0g1Y0Fwai1tOHJrR180eXhzNGtnWkI?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE5fS19tQVpNUFpvYW9oU2txRmxiYTNQeHh0MzBfNkxFbGQxQ0s2OWIyYV9FT3VCeS1WMzBIUWRMY1BGdVpBM3JQUTMtUUtiX0JKaW1TRURvTV9IS1ZwYWJjcHR5akhDbGRZSk0xWnh3WFQ?oc=5" target="_blank">Congress vs Trump</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQdmlmVk10NzJYcW1xQ0gzaUV3VjhpOE9jZmRVNU9pYXozMk1HRFhLVWpjQ2NKRk9ObUNIN2VXM0lzVGhKZk9wYldIbjVMSEt4RTU2QXQxNmRIa25BeEE1eHBLbGtpRlZGY0RNWWNVT0g1Y0Fwai1tOHJrR180eXhzNGtnWkI?oc=5" target="_blank">Gen Z at 30: the new economics of growing up</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
 
 
 ---
 
-## Big economies set to withstand AI jobs disruption in 2027, FT poll finds - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxNVjV5U1NMME9NZmZUd0UtLWRLV3JCVHB0WFVhRGtpZWY4THhTSHJVaUd3QWZBMGhZU1NsdGVVZ29kSTczck5KczJWRklMMEdWMmhFdDhQUEV6LUZlNy01TEpZODRrVkg3MGhQY1p4bV9mZXlxVExqbjhGZXlIVEpJMEpYRnY?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNVjV5U1NMME9NZmZUd0UtLWRLV3JCVHB0WFVhRGtpZWY4THhTSHJVaUd3QWZBMGhZU1NsdGVVZ29kSTczck5KczJWRklMMEdWMmhFdDhQUEV6LUZlNy01TEpZODRrVkg3MGhQY1p4bV9mZXlxVExqbjhGZXlIVEpJMEpYRnY?oc=5" target="_blank">Big economies set to withstand AI jobs disruption in 2027, FT poll finds</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
-## UK withdraws diplomats from Iran as fears rise of new US military strikes - Financial Times
-
-来源：金融时报
-
-链接：https://news.google.com/rss/articles/CBMihAFBVV95cUxPWUxhWDN1Sm5DWkZrZ3c1YTdfR2otM0NkTlNybmV4a2dCT0tNVDNmMlJDOHRqTkhyLXdJWndpZmZVakpyOGl5dXJXcGE4RlpTOTZTUGJfSmt1QURzUDRHUmJQN2NLdHpodTNiYzZkN0hmY3Q0dXhROVlWSkp1ampHb0FKQzE?oc=5&hl=en-US&gl=US&ceid=US:en
-
-正文长度：0
-
-摘要：<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPWUxhWDN1Sm5DWkZrZ3c1YTdfR2otM0NkTlNybmV4a2dCT0tNVDNmMlJDOHRqTkhyLXdJWndpZmZVakpyOGl5dXJXcGE4RlpTOTZTUGJfSmt1QURzUDRHUmJQN2NLdHpodTNiYzZkN0hmY3Q0dXhROVlWSkp1ampHb0FKQzE?oc=5" target="_blank">UK withdraws diplomats from Iran as fears rise of new US military strikes</a>&nbsp;&nbsp;<font color="#6f6f6f">Financial Times</font>
-
-
----
-
-## Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters
+## Trump says Iranian Supreme Leader Khamenei is dead - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMipwFBVV95cUxOREMyVzRLUnJYR1NlM3hUTkltLVZwd3d0SS1felhYcGJyX0g2b2NkdDlOV3daNVlVYjRIYVRXRmFCSFZ6SHlGN0tuYldYdHhQY18xcXNndTBfNlVKRk04dUI1aWdGZEpnbDBQMGhTZFdTRW9sZUliNnl0aENHTGtlVnFoZGtWTzk5bUpMT2JkZXFUZzVVa3hrWUNJS1dHdDFwSWxEdjFOQQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5" target="_blank">Renewed attacks on Iran put fresh upward pressure on oil prices</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxOREMyVzRLUnJYR1NlM3hUTkltLVZwd3d0SS1felhYcGJyX0g2b2NkdDlOV3daNVlVYjRIYVRXRmFCSFZ6SHlGN0tuYldYdHhQY18xcXNndTBfNlVKRk04dUI1aWdGZEpnbDBQMGhTZFdTRW9sZUliNnl0aENHTGtlVnFoZGtWTzk5bUpMT2JkZXFUZzVVa3hrWUNJS1dHdDFwSWxEdjFOQQ?oc=5" target="_blank">Trump says Iranian Supreme Leader Khamenei is dead</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Saudi Arabia says it intercepts five missiles launched from Iran, reserves right to respond - Reuters
+## French President Macron orders warship to deploy to Cyprus as Middle East war escalates - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNQSWt6clZrMFlFSl9yQUZsRmU3VGtrRV9TNDljcUlQT0pxZS1ZczV0UFJ1LVV6UVVXeUFWUGZ0OGxmQWJBdzEtWHgwZjhvQ29uaHdmV2RmVmZ5Q2dqMklOQk1qVHAxQ09SNnY4SzRWWkFqYlRWa09VRzlsLVg5THVKQ3NST19VRk44Qks2Y1E1Y1EwX3Z5WHI5WjRqTkd5QWg2N2wxcDc2d01jcnNnRVF1M2tlVldPRW9jQTRYaVpFTER1eEtv?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRXg4U3RReURVMjF1US1ENFRCcHJydlp5M04tQXEyMGNCbUJKWVpveXRnb3AzWTVGRERDYVV3cUZLbmpVX09zTTRET3NlbndfamlFWXR2WThXUVVpR2ZJZDg0OEt0M01CZkdPQ3kzQkNSTExsdU5Ma3JOZHFMM2piZkF4eG1yWkxtUzk0VlRHemZZV00tUDZkTzgyeXB0X0xIYXJlWmVjVlVGZWZVNEtXbFhSR1lQVUZEaW40Ti1ZcGpuQ0szOTVVMGZ5ZERtUHV5RGpSRlRrN20?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNQSWt6clZrMFlFSl9yQUZsRmU3VGtrRV9TNDljcUlQT0pxZS1ZczV0UFJ1LVV6UVVXeUFWUGZ0OGxmQWJBdzEtWHgwZjhvQ29uaHdmV2RmVmZ5Q2dqMklOQk1qVHAxQ09SNnY4SzRWWkFqYlRWa09VRzlsLVg5THVKQ3NST19VRk44Qks2Y1E1Y1EwX3Z5WHI5WjRqTkd5QWg2N2wxcDc2d01jcnNnRVF1M2tlVldPRW9jQTRYaVpFTER1eEtv?oc=5" target="_blank">Saudi Arabia says it intercepts five missiles launched from Iran, reserves right to respond</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRXg4U3RReURVMjF1US1ENFRCcHJydlp5M04tQXEyMGNCbUJKWVpveXRnb3AzWTVGRERDYVV3cUZLbmpVX09zTTRET3NlbndfamlFWXR2WThXUVVpR2ZJZDg0OEt0M01CZkdPQ3kzQkNSTExsdU5Ma3JOZHFMM2piZkF4eG1yWkxtUzk0VlRHemZZV00tUDZkTzgyeXB0X0xIYXJlWmVjVlVGZWZVNEtXbFhSR1lQVUZEaW40Ti1ZcGpuQ0szOTVVMGZ5ZERtUHV5RGpSRlRrN20?oc=5" target="_blank">French President Macron orders warship to deploy to Cyprus as Middle East war escalates</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## Israel says Iran assault will take time - Reuters
+## How many people have been killed in the renewed Iran war? - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMipAFBVV95cUxNZEk0SnQtZ2ZTS0hmU28yNUxsaC1PTTVFenhhaG8tQ1RidUNPX3BLd0Jzd3dKNUJRSWRkbkUwWHVnU2FZQS1ZMnVxbXZpblk2N3pqLW42RjFPaVlIb3NIRHRMVW85X01laE1zZVQwTDJLLS1fSHBRN19JN0VyXzJQMWNTaWJQUUhvQ0RkVHp5Sk1Ga0YxTlBVMmROYkFzMXBBQ1BhbQ?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMipgFBVV95cUxPRmpFa3g2d0FXTGx5dlBfSFExcnZfdFgyU0VRTThxc21iZ1ltU2MxU2xCNUk4MENUbEpqMlU2eDk4cmFqWXlnVkR3VnZjcnVkU1R2ek44bkxETGI0U0RLeHM1c29MX1FlSENFdjY5WlN3bHdyNlUxUElBTVdsbFJtWTRZdmZ1VFc3ZFRHQzM2SHRjbW4zQ3daSTRQRWVNNUY3TG5ya1NB?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxNZEk0SnQtZ2ZTS0hmU28yNUxsaC1PTTVFenhhaG8tQ1RidUNPX3BLd0Jzd3dKNUJRSWRkbkUwWHVnU2FZQS1ZMnVxbXZpblk2N3pqLW42RjFPaVlIb3NIRHRMVW85X01laE1zZVQwTDJLLS1fSHBRN19JN0VyXzJQMWNTaWJQUUhvQ0RkVHp5Sk1Ga0YxTlBVMmROYkFzMXBBQ1BhbQ?oc=5" target="_blank">Israel says Iran assault will take time</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxPRmpFa3g2d0FXTGx5dlBfSFExcnZfdFgyU0VRTThxc21iZ1ltU2MxU2xCNUk4MENUbEpqMlU2eDk4cmFqWXlnVkR3VnZjcnVkU1R2ek44bkxETGI0U0RLeHM1c29MX1FlSENFdjY5WlN3bHdyNlUxUElBTVdsbFJtWTRZdmZ1VFc3ZFRHQzM2SHRjbW4zQ3daSTRQRWVNNUY3TG5ya1NB?oc=5" target="_blank">How many people have been killed in the renewed Iran war?</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## At least five killed in strikes on Iraq's Popular Mobilisation Forces - Reuters
+## Tesla outstrips delivery estimates as European recovery drives growth - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmE3anJIeE44UDdrUklfcDZfM2dtczhSeE1abVc5SVpxMklNazl4aElnV2Z0ZXcwZ0JGYktLSDJXVEpWV1RBZlEtMGN1TGZBVkt6WFBOb1JrdUpnNEE3TEU3Y1NNQWVTSXJUV2otWFFCeFZRelkyWHdjeXY1aXJleFdQTzNsNC1sVkk1NzA1UHFsT0l5bTloU2NvOWw3akpHSzB1aDZBNEl3MzVCZXh6NHJZdkZtdVpLVTVwMmRrR0ZTcG1Z?oc=5&hl=en-US&gl=US&ceid=US:en
+链接：https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ2VaaVVhb2NYOUdGYVhGYkJrVTFEaEtnVVhqRG4wN3FYYmMwUWMxNTZkQXNqaW1vLXd6LXlFaEJYVE5uV3dlY3IwVUdPcVBoYVByTTdKT3haNW5sZFVHOGotSnJhVmcwanFoNFpHbHRqTDNvclA0SkJ2NzhQYUllQkdOVlFhdXRSZGxNeloyZjFKcERKTm8tb0xtQ09rbzhP?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmE3anJIeE44UDdrUklfcDZfM2dtczhSeE1abVc5SVpxMklNazl4aElnV2Z0ZXcwZ0JGYktLSDJXVEpWV1RBZlEtMGN1TGZBVkt6WFBOb1JrdUpnNEE3TEU3Y1NNQWVTSXJUV2otWFFCeFZRelkyWHdjeXY1aXJleFdQTzNsNC1sVkk1NzA1UHFsT0l5bTloU2NvOWw3akpHSzB1aDZBNEl3MzVCZXh6NHJZdkZtdVpLVTVwMmRrR0ZTcG1Z?oc=5" target="_blank">At least five killed in strikes on Iraq's Popular Mobilisation Forces</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ2VaaVVhb2NYOUdGYVhGYkJrVTFEaEtnVVhqRG4wN3FYYmMwUWMxNTZkQXNqaW1vLXd6LXlFaEJYVE5uV3dlY3IwVUdPcVBoYVByTTdKT3haNW5sZFVHOGotSnJhVmcwanFoNFpHbHRqTDNvclA0SkJ2NzhQYUllQkdOVlFhdXRSZGxNeloyZjFKcERKTm8tb0xtQ09rbzhP?oc=5" target="_blank">Tesla outstrips delivery estimates as European recovery drives growth</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
 
-## US-Israel attacks raise question over fate of Iran’s new supreme leader - Reuters
+## Iran's Rezaei's rise to top began on Iran-Iraq war battlefield - Reuters
 
 来源：路透社
 
-链接：https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5
+链接：https://news.google.com/rss/articles/CBMirAFBVV95cUxNM2ViRUgyYWlpeXU5cXcwaDJkRUlDX3gtMGd4S05vTjlVVW5EM0d0b0tRZ0dRYXNVUzlhbDlKR0UtNVJzZ3N6LXo2bnBSSjZfcmFxX2pyM3hvZ3JOSjJia2pTbks5Qnd3M1pnVkdFRVQ1R0VJcjRJcVBack9vTHQ0VWNYOFFkcm9zcktjOTFfUDVOWjBFRm8tX1FneFZIWjM0dnJkNV9RZmxpZVFD?oc=5&hl=en-US&gl=US&ceid=US:en
 
 正文长度：0
 
-摘要：<a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5" target="_blank">US-Israel attacks raise question over fate of Iran’s new supreme leader</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
+摘要：<a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxNM2ViRUgyYWlpeXU5cXcwaDJkRUlDX3gtMGd4S05vTjlVVW5EM0d0b0tRZ0dRYXNVUzlhbDlKR0UtNVJzZ3N6LXo2bnBSSjZfcmFxX2pyM3hvZ3JOSjJia2pTbks5Qnd3M1pnVkdFRVQ1R0VJcjRJcVBack9vTHQ0VWNYOFFkcm9zcktjOTFfUDVOWjBFRm8tX1FneFZIWjM0dnJkNV9RZmxpZVFD?oc=5" target="_blank">Iran's Rezaei's rise to top began on Iran-Iraq war battlefield</a>&nbsp;&nbsp;<font color="#6f6f6f">Reuters</font>
 
 
 ---
